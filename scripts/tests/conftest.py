@@ -3,6 +3,7 @@ describe la base de verdad, no las de prueba. La que la necesita pone la suya (t
 Tampoco escriben los originales de las actas del bot (actas_bot) en scripts/: cada una, en su carpeta.
 Esta carpeta va al final de sys.path para que las pruebas importen sus piezas comunes por su nombre (la
 federación de mentira: `from federacion_falsa import …`); al final, para no tapar ningún módulo de scripts/."""
+import os
 import sys
 from pathlib import Path
 
@@ -11,6 +12,49 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.append(str(Path(__file__).resolve().parent))
+
+RAIZ = Path(__file__).resolve().parents[2]
+
+
+def motivo_base_sin_montar(raiz=RAIZ, en_ci=None):
+    """Parte D, fase 3 (docs/almacenamiento.md): futbolbase.db no está en git, se monta de sus piezas (base/). Las
+    pruebas sobre la base real se saltan sin ella (pytest.skip): en GitHub (GITHUB_ACTIONS), una suite sin montar
+    saldría en verde sin haber mirado la base. Y con una base montada de otras piezas, mirarían una base vieja. El
+    motivo para no empezar, o None, con la marca de procedencia de piezas.py (futbolbase.db.piezas: leer_marca):
+      - con base/piezas.json, sin futbolbase.db y en GitHub: «no está montada» (en local, se saltan como siempre);
+      - con las dos y la marca (si manda: piezas.marca_vigente, con la base fuera de git): si su huella no es la de
+        las piezas de ahora (el contenido, no solo el manifiesto: un git pull sin volver a montar), «es de otras
+        piezas»; si se montó solo la parte común o su partir se cortó, también para;
+      - sin marca: en GitHub, «es de otras piezas» (allí todo se monta, y montar y partir la escriben); en local vale
+        (una copia hecha con otra herramienta, como prueba_mayores.py);
+      - con la base en git (un árbol de antes de la fase 3), None: la marca no manda.
+    Sin base/piezas.json (un repositorio de antes de la parte D), None."""
+    import piezas
+    raiz = Path(raiz)
+    en_ci = os.environ.get("GITHUB_ACTIONS") == "true" if en_ci is None else en_ci
+    manifiesto, base = raiz / "base" / "piezas.json", raiz / "futbolbase.db"
+    if not manifiesto.is_file():
+        return None
+    if not base.exists():
+        return "futbolbase.db no está montada: python3 scripts/piezas.py montar" if en_ci else None
+    if piezas.base_en_git(base):
+        return None
+    marca = piezas.marca_vigente(base)
+    if marca is None:
+        return "futbolbase.db es de otras piezas: python3 scripts/piezas.py montar" if en_ci else None
+    if marca.get("estado") == "partiendo":
+        return "partir se cortó a medias sobre futbolbase.db: python3 scripts/piezas.py partir"
+    if marca.get("solo_comun"):
+        return "futbolbase.db se montó solo con la parte común: python3 scripts/piezas.py montar"
+    if marca.get("piezas") != piezas.huella_piezas(raiz / "base"):
+        return "futbolbase.db es de otras piezas: python3 scripts/piezas.py montar"
+    return None
+
+
+def pytest_sessionstart(session):
+    motivo = motivo_base_sin_montar()
+    if motivo:
+        raise pytest.UsageError(motivo)
 
 
 @pytest.fixture(autouse=True)

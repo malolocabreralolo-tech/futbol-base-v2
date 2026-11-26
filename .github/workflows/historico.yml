@@ -151,6 +151,14 @@ jobs:
         with:
           python-version: '3.11'
 
+      # Parte D, fase 3 (docs/almacenamiento.md): futbolbase.db no está en git y aquí la lee la descarga del
+      # detalle (fetch_fiflp_detalle.py, los códigos de venues: sin base se los saltaría en silencio). Se monta de
+      # sus piezas (base/) antes de nada, entera: si no se puede, el carril no hace nada (ni registra una prueba
+      # fallida que no lo es) y el job acaba en rojo. Solo la lee: nunca la sube (eso es del bot). Unos segundos.
+      - name: Montar la base
+        timeout-minutes: 5
+        run: python3 scripts/piezas.py montar
+
       # Sin pip: historico.py es de la biblioteca estándar. Lee el data-health.json publicado (el freno del bot).
       - name: ¿Qué toca?
         id: toca
@@ -209,6 +217,14 @@ jobs:
         run: |
           git worktree add --detach "$RUNNER_TEMP/prueba" HEAD
           python3 scripts/cuarentena.py promover --raiz "$RUNNER_TEMP/prueba" --trabajos "$TRABAJOS"
+
+      # La copia es un árbol de main (git worktree), sin futbolbase.db desde la fase 3: su base, montada de su
+      # base/ (con su marca, futbolbase.db.piezas, que las suites de la copia exigen en GitHub).
+      - name: Montar la base de la copia
+        if: steps.toca.outputs.accion == 'probar'
+        timeout-minutes: 5
+        working-directory: ${{ runner.temp }}/prueba
+        run: python3 scripts/piezas.py montar
 
       - name: Importar sin red
         id: importar

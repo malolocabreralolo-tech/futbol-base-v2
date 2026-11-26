@@ -11,7 +11,6 @@ on:
       - 'scripts/tests/**'
       - 'scripts/empaquetar/**'
       - 'dist/**'
-      - 'futbolbase.db'
       - 'base/**'
       - 'data-*.js'
       - 'src/**'
@@ -41,7 +40,6 @@ on:
       - 'scripts/tests/**'
       - 'scripts/empaquetar/**'
       - 'dist/**'
-      - 'futbolbase.db'
       - 'base/**'
       - 'data-*.js'
       - 'src/**'
@@ -82,11 +80,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      # Parte D, fase 2 (docs/almacenamiento.md): las suites, sobre la base montada de sus piezas (base/), que
-      # tiene que ser futbolbase.db (--contra: si no, alguien subió solo una de las dos y aquí sale en rojo).
+      # Parte D, fase 3 (docs/almacenamiento.md): futbolbase.db no está en git; las suites, sobre la base montada
+      # de sus piezas (base/). Sin montar, la suite no empezaría (conftest.py: en GitHub, las pruebas sobre la base
+      # real no se saltan en silencio).
       - name: Montar la base
         timeout-minutes: 5
-        run: python3 scripts/piezas.py montar --contra futbolbase.db
+        run: python3 scripts/piezas.py montar
       - uses: actions/setup-node@v5
         with:
           node-version: '22'

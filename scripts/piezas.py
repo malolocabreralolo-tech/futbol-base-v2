@@ -20,8 +20,8 @@ montar devuelve la base con los mismos rowid, y dos filas iguales salvo el rowid
 Tres órdenes, desde la raíz del repositorio:
   python3 scripts/piezas.py montar [--db F] [--piezas D] [--solo-comun] [--contra F] [--forzar]
   python3 scripts/piezas.py partir [--db F] [--piezas D]
-  python3 scripts/piezas.py verificar [--db F] [--piezas D]
-y, para mirar a mano, comparar --db F --piezas D (monta D en un temporal y lo compara con F).
+  python3 scripts/piezas.py verificar [--db F] [--piezas D] [--salud]
+(--salud: con las piezas bien, el aviso de tamaño de la pieza mayor en data-health.json) y, para mirar a mano, comparar --db F --piezas D (monta D en un temporal y lo compara con F).
 
 montar arma la base en un temporal junto al destino y solo la pone en su sitio (os.replace) si cuadra con el
 manifiesto. partir escribe en cada pieza solo las filas que cambian, en una transacción; una pieza sin
@@ -52,7 +52,7 @@ COMUN = "comun.db"
 MANIFIESTO = "piezas.json"
 FORMATO = 1
 MB = 1024 * 1024
-AVISO_MB = 80     # desde aquí, la web lo dice (tarea 7)
+AVISO_MB = 80     # desde aquí, la web lo dice (verificar --salud)
 PARADA_MB = 95    # desde aquí no se sube: GitHub rechaza ficheros de 100 MB
 GITHUB_MB = 100
 
@@ -1134,6 +1134,21 @@ def verificar(db: Path, dir_piezas: Path) -> dict:
     return {"ok": not motivos, "motivos": motivos, "mayor": mayor, "total": sum(t[1] for t in tamanos)}
 
 
+def salud(mayor, path=None) -> None:
+    """verificar --salud (update.yml y activar.yml, desde la fase 3): el aviso de tamaño de data-health.json
+    (`base`, source_health.set_base) con la pieza mayor `mayor` = (fichero, bytes): desde AVISO_MB, con `pieza`
+    "comun" o su temporada ("AAAA-AAAA"), que la web dice («La parte común de la base…»); por debajo, sin la clave.
+    Solo se llama con las piezas bien: con algo mal no toca el informe (lo marca el diagnóstico). source_health
+    se importa aquí y no arriba: el módulo solo usa la biblioteca estándar (la copia del PC lo instala solo)."""
+    import source_health
+    fichero, bytes_ = mayor
+    if fichero is None:
+        return
+    temporada = _NOMBRE_PIEZA.fullmatch(fichero)
+    pieza = "comun" if fichero == COMUN else temporada.group(1) if temporada else None
+    source_health.set_base(bytes_, bytes_ >= AVISO_MB * MB, path=path, pieza=pieza)
+
+
 def _filas_de_temporada(db, temporada) -> int:
     try:
         conn = _abrir(db)
@@ -1166,6 +1181,9 @@ def main(argv=None) -> int:
             p.add_argument("--contra", help="no la pone en su sitio si no es igual a este fichero")
             p.add_argument("--forzar", action="store_true",
                            help="pisa la base aunque tenga cambios sin partir (se pierden)")
+        if nombre == "verificar":
+            p.add_argument("--salud", action="store_true",
+                           help="con las piezas bien, deja el aviso de la pieza mayor en data-health.json")
     args = parser.parse_args(argv)
     db, carpeta = Path(args.db), Path(args.piezas)
     try:
@@ -1192,6 +1210,8 @@ def main(argv=None) -> int:
                 conn.close()
             print(f"piezas iguales a la base: {t} tablas; la mayor, {r['mayor'][0]} ({_mb(r['mayor'][1])} MB); "
                   f"en total {_mb(r['total'])} MB")
+            if args.salud:
+                salud(r["mayor"])
         else:
             with tempfile.TemporaryDirectory(prefix="piezas-") as tmp:
                 montada = Path(tmp) / "montada.db"

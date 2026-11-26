@@ -98,8 +98,17 @@ CREATE TABLE IF NOT EXISTS scorers (
 
 
 def get_connection(db_path=None):
-    """Return a connection to the SQLite database with WAL and FK enabled."""
+    """Return a connection to the SQLite database with WAL and FK enabled.
+
+    Desde la parte D, fase 3 (docs/almacenamiento.md), futbolbase.db no está en git: se monta de sus piezas
+    (base/). Si la que se pide es la de la raíz (sin ruta, la de DB_PATH), no está y sí sus piezas
+    (base/piezas.json), para con un error que lo dice: sqlite3.connect crearía un fichero vacío, init_db le
+    pondría tablas, base_sana lo daría por bueno y la web saldría vacía. Con otra ruta, como siempre."""
     path = db_path or DB_PATH
+    # La de la raíz del repositorio (no DB_PATH: una prueba que lo cambia a una base suya la quiere creada).
+    if (os.path.abspath(os.fspath(path)) == os.path.abspath(os.path.join(PROJECT_ROOT, "futbolbase.db"))
+            and not os.path.exists(path) and os.path.exists(os.path.join(PROJECT_ROOT, "base", "piezas.json"))):
+        raise FileNotFoundError("futbolbase.db no está montada: python3 scripts/piezas.py montar")
     conn = sqlite3.connect(path)
     conn.execute("PRAGMA journal_mode=WAL")
     conn.execute("PRAGMA foreign_keys=ON")

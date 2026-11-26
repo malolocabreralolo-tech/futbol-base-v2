@@ -148,7 +148,8 @@ def _carry_base():
         _report["base"] = base
 
 
-# El aviso de tamaño de la base (base_sana.py --salud): en MiB, como GitHub, que no admite ficheros de 100.
+# El aviso de tamaño de la base (desde la parte D, fase 3, el de su pieza mayor: piezas.py verificar --salud): en
+# MiB, como GitHub, que no admite ficheros de 100.
 MB = 1024 * 1024
 GITHUB_MB = 100
 

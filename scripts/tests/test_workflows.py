@@ -13,7 +13,7 @@ Guards the CI contracts:
 3. Every workflow that runs scripts/generate_js.py stages ALL of its
    outputs: `data-*.js` glob (covers data-seasons.js, data-season-*.js,
    data-lineups-*.js, future files), plus index.html, sw.js
-   (CACHE_NAME bump) and futbolbase.db.
+   (CACHE_NAME bump) and the DB, in its pieces (base/: Parte D, fase 3).
 4. update.yml no tiene cron: lo lanza el reloj (reloj.yml, con
    scripts/reloj_pasadas.py), cada 15 min, con los permisos justos (también
    en el job) y solo sus disparadores, sin pip, y solo cuando toca
@@ -50,7 +50,8 @@ WORKFLOWS = {"actas-federacion.yml", "activar.yml", "carril-mayores.yml", "disco
              "web.yml"}
 # Lo que publica una pasada: quien lo sube tiene que hacer cola con el bot, o dos subidas se pisan la base. Las
 # piezas de la base (base/, docs/almacenamiento.md), también.
-PUBLICADO = ("futbolbase.db", "data-*.js", "index.html", "sw.js", "base/*")
+# Desde la parte D, fase 3, la base va en git solo en sus piezas (base/): futbolbase.db ya no se sube.
+PUBLICADO = ("data-*.js", "index.html", "sw.js", "base/*")
 
 
 def _load(name):
@@ -459,15 +460,15 @@ MOTIVO_BASE = "la base de datos no pasó la comprobación: los datos de esta pas
 
 
 def test_update_comprueba_la_base_antes_de_las_pruebas():
-    """La base se comprueba (base_sana.py: integridad, referencias, WAL volcado y tamaño) después de la
-    lectura y antes de las pruebas y del commit; si falla, ni pruebas ni commit (sin continue-on-error), y el
-    diagnóstico lo publica con su motivo."""
+    """La base se comprueba (base_sana.py: integridad, referencias y WAL volcado; el tamaño, desde la parte D,
+    fase 3, es el de cada pieza: verificar --salud) después de la lectura y antes de las pruebas y del commit; si
+    falla, ni pruebas ni commit (sin continue-on-error), y el diagnóstico lo publica con su motivo."""
     steps, step = _update_step(BASE_SANA)
     names = [s.get("name") for s in steps]
     ids = [s.get("id") for s in steps]
     assert step.get("id") == "base"
     assert step.get("if") == "steps.scrape.outcome == 'success'"
-    assert step["run"].strip() == "python3 scripts/base_sana.py --salud"
+    assert step["run"].strip() == "python3 scripts/base_sana.py"
     assert not step.get("continue-on-error")
     assert ids.index("scrape") < ids.index("base") < ids.index("pytest") < ids.index("node") \
         < names.index("Commit y push si hay cambios") < names.index(DIAGNOSTICO)
@@ -579,10 +580,14 @@ def test_guion_de_diagnostico_con_base_mala(tmp_path):
     (work / "scripts").mkdir()
     for name in ("base_sana.py", "source_health.py", "portal_config.py", "escritura.py", "categorias.py"):
         shutil.copy2(ROOT / "scripts" / name, work / "scripts" / name)
-    (work / "futbolbase.db").write_bytes(published_db)
+    # Desde la parte D, fase 3, la base va en git en sus piezas (base/) y futbolbase.db, montada, fuera.
+    (work / "base").mkdir()
+    (work / "base" / "comun.db").write_text("pieza publicada", encoding="utf-8")
+    (work / ".gitignore").write_text("/futbolbase.db\n", encoding="utf-8")
     git("add", ".", cwd=work)
-    git("commit", "-m", "los guiones y la base", cwd=work)
+    git("commit", "-m", "los guiones y las piezas de la base", cwd=work)
     git("push", "origin", "main", cwd=work)
+    (work / "futbolbase.db").write_bytes(published_db)                        # la montada
     # La pasada: datos nuevos, su informe y la base con la página 3 pisada con ceros.
     (work / "data-x.js").write_text("de esta pasada", encoding="utf-8")
     (work / "data-health.json").write_text('{"de esta pasada": true}', encoding="utf-8")
@@ -594,7 +599,7 @@ def test_guion_de_diagnostico_con_base_mala(tmp_path):
     log = done.stdout + done.stderr
     assert done.returncode == 1, log
     assert "la base de datos no pasa la comprobación de integridad: " in done.stdout, log
-    assert json.loads((work / "data-health.json").read_text()) == {"de esta pasada": True}, "--salud no lo toca"
+    assert json.loads((work / "data-health.json").read_text()) == {"de esta pasada": True}, "base_sana no lo toca"
     done = subprocess.run(["bash", "-e", "-c", step["run"]], cwd=work, env={**env, **_diagnosis_env(step, "success", "failure")},
                           capture_output=True, text=True, timeout=60)
     log += done.stdout + done.stderr
@@ -605,8 +610,8 @@ def test_guion_de_diagnostico_con_base_mala(tmp_path):
     assert health["ok"] is False and health["reasons"] == [MOTIVO_BASE] and health["since"], log
     assert published == {"version": 1, "season": "2026-2027", "groups": {}}, log
     assert git("show", "main:data-x.js", cwd=remote) == "publicado"
-    blob = subprocess.run(["git", "show", "main:futbolbase.db"], cwd=remote, env=env, capture_output=True, check=True)
-    assert blob.stdout == published_db, "la base mala no se sube"
+    assert git("show", "main:base/comun.db", cwd=remote) == "pieza publicada", "la base mala no se sube"
+    assert "futbolbase.db" not in git("ls-tree", "-r", "--name-only", "main", cwd=remote).split()
 
 
 def test_the_diagnosis_after_failed_tests_publishes_the_published_report_in_red(tmp_path):
@@ -702,15 +707,18 @@ def test_update_stages_all_generate_js_outputs():
     explicit list silently dropped data-seasons.js and data-season-*.js."""
     runs = _runs(_load("update.yml"), "update")
     commit_run = next(r for r in runs if "git add" in r)
-    for needed in ("data-*.js", "index.html", "sw.js", "futbolbase.db", "git add -A base/"):
+    for needed in ("data-*.js", "index.html", "sw.js", "git add -A base/"):
         assert needed in commit_run, f"update.yml git add must stage {needed}"
+    # Desde la parte D, fase 3, la base solo en sus piezas (base/).
+    assert "futbolbase.db" not in _git_add_paths(commit_run)
 
 
 def test_update_gates_db_commit_on_published_changes():
     """futbolbase.db churns every run (SQLite header) even when no data-*.js
     changes -> ~13/14 noise commits. The commit must be gated on the published
     artifacts: stage data-*.js/index.html/sw.js first, and only add the DB (and
-    commit) when that set actually changed."""
+    commit) when that set actually changed. Desde la parte D, fase 3, la base va en
+    sus piezas (base/), con la misma puerta."""
     runs = _runs(_load("update.yml"), "update")
     commit_run = next(r for r in runs if "git commit" in r)
     lines = commit_run.splitlines()
@@ -718,23 +726,23 @@ def test_update_gates_db_commit_on_published_changes():
         i for i, l in enumerate(lines)
         if re.search(r"git add .*data-\*\.js.*index\.html.*sw\.js", l)
     )
-    assert "futbolbase.db" not in lines[pub_idx], (
-        "the first git add must NOT stage futbolbase.db (that is the churn we gate)"
+    assert "futbolbase.db" not in lines[pub_idx] and "base/" not in lines[pub_idx], (
+        "the first git add must NOT stage the DB (that is the churn we gate)"
     )
     gate_idx = next(i for i, l in enumerate(lines) if "git diff --cached --quiet" in l)
-    db_idx = next(i for i, l in enumerate(lines) if re.search(r"git add .*futbolbase\.db", l))
+    assert not any(re.search(r"git add .*futbolbase\.db", l) for l in lines), "desde la fase 3, solo base/"
     base_idx = next(i for i, l in enumerate(lines) if "git add -A base/" in l)
-    assert pub_idx < gate_idx < db_idx < base_idx, (
-        "futbolbase.db (and its pieces, base/) must be staged only inside the else branch, after the "
-        "published-artifact gate"
+    assert pub_idx < gate_idx < base_idx, (
+        "the DB pieces (base/) must be staged only inside the else branch, after the published-artifact gate"
     )
 
 
 def _run_commit_step(tmp_path, actas_bot=True, data_changed=False, cats=None):
     """El guion de verdad de «Commit y push si hay cambios», con bash, en un clon de un repositorio de mentira
-    (con su remoto) con data-x.js, futbolbase.db y data-health.json publicados. La pasada cambia la base (sus
-    bytes cambian siempre) y, si `actas_bot`, guarda un original nuevo (scripts/actas_bot_*.jsonl); si
-    `data_changed`, también un dato publicado. Una pieza de la base (base/) cambia siempre, como la base.
+    (con su remoto) con data-x.js, una pieza de la base (base/: desde la parte D, fase 3, futbolbase.db no va en
+    git, y su .gitignore la deja fuera) y data-health.json publicados. La pasada cambia la base (sus bytes cambian
+    siempre) y su pieza y, si `actas_bot`, guarda un original nuevo (scripts/actas_bot_*.jsonl); si
+    `data_changed`, también un dato publicado.
     Devuelve (código de salida, ficheros del último commit del remoto, la salida)."""
     _, step = _update_step("Commit y push si hay cambios")
     tmp_path.mkdir(parents=True)
@@ -752,13 +760,13 @@ def _run_commit_step(tmp_path, actas_bot=True, data_changed=False, cats=None):
     git("clone", str(remote), str(work), cwd=tmp_path)
     (work / "scripts").mkdir()
     (work / "base").mkdir()
-    for name, text in (("data-x.js", "publicado"), ("index.html", "i"), ("sw.js", "s"), ("futbolbase.db", "base"),
+    for name, text in (("data-x.js", "publicado"), ("index.html", "i"), ("sw.js", "s"), (".gitignore", "/futbolbase.db\n"),
                        ("data-health.json", "{}"), ("base/comun.db", "pieza")):
         (work / name).write_text(text, encoding="utf-8")
     git("add", ".", cwd=work)
     git("commit", "-m", "publicado", cwd=work)
     git("push", "origin", "main", cwd=work)
-    (work / "futbolbase.db").write_text("base con otros bytes", encoding="utf-8")
+    (work / "futbolbase.db").write_text("base montada, con otros bytes", encoding="utf-8")
     (work / "base" / "comun.db").write_text("pieza con otros bytes", encoding="utf-8")
     if actas_bot:
         (work / "scripts" / "actas_bot_2026-2027_benjamin.jsonl").write_text('{"cod_acta":1}\n', encoding="utf-8")
@@ -789,11 +797,10 @@ def test_update_commits_the_bots_acta_originals_always_and_only_in_the_data_comm
     assert files == ["scripts/actas_bot_2026-2027_benjamin.jsonl"], log          # ni la base ni el temporal
     code, files, log = _run_commit_step(tmp_path / "con-datos", data_changed=True)
     assert code == 0, log
-    assert sorted(files) == ["base/comun.db", "data-x.js", "futbolbase.db",
-                             "scripts/actas_bot_2026-2027_benjamin.jsonl"], log
+    assert sorted(files) == ["base/comun.db", "data-x.js", "scripts/actas_bot_2026-2027_benjamin.jsonl"], log
     code, files, log = _run_commit_step(tmp_path / "sin-originales", actas_bot=False)
     # Nada que subir: el último commit sigue siendo el publicado.
-    assert code == 0 and files == ["base/comun.db", "data-health.json", "data-x.js", "futbolbase.db", "index.html",
+    assert code == 0 and files == [".gitignore", "base/comun.db", "data-health.json", "data-x.js", "index.html",
                                    "sw.js"], log
 
 
@@ -828,14 +835,14 @@ def test_montar_va_antes_que_todo_lo_que_lee_la_base():
     """La base de la pasada sale de sus piezas: «Montar la base» es el primer paso que ejecuta algo de scripts/
     (en update.yml, justo antes del bot, tras la IP y la nube del runner, que así salen en el log también si no
     se puede montar; en activar.yml, antes de «Qué hay pendiente», que abre la base; en tests.yml, antes de las
-    suites), y con --contra futbolbase.db: si las dos no son la misma base, no se hace nada con ninguna."""
+    suites). Desde la fase 3, sin --contra: futbolbase.db ya no está en git."""
     for name, job in (("update.yml", "update"), ("activar.yml", "activar"), ("tests.yml", "pytest")):
         steps = _steps(_load(name), job)
         names = [s.get("name") for s in steps]
         assert MONTAR in names, name
         i = names.index(MONTAR)
         assert _primer_python(steps) == i, (name, names)
-        assert steps[i]["run"].strip() == "python3 scripts/piezas.py montar --contra futbolbase.db", name
+        assert steps[i]["run"].strip() == "python3 scripts/piezas.py montar", name
         assert not steps[i].get("continue-on-error") and not steps[i].get("if"), name
         # Con plazo propio: colgado, el job entero se cancelaría y no saldría el diagnóstico.
         assert 0 < steps[i].get("timeout-minutes", 0) <= 10, name
@@ -849,7 +856,7 @@ def test_montar_va_antes_que_todo_lo_que_lee_la_base():
     pytest_job = _steps(_load("tests.yml"), "pytest")
     setup = next(i for i, s in enumerate(pytest_job) if str(s.get("uses", "")).startswith("actions/setup-python"))
     assert [s.get("name") for s in pytest_job].index(MONTAR) == setup + 1
-    assert not any("Las piezas son la base" == s.get("name") for s in pytest_job), "lo hace --contra"
+    assert not any("Las piezas son la base" == s.get("name") for s in pytest_job), "lo hace verificar en cada subida"
 
 
 def test_partir_bloquea():
@@ -867,7 +874,7 @@ def test_partir_bloquea():
         assert step.get("id") == "piezas" and not step.get("continue-on-error"), name
         assert step.get("if") == cond, name
         assert 0 < step.get("timeout-minutes", 0) <= 10, name
-        assert step["run"].strip() == "python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar", name
+        assert step["run"].strip() == "python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar --salud", name
         for suite in ("Tests Python (bloquean el commit si fallan)", "Tests Node (bloquean el commit si fallan)"):
             assert steps[names.index(suite)]["if"] == "steps.piezas.outcome == 'success'", (name, suite)
     _, diag = _update_step(DIAGNOSTICO)
@@ -878,17 +885,17 @@ def test_partir_bloquea():
 
 
 def test_las_piezas_suben_siempre_con_la_base():
-    """«Commit y push si hay cambios»: git add -A base/ sin condición, justo después de git add futbolbase.db,
-    dentro de la puerta de la base: las dos van juntas o no va ninguna (lo que montar --contra exige a la pasada
-    siguiente). Y en «Subir la activación», con los datos."""
+    """«Commit y push si hay cambios»: git add -A base/ sin condición, dentro de la puerta de la base: todas las
+    piezas de la pasada juntas o ninguna (la pasada siguiente las monta). Desde la fase 3, sin futbolbase.db. Y en
+    «Subir la activación», con los datos."""
     _, step = _update_step("Commit y push si hay cambios")
     assert "env" not in step
     lines = [l.strip() for l in step["run"].splitlines() if not l.strip().startswith("#")]
     puerta = next(i for i, l in enumerate(lines) if l.startswith("if ") and "git diff --cached --quiet" in l)
     fin = next(i for i in range(puerta, len(lines)) if lines[i] == "fi")
-    db = lines.index("git add futbolbase.db")
-    assert puerta < db < fin and lines[db + 1] == "git add -A base/", lines[puerta:fin + 1]
+    assert lines[puerta + 1] == "git add -A base/", lines[puerta:fin + 1]
     assert sum("base/" in l and "git add" in l for l in lines) == 1
+    assert "futbolbase.db" not in " ".join(lines)
     act = _activar_step("Subir la activación")
     assert "PIEZAS" not in act["env"]
     lineas = [l.strip() for l in act["run"].splitlines()]
@@ -1003,17 +1010,17 @@ def test_el_carril_de_las_mayores_monta_y_parte_como_el_bot(tmp_path):
     for paso in (MONTAR, PIEZAS, "Commit y push si hay cambios", "Poner al día la rama web"):
         assert mayores[paso] == "success", paso
     code, files, log = _run_commit_step(tmp_path / "carril", data_changed=True, cats=CATS_MAYORES)
-    assert code == 0 and {"futbolbase.db", "base/comun.db", "data-x.js"} <= set(files), log
+    assert code == 0 and {"base/comun.db", "data-x.js"} <= set(files), log
 
 
 def test_pasada_en_seco_sube_solo_la_pieza_que_cambia(tmp_path):
     """Los guiones de verdad de «Montar la base», «Base sana», «Partir la base y comprobarla» y «Commit y push si
     hay cambios» (y el diagnóstico, cuando GitHub lo lanzaría), con piezas.py, base_sana.py y lo que importan
-    copiados, en un clon de un repositorio de mentira con su remoto, una base con el esquema de verdad y sus
-    piezas ya en git (las de la fase 1). Cada pasada parte de un checkout limpio de main, como en GitHub.
-    1-2: sube la base y solo la pieza que cambia; 3: nada publicado cambia, ni la base ni piezas; 4: cortada a
-    mitad de una pieza, no sube nada más que el diagnóstico; 5: alguien sube a mano solo futbolbase.db, y la
-    pasada no se hace."""
+    copiados, en un clon de un repositorio de mentira con su remoto, las piezas de una base con el esquema de
+    verdad en git y, desde la fase 3, sin futbolbase.db (el .gitignore de verdad la deja fuera). Cada pasada parte
+    de un checkout limpio de main, como en GitHub. 1-2: sube solo la pieza que cambia; 3: nada publicado cambia,
+    ninguna pieza; 4: cortada a mitad de una pieza, no sube nada más que el diagnóstico; 5: la siguiente monta y
+    sube; 6: alguien sube a mano una pieza rota, y la pasada no se hace."""
     import shutil
     import sqlite3
     tp = _cargar_test_piezas()
@@ -1031,8 +1038,9 @@ def test_pasada_en_seco_sube_solo_la_pieza_que_cambia(tmp_path):
                            text=True, timeout=120)
     assert hecho.returncode == 0, hecho.stdout + hecho.stderr
     git("add", ".", cwd=work)
-    git("commit", "-m", "los guiones, la base y sus piezas", cwd=work)
+    git("commit", "-m", "los guiones y las piezas de la base", cwd=work)
     git("push", "origin", "main", cwd=work)
+    assert "futbolbase.db" not in git("ls-files", cwd=work).split(), "desde la fase 3, fuera de git"
 
     def un_gol_mas(temporada):
         conn = sqlite3.connect(work / "futbolbase.db", isolation_level=None)
@@ -1085,12 +1093,12 @@ def test_pasada_en_seco_sube_solo_la_pieza_que_cambia(tmp_path):
             (work / "data-x.js").write_text(f"pasada {n}", encoding="utf-8")
         return hacer
 
-    # 1 y 2: la base, la pieza que cambia y el manifiesto, y ninguna otra pieza.
+    # 1 y 2: la pieza que cambia y el manifiesto, y ninguna otra pieza (ni la base).
     for n, temporada in ((1, "2024-2025"), (2, "2025-2026")):
         r, ficheros, log = pasada(lectura(temporada, n))
         assert r[MONTAR] == 0 and r[PIEZAS] == 0, log
         assert "montada " in log and "piezas iguales a la base: " in log, log
-        assert ficheros == [f"base/actas-{temporada}.db", "base/piezas.json", "data-x.js", "futbolbase.db"], log
+        assert ficheros == [f"base/actas-{temporada}.db", "base/piezas.json", "data-x.js"], log
     # 3. Cambia la base, pero nada publicado (solo el informe): ni la base ni las piezas.
     def solo_el_informe():
         un_gol_mas("2024-2025")
@@ -1106,24 +1114,93 @@ def test_pasada_en_seco_sube_solo_la_pieza_que_cambia(tmp_path):
     # Lo que quedó en main es una base y sus piezas iguales: la pasada siguiente monta.
     r, ficheros, log = pasada(lectura("2025-2026", 5))
     assert r[MONTAR] == 0 and r[PIEZAS] == 0, log
-    assert ficheros == ["base/actas-2025-2026.db", "base/piezas.json", "data-x.js", "futbolbase.db"], log
-    # 6. Alguien sube a mano solo futbolbase.db (otro clon): no se monta, la pasada no se hace y lo dice.
+    assert ficheros == ["base/actas-2025-2026.db", "base/piezas.json", "data-x.js"], log
+    # 6. Alguien sube a mano una pieza rota (otro clon): no se monta, la pasada no se hace y lo dice.
     otro = tmp_path / "repo" / "otro"
     git("clone", "-q", str(remote), str(otro), cwd=tmp_path)
-    conn = sqlite3.connect(otro / "futbolbase.db")
-    conn.execute("UPDATE teams SET name = name || ' (a mano)' WHERE id = 1")
-    conn.commit()
-    conn.close()
-    git("commit", "-qam", "la base a mano", cwd=otro)
+    pieza = otro / "base" / "actas-2024-2025.db"
+    pieza.write_bytes(pieza.read_bytes()[: pieza.stat().st_size // 2])
+    git("commit", "-qam", "una pieza a mano", cwd=otro)
     git("push", "-q", "origin", "main", cwd=otro)
     antes = git("rev-parse", "main", cwd=remote)
     r, ficheros, log = pasada(lambda: pytest.fail("sin base montada no se lee nada"))
     assert r[MONTAR] == 1 and PIEZAS not in r, log
-    assert "no son iguales" in log, log
+    assert "actas-2024-2025.db" in log, log
     assert ficheros == ["data-health.json"], log
     assert git("rev-parse", "main~1", cwd=remote) == antes, "solo el diagnóstico encima de la subida a mano"
     # (el motivo de la pasada 4 sigue: aquí no hay bot que reescriba runHealth en la 5)
     assert MOTIVO_MONTAR in json.loads(git("show", "main:data-health.json", cwd=remote))["runHealth"]["reasons"]
+
+
+def _sin_comentarios(run):
+    return "\n".join(l for l in (run or "").splitlines() if not l.strip().startswith("#"))
+
+
+def test_ningun_workflow_sube_ni_restaura_futbolbase_db():
+    """Parte D, fase 3: futbolbase.db no está en git. Ningún workflow la añade ni la saca de git (git checkout
+    HEAD -- futbolbase.db fallaría: no está en HEAD); la base va y vuelve en sus piezas (base/)."""
+    for path in sorted(WF_DIR.glob("*.yml")):
+        for job in _load(path.name)["jobs"].values():
+            for st in job.get("steps", []):
+                run = _sin_comentarios(st.get("run"))
+                assert not any("futbolbase.db" in p for p in _git_add_paths(run)), (path.name, st.get("name"))
+                assert not re.search(r"git (checkout|restore|show)[^\n]*futbolbase\.db", run), (path.name, st.get("name"))
+    lineas = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    assert "/futbolbase.db" in lineas and "/futbolbase.db.piezas" in lineas
+    hecho = subprocess.run(["git", "ls-files", "--error-unmatch", "futbolbase.db"], cwd=ROOT, capture_output=True)
+    if (ROOT / ".git").exists():
+        assert hecho.returncode != 0, "futbolbase.db sigue en git"
+
+
+def _paso(steps, nombre):
+    return next(i for i, st in enumerate(steps) if st.get("name") == nombre)
+
+
+def test_los_que_leen_la_base_la_montan():
+    """Parte D, fase 3 (docs/almacenamiento.md, «Quién lee la base»): cada workflow que abre futbolbase.db la monta
+    de sus piezas antes de su primer paso de Python que la lee. update.yml (y con él el carril de las mayores),
+    activar.yml y el job pytest de tests.yml: «Montar la base» es su primer paso de scripts/. historico.yml: en su
+    checkout, antes de nada (la descarga del detalle lee los códigos de venues; sin base se los saltaría en
+    silencio) y, en la copia de la prueba (un worktree de main, sin la base), antes de «Importar sin red», en su
+    carpeta. freno-fiflp.yml: solo la parte común (los grupos), antes del experimento. Ninguno con
+    continue-on-error: sin base no se hace nada que la lea."""
+    montar = "python3 scripts/piezas.py montar"
+    for name, job in (("update.yml", "update"), ("activar.yml", "activar"), ("tests.yml", "pytest")):
+        steps = _steps(_load(name), job)
+        i = _paso(steps, MONTAR)
+        assert _primer_python(steps) == i and steps[i]["run"].strip() == montar, name
+    assert _load(CARRIL)["jobs"]["pasada"]["uses"] == "./.github/workflows/update.yml"
+    # El histórico: su checkout y su copia.
+    steps = _steps(_load(HISTORICO), "carril")
+    i = _paso(steps, MONTAR)
+    st = steps[i]
+    assert _primer_python(steps) == i and st["run"].strip() == montar and "if" not in st
+    assert not st.get("continue-on-error") and 0 < st.get("timeout-minutes", 0) <= 10
+    assert i < _paso(steps, "Descargar") and i < _paso(steps, "¿Qué toca?")
+    copia = steps[_paso(steps, "Montar la base de la copia")]
+    importar = steps[_paso(steps, "Importar sin red")]
+    assert _paso(steps, "Preparar la copia") < _paso(steps, "Montar la base de la copia") < _paso(steps, "Importar sin red")
+    assert copia["run"].strip() == montar and copia["if"] == importar["if"] == "steps.toca.outputs.accion == 'probar'"
+    assert copia["working-directory"] == importar["working-directory"] == "${{ runner.temp }}/prueba"
+    assert not copia.get("continue-on-error")
+    for paso in ("Base sana", "Tests Python", "Tests Node"):
+        assert steps[_paso(steps, paso)]["working-directory"] == "${{ runner.temp }}/prueba", paso
+    # El experimento del freno: solo la parte común.
+    steps = _steps(_load("freno-fiflp.yml"), "freno")
+    i = _paso(steps, "Montar la base (solo la parte común)")
+    assert _primer_python(steps) == i and steps[i]["run"].strip() == montar + " --solo-comun"
+    assert i < _paso(steps, "Experimento") and not steps[i].get("continue-on-error")
+    # Y nadie más ejecuta lo que la abre: los demás workflows no llaman a ninguno de estos.
+    lectores = ("fetch_futbolaspalmas.py", "base_sana.py", "activar_auto.py", "freno_experimento.py",
+                "fetch_fiflp_detalle.py", "prueba_historico.py importar", "historico.py descargar", "pytest",
+                "generate_js.py", "descarga.py preparar")
+    con_montar = {"update.yml", "activar.yml", "tests.yml", HISTORICO, "freno-fiflp.yml"}
+    for path in sorted(WF_DIR.glob("*.yml")):
+        if path.name in con_montar:
+            continue
+        texto = "\n".join(_sin_comentarios(st.get("run")) for j in _load(path.name)["jobs"].values()
+                          for st in j.get("steps", []))
+        assert not any(l in texto for l in lectores), path.name
 
 
 def test_tests_yml_lanza_las_suites_sobre_la_base_montada():
@@ -1136,7 +1213,7 @@ def test_tests_yml_lanza_las_suites_sobre_la_base_montada():
     trig = _triggers(_load("tests.yml"))
     for event in ("push", "pull_request"):
         paths = trig[event]["paths"]
-        assert paths.index("base/**") == paths.index("futbolbase.db") + 1, event
+        assert "base/**" in paths and "futbolbase.db" not in paths, event          # fase 3: ya no está en git
 
 
 def test_las_piezas_no_se_suben_sueltas():
@@ -1931,7 +2008,7 @@ def _repo(tmp_path, files):
 
 # El catálogo del repositorio de mentira (nunca se lee el vivo: test_catalogo_congelado.py, que busca su nombre).
 FAKE_CATALOG = "scripts/fiflp_comps" + "_catalog.json"
-PUBLISHED = {"data-x.js": "publicado", "index.html": "i", "sw.js": "s", "futbolbase.db": "base",
+PUBLISHED = {"data-x.js": "publicado", "index.html": "i", "sw.js": "s", ".gitignore": "/futbolbase.db\n",
              "base/comun.db": "pieza", "data-health.json": '{"publicado": true}', FAKE_CATALOG: "{}",
              "scripts/fiflp_islas_22_raw.json": "[]", "docs/temporadas/2026-2027.json": "{}"}
 
@@ -2017,7 +2094,7 @@ def test_activar_comprueba_la_base():
     step = _activar_step(BASE_SANA)
     assert step.get("id") == "base"
     assert step["if"] == "steps.cambios.outputs.datos == 'true'"
-    assert step["run"].strip() == "python3 scripts/base_sana.py --salud"
+    assert step["run"].strip() == "python3 scripts/base_sana.py"
     assert not step.get("continue-on-error")
     assert names.index("Cambios en la web") < names.index(BASE_SANA) \
         < names.index("Tests Python (bloquean el commit si fallan)") < names.index("Subir la activación") \
@@ -2038,7 +2115,7 @@ def test_activar_commits_the_data_only_with_green_suites(tmp_path):
     assert names.index("Tests Node (bloquean el commit si fallan)") < names.index("Subir la activación")
     assert step["env"]["DATOS"] == "${{ steps.cambios.outputs.datos }}"
     for datos, expected in (("true", ["base/actas-2026-2027.db", "base/comun.db", "data-health.json", "data-x.js",
-                                      "data-y.js", "docs/temporadas/2026-2027-auto-20261114.json", "futbolbase.db",
+                                      "data-y.js", "docs/temporadas/2026-2027-auto-20261114.json",
                                       "index.html", "sw.js"]),
                             ("false", ["data-health.json"])):
         git, remote, work, env = _repo(tmp_path / datos, PUBLISHED)
@@ -2060,19 +2137,35 @@ FAKE_PRUEBAS = (
     "json.dump(d, open('data-health.json', 'w'))\n")
 
 
+# Desde la parte D, fase 3: montar, de mentira (la base, de su pieza común), y --pruebas-fallaron, que la abre, sobre
+# la base montada otra vez de las piezas de main (no la de la activación).
+FAKE_MONTAR = (
+    "import pathlib, sys\n"
+    "assert sys.argv[1:] == ['montar'], sys.argv\n"
+    "assert not pathlib.Path('futbolbase.db-wal').exists(), 'un -wal viejo no dejaría montar'\n"
+    "pathlib.Path('futbolbase.db').write_text('montada de ' + pathlib.Path('base/comun.db').read_text())\n")
+FAKE_PRUEBAS_MONTADA = (
+    "import pathlib\n"
+    "assert pathlib.Path('futbolbase.db').read_text() == 'montada de pieza', 'la base de main, montada'\n"
+    + FAKE_PRUEBAS)
+
+
 def test_when_the_suites_fail_after_activating_only_the_published_report_goes_up_in_red(tmp_path):
-    """Las suites en rojo tras activar: la base y lo generado vuelven a lo publicado (también los nuevos fuera),
-    y se sube solo data-health.json, el publicado, con lo intentado como fallido por las pruebas
-    (activar_auto.py --pruebas-fallaron, con el informe de esta ejecución). El job, en rojo."""
+    """Las suites en rojo tras activar: las piezas de la base y lo generado vuelven a lo publicado (también los
+    nuevos fuera), la base se vuelve a montar de ellas (sin la de la activación ni su -wal), y se sube solo
+    data-health.json, el publicado, con lo intentado como fallido por las pruebas (activar_auto.py
+    --pruebas-fallaron, con el informe de esta ejecución). El job, en rojo."""
     step = _activar_step("Publicar el fallo si las pruebas fallan")
     assert step["if"] == ("${{ !cancelled() && (steps.pytest.outcome == 'failure' || steps.node.outcome == 'failure' || "
                           "steps.base.outcome == 'failure' || steps.piezas.outcome == 'failure') }}")
     git, remote, work, env = _repo(tmp_path / "pruebas", PUBLISHED)
-    (work / "scripts" / "activar_auto.py").write_text(FAKE_PRUEBAS, encoding="utf-8")
+    (work / "scripts" / "activar_auto.py").write_text(FAKE_PRUEBAS_MONTADA, encoding="utf-8")
+    (work / "scripts" / "piezas.py").write_text(FAKE_MONTAR, encoding="utf-8")
     git("add", ".", cwd=work)
     git("commit", "-m", "el guion", cwd=work)
     git("push", "origin", "main", cwd=work)
     _activation_run(work)
+    (work / "futbolbase.db-wal").write_text("lo que dejó la activación", encoding="utf-8")
     done = subprocess.run(["bash", "-e", "-c", step["run"]], cwd=work, env=env, capture_output=True, text=True, timeout=60)
     log = done.stdout + done.stderr
     assert done.returncode == 1, log
@@ -2080,8 +2173,10 @@ def test_when_the_suites_fail_after_activating_only_the_published_report_goes_up
     published = json.loads(git("show", "main:data-health.json", cwd=remote))
     assert published == {"publicado": True, "activation": {
         "failed": [{"reason": "las pruebas fallaron tras activar"}], "de": {"de esta ejecucion": True}}}, log
-    for name in ("futbolbase.db", "data-x.js", "index.html", "sw.js", "base/comun.db"):
+    for name in ("data-x.js", "index.html", "sw.js", "base/comun.db"):
         assert (work / name).read_text() == PUBLISHED[name], name
+    assert (work / "futbolbase.db").read_text() == "montada de pieza", "la base, montada otra vez de las de main"
+    assert "git checkout HEAD -- futbolbase.db" not in step["run"]
     assert not (work / "data-y.js").exists() and not (work / "docs/temporadas/2026-2027-auto-20261114.json").exists()
     assert not (work / "base/actas-2026-2027.db").exists(), "las piezas, también como en main"
     assert [l.strip() for l in step["run"].strip().splitlines()][-1] == "exit 1"
@@ -2177,10 +2272,10 @@ ENTRADA_REINTENTO = {"description": "Relanzamientos seguidos tras un runner rech
 # de su YAML (json.dumps(…, sort_keys=True, ensure_ascii=False), sha256), como PASOS_DEL_RELOJ. Y activar.yml entero,
 # que el relanzamiento no toca. Un cambio en ellos se hace a propósito, y entonces se cambia aquí: la parte D, fase 2
 # (docs/almacenamiento.md), «Montar la base» y el paso de las piezas que bloquea; la tarea 5, «Base completa del día»;
-# la 6, «Poner al día la rama web».
-HUELLA_PASOS_DEL_BOT = "ca3fccc9a9c51d1b8e05cb7561fc5ffafceff01e10bff63b9d2d5c1f52264dba"
+# la 6, «Poner al día la rama web»; la fase 3, montar sin --contra y la base solo en sus piezas.
+HUELLA_PASOS_DEL_BOT = "2719374c08e1048dec815913eb99349bfd26d094e543adddb9e04481a627855b"
 HUELLA_JOB_DEL_BOT = "67d027495a3a775d6d3fc58c7e0d434b1916440a200bbae1b45a36add49589c3"
-HUELLA_ACTIVAR = "039b59eafaf8c53089f5c36e5aca4c3f9a8785794c2b3460da5860631fb1175c"
+HUELLA_ACTIVAR = "9734de402ecc455079e85caaaccb04eb4bbc41c4a1b706039d8c3c9b346dc8ae"
 
 
 def _huella(cosa):

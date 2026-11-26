@@ -36,6 +36,12 @@ jobs:
         timeout-minutes: 1
         run: |
           echo "IP pública del runner: $(curl -s --max-time 5 https://api.ipify.org || echo desconocida)"
+      # Parte D, fase 3 (docs/almacenamiento.md): futbolbase.db no está en git, y el experimento lee de ella los
+      # grupos de la temporada en curso (sin ella, sqlite3.connect crearía una vacía y fallaría): solo la parte
+      # común, que es donde están.
+      - name: Montar la base (solo la parte común)
+        timeout-minutes: 5
+        run: python3 scripts/piezas.py montar --solo-comun
       - name: Experimento
         env:
           FRENO_INTERVAL: ${{ inputs.interval }}

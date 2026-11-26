@@ -7,12 +7,16 @@ antes de promover se hace sobre una copia del repositorio lo mismo que hará el 
 (fetch_futbolaspalmas.py --solo-historico: importar las temporadas pasadas, las fichas y los data-*.js, sin
 leer ninguna fuente), se pasan sobre esa copia la base sana y todas las suites, y el veredicto es todo o nada:
 verde solo si la importación acabó bien, las pruebas salieron bien, la base no llega a MB_MAX y la importación
-cabe en una pasada del bot (IMPORTACION_MAX_S).
+cabe en una pasada del bot (IMPORTACION_MAX_S). Con la base en piezas (la copia trae base/: parte D, fase 3,
+docs/almacenamiento.md), lo que no puede llegar a MB_MAX es la pieza mayor, como en el bot: la base entera ya no va
+en git y no tiene límite; la importación parte la base de la copia en sus piezas (las de la copia), las verifica
+(como el bot antes de subirlas) y mide la mayor.
 
   python3 scripts/prueba_historico.py importar --raiz DIR --medida FICHERO
       ejecuta DIR/scripts/fetch_futbolaspalmas.py --solo-historico con cwd=DIR, mide los segundos y el tamaño
       de DIR/futbolbase.db (más su -wal) antes y después, escribe {"mb_antes", "mb_despues", "segundos",
-      "codigo"} y sale con el código de la importación;
+      "codigo"} (con DIR/base/piezas.json y la importación bien, también "pieza_mayor": [fichero, MB] o, si no se
+      pudo partir o las piezas no salen iguales a la base, "piezas_error") y sale con el código de la importación;
   python3 scripts/prueba_historico.py veredicto --medida FICHERO --pruebas success|failure --salida FICHERO
       escribe el veredicto, pone verde=true|false en $GITHUB_OUTPUT y sale con 0 (el rojo lo dice el
       veredicto, no el código: el carril apunta el motivo y sigue).
@@ -26,24 +30,29 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import base_sana  # noqa: E402
+import piezas  # noqa: E402
 from escritura import escribir_atomico  # noqa: E402
 from source_health import MB  # noqa: E402
 
 # El job del bot dura 40 min y una pasada, ~20-26: una importación de más de 10 min no cabe en la primera
 # pasada que la haga (y esa pasada no publicaría nada).
 IMPORTACION_MAX_S = 600
-# Desde AVISO_MB (80) la web avisa del tamaño y hace falta la parte D (la base en sombra); el bot deja de subir
-# la base a PARADA_MB (95). Lo del histórico no puede llevarla hasta ahí.
-MB_MAX = base_sana.AVISO_MB
+# Desde AVISO_MB (80) la web avisa del tamaño; el bot no sube una pieza desde PARADA_MB (95: GitHub no admite
+# ficheros de 100). Lo del histórico no puede llevar hasta ahí la pieza mayor (con la base en piezas) ni, en una
+# copia sin piezas, la base entera.
+MB_MAX = piezas.AVISO_MB
 
 
-def veredicto(mb_antes, mb_despues, segundos, pruebas):
+def veredicto(mb_antes, mb_despues, segundos, pruebas, pieza_mayor=None):
     """{"verde", "motivo", "mb_antes", "mb_despues", "segundos"}: verde sin motivo, o rojo con el primero que
-    se cumpla (las pruebas; el tamaño, desde MB_MAX; el tiempo, más de IMPORTACION_MAX_S)."""
+    se cumpla (las pruebas; el tamaño, desde MB_MAX; el tiempo, más de IMPORTACION_MAX_S). El tamaño es el de
+    `pieza_mayor` ([fichero, MB], con la base en piezas) o, sin ella, el de la base entera."""
     if not pruebas:
         motivo = "las pruebas fallaron"
-    elif mb_despues >= MB_MAX:
+    elif pieza_mayor is not None and pieza_mayor[1] >= MB_MAX:
+        motivo = (f"la pieza {pieza_mayor[0]} pasaría a {pieza_mayor[1]:.1f} MB (desde {MB_MAX} se avisa; GitHub "
+                  "no admite ficheros de 100)")
+    elif pieza_mayor is None and mb_despues >= MB_MAX:
         motivo = f"la base pasaría a {mb_despues:.1f} MB (desde {MB_MAX} hace falta la parte D)"
     elif segundos > IMPORTACION_MAX_S:
         motivo = (f"la importación tarda {segundos / 60:.0f} min (más de {IMPORTACION_MAX_S / 60:.0f}: no cabe en "
@@ -70,6 +79,18 @@ def importar(raiz, medida):
                             cwd=raiz).returncode
     segundos = round(time.monotonic() - t0, 1)
     datos = {"mb_antes": antes, "mb_despues": _mb(db), "segundos": segundos, "codigo": codigo}
+    if codigo == 0 and (raiz / "base" / piezas.MANIFIESTO).is_file():
+        # Como hará el bot tras importarlo: la base partida en sus piezas (las de la copia), y la mayor medida.
+        # Y verificadas, como el bot antes de subirlas: lo que el bot no subiría no se promueve.
+        try:
+            piezas.partir(db, raiz / "base")
+            v = piezas.verificar(db, raiz / "base")
+            if not v["ok"]:
+                raise piezas.PiezasError("; ".join(v["motivos"]) or "verificar no dio las piezas por buenas")
+            fichero, bytes_ = v["mayor"]
+            datos["pieza_mayor"] = [fichero, round(bytes_ / MB, 3)]
+        except (piezas.PiezasError, ValueError, TypeError) as e:
+            datos["piezas_error"] = str(e)[:300]
     escribir_atomico(Path(medida), json.dumps(datos, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     print(f"Importación del histórico: código {codigo}, {segundos:.0f} s, la base de {antes:.1f} a "
           f"{datos['mb_despues']:.1f} MB")
@@ -87,7 +108,10 @@ def veredicto_de(medida, pruebas):
     if m.get("codigo") != 0:
         return {"verde": False, "motivo": f"la importación falló (código {m.get('codigo')})",
                 "mb_antes": m.get("mb_antes"), "mb_despues": m.get("mb_despues"), "segundos": m.get("segundos")}
-    return veredicto(m["mb_antes"], m["mb_despues"], m["segundos"], pruebas == "success")
+    if m.get("piezas_error"):
+        return {"verde": False, "motivo": f"la base no se pudo partir en sus piezas: {m['piezas_error']}",
+                "mb_antes": m.get("mb_antes"), "mb_despues": m.get("mb_despues"), "segundos": m.get("segundos")}
+    return veredicto(m["mb_antes"], m["mb_despues"], m["segundos"], pruebas == "success", m.get("pieza_mayor"))
 
 
 def main(argv=None):

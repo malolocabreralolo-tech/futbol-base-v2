@@ -1,5 +1,6 @@
-"""La comprobación de la base antes de subirla (scripts/base_sana.py): integridad, referencias, el WAL
-volcado al fichero principal y el tamaño. Bases de mentira, creadas en cada prueba; nunca la del repositorio."""
+"""La comprobación de la base antes de subirla (scripts/base_sana.py): integridad, referencias y el WAL
+volcado al fichero principal. El tamaño, desde la parte D, fase 3, es el de cada pieza (piezas.py verificar y
+verificar --salud: test_piezas.py). Bases de mentira, creadas en cada prueba; nunca la del repositorio."""
 import hashlib
 import json
 import os
@@ -41,7 +42,7 @@ def test_base_buena_ok(tmp_path):
     db = _base(tmp_path / "futbolbase.db")
     antes = hashlib.sha1(db.read_bytes()).hexdigest()
     r = base_sana.comprobar(db)
-    assert r == {"ok": True, "motivos": [], "bytes": db.stat().st_size, "aviso": False}
+    assert r == {"ok": True, "motivos": [], "bytes": db.stat().st_size}
     assert hashlib.sha1(db.read_bytes()).hexdigest() == antes, "una base buena no cambia de bytes"
     assert not _wal(db).exists() or _wal(db).stat().st_size == 0
 
@@ -162,27 +163,20 @@ def test_un_lector_que_no_suelta_deja_datos_sin_volcar(tmp_path):
         escritor.close()
 
 
-def test_aviso_y_parada_por_tamano(tmp_path, monkeypatch):
+def test_el_tamano_ya_no_cuenta(tmp_path):
+    """Desde la parte D, fase 3, la base no va en git: base_sana ya no mira su tamaño (ni avisa ni para), y sus
+    umbrales son los de cada pieza (piezas.AVISO_MB y piezas.PARADA_MB: test_piezas.py, la pieza mayor)."""
+    import piezas
     db = _base(tmp_path / "futbolbase.db")
-    size = db.stat().st_size
-    monkeypatch.setattr(base_sana, "AVISO_MB", (size + 1) / MB)
-    monkeypatch.setattr(base_sana, "PARADA_MB", (size + 2) / MB)
     r = base_sana.comprobar(db)
-    assert (r["ok"], r["aviso"], r["motivos"]) == (True, False, [])
-    monkeypatch.setattr(base_sana, "AVISO_MB", (size - 1) / MB)
-    r = base_sana.comprobar(db)
-    assert (r["ok"], r["aviso"], r["motivos"]) == (True, True, [])
-    monkeypatch.setattr(base_sana, "PARADA_MB", (size - 1) / MB)
-    monkeypatch.setattr(base_sana, "AVISO_MB", (size - 2) / MB)
-    r = base_sana.comprobar(db)
-    assert r["ok"] is False and r["aviso"] is True
-    assert r["motivos"] == [f"la base de datos ocupa {size // MB} MB y GitHub no admite más de 100"]
-
-
-def test_los_umbrales():
-    """GitHub rechaza ficheros de 100 MB: se para antes, y se avisa bastante antes."""
-    assert (base_sana.AVISO_MB, base_sana.PARADA_MB, source_health.GITHUB_MB) == (80, 95, 100)
-    assert MB == 1024 * 1024
+    assert set(r) == {"ok", "motivos", "bytes"} and r["ok"] is True and r["bytes"] == db.stat().st_size
+    assert not hasattr(base_sana, "AVISO_MB") and not hasattr(base_sana, "PARADA_MB")
+    # Los umbrales de antes, ahora de cada pieza: GitHub rechaza ficheros de 100 MB; se para antes, y se avisa
+    # bastante antes.
+    assert (piezas.AVISO_MB, piezas.PARADA_MB, piezas.GITHUB_MB, source_health.GITHUB_MB) == (80, 95, 100, 100)
+    assert MB == 1024 * 1024 == piezas.MB
+    with pytest.raises(SystemExit):
+        base_sana.main(["--db", str(db), "--salud"])                  # --salud es de piezas.py verificar
 
 
 def test_cli_sale_con_1_y_dice_el_motivo(tmp_path):
@@ -196,34 +190,6 @@ def test_cli_sale_con_1_y_dice_el_motivo(tmp_path):
     assert done.returncode == 1, done.stdout + done.stderr
     lineas = done.stdout.splitlines()
     assert len(lineas) == 1 and lineas[0].startswith(INTEGRIDAD), done.stdout
-
-
-def _sha(path):
-    return hashlib.sha1(Path(path).read_bytes()).hexdigest()
-
-
-def test_cli_con_salud_solo_escribe_si_la_base_esta_bien(tmp_path, monkeypatch):
-    """--salud deja el tamaño en data-health.json (set_base) solo si la base está bien; mal, ni lo toca (de
-    eso se encarga el paso de diagnóstico de update.yml)."""
-    real = ROOT / "data-health.json"
-    real_antes = _sha(real) if real.exists() else None
-    report = tmp_path / "data-health.json"
-    report.write_text(json.dumps({"version": 1, "runHealth": {"ok": True}}), encoding="utf-8")
-    monkeypatch.setattr(source_health, "REPORT_PATH", report)
-    db = _base(tmp_path / "futbolbase.db")
-    size = db.stat().st_size
-    monkeypatch.setattr(base_sana, "AVISO_MB", (size - 1) / MB)
-    assert base_sana.main(["--db", str(db), "--salud"]) == 0
-    assert json.loads(report.read_text())["base"] == {"mb": size // MB, "limite": 100}
-    monkeypatch.setattr(base_sana, "AVISO_MB", 80)
-    _pisa_pagina(db, 3)
-    antes = report.read_text()
-    assert base_sana.main(["--db", str(db), "--salud"]) == 1
-    assert report.read_text() == antes, "con la base mal, --salud no toca el informe"
-    _base(tmp_path / "otra.db")
-    assert base_sana.main(["--db", str(tmp_path / "otra.db"), "--salud"]) == 0
-    assert "base" not in json.loads(report.read_text())
-    assert (_sha(real) if real.exists() else None) == real_antes, "nunca el data-health.json del repositorio"
 
 
 def test_salud_escribe_y_quita_la_clave(tmp_path):

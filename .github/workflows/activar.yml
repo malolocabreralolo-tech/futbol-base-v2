@@ -16,7 +16,7 @@ on:
 permissions:
   contents: write
 
-# El grupo de update.yml: un solo escritor de futbolbase.db a la vez (una pasada y una activación nunca se
+# El grupo de update.yml: un solo escritor de la base (sus piezas, base/) a la vez (una pasada y una activación nunca se
 # pisan; la que llega espera a la otra, sin cancelarla).
 concurrency:
   group: update-data
@@ -49,13 +49,13 @@ jobs:
         with:
           node-version: '22'
 
-      # Parte D, fase 2 (docs/almacenamiento.md), como en update.yml: la base sale de sus piezas (base/), y
-      # futbolbase.db, que sigue en git, tiene que ser la misma (--contra). Antes de «Qué hay pendiente», que la
-      # abre. Si no se puede montar, no se hace nada y el job acaba en rojo (la pasada del bot lo publica).
+      # Parte D, fase 3 (docs/almacenamiento.md), como en update.yml: futbolbase.db no está en git; se monta de
+      # sus piezas (base/). Antes de «Qué hay pendiente», que la abre. Si no se puede montar, no se hace nada y el
+      # job acaba en rojo (la pasada del bot lo publica).
       - name: Montar la base
         id: montar
         timeout-minutes: 5
-        run: python3 scripts/piezas.py montar --contra futbolbase.db
+        run: python3 scripts/piezas.py montar
 
       # Lo pendiente, de data-health.json (sin el freno de 6 h: el bot ya lo miró, y la cadena y a mano lo
       # quieren ya); la tanda, de la temporada en curso de la base (22 en 2026-27), no escrita a fuego.
@@ -160,22 +160,22 @@ jobs:
             echo "datos=false" >> "$GITHUB_OUTPUT"
           fi
 
-      # Como en update.yml: la base que se va a subir, entera (base_sana.py), antes de las suites. Si no, ni
-      # suites ni subida (success() falso), y el mismo camino que con las suites en rojo, abajo.
+      # Como en update.yml: la base que se va a partir y subir, entera (base_sana.py), antes de las suites. Si no,
+      # ni suites ni subida (success() falso), y el mismo camino que con las suites en rojo, abajo.
       - name: Base sana (bloquea el commit si falla)
         id: base
         if: steps.cambios.outputs.datos == 'true'
-        run: python3 scripts/base_sana.py --salud
+        run: python3 scripts/base_sana.py
 
-      # Parte D, fase 2 (docs/almacenamiento.md): la base de esta activación, partida en sus piezas (base/), y las
-      # piezas vueltas a montar comprobadas contra ella. Mandan las piezas: si no salen iguales, ni suites ni
-      # subida (ni la base ni las piezas), y «Publicar el fallo» lo publica. 5 min de plazo (hoy, ~15 s; con todas las actas,
-      # ~1,5 min).
+      # Parte D (docs/almacenamiento.md), como en update.yml: la base de esta activación, partida en sus piezas
+      # (base/), y las piezas vueltas a montar comprobadas contra ella: si no salen iguales, ni suites ni subida, y
+      # «Publicar el fallo» lo publica. Con --salud, el aviso de tamaño de la pieza mayor (`base`). 5 min de plazo
+      # (hoy, ~15 s; con todas las actas, ~1,5 min).
       - name: Partir la base y comprobarla (bloquea el commit si falla)
         id: piezas
         if: steps.cambios.outputs.datos == 'true' && steps.base.outcome == 'success'
         timeout-minutes: 5
-        run: python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar
+        run: python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar --salud
 
       # Como en update.yml: los push con GITHUB_TOKEN no lanzan tests.yml, así que las suites van aquí, sobre
       # la web recién activada y antes del commit.
@@ -190,7 +190,7 @@ jobs:
         run: node --test scripts/tests/test_*.mjs
 
       # Solo con todo en verde (success(): una suite en rojo deja el job en rojo y esto no corre). Con datos, la
-      # base, lo generado y su manifiesto; siempre, data-health.json: lo intentado y por qué (activation), que
+      # base (sus piezas, base/), lo generado y su manifiesto; siempre, data-health.json: lo intentado y por qué (activation), que
       # enseña «Datos y fuentes» y dice al bot cuándo lanzar el intento siguiente (source_health.py pendiente).
       - name: Subir la activación
         if: ${{ success() && steps.activar.outcome != 'skipped' }}
@@ -200,9 +200,9 @@ jobs:
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
           if [ "$DATOS" = true ]; then
-            git add 'data-*.js' index.html sw.js futbolbase.db
+            git add 'data-*.js' index.html sw.js
             git add 'docs/temporadas/*-auto-*.json' 2>/dev/null || true
-            # Las piezas de la base (base/), siempre con ella, como en update.yml.
+            # La base, en sus piezas (base/: desde la fase 3, futbolbase.db no va en git), como en update.yml.
             git add -A base/
           fi
           git add data-health.json
@@ -217,8 +217,9 @@ jobs:
             git pull --rebase --autostash origin main || { git rebase --abort; echo "conflicto con main: lo rehará el intento siguiente"; exit 1; }
           done
 
-      # Las suites en rojo (o la base mala) tras activar: no se publica nada de la activación. La base y lo
-      # generado vuelven a lo publicado (y los ficheros nuevos, fuera); data-health.json, el publicado, con lo
+      # Las suites en rojo (o la base mala, o sus piezas) tras activar: no se publica nada de la activación. Las
+      # piezas de la base y lo generado vuelven a lo publicado (y los ficheros nuevos, fuera), y la base se vuelve a
+      # montar de ellas (--pruebas-fallaron la abre: la temporada en curso); data-health.json, el publicado, con lo
       # intentado como fallido por las pruebas (activar_auto.py --pruebas-fallaron, con el informe de esta
       # ejecución: su tried y su at frenan al bot un día). Solo se sube ese fichero, y el job en rojo.
       - name: Publicar el fallo si las pruebas fallan
@@ -227,12 +228,15 @@ jobs:
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
           cp data-health.json "$RUNNER_TEMP/activacion.json"
-          git checkout HEAD -- futbolbase.db 'data-*.js' index.html sw.js data-health.json
+          git checkout HEAD -- 'data-*.js' index.html sw.js data-health.json
           git checkout HEAD -- 'docs/temporadas/*-auto-*.json' 2>/dev/null || true
           git clean -fq -- 'data-*.js' 'docs/temporadas/*-auto-*.json'
-          # Las piezas, también como en main (las nuevas y los diarios de una cortada, fuera).
+          # Las piezas, como en main (las nuevas y los diarios de una cortada, fuera), y la base, montada otra vez de
+          # ellas: la de esta activación no se publica (ni su -wal, con lo que tuviera, que no dejaría montar).
           git checkout HEAD -- base/ 2>/dev/null || true
           git clean -fdqx -- base/
+          rm -f futbolbase.db futbolbase.db-wal futbolbase.db-shm
+          python3 scripts/piezas.py montar
           python3 scripts/activar_auto.py --pruebas-fallaron "$RUNNER_TEMP/activacion.json"
           git add data-health.json
           if ! git diff --cached --quiet; then

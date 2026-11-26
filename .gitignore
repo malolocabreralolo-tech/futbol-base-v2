@@ -27,12 +27,14 @@ datos-fuente/fiflp_cookies.txt
 # Temporales de la escritura atómica (scripts/escritura.py): un corte puede dejar alguno.
 *.tmp
 
-# SQLite transients (futbolbase.db itself is tracked)
+# Los transitorios de SQLite.
 *.db-wal
 *.db-shm
-# Las piezas de la base (base/, docs/almacenamiento.md): el diario de una pieza que partir dejó a medias no se sube
-# nunca (lo deshace el partir siguiente, y en otra copia rompería la pieza), ni la marca de qué piezas dieron la
-# base montada (scripts/piezas.py la escribe junto a ella: es de cada copia, no del repositorio).
+# La base (docs/almacenamiento.md): desde la parte D, fase 3, va en git en sus piezas (base/), y futbolbase.db se
+# monta de ellas en cada copia (python3 scripts/piezas.py montar): no se sube. Tampoco el diario de una pieza que
+# partir dejó a medias (lo deshace el partir siguiente, y en otra copia rompería la pieza), ni la marca de qué
+# piezas dieron la base montada (scripts/piezas.py la escribe junto a ella: es de cada copia, no del repositorio).
+/futbolbase.db
 base/*.db-journal
 /futbolbase.db.piezas
 database.db

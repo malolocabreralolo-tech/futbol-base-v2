@@ -127,16 +127,15 @@ jobs:
           echo "IP pública del runner: $(curl -s --max-time 5 https://api.ipify.org || echo desconocida)"
           echo "Nube del runner: $(cat /sys/class/dmi/id/sys_vendor 2>/dev/null || echo desconocida)"
 
-      # Parte D, fase 2 (docs/almacenamiento.md): la base de la pasada sale de sus piezas (base/). futbolbase.db
-      # sigue en git, idéntica a ellas (las dos se suben juntas): --contra para la pasada si no lo es, porque
-      # entonces alguien ha subido solo una de las dos y hay que decidir a mano cuál vale. Justo antes del bot, el
-      # primero que la lee, y no antes: si falla, lo de arriba (la IP y la nube del runner) ya está en el log, y
-      # el diagnóstico y «Relanzar si el runner fue rechazado» (abajo) corren igual (no la leen). 5 min de plazo
-      # (hoy, ~11 s con la comparación): colgado, el job se cancelaría y no saldría ni el diagnóstico.
+      # Parte D, fase 3 (docs/almacenamiento.md): futbolbase.db no está en git; la pasada la monta de sus piezas
+      # (base/). Justo antes del bot, el primero que la lee, y no antes: si falla, lo de arriba (la IP y la nube
+      # del runner) ya está en el log, y el diagnóstico y «Relanzar si el runner fue rechazado» (abajo) corren
+      # igual (no la leen). 5 min de plazo (hoy, ~3 s): colgado, el job se cancelaría y no saldría ni el
+      # diagnóstico.
       - name: Montar la base
         id: montar
         timeout-minutes: 5
-        run: python3 scripts/piezas.py montar --contra futbolbase.db
+        run: python3 scripts/piezas.py montar
 
       - name: Actualizar datos desde futbolaspalmas.com y la federación
         id: scrape
@@ -150,23 +149,22 @@ jobs:
           FIFLP_DB_MARK: ${{ runner.temp }}/base-cambiada
         run: python3 scripts/fetch_futbolaspalmas.py
 
-      # La base que se va a subir, entera (integridad, referencias, el WAL volcado al fichero, que es lo único
-      # que sube git, y el tamaño: GitHub no admite ficheros de 100 MB): si no, ni pruebas ni commit, y el
-      # diagnóstico lo publica. Con la base bien, su tamaño desde 80 MB va a data-health.json (`base`).
+      # La base que se va a partir y subir, entera (integridad, referencias y el WAL volcado al fichero): si no, ni
+      # pruebas ni commit, y el diagnóstico lo publica. El tamaño, desde la fase 3, es el de cada pieza (abajo).
       - name: Base sana (bloquea el commit si falla)
         id: base
         if: steps.scrape.outcome == 'success'
-        run: python3 scripts/base_sana.py --salud
+        run: python3 scripts/base_sana.py
 
-      # Parte D, fase 2 (docs/almacenamiento.md): la base de esta pasada, partida en sus piezas (base/), y las
-      # piezas vueltas a montar comprobadas contra ella. Mandan las piezas: si no salen iguales, ni suites ni
-      # subida (ni la base ni las piezas), y el diagnóstico lo publica. 5 min de plazo (hoy, ~15 s; con todas las actas,
-      # ~1,5 min).
+      # Parte D (docs/almacenamiento.md): la base de esta pasada, partida en sus piezas (base/), y las piezas
+      # vueltas a montar comprobadas contra ella: si no salen iguales, ni suites ni subida, y el diagnóstico lo
+      # publica. Con --salud, el tamaño de la pieza mayor desde 80 MB va a data-health.json (`base`); desde 95, no
+      # se sube (GitHub no admite ficheros de 100 MB). 5 min de plazo (hoy, ~15 s; con todas las actas, ~1,5 min).
       - name: Partir la base y comprobarla (bloquea el commit si falla)
         id: piezas
         if: steps.base.outcome == 'success'
         timeout-minutes: 5
-        run: python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar
+        run: python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar --salud
 
       # Los push del bot (GITHUB_TOKEN) NO disparan tests.yml (anti-recursión
       # de GitHub), así que las suites tienen que correr AQUÍ, sobre los datos
@@ -209,14 +207,14 @@ jobs:
           git config user.email "actions@github.com"
           # generate_js.py escribe data-*.js (incl. data-seasons.js y
           # data-season-*.js), bumpea ?v= en index.html y CACHE_NAME en sw.js.
-          # futbolbase.db cambia de bytes (cabecera SQLite) en CADA run aunque
-          # no cambie ningún dato publicado: se gatea su commit a que cambie
-          # algún artefacto publicado (evita ~13/14 commits de ruido), o a la
-          # marca de update_fiflp (FIFLP_DB_MARK, en el paso scrape).
+          # La base, en sus piezas (base/: desde la fase 3, futbolbase.db no va
+          # en git), se sube solo si cambia algún artefacto publicado o con la
+          # marca de update_fiflp (FIFLP_DB_MARK, en el paso scrape): un
+          # cambio de la base que no se publica (lo que la pasada apunta y no
+          # se ve) espera a la próxima subida, como cuando subía la base entera.
           git add 'data-*.js' index.html sw.js
           if ! git diff --cached --quiet || [ -f "$RUNNER_TEMP/base-cambiada" ]; then
-            git add futbolbase.db
-            # Sus piezas (base/), siempre con ella: la pasada siguiente las monta y exige que sean la misma base.
+            # Las piezas de la base de esta pasada (base/), todas a la vez: la pasada siguiente las monta.
             git add -A base/
             # El raw de la app de futbolaspalmas (qué días ya están leídos) va con los datos que ha dado.
             git add 'scripts/fp_app_*_raw.json' 2>/dev/null || true
@@ -263,7 +261,7 @@ jobs:
           git config user.email "actions@github.com"
           if [ "$MONTAR_OUTCOME" = failure ]; then
             # Sin base montada no se ha hecho nada: el informe publicado, en rojo (el log de «Montar la base»
-            # dice por qué: piezas rotas, o futbolbase.db y base/ que no son la misma base).
+            # dice por qué: una pieza rota o que falta, o un -wal con datos junto a la base).
             git checkout HEAD -- data-health.json
             python3 scripts/source_health.py marcar "no se pudo montar la base desde sus piezas: esta pasada no se ha hecho"
           elif [ "$SCRAPE_OUTCOME" = success ]; then

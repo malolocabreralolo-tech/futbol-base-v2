@@ -646,6 +646,40 @@ def test_verificar_avisa_de_la_pieza_mayor(tmp_path, monkeypatch):
     assert r["ok"] is False and any(mayor[0] in m and "GitHub" in m for m in r["motivos"])
 
 
+def test_verificar_salud_apunta_la_pieza_mayor(tmp_path, monkeypatch):
+    """verificar --salud (fase 3, el aviso de tamaño que antes daba base_sana.py --salud con la base entera): con
+    las piezas bien y la mayor desde AVISO_MB, base = {mb, limite: 100, pieza} con "comun" o su temporada; por
+    debajo, sin la clave; con las piezas mal, el informe sin tocar (lo marca el diagnóstico). Nunca el
+    data-health.json del repositorio."""
+    import hashlib
+    import source_health
+    real = piezas.ROOT / "data-health.json"
+    real_antes = hashlib.sha1(real.read_bytes()).hexdigest() if real.exists() else None
+    report = tmp_path / "data-health.json"
+    inicial = {"version": 1, "runHealth": {"ok": True}}
+    report.write_text(json.dumps(inicial), encoding="utf-8")
+    monkeypatch.setattr(source_health, "REPORT_PATH", report)
+    w = _base(tmp_path / "w.db"); base = tmp_path / "base"
+    partir(w, base)
+    nombre, bytes_ = verificar(w, base)["mayor"]
+    pieza = "comun" if nombre == "comun.db" else nombre[len("actas-"):-len(".db")]
+    argv = ["verificar", "--db", str(w), "--piezas", str(base), "--salud"]
+    monkeypatch.setattr(piezas, "AVISO_MB", 0)
+    assert piezas.main(argv) == 0
+    assert json.loads(report.read_text())["base"] == {"mb": bytes_ // piezas.MB, "limite": 100, "pieza": pieza}
+    piezas.salud(("actas-2025-2026.db", 81 * piezas.MB), path=report)
+    assert json.loads(report.read_text())["base"] == {"mb": 81, "limite": 100, "pieza": "2025-2026"}
+    monkeypatch.setattr(piezas, "AVISO_MB", 80)
+    assert piezas.main(argv) == 0
+    assert json.loads(report.read_text()) == inicial, "por debajo del aviso, sin la clave"
+    monkeypatch.setattr(piezas, "AVISO_MB", 0)
+    (base / "actas-2024-2025.db").unlink()
+    antes = report.read_text()
+    assert piezas.main(argv) == 1
+    assert report.read_text() == antes, "con las piezas mal, --salud no toca el informe"
+    assert (hashlib.sha1(real.read_bytes()).hexdigest() if real.exists() else None) == real_antes
+
+
 def test_una_pieza_que_desaparece_no_se_sube(tmp_path):
     w = _base(tmp_path / "w.db"); base = tmp_path / "base"
     partir(w, base)

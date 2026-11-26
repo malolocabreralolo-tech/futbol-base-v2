@@ -15,8 +15,9 @@ import prueba_historico as P  # noqa: E402
 
 
 def test_los_limites():
-    import base_sana
-    assert P.IMPORTACION_MAX_S == 600 and P.MB_MAX == base_sana.AVISO_MB == 80
+    # El aviso de tamaño, desde la parte D, fase 3, es el de cada pieza (piezas.AVISO_MB; antes, base_sana.AVISO_MB).
+    import piezas
+    assert P.IMPORTACION_MAX_S == 600 and P.MB_MAX == piezas.AVISO_MB == 80
 
 
 def test_veredicto():
@@ -31,6 +32,94 @@ def test_veredicto():
     for args in ((41.2, 48.9, 95, False), (41.2, 80.0, 95, True), (41.2, 50.0, 900, True)):
         assert P.veredicto(*args)["verde"] is False, args
     assert P.veredicto(41.2, 79.99, 600, True)["verde"] is True              # los límites, sin pasarlos
+
+
+def test_veredicto_con_la_base_en_piezas():
+    """Con la base en piezas (fase 3), el límite es el de la pieza mayor, como en el bot: la base entera puede pasar
+    de 80 MB."""
+    assert P.veredicto(41.2, 120.0, 95, True, ["actas-2025-2026.db", 30.5])["verde"] is True
+    assert P.veredicto(41.2, 120.0, 95, True, ["comun.db", 80.0])["motivo"] == \
+        "la pieza comun.db pasaría a 80.0 MB (desde 80 se avisa; GitHub no admite ficheros de 100)"
+    assert P.veredicto(41.2, 50.0, 95, True, ["comun.db", 79.99])["verde"] is True
+    assert P.veredicto(41.2, 50.0, 95, False, ["comun.db", 90.0])["motivo"] == "las pruebas fallaron"
+    assert P.veredicto(41.2, 50.0, 900, True, ["comun.db", 10.0])["motivo"].startswith("la importación tarda 15 min")
+
+
+def _base_de_piezas():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_base_de_piezas", ROOT / "scripts" / "tests" / "test_piezas.py")
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    return modulo
+
+
+def test_importar_con_la_base_en_piezas_mide_la_pieza_mayor(tmp_path):
+    """Con base/ en la copia (fase 3: montada de sus piezas), la importación parte la base de la copia en sus
+    piezas, como hará el bot, y mide la mayor; si no se puede partir, el veredicto es rojo. Ni la base ni las
+    piezas del repositorio cambian."""
+    import piezas
+    real = _huella(ROOT / "futbolbase.db")
+    tp = _base_de_piezas()
+    raiz = tmp_path / "copia"
+    (raiz / "scripts").mkdir(parents=True)
+    tp._base(raiz / "futbolbase.db")
+    piezas.partir(raiz / "futbolbase.db", raiz / "base")
+    piezas.montar(raiz / "base", raiz / "futbolbase.db")
+    # La importación de prueba: un gol más en las apariciones de un acta (su pieza cambia).
+    (raiz / "scripts" / "fetch_futbolaspalmas.py").write_text(
+        "import sqlite3\nc = sqlite3.connect('futbolbase.db')\n"
+        "c.execute(\"UPDATE appearances SET goals = goals + 1 WHERE match_id = (SELECT max(match_id) FROM appearances)\")\n"
+        "c.commit()\n", encoding="utf-8")
+    medida = tmp_path / "medida.json"
+    out = subprocess.run([sys.executable, str(ROOT / "scripts" / "prueba_historico.py"), "importar", "--raiz", str(raiz),
+                          "--medida", str(medida)], capture_output=True, text=True)
+    assert out.returncode == 0, out.stdout + out.stderr
+    m = json.loads(medida.read_text(encoding="utf-8"))
+    tamanos = {p.name: p.stat().st_size for p in (raiz / "base").glob("*.db")}
+    mayor = max(tamanos, key=lambda f: (tamanos[f], f))
+    assert m["pieza_mayor"] == [mayor, round(tamanos[mayor] / P.MB, 3)] and "piezas_error" not in m
+    assert piezas.verificar(raiz / "futbolbase.db", raiz / "base")["ok"], "las piezas de la copia, al día"
+    salida = tmp_path / "v.json"
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "prueba_historico.py"), "veredicto", "--medida", str(medida),
+                    "--pruebas", "success", "--salida", str(salida)], check=True, capture_output=True,
+                   env={"PATH": "/usr/bin:/bin"})
+    assert json.loads(salida.read_text(encoding="utf-8"))["verde"] is True
+    # Una base que no se puede partir (una tabla interna de ANALYZE): rojo, con el motivo.
+    sqlite3 = __import__("sqlite3")
+    c = sqlite3.connect(raiz / "futbolbase.db")
+    c.execute("ANALYZE")
+    c.commit()
+    c.close()
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "prueba_historico.py"), "importar", "--raiz", str(raiz),
+                    "--medida", str(medida)], capture_output=True, text=True)
+    m = json.loads(medida.read_text(encoding="utf-8"))
+    assert m["codigo"] == 0 and m["piezas_error"] and "pieza_mayor" not in m
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "prueba_historico.py"), "veredicto", "--medida", str(medida),
+                    "--pruebas", "success", "--salida", str(salida)], check=True, capture_output=True,
+                   env={"PATH": "/usr/bin:/bin"})
+    v = json.loads(salida.read_text(encoding="utf-8"))
+    assert v["verde"] is False and v["motivo"].startswith("la base no se pudo partir en sus piezas: ")
+    assert _huella(ROOT / "futbolbase.db") == real                   # la del repositorio, intacta
+
+
+def test_importar_verifica_las_piezas_de_la_copia(tmp_path, monkeypatch):
+    """Tras partir, verificar, como el bot antes de subir: unas piezas que el bot no subiría ponen la prueba en
+    rojo con su motivo."""
+    import piezas
+    tp = _base_de_piezas()
+    raiz = tmp_path / "copia"
+    (raiz / "scripts").mkdir(parents=True)
+    tp._base(raiz / "futbolbase.db")
+    piezas.partir(raiz / "futbolbase.db", raiz / "base")
+    (raiz / "scripts" / "fetch_futbolaspalmas.py").write_text("import sys\nsys.exit(0)\n", encoding="utf-8")
+    medida = tmp_path / "medida.json"
+    monkeypatch.setattr(P.piezas, "verificar", lambda db, carpeta: {"ok": False, "motivos": ["la pieza no casa"],
+                                                                     "mayor": (None, 0), "total": 0})
+    assert P.importar(raiz, medida) == 0
+    m = json.loads(medida.read_text(encoding="utf-8"))
+    assert m["piezas_error"] == "la pieza no casa" and "pieza_mayor" not in m
+    v = P.veredicto_de(medida, "success")
+    assert v["verde"] is False and v["motivo"] == "la base no se pudo partir en sus piezas: la pieza no casa"
 
 
 @pytest.fixture
