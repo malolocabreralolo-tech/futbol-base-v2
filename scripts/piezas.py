@@ -18,7 +18,7 @@ KEY, esa columna; en las demás (match_staff_all, venues, fp_goals…), su rowid
 montar devuelve la base con los mismos rowid, y dos filas iguales salvo el rowid siguen siendo dos.
 
 Tres órdenes, desde la raíz del repositorio:
-  python3 scripts/piezas.py montar [--db F] [--piezas D] [--solo-comun] [--contra F]
+  python3 scripts/piezas.py montar [--db F] [--piezas D] [--solo-comun] [--contra F] [--forzar]
   python3 scripts/piezas.py partir [--db F] [--piezas D]
   python3 scripts/piezas.py verificar [--db F] [--piezas D]
 y, para mirar a mano, comparar --db F --piezas D (monta D en un temporal y lo compara con F).
@@ -39,6 +39,7 @@ import re
 import shutil
 import sqlite3
 import stat
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -59,7 +60,8 @@ GITHUB_MB = 100
 # application_id solo los lleva comun.db y se igualan en sitio.
 PRAGMAS = ("page_size", "auto_vacuum", "encoding", "user_version", "application_id")
 PRAGMAS_FICHERO = ("page_size", "auto_vacuum", "encoding")
-SOLO_COMUN = "solo-comun"     # lo que lleva <destino>.piezas tras montar --solo-comun
+SOLO_COMUN = "solo-comun"     # lo que llevaba <destino>.piezas (formato 1) tras montar --solo-comun
+MARCA_FORMATO = 2             # la marca <db>.piezas: ver leer_marca
 
 _NOMBRE_PIEZA = re.compile(r"actas-([0-9]{4}-[0-9]{4})\.db")
 _TROZO = 5000                 # filas por vuelta al leer la huella
@@ -708,6 +710,113 @@ def _aplicar(base: _Base, ruta: Path, temporada, corte, numero):
     return insertadas, borradas
 
 
+# ---------------------------------------------------------------- la marca de procedencia
+
+def _sha_fichero(ruta) -> str:
+    h = hashlib.sha256()
+    with open(ruta, "rb") as f:
+        for trozo in iter(lambda: f.read(1 << 20), b""):
+            h.update(trozo)
+    return h.hexdigest()
+
+
+def huella_piezas(dir_piezas: Path) -> str:
+    """sha256 del contenido de las piezas: el de piezas.json y el de cada pieza que nombra (las que falten, como
+    tales). Un cambio en sitio (un marcador) deja la pieza con los mismos bytes y filas, y el manifiesto igual: por
+    eso la huella es del contenido y no del manifiesto. Unos décimos de segundo con las piezas de hoy."""
+    carpeta = Path(dir_piezas)
+    h = hashlib.sha256()
+    man = carpeta / MANIFIESTO
+    h.update(f"{MANIFIESTO} {_sha_fichero(man) if man.is_file() else '-'}\n".encode())
+    try:
+        nombres = sorted(json.loads(man.read_bytes().decode("utf-8"))["piezas"])
+    except (OSError, ValueError, KeyError, TypeError):
+        nombres = []
+    for nombre in nombres:
+        ruta = carpeta / nombre
+        h.update(f"{nombre} {_sha_fichero(ruta) if ruta.is_file() else '-'}\n".encode())
+    return h.hexdigest()
+
+
+def base_en_git(db: Path) -> bool:
+    """¿Está db versionada en el repositorio de git de su carpeta? Mientras lo está (la fase 2: futbolbase.db en git),
+    la marca no manda: protege git (no trae una base nueva encima de una cambiada a mano) y la base y las piezas de un
+    mismo commit son la misma por construcción. Y no hay forma fiable de saber, por el fichero, si lo escribió git: un
+    git pull puede dejarla con el mismo inodo y otro contenido. Sin git, fuera de un repositorio (la copia del PC
+    monta en su carpeta de copias) o con la base sin versionar (desde la fase 3), False: manda la marca."""
+    db = Path(db)
+    if not db.parent.is_dir():
+        return False
+    # El repositorio de la carpeta de la base, no el que diga el entorno: con GIT_DIR, GIT_WORK_TREE o GIT_INDEX_FILE
+    # puestos (un hook de git, un guion que los deja), git miraría otro.
+    entorno = {k: v for k, v in os.environ.items() if k not in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE")}
+    try:
+        hecho = subprocess.run(["git", "ls-files", "--error-unmatch", "--", db.name], cwd=db.parent, env=entorno,
+                               stdin=subprocess.DEVNULL, capture_output=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return False
+    return hecho.returncode == 0
+
+
+def _shas_carpeta(carpeta: Path) -> dict:
+    """{fichero: sha256} de piezas.json y de cada pieza (comun.db y actas-*.db) que hay en la carpeta."""
+    carpeta = Path(carpeta)
+    nombres = [MANIFIESTO, COMUN] + sorted(p.name for p in carpeta.glob("actas-*.db") if _NOMBRE_PIEZA.fullmatch(p.name))
+    return {n: _sha_fichero(carpeta / n) for n in nombres if (carpeta / n).is_file()}
+
+
+def leer_marca(db: Path):
+    """La marca de db (<db>.piezas), que escriben montar y partir, o None si no hay. Formato 2 (una línea de JSON):
+    {"formato": 2, "estado": "montada" | "partida" | "partiendo", "solo_comun": bool y:
+      - con «montada» y «partida», "piezas": huella_piezas de las piezas de las que salió (montar) o a las que fue
+        (partir), y "base": el sha256 del fichero de la base en ese momento;
+      - con «partiendo» (un partir a medias), "inicio": el sha256 de cada fichero de las piezas cuando empezó, y
+        "escritas": el de cada uno que ya ha escrito (None, una pieza que ha borrado): al reanudar, cada fichero de la
+        carpeta tiene que ser uno de los dos}.
+    Una del formato 1 (una línea: el sha256 del texto de piezas.json y, tras montar --solo-comun, «solo-comun») vale
+    {"formato": 1, "solo_comun": …}: de ella solo se fía lo de la parte común."""
+    ruta = Path(f"{db}.piezas")
+    if not ruta.is_file():
+        return None
+    texto = ruta.read_text(encoding="utf-8", errors="replace")
+    try:
+        marca = json.loads(texto)
+    except ValueError:
+        marca = None
+    if isinstance(marca, dict) and marca.get("formato") == MARCA_FORMATO:
+        return marca
+    return {"formato": 1, "solo_comun": SOLO_COMUN in texto}
+
+
+def escribir_marca(db: Path, estado: str, dir_piezas: Path = None, solo_comun: bool = False, *, inicio=None,
+                   escritas=None) -> None:
+    """La marca de db (leer_marca) con su estado: con «montada» y «partida», la huella de dir_piezas y la de la base;
+    con «partiendo», inicio y escritas."""
+    db = Path(db)
+    marca = {"formato": MARCA_FORMATO, "estado": estado, "solo_comun": bool(solo_comun)}
+    if estado == "partiendo":
+        marca["inicio"], marca["escritas"] = dict(inicio or {}), dict(escritas or {})
+    else:
+        marca["piezas"] = huella_piezas(dir_piezas)
+        marca["base"] = _sha_fichero(db)
+    escribir_atomico(Path(f"{db}.piezas"), json.dumps(marca, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def marca_vigente(db: Path):
+    """La marca de db si manda: del formato 2 y con db sin versionar en git (base_en_git), o None."""
+    marca = leer_marca(db)
+    if not marca or marca.get("formato") != MARCA_FORMATO or base_en_git(db):
+        return None
+    return marca
+
+
+def _de_otras_piezas(db: Path, carpeta: Path, marca: Path) -> PiezasError:
+    return PiezasError(f"{db} es de otras piezas: {carpeta} ha cambiado desde que se montó o se partió (¿un git pull "
+                       "sin volver a montar?), y partirla pisaría lo que trajo. Monta otra vez (python3 "
+                       f"scripts/piezas.py montar) y repite el cambio; si la buena de verdad es esta base, borra "
+                       f"{marca.name} y parte")
+
+
 def partir(db: Path, dir_piezas: Path) -> dict:
     """Deja en dir_piezas las piezas de db, tocando solo las que cambian. Devuelve
     {'creadas': [...], 'cambiadas': {fichero: (insertadas, borradas)}, 'borradas': [...], 'intactas': [...]}.
@@ -716,11 +825,43 @@ def partir(db: Path, dir_piezas: Path) -> dict:
     if not db.is_file():
         raise PiezasError(f"no está la base {db}")
     marca = Path(f"{db}.piezas")
-    if marca.is_file() and SOLO_COMUN in marca.read_text(encoding="utf-8", errors="replace"):
+    vigente = marca_vigente(db)
+    leida = leer_marca(db)
+    if leida and leida.get("solo_comun") and (leida.get("formato") != MARCA_FORMATO or vigente):
         raise PiezasError(f"{db} se montó solo con la parte común: partirla borraría las actas")
     carpeta.mkdir(parents=True, exist_ok=True)
     _limpiar_temporales(carpeta)
     _rescatar(carpeta)
+    # La procedencia (con las piezas ya en su último commit: _rescatar deshace una transacción cortada; solo si la
+    # marca manda: base_en_git). Si esta base se montó o se partió y las piezas han cambiado desde entonces (un git pull
+    # sin volver a montar), la base es vieja, y partirla pisaría en las piezas lo que trajeron. Tras un partir cortado
+    # («partiendo»), cada fichero de las piezas tiene que ser el de cuando empezó o el que él mismo escribió: si no, lo
+    # mismo.
+    inicio, escritas = _shas_carpeta(carpeta), {}
+    if vigente and vigente.get("estado") == "partiendo":
+        antes, suyas = vigente.get("inicio"), vigente.get("escritas") or {}
+        if not isinstance(antes, dict) or any(
+                sha != antes.get(n) and not (n in suyas and sha == suyas[n])
+                for n, sha in {**{n: None for n in {**antes, **suyas}}, **inicio}.items()):
+            raise _de_otras_piezas(db, carpeta, marca)
+        inicio, escritas = antes, dict(suyas)      # se reanuda: el inicio es el del partir cortado
+    elif vigente and vigente.get("piezas") != huella_piezas(carpeta):
+        raise _de_otras_piezas(db, carpeta, marca)
+    empezado = False
+
+    def antes_de_escribir():
+        # La marca pasa a «partiendo» justo antes de la primera escritura: si partir falla antes (una fila sin
+        # temporada, un trigger), la marca se queda como estaba.
+        nonlocal empezado
+        if not empezado:
+            escribir_marca(db, "partiendo", inicio=inicio, escritas=escritas)
+            empezado = True
+
+    def escrita(nombre, sha=None, borrada=False):
+        # Lo que ya se ha escrito, apuntado antes de seguir (un corte desde aquí lo reanuda con él).
+        escritas[nombre] = None if borrada else (sha or _sha_fichero(carpeta / nombre))
+        escribir_marca(db, "partiendo", inicio=inicio, escritas=escritas)
+
     corte = _corte()
     try:
         anterior, _ = _leer_manifiesto(carpeta)
@@ -745,7 +886,9 @@ def partir(db: Path, dir_piezas: Path) -> dict:
             tablas = base.comunes if comun else list(PESADAS)
             if not ruta.exists():
                 numero += 1
+                antes_de_escribir()
                 _rehacer(base, ruta, temporada, corte, numero)
+                escrita(fichero)
                 r["creadas"].append(fichero)
             else:
                 cambios = otro = None
@@ -765,11 +908,15 @@ def partir(db: Path, dir_piezas: Path) -> dict:
                     cambios = None            # una pieza rota: se rehace
                 if cambios is None:
                     numero += 1
+                    antes_de_escribir()
                     filas = _rehacer(base, ruta, temporada, corte, numero)
+                    escrita(fichero)
                     r["cambiadas"][fichero] = (filas, viejas or 0)
                 elif cambios or otro:
                     numero += 1
+                    antes_de_escribir()
                     r["cambiadas"][fichero] = _aplicar(base, ruta, temporada, corte, numero)
+                    escrita(fichero)
                 else:
                     r["intactas"].append(fichero)
                     continue
@@ -777,6 +924,8 @@ def partir(db: Path, dir_piezas: Path) -> dict:
                 os._exit(3)
         for ruta in sorted(carpeta.glob("actas-*.db")):
             if ruta.name not in objetivo and _NOMBRE_PIEZA.fullmatch(ruta.name):
+                antes_de_escribir()
+                escrita(ruta.name, borrada=True)
                 ruta.unlink()
                 r["borradas"].append(ruta.name)
         if r["borradas"]:
@@ -790,8 +939,10 @@ def partir(db: Path, dir_piezas: Path) -> dict:
     texto = _texto_manifiesto(manifiesto)
     ruta_man = carpeta / MANIFIESTO
     if not ruta_man.is_file() or ruta_man.read_bytes() != texto.encode("utf-8"):
+        antes_de_escribir()
+        escrita(MANIFIESTO, hashlib.sha256(texto.encode("utf-8")).hexdigest())
         escribir_atomico(ruta_man, texto)
-    escribir_atomico(marca, hashlib.sha256(texto.encode("utf-8")).hexdigest() + "\n")
+    escribir_marca(db, "partida", carpeta)
     return r
 
 
@@ -811,11 +962,20 @@ def _quitar_transitorios(destino: Path):
             pass
 
 
-def montar(dir_piezas: Path, destino: Path, *, solo_comun: bool = False, contra=None) -> dict:
+def montar(dir_piezas: Path, destino: Path, *, solo_comun: bool = False, contra=None, forzar: bool = False) -> dict:
     """Arma la base de dir_piezas en un temporal junto a destino, la comprueba contra el manifiesto y, solo si
-    todo cuadra (y con contra, si es igual a ese fichero), la pone en destino. Devuelve las filas por tabla."""
+    todo cuadra (y con contra, si es igual a ese fichero), la pone en destino. Devuelve las filas por tabla.
+    Sin forzar, no pisa una base que se montó o se partió aquí y ha cambiado desde entonces sin partir (o cuyo
+    partir se cortó): esos cambios se perderían."""
     carpeta, destino = Path(dir_piezas), Path(destino)
     man, sha = _leer_manifiesto(carpeta)
+    suya = marca_vigente(destino) if destino.is_file() and not forzar else None
+    if suya and suya.get("estado") == "partiendo":
+        raise PiezasError(f"partir se cortó a medias sobre {destino}: vuelve a partir, o monta con --forzar (tira lo "
+                          "que no se haya partido)")
+    if suya and suya.get("base") != _sha_fichero(destino):
+        raise PiezasError(f"{destino} tiene cambios sin partir desde que se montó o se partió: parte antes (python3 "
+                          "scripts/piezas.py partir) o monta con --forzar, que los tira")
     diarios = sorted(p.name for p in carpeta.glob("*-journal"))
     if diarios:
         raise PiezasError(f"partir se cortó a medias: {', '.join(diarios)} (vuelve a partir antes de montar)")
@@ -901,7 +1061,7 @@ def montar(dir_piezas: Path, destino: Path, *, solo_comun: bool = False, contra=
     except BaseException:
         _quitar(tmp)
         raise
-    escribir_atomico(Path(f"{destino}.piezas"), sha + (f" {SOLO_COMUN}" if solo_comun else "") + "\n")
+    escribir_marca(destino, "montada", carpeta, solo_comun=solo_comun)
     return filas
 
 
@@ -1004,11 +1164,13 @@ def main(argv=None) -> int:
         if nombre == "montar":
             p.add_argument("--solo-comun", action="store_true", help="solo comun.db: las tablas pesadas, vacías")
             p.add_argument("--contra", help="no la pone en su sitio si no es igual a este fichero")
+            p.add_argument("--forzar", action="store_true",
+                           help="pisa la base aunque tenga cambios sin partir (se pierden)")
     args = parser.parse_args(argv)
     db, carpeta = Path(args.db), Path(args.piezas)
     try:
         if args.orden == "montar":
-            filas = montar(carpeta, db, solo_comun=args.solo_comun, contra=args.contra)
+            filas = montar(carpeta, db, solo_comun=args.solo_comun, contra=args.contra, forzar=args.forzar)
             n = 1 if args.solo_comun else len(_leer_manifiesto(carpeta)[0]["piezas"])
             print(f"montada {db}: {n} piezas, {filas.get('appearances', 0)} apariciones")
         elif args.orden == "partir":

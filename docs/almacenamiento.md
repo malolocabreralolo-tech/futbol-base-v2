@@ -59,7 +59,7 @@ del cuerpo técnico en un acta) siguen siendo dos.
 
 Desde la raíz del repositorio. Por defecto, `--db futbolbase.db` y `--piezas base`.
 
-### `python3 scripts/piezas.py montar [--db F] [--piezas D] [--solo-comun] [--contra F]`
+### `python3 scripts/piezas.py montar [--db F] [--piezas D] [--solo-comun] [--contra F] [--forzar]`
 
 Arma la base en un temporal junto al destino (`.futbolbase.db.<azar>.tmp`): copia `comun.db` (con su
 `quick_check`), le añade las filas de cada pieza de temporada y la deja en WAL. Antes de ponerla en su sitio
@@ -73,8 +73,9 @@ pesadas en todas. Si algo no cuadra, el destino no se toca.
   sin tocar el destino.
 - Con `--solo-comun`, solo `comun.db`: las tres pesadas, vacías. Para los trabajos que solo leen la parte
   común.
-- Escribe `<destino>.piezas` con el sha256 del texto de `piezas.json` (con `--solo-comun`, seguido de
-  `solo-comun`): de qué piezas sale la base montada.
+- Escribe la marca `<destino>.piezas` («La marca de procedencia», abajo): de qué piezas sale la base montada.
+- No pisa una base que se montó o se partió aquí y ha cambiado desde entonces **sin partir** (esos cambios se
+  perderían), ni una cuyo `partir` se cortó: lo dice y para. Con `--forzar`, la pisa igual.
 
 Salida: `montada futbolbase.db: 9 piezas, 437942 apariciones`.
 
@@ -96,7 +97,14 @@ Deja en `base/` las piezas de la base, **tocando solo las que cambian**. Lee la 
      filas de la base. En `comun.db`, además, se igualan `sqlite_sequence`, `user_version` y
      `application_id`.
 4. Borra la pieza de una temporada que se ha quedado sin filas.
-5. Escribe el manifiesto el último (temporal y `os.replace`), solo si cambia, y después `<db>.piezas`.
+5. Escribe el manifiesto el último (temporal y `os.replace`), solo si cambia, y después la marca `<db>.piezas`.
+
+Antes de escribir nada mira la marca de la base (si manda: abajo): si las piezas han cambiado desde que se montó o
+se partió, **no parte** («es de otras piezas»): la base es vieja (un `git pull` trajo piezas nuevas y no se volvió a
+montar) y partirla pisaría en `base/` lo que trajo. Justo antes de la primera escritura la marca pasa a «partiendo»,
+y apunta cada pieza que escribe: si `partir` falla antes de escribir nada (una fila sin temporada, un trigger), la
+marca se queda como estaba; tras un corte a medias, otro `partir` lo reanuda, pero solo si cada fichero de `base/` es
+el de cuando empezó o el que él mismo escribió (si no, «es de otras piezas»).
 
 Volver a llamarla tras un corte arregla lo que quedó a medias.
 
@@ -106,7 +114,32 @@ pesada (no llevan índices secundarios, así que un índice nuevo no las toca).
 
 No se parten (para, con `PiezasError`): una base con **triggers** (se dispararían al montarla), con una tabla
 interna que no sea `sqlite_sequence` (`sqlite_stat1` de un `ANALYZE`), con tablas virtuales, una base sin
-actas cuando las piezas sí tienen (montada con `--solo-comun`) o con un `<db>.piezas` que dice `solo-comun`.
+actas cuando las piezas sí tienen (montada con `--solo-comun`), una montada con `--solo-comun` (su marca lo dice) o
+una montada de otras piezas (arriba).
+
+### La marca de procedencia (`<db>.piezas`)
+
+La escriben `montar` y `partir` junto a la base (`futbolbase.db.piezas`, fuera de git: es de cada copia), en una línea
+de JSON: el estado (`montada`, `partida` o `partiendo`), si se montó solo la parte común y:
+
+- con `montada` y `partida`, la **huella de las piezas** (`huella_piezas`: el sha256 del contenido de `piezas.json` y
+  de cada pieza, no solo sus bytes y filas: un cambio en sitio, un marcador, deja la pieza con los mismos bytes y el
+  manifiesto igual) y el sha256 de la base en ese momento;
+- con `partiendo`, el sha256 de cada fichero de `base/` cuando empezó y el de cada uno que ya ha escrito.
+
+**Solo manda cuando la base no está en git** (`base_en_git`: `git ls-files --error-unmatch futbolbase.db`): en la
+fase 2, con `futbolbase.db` versionada, protege git (no trae una base nueva encima de una cambiada a mano) y la base y
+las piezas de un mismo commit son la misma; y no hay forma de saber por el fichero si lo escribió git (un `git pull`
+puede dejarlo con el mismo inodo y otro contenido). Así, en la fase 2 `partir` y `montar` siguen como siempre, haya
+la marca que haya. Fuera de un repositorio (la copia del PC, que monta en su carpeta de copias y borra la marca) y
+desde la fase 3, manda la marca:
+
+- `partir` no parte una base montada de otras piezas (arriba);
+- `montar` no tira cambios sin partir;
+- en GitHub cada pasada empieza de un checkout limpio, sin marca: `montar` la escribe y `partir` la encuentra igual.
+
+La de antes de este cambio (una línea con el sha256 de `piezas.json`) se lee como «sin procedencia», salvo
+`solo-comun`.
 
 Salida: `partida futbolbase.db: 0 creadas, 2 cambiadas, 0 borradas, 7 sin cambios` y una línea
 `  actas-2025-2026.db: +22 -22` por cada pieza cambiada.
@@ -148,23 +181,60 @@ multiplica por algo menos de 7 (unos 20 s partir sin cambios, 70 s verificar).
 
 ## Cómo se trabaja con la base a mano
 
-En la fase 1 bastaba con cambiar `futbolbase.db`: el bot partía y verificaba al subir. Desde la fase 2 la base
-y sus piezas se suben siempre juntas y la pasada siguiente exige que sean la misma (`--contra`): quien cambie
-la base a mano parte, verifica y sube las dos en el mismo commit (`git add futbolbase.db` y `git add -A base/`),
-con el bot parado. En la fase 2 no hace falta montar en local: la `futbolbase.db` de git es la de las piezas. Si se
-monta, la montada tiene otros bytes y `git pull` se negará a pisarla: `git checkout -- futbolbase.db` antes. Desde la
-fase 3, que la base ya no esté en git:
+Siempre con el bot parado (como en el cambio de fase, más abajo) y sin nada en marcha.
+
+**En la fase 2** la base y sus piezas se suben siempre juntas, y la pasada siguiente exige que sean la misma
+(`--contra`): subir solo una de las dos para al bot. No hace falta montar: la `futbolbase.db` de git es la de las
+piezas.
 
 ```sh
-python3 scripts/piezas.py montar          # base/ → futbolbase.db
+git pull                                  # la base y sus piezas de main, las dos
+python3 scripts/…                         # la orden que sea, sobre futbolbase.db
+python3 scripts/piezas.py partir          # futbolbase.db → base/ (solo lo que cambió)
+python3 scripts/piezas.py verificar       # las piezas vueltas a montar son la base
+git add futbolbase.db && git add -A base/ # las dos, en el mismo commit
+```
+
+Si se monta en local, la montada tiene otros bytes que la de git y `git pull` se negará a pisarla:
+`git checkout -- futbolbase.db` antes. Una marca que haya quedado de un montar o un partir de otro día no estorba:
+con la base en git, la marca no manda (`base_en_git`). Por lo mismo, en la fase 2 **`montar` en local pisa sin avisar
+una `futbolbase.db` cambiada a mano y sin subir** (git no protege lo que `montar` sobrescribe en el árbol): por eso
+este camino no monta.
+
+**Desde la fase 3**, que la base ya no esté en git:
+
+```sh
+python3 scripts/piezas.py montar          # base/ → futbolbase.db (tras cada git pull)
 python3 scripts/…                         # la orden que sea, sobre futbolbase.db
 python3 scripts/piezas.py partir          # futbolbase.db → base/ (solo lo que cambió)
 python3 scripts/piezas.py verificar       # las piezas vueltas a montar son la base
 git add -A base/
 ```
 
+Si se olvida el `montar` tras un `git pull` que trajo piezas nuevas, `partir` no parte la base vieja («es de otras
+piezas»): se monta, se repite la orden y se parte. Si se cambió la base y no se partió, `montar` no la pisa («tiene
+cambios sin partir»): se parte antes o, si esos cambios no valen, `montar --forzar`.
+
 Antes de montar, cierra todo lo que tenga la base abierta: montar la cambia por otro fichero (`os.replace`), y
 un programa que la tuviera abierta seguiría escribiendo en la vieja.
+
+Casos raros, con la marca mandando (desde la fase 3; el último, también en la fase 2):
+
+- **Una pieza tocada a mano** (no por git: rota, pasada a WAL…) cuenta como piezas que han cambiado: `partir` dice
+  «es de otras piezas». Si la buena es la base, se borra la marca (`rm futbolbase.db.piezas`) y se parte: la rehace.
+  Si la buena son las demás piezas y la base no tiene cambios propios, `montar --forzar` y se repite la orden.
+- **Restaurar la base con `cp` encima** de la montada: `montar` dice «tiene cambios sin partir» (no se sabe que la
+  restaurada no los tiene). Para volver a la base de las piezas, `rm futbolbase.db` y `montar`, o `montar --forzar`;
+  para quedarse con la restaurada, se parte (si las piezas no han cambiado, la parte).
+- **Un programa con la base abierta y datos en su `-wal` mientras se parte**: la marca guarda el sha del fichero sin
+  el `-wal`, y cuando se vuelque, `montar` dirá «tiene cambios sin partir» aunque estén partidos. Se parte otra vez
+  (con el programa cerrado) o `montar --forzar`. En los workflows no pasa: «Base sana» vuelca el `-wal` antes.
+- **Un `partir` que muere justo entre escribir una pieza y apuntarla en la marca** (un hueco de microsegundos): al
+  reanudar, esa pieza no es ni la del principio ni una de las apuntadas, y `partir` se niega («es de otras piezas»)
+  aunque la escribió él. No se pierde nada: se borra la marca y se parte.
+- **Sin `git` en el PATH** (o si `git ls-files` falla), `base_en_git` no puede decir que la base está en git y la
+  marca manda también en la fase 2: vuelven los falsos «es de otras piezas» y «tiene cambios sin partir» tras un
+  `git pull`, sin perder nada (se borra la marca). En el PC y en el runner hay git.
 
 ## Decisiones y detalles
 

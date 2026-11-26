@@ -457,7 +457,12 @@ def test_las_piezas_no_van_en_wal(tmp_path):
     p.close()
     r = verificar(w, base)
     assert r["ok"] is False and any("actas-2024-2025.db" in m and "DELETE" in m for m in r["motivos"])
-    # partir la rehace en modo DELETE (sin -wal ni -shm al lado) y ya se puede subir.
+    # La pieza ha cambiado desde que se partió: partir no se fía de la base (podría ser vieja) y se niega.
+    with pytest.raises(PiezasError, match="otras piezas"):
+        partir(w, base)
+    # Quien sabe que la buena es la base (aquí, la pieza la tocó alguien a mano) quita la marca: partir la rehace en
+    # modo DELETE (sin -wal ni -shm al lado) y ya se puede subir.
+    Path(f"{w}.piezas").unlink()
     assert set(partir(w, base)["cambiadas"]) == {"actas-2024-2025.db"}
     assert (base / "actas-2024-2025.db").read_bytes()[18:20] == b"\x01\x01"
     assert sorted(p.name for p in base.iterdir()) == [
@@ -820,10 +825,13 @@ def test_marca_de_las_piezas(tmp_path):
     import hashlib
     w = _base(tmp_path / "w.db"); base = tmp_path / "base"
     partir(w, base)
-    sha = hashlib.sha256((base / "piezas.json").read_bytes()).hexdigest()
-    assert Path(f"{w}.piezas").read_text(encoding="utf-8").strip() == sha
+    # La marca (formato 2: leer_marca), con la huella del contenido de las piezas y la de la base.
+    marca = json.loads(Path(f"{w}.piezas").read_text(encoding="utf-8"))
+    assert marca["estado"] == "partida" and marca["piezas"] == piezas.huella_piezas(base)
+    assert marca["base"] == hashlib.sha256(w.read_bytes()).hexdigest()
     montar(base, tmp_path / "m.db")
-    assert Path(f"{tmp_path / 'm.db'}.piezas").read_text(encoding="utf-8").strip() == sha
+    marca = json.loads(Path(f"{tmp_path / 'm.db'}.piezas").read_text(encoding="utf-8"))
+    assert marca["estado"] == "montada" and marca["piezas"] == piezas.huella_piezas(base)
     man = _manifiesto(base)
     assert man["formato"] == 1
     assert set(man["piezas"]["comun.db"]["filas"]) & set(PESADAS) == set()
@@ -889,3 +897,254 @@ def test_corte_tras_mover_un_partido_no_monta_duplicados(tmp_path):
     partir(w, base)
     assert _contar(base / "actas-2025-2026.db", sql, (mid,)) == 0
     assert verificar(w, base)["ok"] is True
+
+
+# ---------------------------------------------------------------- la procedencia de la base montada
+#
+# La marca <db>.piezas dice de qué piezas salió la base (montar) o a cuáles fue (partir): la huella del contenido de
+# cada pieza, y la de la base y su fichero (dispositivo e inodo). Con ella, partir no pisa lo que el bot subió desde
+# una base local vieja (un git pull sin volver a montar), y montar no tira cambios locales sin partir.
+
+def _bot_y_local(tmp_path):
+    """La base del bot (sus piezas en base/) y una local montada de ellas «ayer»."""
+    bot = _base(tmp_path / "bot.db"); base = tmp_path / "base"
+    partir(bot, base)
+    local = tmp_path / "local.db"
+    montar(base, local)
+    return bot, base, local
+
+
+def _sql(db, *ordenes):
+    c = sqlite3.connect(db)
+    for orden in ordenes:
+        c.execute(orden)
+    c.commit()
+    c.close()
+
+
+def _bytes_del_manifiesto(base):
+    return (base / "piezas.json").read_bytes()
+
+
+@pytest.mark.parametrize("cambio", ["en sitio", "filas distintas"])
+def test_partir_no_pisa_las_piezas_del_bot_desde_una_base_vieja(tmp_path, cambio):
+    """Lo que reprodujo la revisión: el bot cambia la base y la parte (lo que trae un git pull); la local, montada
+    antes y sin volver a montar, cambia y se parte. Un cambio en sitio (un marcador) deja la pieza con los mismos
+    bytes y filas, y el manifiesto igual: la marca de antes, que era la del manifiesto, casaba. Ahora partir se niega
+    y las piezas siguen siendo las del bot."""
+    bot, base, local = _bot_y_local(tmp_path)
+    antes = _bytes_del_manifiesto(base)
+    if cambio == "en sitio":
+        _sql(bot, "UPDATE matches SET home_score = coalesce(home_score, 0) + 7 WHERE id = (SELECT min(id) FROM matches)")
+    else:
+        _sql(bot, "DELETE FROM match_events WHERE id = (SELECT max(id) FROM match_events)")
+    partir(bot, base)
+    assert (_bytes_del_manifiesto(base) == antes) is (cambio == "en sitio"), "el caso que la marca de antes no veía"
+    _sql(local, "UPDATE teams SET name = name || ' X' WHERE id = 1")
+    piezas_bot = {p.name: p.read_bytes() for p in base.iterdir()}
+    with pytest.raises(PiezasError, match="otras piezas"):
+        partir(local, base)
+    assert {p.name: p.read_bytes() for p in base.iterdir()} == piezas_bot, "ni un byte de las piezas del bot"
+    m = tmp_path / "m.db"
+    montar(base, m)
+    assert comparar(bot, m) == []
+
+
+def test_una_base_recien_montada_parte_sin_queja(tmp_path):
+    """El camino de siempre: montar, cambiar, partir (y otra vez) y verificar; y montar después de partir (los
+    cambios ya están en las piezas) también vale."""
+    bot, base, local = _bot_y_local(tmp_path)
+    _sql(local, "UPDATE teams SET name = name || ' Y' WHERE id = 1")
+    assert partir(local, base)["cambiadas"]
+    assert partir(local, base)["cambiadas"] == {}
+    assert verificar(local, base)["ok"]
+    _sql(local, "UPDATE teams SET name = name || ' Z' WHERE id = 2")
+    partir(local, base)
+    montar(base, local)
+    assert comparar(local, tmp_path / "local.db") == []
+    m = tmp_path / "m.db"
+    montar(base, m)
+    assert comparar(local, m) == []
+
+
+def test_montar_no_pisa_una_base_cambiada_sin_partir(tmp_path):
+    """Una base montada y cambiada, sin partir: montar no la tira sin avisar (el cambio local se perdería); con
+    forzar, sí. Por la orden, --forzar."""
+    bot, base, local = _bot_y_local(tmp_path)
+    _sql(local, "UPDATE teams SET name = name || ' X' WHERE id = 1")
+    antes = local.read_bytes()
+    with pytest.raises(PiezasError, match="sin partir"):
+        montar(base, local)
+    assert local.read_bytes() == antes
+    assert piezas.main(["montar", "--db", str(local), "--piezas", str(base)]) == 1
+    assert piezas.main(["montar", "--db", str(local), "--piezas", str(base), "--forzar"]) == 0
+    assert comparar(bot, local) == []
+
+
+def _git(*args, cwd, env):
+    return subprocess.run(["git", *args], cwd=cwd, env=env, check=True, capture_output=True, text=True).stdout
+
+
+def test_en_la_fase_2_manda_git(tmp_path):
+    """Mientras futbolbase.db está en git (la fase 2), las guardas de la marca no se aplican: ahí protege git, y la base
+    y las piezas de un mismo commit son la misma por construcción. Con git de verdad (un remoto, el PC y el bot): el
+    PC hace un cambio a mano y lo parte y lo sube; el bot sube el suyo; el PC lo trae con git pull (que, en este
+    sistema de ficheros, deja la base con el mismo inodo) y el cambio a mano siguiente parte sin queja y sin forzar."""
+    env = {**os.environ, "GIT_CONFIG_GLOBAL": str(tmp_path / "gitconfig"), "GIT_CONFIG_NOSYSTEM": "1"}
+    for clave in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE"):
+        env.pop(clave, None)
+    (tmp_path / "gitconfig").write_text("[user]\n\tname = t\n\temail = t@t\n[init]\n\tdefaultBranch = main\n")
+    _git("init", "-q", "--bare", str(tmp_path / "remoto.git"), cwd=tmp_path, env=env)
+    pc, bot = tmp_path / "pc", tmp_path / "bot"
+    _git("clone", "-q", str(tmp_path / "remoto.git"), str(pc), cwd=tmp_path, env=env)
+    (pc / ".gitignore").write_text("/futbolbase.db.piezas\n*.db-wal\n*.db-shm\nbase/*.db-journal\n")
+    _base(pc / "futbolbase.db")
+    partir(pc / "futbolbase.db", pc / "base")
+    _git("add", ".", cwd=pc, env=env)
+    _git("commit", "-qm", "la base y sus piezas", cwd=pc, env=env)
+    _git("push", "-q", "origin", "main", cwd=pc, env=env)
+
+    def subir(arbol, mensaje):
+        _git("add", "futbolbase.db", cwd=arbol, env=env)
+        _git("add", "-A", "base/", cwd=arbol, env=env)
+        _git("commit", "-qm", mensaje, cwd=arbol, env=env)
+        _git("push", "-q", "origin", "main", cwd=arbol, env=env)
+
+    # 1. Un cambio a mano, como dicen los documentos de la fase 2: la orden, partir, verificar y las dos al commit.
+    _sql(pc / "futbolbase.db", "UPDATE teams SET name = name || ' A' WHERE id = 1")
+    partir(pc / "futbolbase.db", pc / "base")
+    assert verificar(pc / "futbolbase.db", pc / "base")["ok"]
+    subir(pc, "a mano")
+    # 2. El bot (otro clon) cambia un marcador y sube la base con sus piezas.
+    _git("clone", "-q", str(tmp_path / "remoto.git"), str(bot), cwd=tmp_path, env=env)
+    _sql(bot / "futbolbase.db", "UPDATE matches SET home_score = coalesce(home_score, 0) + 1 WHERE id = 1")
+    partir(bot / "futbolbase.db", bot / "base")
+    subir(bot, "el bot")
+    # 3. El PC lo trae: la base de git es la de sus piezas, y el cambio a mano siguiente parte y monta sin queja. El
+    # caso que motivó la regla: git deja la base con el mismo inodo (otro contenido) y la marca vieja de este PC la daría
+    # por suya. Si este sistema de ficheros le diera otro, la prueba no probaría nada: se dice.
+    inodo = os.stat(pc / "futbolbase.db").st_ino
+    _git("pull", "-q", "--ff-only", cwd=pc, env=env)
+    if os.stat(pc / "futbolbase.db").st_ino != inodo:
+        pytest.skip("aquí git pull le da otro inodo a futbolbase.db: el caso de la marca vieja con el mismo inodo no se da")
+    assert comparar(bot / "futbolbase.db", pc / "futbolbase.db") == []
+    _sql(pc / "futbolbase.db", "UPDATE teams SET name = name || ' B' WHERE id = 2")
+    assert partir(pc / "futbolbase.db", pc / "base")["cambiadas"]
+    assert verificar(pc / "futbolbase.db", pc / "base")["ok"]
+    subir(pc, "a mano otra vez")
+    _git("pull", "-q", "--ff-only", cwd=bot, env=env)
+    _sql(bot / "futbolbase.db", "UPDATE teams SET name = name || ' C' WHERE id = 3")
+    partir(bot / "futbolbase.db", bot / "base")
+    montar(pc / "base", pc / "futbolbase.db")             # en la fase 2 no hace falta, pero no se niega
+    assert piezas.base_en_git(pc / "futbolbase.db") and not piezas.base_en_git(tmp_path / "suelta.db")
+
+
+def test_base_en_git_no_hereda_el_repositorio_del_entorno(tmp_path, monkeypatch):
+    """base_en_git mira el repositorio de la carpeta de la base: con GIT_DIR, GIT_WORK_TREE o GIT_INDEX_FILE en el
+    entorno (un hook de git, un guion que los deja puestos), git miraría otro, y una base versionada saldría sin
+    versionar (o al revés)."""
+    env = {**os.environ, "GIT_CONFIG_GLOBAL": str(tmp_path / "gitconfig"), "GIT_CONFIG_NOSYSTEM": "1"}
+    for clave in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE"):
+        env.pop(clave, None)
+    (tmp_path / "gitconfig").write_text("[user]\n\tname = t\n\temail = t@t\n[init]\n\tdefaultBranch = main\n")
+    con, sin = tmp_path / "con", tmp_path / "sin"
+    for repo in (con, sin):
+        repo.mkdir()
+        _git("init", "-q", cwd=repo, env=env)
+        (repo / "futbolbase.db").write_bytes(b"")
+    _git("add", "futbolbase.db", cwd=con, env=env)
+    _git("commit", "-qm", "la base", cwd=con, env=env)
+    for clave, valor in (("GIT_DIR", str(con / ".git")), ("GIT_WORK_TREE", str(con)),
+                         ("GIT_INDEX_FILE", str(con / ".git" / "index"))):
+        monkeypatch.setenv(clave, valor)
+    assert piezas.base_en_git(con / "futbolbase.db") is True
+    assert piezas.base_en_git(sin / "futbolbase.db") is False, "con el entorno de otro repositorio"
+
+
+def test_sin_marca_como_siempre(tmp_path):
+    """Una base sin marca (la de git en la fase 2, una de prueba): partir y montar, como siempre."""
+    w = _base(tmp_path / "w.db"); base = tmp_path / "base"
+    partir(w, base)
+    Path(f"{w}.piezas").unlink()
+    _sql(w, "UPDATE teams SET name = name || ' V' WHERE id = 1")
+    assert partir(w, base)["cambiadas"]
+    Path(f"{w}.piezas").unlink()
+    montar(base, w)
+
+
+def test_la_marca_sigue_al_contenido(tmp_path):
+    """La huella de las piezas cambia con un byte de cualquiera de ellas aunque el manifiesto no cambie; la marca de
+    montar y la de partir la llevan."""
+    w = _base(tmp_path / "w.db"); base = tmp_path / "base"
+    partir(w, base)
+    h = piezas.huella_piezas(base)
+    assert piezas.leer_marca(w)["piezas"] == h
+    pieza = base / "actas-2024-2025.db"
+    datos = bytearray(pieza.read_bytes()); datos[-1] ^= 1; pieza.write_bytes(bytes(datos))
+    assert piezas.huella_piezas(base) != h
+    m = tmp_path / "m.db"
+    datos[-1] ^= 1; pieza.write_bytes(bytes(datos))
+    montar(base, m)
+    assert piezas.leer_marca(m)["piezas"] == h and piezas.leer_marca(m)["solo_comun"] is False
+
+
+def test_un_partir_cortado_se_reanuda_y_no_deja_montar_encima(tmp_path):
+    """partir apunta «partiendo» antes de tocar ninguna pieza: tras un corte, otro partir la reanuda (las piezas, a
+    medias, ya no son las de la marca, y no se niega), y montar encima no tira la base sin decirlo."""
+    w = _base(tmp_path / "w.db"); base = tmp_path / "base"
+    partir(w, base)
+    _cambio_en_todas(w)
+    r = _partir_con_corte(w, base, "tras:1")
+    assert r.returncode == 3, r.stderr
+    assert piezas.leer_marca(w)["estado"] == "partiendo"
+    with pytest.raises(PiezasError, match="se cortó"):
+        montar(base, w)
+    partir(w, base)
+    assert piezas.leer_marca(w)["estado"] == "partida" and verificar(w, base)["ok"]
+
+
+def _el_bot_parte(bot, base):
+    """El bot cambia un marcador en su base y la parte en la misma carpeta: lo que trae un git pull. El bot de verdad
+    parte en un checkout limpio de GitHub, sin marca: aquí, la suya fuera."""
+    Path(f"{bot}.piezas").unlink(missing_ok=True)
+    _sql(bot, "UPDATE matches SET home_score = coalesce(home_score, 0) + 5 WHERE id = (SELECT min(id) FROM matches)")
+    partir(bot, base)
+
+
+def test_un_partir_que_falla_antes_de_escribir_deja_la_marca_como_estaba(tmp_path):
+    """El guion de la revisión (partiendo.py): un partir que acaba en PiezasError antes de escribir nada (una fila sin
+    temporada) no deja la marca en «partiendo»; así, tras un git pull sin volver a montar, el partir siguiente
+    comprueba la procedencia y se niega sin tocar base/."""
+    bot, base, local = _bot_y_local(tmp_path)
+    antes = piezas.leer_marca(local)
+    _sql(local, "PRAGMA foreign_keys=OFF",
+         "UPDATE match_events SET match_id = 999999 WHERE id = (SELECT min(id) FROM match_events)")
+    with pytest.raises(PiezasError, match="sin temporada"):
+        partir(local, base)
+    assert piezas.leer_marca(local) == antes, "la marca, como estaba"
+    _sql(local, "PRAGMA foreign_keys=OFF",
+         "UPDATE match_events SET match_id = (SELECT match_id FROM match_events WHERE id = "
+         "(SELECT min(id) + 1 FROM match_events)) WHERE match_id = 999999")
+    _el_bot_parte(bot, base)
+    piezas_bot = {p.name: p.read_bytes() for p in base.iterdir()}
+    with pytest.raises(PiezasError, match="otras piezas"):
+        partir(local, base)
+    assert {p.name: p.read_bytes() for p in base.iterdir()} == piezas_bot
+
+
+@pytest.mark.parametrize("corte", ["tras:1", "dentro:2"])
+def test_reanudar_un_partir_cortado_comprueba_la_procedencia(tmp_path, corte):
+    """Un partir cortado de verdad deja «partiendo» con la huella de cada pieza al empezar y la de las que ya escribió.
+    Si después las piezas son otras (un git pull sin volver a montar), reanudar se niega sin tocar base/; sin eso,
+    reanuda (test_un_partir_cortado_se_reanuda_y_no_deja_montar_encima)."""
+    bot, base, local = _bot_y_local(tmp_path)
+    _cambio_en_todas(local)
+    r = _partir_con_corte(local, base, corte)
+    assert r.returncode == 3, r.stderr
+    marca = piezas.leer_marca(local)
+    assert marca["estado"] == "partiendo" and marca["inicio"]
+    _el_bot_parte(bot, base)
+    piezas_bot = {p.name: p.read_bytes() for p in base.iterdir()}
+    with pytest.raises(PiezasError, match="otras piezas"):
+        partir(local, base)
+    assert {p.name: p.read_bytes() for p in base.iterdir()} == piezas_bot
