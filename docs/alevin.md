@@ -75,7 +75,7 @@ Lo que la activación de la Fase Previa dejó mal en la base lo corrige el bot e
 
 ## Activar alevín de Gran Canaria 2026-27
 
-Sin ningún workflow en marcha (`gh run list -R malolocabreralolo-tech/futbol-base-v2 --limit 5`) antes de empujar nada: `futbolbase.db` y sus piezas (`base/`) son binarios y un conflicto obliga a repetirlo todo; las dos se suben juntas. Mejor con la rama de la web ya en `main` (si no, los datos se publican pero la web no los enseña).
+Sin ningún workflow en marcha (`gh run list -R malolocabreralolo-tech/futbol-base-v2 --limit 5`) antes de empujar nada: la base (sus piezas, `base/`) es binaria y un conflicto obliga a repetirlo todo. Mejor con la rama de la web ya en `main` (si no, los datos se publican pero la web no los enseña).
 
 ```bash
 # 1. (opcional) Catálogo al día: ¿hay ya Segunda Fase o eliminatorias de alevín?
@@ -84,6 +84,7 @@ gh workflow run discover-fiflp.yml -R malolocabreralolo-tech/futbol-base-v2
 gh workflow run fetch-fiflp-islas.yml -R malolocabreralolo-tech/futbol-base-v2 -f temporada=22al   # → scripts/fiflp_islas_22al_raw.json
 gh run watch -R malolocabreralolo-tech/futbol-base-v2                                               # ~20-25 min; después:
 git pull
+python3 scripts/piezas.py montar                         # la base, de sus piezas (docs/almacenamiento.md)
 # 3. Manifiesto: AL1…AL32, cat alevin, «Primera Fase GC»
 python3 scripts/fiflp_manifest.py scripts/fiflp_islas_22al_raw.json 2026-2027 --comps 54976940 > docs/temporadas/2026-2027-alevin.json
 # 4. Verificar y añadir a la temporada en curso (crea la categoría ALEVIN si falta)
@@ -91,8 +92,8 @@ python3 scripts/activate_season.py docs/temporadas/2026-2027-alevin.json --fiflp
 python3 scripts/activate_season.py docs/temporadas/2026-2027-alevin.json --fiflp-raw scripts/fiflp_islas_22al_raw.json --add --apply
 # 5. Pruebas y publicación (sin workflows en marcha)
 python3 -m pytest scripts/tests/ -q && node --test scripts/tests/test_*.mjs
-python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar   # la base, en sus piezas (docs/almacenamiento.md)
-git add docs/temporadas/2026-2027-alevin.json futbolbase.db data-*.js index.html sw.js && git add -A base/
+python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar
+git add -A base/ && git add docs/temporadas/2026-2027-alevin.json data-*.js index.html sw.js
 git commit -m "Alevín de Gran Canaria 2026-27: Fase Previa" && git push
 ```
 

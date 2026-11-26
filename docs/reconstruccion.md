@@ -75,7 +75,9 @@ la tabla, le hace primero lo que hará la pasada siguiente (crearla, recuperarla
 
 **Para todo eso, la única copia es la propia base.** La protege la copia diaria del PC (`pc/copia/`, la orden
 `futbol-base-copia`): cada madrugada guarda en `~/backups/futbol-base/` la base de v1 y la de v2 si está
-sana, con las de días, semanas y meses anteriores y una copia entera del repositorio. Cómo sacar la de un
+sana, con las de días, semanas y meses anteriores y una copia entera del repositorio. La de v2, desde que no va
+en git (la parte D, fase 3: [almacenamiento.md](almacenamiento.md)), la monta de las piezas (`base/`) del commit del
+día. Cómo sacar la de un
 día está en [pc/copia/README.md](../pc/copia/README.md).
 
 ## Tabla por tablas

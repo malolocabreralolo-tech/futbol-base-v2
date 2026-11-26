@@ -1,8 +1,8 @@
 # La base en piezas
 
-La web sale de una base de datos, `futbolbase.db`, que vive dentro de git y que el bot actualiza cada hora.
-Hoy ocupa 41 MB; con todas las categorías y las actas de siete temporadas pasará de 200 MB. Y hay tres
-límites:
+La web sale de una base de datos, `futbolbase.db`, que el bot actualiza cada hora. Hasta la parte D vivía dentro de
+git, entera; el 26/11/2026 ocupaba 46 MB y, con todas las categorías y las actas de siete temporadas, pasará de
+200 MB. Y hay tres límites:
 
 - **GitHub no admite ficheros de más de 100 MB** (avisa desde 50). Aquí se avisa desde 80 y no se sube nada
   desde 95, para no llegar nunca a un push rechazado.
@@ -15,8 +15,9 @@ al empezar cada trabajo. Para todo el código la base sigue siendo una, con el m
 se guarda. El módulo que lo hace es `scripts/piezas.py` (solo la biblioteca estándar).
 
 En la fase 1 de la transición **mandaba `futbolbase.db`**: las piezas iban a su lado y se comprobaba en cada
-subida que eran iguales a ella. Desde la fase 2 **mandan las piezas**: cada pasada monta la base de `base/`, y
-`futbolbase.db` sigue en git, idéntica, hasta la fase 3. Las fases, más abajo.
+subida que eran iguales a ella. En la fase 2 **mandaron las piezas**: cada pasada montaba la base de `base/`, y
+`futbolbase.db` seguía en git, idéntica. Desde la fase 3 **`futbolbase.db` no está en git**: solo sus piezas, y
+quien la lee la monta antes (`.gitignore` la deja fuera). Las fases, más abajo.
 
 ## Qué hay en `base/`
 
@@ -179,44 +180,49 @@ Monta `D` en un temporal y lo compara con `F`. Escribe `iguales` o una línea po
 La base montada ocupa 42,9 MB (41,0 la de git: los índices se rellenan sin ordenar). Con ×7 actas, todo se
 multiplica por algo menos de 7 (unos 20 s partir sin cambios, 70 s verificar).
 
+Otra vez el 26/11/2026, con las seis categorías (la de git, 46,4 MB; montada, 48,1 MB; 442.806 apariciones):
+partir desde cero, 4,5 s; partir sin cambios, 4,1 s; montar, 2,9 s (12,6 s con `--contra`, la fase 2); verificar,
+12,8 s; `base_sana.py`, 2,0 s. Las piezas: `comun.db` 15,3 MB y las de temporada de 1,1 (2020-21) a 3,8 MB
+(2025-26), 36,8 MB en total. El ZIP de la descarga, 13,4 MB con la base de git y 14,0 MB con la montada (la de
+la pasada: los índices, sin ordenar), en unos 5 s; la rama `web`, 1244 ficheros y 83,4 MB (el árbol, 0,3 s; la
+primera subida a un remoto local, 9 s).
+
 ## Cómo se trabaja con la base a mano
 
-Siempre con el bot parado (como en el cambio de fase, más abajo) y sin nada en marcha.
+Desde la fase 3, `futbolbase.db` no está en git. **Tras cada `git pull`** (o `git switch`, o un rebase que traiga
+piezas nuevas), `python3 scripts/piezas.py montar`: la base de la carpeta es la que se montó la última vez, y
+`git pull` no la cambia (el `git pull` que trajo la fase 3 la borró: estaba en git y dejó de estarlo). Si no se
+monta:
 
-**En la fase 2** la base y sus piezas se suben siempre juntas, y la pasada siguiente exige que sean la misma
-(`--contra`): subir solo una de las dos para al bot. No hace falta montar: la `futbolbase.db` de git es la de las
-piezas.
+- las órdenes que abren la de la raíz y no la encuentran paran con «futbolbase.db no está montada: python3
+  scripts/piezas.py montar» (`db.get_connection`);
+- con una base montada de otras piezas, la suite no empieza («futbolbase.db es de otras piezas»: la marca de
+  procedencia lleva la huella del contenido de las piezas, así que lo ve también tras un cambio en sitio); sin base,
+  en local, las pruebas sobre la base real se saltan como siempre, y en GitHub la suite no empieza;
+- y `partir` no parte la base vieja («es de otras piezas»): no pisa lo que trajo el `git pull`.
 
-```sh
-git pull                                  # la base y sus piezas de main, las dos
-python3 scripts/…                         # la orden que sea, sobre futbolbase.db
-python3 scripts/piezas.py partir          # futbolbase.db → base/ (solo lo que cambió)
-python3 scripts/piezas.py verificar       # las piezas vueltas a montar son la base
-git add futbolbase.db && git add -A base/ # las dos, en el mismo commit
-```
-
-Si se monta en local, la montada tiene otros bytes que la de git y `git pull` se negará a pisarla:
-`git checkout -- futbolbase.db` antes. Una marca que haya quedado de un montar o un partir de otro día no estorba:
-con la base en git, la marca no manda (`base_en_git`). Por lo mismo, en la fase 2 **`montar` en local pisa sin avisar
-una `futbolbase.db` cambiada a mano y sin subir** (git no protege lo que `montar` sobrescribe en el árbol): por eso
-este camino no monta.
-
-**Desde la fase 3**, que la base ya no esté en git:
+Para cambiar la base a mano, con el bot parado (como en el cambio a la fase 3, abajo) y sin nada en marcha:
 
 ```sh
-python3 scripts/piezas.py montar          # base/ → futbolbase.db (tras cada git pull)
-python3 scripts/…                         # la orden que sea, sobre futbolbase.db
-python3 scripts/piezas.py partir          # futbolbase.db → base/ (solo lo que cambió)
-python3 scripts/piezas.py verificar       # las piezas vueltas a montar son la base
-git add -A base/
+git pull && python3 scripts/piezas.py montar   # base/ → futbolbase.db, las piezas de main de ahora
+python3 scripts/…                              # la orden que sea, sobre futbolbase.db
+python3 scripts/piezas.py partir               # futbolbase.db → base/ (solo lo que cambió)
+python3 scripts/piezas.py verificar            # las piezas vueltas a montar son la base
+git add -A base/                               # y el commit, con lo demás que haya cambiado
 ```
 
-Si se olvida el `montar` tras un `git pull` que trajo piezas nuevas, `partir` no parte la base vieja («es de otras
-piezas»): se monta, se repite la orden y se parte. Si se cambió la base y no se partió, `montar` no la pisa («tiene
-cambios sin partir»): se parte antes o, si esos cambios no valen, `montar --forzar`.
+Si `partir` dice «es de otras piezas», se monta otra vez, se repite la orden y se parte. Si se cambió la base y no
+se partió, `montar` no la pisa («tiene cambios sin partir»): se parte antes o, si esos cambios no valen,
+`montar --forzar`.
 
 Antes de montar, cierra todo lo que tenga la base abierta: montar la cambia por otro fichero (`os.replace`), y
-un programa que la tuviera abierta seguiría escribiendo en la vieja.
+un programa que la tuviera abierta seguiría escribiendo en la vieja. Si queda un `futbolbase.db-wal` con datos (una
+sesión que no cerró), montar se niega: ciérrala o, si lo que tenía no vale, borra la base y su `-wal` y monta.
+
+En la fase 2, la base y sus piezas se subían siempre juntas (`partir`, `verificar`, `git add futbolbase.db` y
+`git add -A base/`) y la pasada siguiente exigía que fueran la misma (`--contra`), sin montar en local (con la base
+en git la marca no manda, y `montar` habría pisado sin avisar una base cambiada a mano); en la fase 1 bastaba con
+cambiar `futbolbase.db`.
 
 Casos raros, con la marca mandando (desde la fase 3; el último, también en la fase 2):
 
@@ -272,21 +278,23 @@ Casos raros, con la marca mandando (desde la fase 3; el último, también en la 
 ## Quién lee la base
 
 Lo que abre `futbolbase.db`, lo que la escribe y lo que la sube, en todos los workflows y órdenes (26/11/2026), y
-lo que hace cada uno en cada fase. Desde la fase 3 la base no está en git: quien la lee la monta antes.
+lo que hace cada uno en cada fase. Desde la fase 3 la base no está en git: quien la lee la monta antes
+(`test_workflows.test_los_que_leen_la_base_la_montan`), y ninguno la sube ni la saca de git
+(`test_ningun_workflow_sube_ni_restaura_futbolbase_db`).
 
-| Sitio | Qué hace con la base | Fase 2 | Fase 3 (tarea 7) |
+| Sitio | Qué hace con la base | Fase 2 | Fase 3 |
 |---|---|---|---|
 | `update.yml` (el bot) y `carril-mayores.yml` (lo llama con `cats`: los mismos pasos) | La lee y la escribe (`fetch_futbolaspalmas.py`), la comprueba (`base_sana.py`), la parte (`piezas.py`), las suites la leen y la sube con sus piezas | Monta con `--contra`; parte y bloquea; sube las dos | Monta; sube solo `base/` |
 | `activar.yml` | «Qué hay pendiente» (`activar_auto.py --temporada` y `--tandas`, la de la temporada en curso), «Activar» la escribe, las suites la leen; la sube con sus piezas; «Publicar el fallo» la devuelve a la de `main` y la abre (`--pruebas-fallaron`) | Como el bot | Monta; sube y devuelve `base/`; vuelve a montar antes de `--pruebas-fallaron` |
 | `tests.yml`, job `pytest` | Las pruebas sobre la base real (`test_db_sanity.py`, `test_data_integrity.py`… se saltan sin ella), `PIEZAS_REAL` y `test_reconstruir.py` | Monta con `--contra` | Monta; en GitHub, sin base montada la suite falla en vez de saltarse |
 | `tests.yml`, los demás jobs | No la leen (los smokes, solo `data-*.js`) | — | — |
-| `historico.yml`, «Descargar» | `fetch_fiflp_detalle.py` lee los códigos de `venues` (solo lectura; sin base, se los salta **en silencio**) | Igual que hoy (en git) | Monta la parte común (`--solo-comun`) antes |
-| `historico.yml`, «Preparar la copia» … «Tests Node» | Un `git worktree` de `main` en `$RUNNER_TEMP/prueba`: «Importar sin red» escribe la base de la copia, «Base sana» y las suites la leen. Nunca la sube | Igual que hoy (la copia trae `futbolbase.db`) | Monta la de la copia desde su `base/` |
+| `historico.yml`, «Descargar» | `fetch_fiflp_detalle.py` lee los códigos de `venues` (solo lectura; sin base, se los salta **en silencio**) | Igual que hoy (en git) | «Montar la base», entera, antes de nada (si no se puede, el carril no hace nada: ni descarga ni registra una prueba fallida que no lo es) |
+| `historico.yml`, «Preparar la copia» … «Tests Node» | Un `git worktree` de `main` en `$RUNNER_TEMP/prueba`: «Importar sin red» escribe la base de la copia, «Base sana» y las suites la leen. Nunca la sube | Igual que hoy (la copia trae `futbolbase.db`) | «Montar la base de la copia», en su carpeta, desde su `base/`; la importación parte la base de la copia en las piezas de la copia y el veredicto mira la pieza mayor (`prueba_historico.py`) |
 | `historico.yml`, «¿Qué toca?», «Promover», «Registrar», «Subir» | No la leen (`historico.py`, `cuarentena.py`; solo `scripts/historico/` y lo promovido) | — | — |
-| `freno-fiflp.yml` (a mano) | `freno_experimento.py` lee `groups` y `seasons` (`sqlite3.connect`: sin base, crea una vacía y falla) | Igual que hoy | Monta la parte común antes |
+| `freno-fiflp.yml` (a mano) | `freno_experimento.py` lee `groups` y `seasons` (`sqlite3.connect`: sin base, crea una vacía y falla) | Igual que hoy | «Montar la base (solo la parte común)» antes |
 | `mygol.yml`, `actas-federacion.yml`, `fetch-fiflp-islas.yml`, `discover-fiflp.yml`, `probe-fiflp.yml`, `reloj.yml`, `web.yml` (la rama `web`: solo lo de la web, ni la base ni `base/`) | No la leen | — | — |
 | `scripts/reconstruir.py` (`--db`, por defecto la de la raíz) | Lee la de la raíz y trabaja en copias | Con la de git | Montar antes |
-| `scripts/prueba_mayores.py`, `scripts/prueba_historico.py` | Copian la de la raíz (o la de su copia) y trabajan allí | Con la de git | Montar antes; `prueba_historico.py` mide la pieza mayor y no la base entera |
+| `scripts/prueba_mayores.py`, `scripts/prueba_historico.py` | Copian la de la raíz (o la de su copia) y trabajan allí | Con la de git | Montar antes (`prueba_mayores.py` copia la de la raíz); `prueba_historico.py` mide la pieza mayor y no la base entera, que ya no tiene límite |
 | Órdenes a mano que la abren: `activate_season.py`, `quitar_categoria.py`, `fiflp_manifest.py`, `medir_identidad.py`, `migrate_*.py`, `synth_copa_campeones.py`, `discover_temporada.py`, `escudos_federacion.py`, `import_*.py` | La leen o la escriben en la raíz | La de git (el bot parte y sube) | Montar antes; `partir`, `verificar` y `git add -A base/` después; sin montar, `db.get_connection` para con «monta la base» |
 | `pc/copia/` (la copia del PC: `copia/fuentes.py`, `extraer_base`) | Saca `futbolbase.db` del commit del día | La de git (desde la tarea 4, si un commit no la trae, la monta de su `base/`) | La monta de la `base/` del commit (tarea 4, instalada en el PC antes de la 7) |
 | `update.yml`, «Base completa del día» (`scripts/descarga.py`) | La primera pasada sana de cada día (UTC), también del carril de las mayores, copia la base (copia de páginas de SQLite, en solo lectura) a un ZIP y lo sube a la release `base-completa` | Igual | Igual (la montada) |
@@ -299,7 +307,7 @@ Tres, publicables por separado. Las describen las tareas 2, 3 y 7 del plan
 
 1. Sombra (tarea 2): abajo.
 2. Cambio de fuente de verdad (tarea 3): abajo.
-3. `futbolbase.db` fuera de git (tarea 7).
+3. `futbolbase.db` fuera de git (tarea 7): abajo, tras la copia del PC, la descarga y la web, que van antes.
 
 ### Fase 1: en sombra
 
@@ -647,3 +655,64 @@ Con la descarga (la tarea anterior) ya publicada: con Pages en `web`, `./futbolb
    «legacy»). Si no lo fuera, volver a `main` (paso 5) antes de nada más.
 5. Vuelta atrás: `gh api -X PUT repos/malolocabreralolo-tech/futbol-base-v2/pages --input - <<< '{"build_type": "legacy", "source": {"branch": "main", "path": "/"}}'`
    y la misma comprobación con `main`. La rama `web` puede seguir poniéndose al día sin que nadie la publique.
+
+### Fase 3: `futbolbase.db` fuera de git
+
+Solo `base/` va en git. `futbolbase.db` se monta de sus piezas en cada copia (`.gitignore` la deja fuera, con su
+marca `futbolbase.db.piezas`), y nadie la sube ni la saca de git:
+
+- **El bot** (`update.yml`, y con él el carril de las mayores) y **la activación** (`activar.yml`): «Montar la
+  base» sin `--contra` (unos 3 s); «Base sana» ya no mira el tamaño; «Partir la base y comprobarla»
+  (`partir && verificar --salud`) deja en `data-health.json` el aviso de la pieza mayor desde 80 MB (`base.pieza`,
+  que la portada dice: «La parte común de la base de datos ocupa …»); el commit sube `base/` (`git add -A base/`),
+  en la misma puerta de siempre. «Publicar el fallo» de la activación devuelve `base/` a la de `main` y vuelve a
+  montar la base antes de `--pruebas-fallaron`, que la abre.
+- **`tests.yml`** monta antes de las suites; y en GitHub una suite sin la base montada, o con la de otras piezas, no
+  empieza (`conftest.py`): las pruebas sobre la base real (`test_db_sanity.py`, `test_data_integrity.py`…) se
+  saltarían y saldría en verde sin haber mirado la base.
+- **`historico.yml`** monta en su checkout antes de nada (la descarga del detalle lee los códigos de `venues`) y en
+  la copia de la prueba antes de importar. La prueba mide la pieza mayor de la copia, partida como la partirá el
+  bot: la base entera ya no tiene límite.
+- **`freno-fiflp.yml`** monta solo la parte común (`--solo-comun`).
+- **En local**: tras cada `git pull`, `python3 scripts/piezas.py montar` («Cómo se trabaja con la base a mano»,
+  arriba). Una orden que abra la de la raíz sin montar para con «futbolbase.db no está montada»
+  (`db.get_connection`), en vez de crear una vacía.
+- **La copia del PC** la monta de la `base/` del commit del día (instalada antes: «La copia del PC»).
+
+#### El cambio a la fase 3 (PASO DEL DIRECTOR)
+
+Antes: la copia del PC instalada con el cambio de la tarea 4, la descarga (tarea 5, empaquetada) y la rama `web`
+(tarea 6) publicadas y Pages en `web` (si Pages siguiera en `main`, `./futbolbase.db` daría 404 y nada más: el botón
+ya es el ZIP), y el commit de la marca de procedencia (el anterior a la fase 3) publicado. Con el bot parado como en
+el cambio a la fase 2 (pasos 1 y 2: `reloj.yml`, `carril-mayores.yml`, `historico.yml`, `update.yml`, `activar.yml`
+y `mygol.yml` desactivados, el reloj del PC parado, y nada en marcha ni esperando en ninguno de los cinco estados):
+
+1. Subir los dos commits de la fase 3 (el del cambio y el de los documentos), rebasados sobre `main`:
+   `git push origin <sha del de los documentos>:main`. Tras el rebase, el commit del cambio tiene que seguir
+   borrando `futbolbase.db` del índice (`git show --stat <sha del cambio> -- futbolbase.db` dice `Bin … -> 0 bytes`):
+   si una pasada subió la base entre medias, el rebase choca en ella y se resuelve con `git rm --cached futbolbase.db`.
+2. `for wf in update.yml activar.yml; do gh workflow enable "$wf" -R malolocabreralolo-tech/futbol-base-v2; done`, una pasada y seguirla, como en la
+   fase 2 (paso 5: la ejecución creada tras lanzarla, por `createdAt`, no la última de la lista).
+3. Comprobación: `git fetch origin && git ls-tree origin/main futbolbase.db` no da nada; el registro de la pasada trae
+   `montada …/futbolbase.db: 9 piezas, …` y `piezas iguales a la base: …`; si subió algo, el commit lleva solo `base/`
+   de la base (`git show --stat origin/main`); `tests.yml`, lanzado y seguido igual (`gh workflow run tests.yml -R malolocabreralolo-tech/futbol-base-v2 --ref main`
+   y su ejecución por `createdAt`), sale en verde, con el job `pytest` montando y `test_db_sanity.py` con sus pruebas
+   `PASSED` (no `SKIPPED`) en su registro. Después, `for wf in carril-mayores.yml historico.yml mygol.yml reloj.yml; do gh workflow enable "$wf" -R malolocabreralolo-tech/futbol-base-v2; done`
+   y el reloj del PC. En el árbol del PC (`~/claude/futbol-base-v2`), `git pull` borra su `futbolbase.db`:
+   `python3 scripts/piezas.py montar`. Al día siguiente, `futbol-base-copia estado` en el PC: `v2 … (aceptada)`.
+4. Vuelta atrás, con el bot parado: en un clon limpio de `main`, `git revert --no-edit <sha del de los documentos>
+   <sha del cambio>`, `python3 scripts/piezas.py montar` (con el revert, `.gitignore` ya no la ignora y los workflows
+   vuelven a la fase 2, que la quiere idéntica a las piezas: lo es), `git add futbolbase.db && git commit --amend
+   --no-edit`, `git push origin main`, y habilitar, una pasada y lo demás, como arriba. En cada árbol con la base
+   montada (el del PC), antes del `git pull` que trae la vuelta atrás, `rm futbolbase.db futbolbase.db.piezas`: la
+   montada no está en git y `git pull` se negaría a pisarla con la que vuelve.
+
+### Riesgos conocidos
+
+- **Si «Montar la base» falla en «Publicar el fallo» de `activar.yml`** (fase 3): el paso sale antes de
+  `--pruebas-fallaron`, no se apunta el intento fallido y la pasada siguiente del bot vuelve a lanzar la activación,
+  en cada pasada, hasta que se arregle. Casi imposible (son las mismas piezas que montó al empezar el job); se deja
+  así.
+- **Un fallo del árbol de la web acaba parando al bot** («La web», arriba): la señal temprana es `web.yml` en rojo.
+- **Montar en rojo para al bot** hasta que alguien lo arregle (la web sigue con lo último; «Datos y fuentes» lo
+  marca), y una pasada rechazada por AWS con montar en rojo no se relanza: el bot no llegó a preguntar.

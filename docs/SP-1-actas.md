@@ -26,7 +26,7 @@ consuma.
 
 ## Las tablas de las actas en la base (esquema compacto, octubre de 2026)
 
-`futbolbase.db` va en git y GitHub rechaza un fichero de más de 100 MB. Con el esquema anterior la base ocupaba 71,2 MB el 14/10/2026 y, con el alevín, llegaba a ese límite en 2027. `migrate_compactar.py` la dejó en 37,6 MB (la opción «B5» del estudio de almacenamiento) sin cambiar lo que se publica: los `data-*.js` salen iguales byte a byte, salvo `COBERTURA.mb`, el tamaño de la base que muestra Fuentes (de 70 a 35).
+`futbolbase.db` iba en git y GitHub rechaza un fichero de más de 100 MB (desde la parte D, el 26/11/2026, va en git en piezas, `base/`, y el límite es de cada pieza: [almacenamiento.md](almacenamiento.md)). Con el esquema anterior la base ocupaba 71,2 MB el 14/10/2026 y, con el alevín, llegaba a ese límite en 2027. `migrate_compactar.py` la dejó en 37,6 MB (la opción «B5» del estudio de almacenamiento) sin cambiar lo que se publica: los `data-*.js` salen iguales byte a byte, salvo `COBERTURA.mb`, el tamaño de la base que muestra Fuentes (de 70 a 35).
 
 | Objeto | Qué es |
 |---|---|

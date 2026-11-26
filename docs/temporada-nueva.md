@@ -33,18 +33,19 @@ Los grupos quedan con su URL de la federación. `fetch_futbolaspalmas.py` los sa
 
 ### Añadir una fase a mitad de temporada: con el bot parado
 
-`activate_season.py --add --apply` escribe en la base viva (`futbolbase.db`, binaria) y el bot comitea en `main` cada 1-2 h: si los dos la cambian, el conflicto no se fusiona. Por eso todo, desde el catálogo (paso 1) hasta el push, va en una ventana con el bot parado: se para el reloj y la activación automática (`activar.yml`, que también escribe la base) y se espera a que no quede ninguna «Actualización automática» ni «Activación automática» en marcha; al acabar, con las suites en verde y el push hecho, se vuelven a activar. Si algo falla por el camino, no se empuja nada y se reactivan igual.
+`activate_season.py --add --apply` escribe en la base viva (`futbolbase.db`, binaria, montada de sus piezas `base/`: [almacenamiento.md](almacenamiento.md)) y el bot comitea en `main` cada 1-2 h: si los dos la cambian, el conflicto no se fusiona. Por eso todo, desde el catálogo (paso 1) hasta el push, va en una ventana con el bot parado: se para el reloj y la activación automática (`activar.yml`, que también escribe la base) y se espera a que no quede ninguna «Actualización automática» ni «Activación automática» en marcha; al acabar, con las suites en verde y el push hecho, se vuelven a activar. Si algo falla por el camino, no se empuja nada y se reactivan igual.
 
 ```bash
 gh workflow disable reloj.yml -R malolocabreralolo-tech/futbol-base-v2   # y esperar a que no haya ninguna pasada en marcha
 gh workflow disable activar.yml -R malolocabreralolo-tech/futbol-base-v2 # ni ninguna activación
 # pasos 1-2 de arriba (catálogo y raw, con -f ids=<ids nuevos>) y git pull
+python3 scripts/piezas.py montar                                                                      # la base, de sus piezas (base/)
 python3 scripts/fiflp_manifest.py scripts/fiflp_islas_22_raw.json 2026-2027 --comps <ids nuevos> > fase.json
 python3 scripts/activate_season.py fase.json --fiflp-raw scripts/fiflp_islas_22_raw.json --add          # verifica
 python3 scripts/activate_season.py fase.json --fiflp-raw scripts/fiflp_islas_22_raw.json --add --apply  # escribe y genera
 python3 -m pytest scripts/tests/ -q && node --test scripts/tests/test_*.mjs                            # y la sonda de «otra-…» (abajo)
-python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar                                # la base, en sus piezas (docs/almacenamiento.md)
-git add futbolbase.db data-*.js index.html sw.js && git add -A base/ && git commit && git push         # las dos juntas; git pull antes, si hace falta
+python3 scripts/piezas.py partir && python3 scripts/piezas.py verificar                                # la base, en sus piezas
+git add -A base/ && git add data-*.js index.html sw.js && git commit && git push                       # git pull antes, si hace falta (y montar otra vez)
 gh workflow enable reloj.yml -R malolocabreralolo-tech/futbol-base-v2
 gh workflow enable activar.yml -R malolocabreralolo-tech/futbol-base-v2
 ```
@@ -76,7 +77,7 @@ Un grupo de **eliminatoria dentro de una liga** de Gran Canaria (su nombre, sin 
 
 En GitHub lo hace `activar.yml`, que lanza el bot al acabar cada pasada mientras haya algo nuevo que toque intentar (`source_health.py pendiente`): descarga lo pendiente 20 min, llama a `activar_auto.py`, pasa las suites y sube el resultado. Una descarga a medias sigue en el intento de después de la pasada siguiente (hasta 8: pasadas e intentos se alternan; una fase de 24 grupos tarda unas 3 h en fin de semana y unas 6 h entre semana sin freno); lo que no encaja se reintenta una vez al día. Cómo funciona, qué se ve en «Datos y fuentes» en cada caso y cómo pararlo o lanzarlo a mano: [federacion.md](federacion.md), «La activación automática».
 
-**Si falla, a mano:** el camino manual de arriba sigue valiendo tal cual. Con el bot y la activación automática parados como se explica arriba, `python3 scripts/activar_auto.py --dry-run` dice qué falla y por qué; arreglado el motivo, `python3 scripts/activar_auto.py` en local (con el raw al día tras `git pull`), las suites y la sonda, y el commit de la base con sus piezas (`partir`, `verificar`, `git add futbolbase.db` y `git add -A base/`: [almacenamiento.md](almacenamiento.md)), `data-*.js`, `index.html`, `sw.js`, `docs/temporadas/*-auto-*.json` y `data-health.json`. O el camino manual de arriba con `--comps`.
+**Si falla, a mano:** el camino manual de arriba sigue valiendo tal cual. Con el bot y la activación automática parados como se explica arriba, `python3 scripts/activar_auto.py --dry-run` dice qué falla y por qué; arreglado el motivo, `python3 scripts/activar_auto.py` en local (con el raw al día tras `git pull`), las suites y la sonda, y el commit de la base en sus piezas (`montar` antes, y `partir`, `verificar` y `git add -A base/`: [almacenamiento.md](almacenamiento.md)), `data-*.js`, `index.html`, `sw.js`, `docs/temporadas/*-auto-*.json` y `data-health.json`. O el camino manual de arriba con `--comps`.
 
 `--comps` no es opcional al añadir una fase: `fiflp_manifest.py` pasa `comp_meta` a **todas** las competiciones del raw para ordenarlas, y el raw de la tanda trae también las que ya están activadas y las que aún no tienen convenio de código (un torneo, una copa nueva…). Una sola sin convenio aborta el manifiesto entero («competición sin convenio de código: …»); con `--comps <ids>` solo cuentan las pedidas.
 
@@ -99,7 +100,7 @@ Lo de la parte E1 ([categorias-mayores.md](categorias-mayores.md)) no se reescri
 
   Una sin convenio se queda en `activation.failed` sin romper las demás; si se quiere, se le añade la regla en `convenio.py` y su fila en `scripts/tests/fixtures/convenio_mayores.json` (con `test_el_catalogo_entero_sin_choques` en verde: ningún prefijo repetido en la temporada).
 - **El carril** sigue solo: `source_health.begin` deja fuera `carriles` al cambiar de temporada (como `runHealth`), y el carril lee los grupos de las mayores de la temporada nueva en cuanto estén activados. Con más de 60 grupos entre las categorías activas, `reloj_pasadas.CARRIL_CADA` a 2 h.
-- **La base**: antes de activar las mayores de la temporada nueva, su tamaño (`ls -l futbolbase.db`): cada temporada de fútbol 11 son ~20 MB más al acabarla.
+- **La base**: antes de activar las mayores de la temporada nueva, el tamaño de su pieza mayor (`ls -l base/`; `python3 scripts/piezas.py verificar` la dice): cada temporada de fútbol 11 son ~20 MB más al acabarla, en su pieza y en la común.
 - **Las pruebas sobre la base de después** (`scripts/tests/base_mayores.py`, que usan `conftest.bases_reales`, la puerta de pruebas del bot y `prueba_mayores.py`) no llevan la temporada escrita: fabrican las mayores en la temporada en curso de la base (su nombre, la cabecera de las actas, las fechas y los años de los niños, de su año de inicio) y, recién activada y aún sin clasificaciones ni fichas, con los equipos de la temporada anterior; el caso de los sin id del mismo nombre y club solo se monta cuando la temporada ya tiene prebenjamines sin id (antes, su prueba se salta diciéndolo). Comprobado con una copia de la base con 2027-28 en curso, puesta como lo hace `activate_season`.
 
 ## Descubrir y comprobar candidatos
