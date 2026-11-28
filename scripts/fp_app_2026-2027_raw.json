@@ -50,8 +50,8 @@
   "2026-11-24": "2026-11-25T01:39:31",
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
-  "2026-11-27": "2026-11-28T19:55:22",
-  "2026-11-28": "2026-11-28T19:55:22"
+  "2026-11-27": "2026-11-28T20:36:09",
+  "2026-11-28": "2026-11-28T20:36:09"
  },
  "ligas": {
   "121": {
@@ -67571,7 +67571,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.10761510,-15.44346640",
+   "campo_gps": "https://goo.gl/maps/9tasTSicVkhkCKi19",
    "campo_latitud": "28.10761510",
    "campo_longitud": "-15.44346640",
    "club_padre_local": "CF Unión Viera",
@@ -67579,15 +67579,15 @@
    "escudo_local": "100x100unionviera.png",
    "escudo_visitante": "200x200udbarrial.png",
    "estadio": "Alfonso Silva",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-28 18:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 26136,
    "id_local": 2506,
@@ -67604,8 +67604,12 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
-   "racha_local": [],
-   "racha_visitante": [],
+   "racha_local": [
+    "D"
+   ],
+   "racha_visitante": [
+    "V"
+   ],
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
