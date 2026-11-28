@@ -50,8 +50,8 @@
   "2026-11-24": "2026-11-25T01:39:31",
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
-  "2026-11-27": "2026-11-28T18:50:29",
-  "2026-11-28": "2026-11-28T18:50:29"
+  "2026-11-27": "2026-11-28T19:55:22",
+  "2026-11-28": "2026-11-28T19:55:22"
  },
  "ligas": {
   "121": {
@@ -81433,15 +81433,15 @@
    "escudo_local": "escudoCarnevali-26-27.png",
    "escudo_visitante": "100x100goleta.png",
    "estadio": "Mayordomía 2",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-28 17:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "59` - Maikel",
+   "goleadores_visitante": "4` - Mateo \r\n13` - Gabriel \r\n15` - Gabriel \r\n16` - Valentina \r\n42` - Gabriel \r\n43` - Eric \r\n49` - Nas \r\n51` - Dylan \r\n52` - Dylan",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 9,
    "hora_inicio": null,
    "id": 27059,
    "id_local": 2586,
@@ -81458,10 +81458,14 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
-   "racha_local": [],
-   "racha_visitante": [],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "racha_local": [
+    "D"
+   ],
+   "racha_visitante": [
+    "V"
+   ],
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD Goleta"
   },
@@ -81469,7 +81473,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.09460130,-15.48599190",
+   "campo_gps": "https://maps.app.goo.gl/JcJ9HA6vVZMpWqSB6",
    "campo_latitud": "28.09460130",
    "campo_longitud": "-15.48599190",
    "club_padre_local": "Atl. Bachicán",
@@ -81477,15 +81481,15 @@
    "escudo_local": "esccudoBachicanLasMesas.png",
    "escudo_visitante": "100x100sanlazaro.png",
    "estadio": "CM La Suerte",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-28 18:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 19,
    "hora_inicio": null,
    "id": 27060,
    "id_local": 2588,
@@ -81502,8 +81506,12 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
-   "racha_local": [],
-   "racha_visitante": [],
+   "racha_local": [
+    "D"
+   ],
+   "racha_visitante": [
+    "V"
+   ],
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
