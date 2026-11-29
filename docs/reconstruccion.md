@@ -45,9 +45,13 @@ ninguno; el importador no tocaba los equipos de una liga sin grupo y se quedaban
 Ahora los de cada liga son siempre los de su tabla en el original, con o sin grupo. El 28/11/2026 salió en
 rojo por un nombre: la federación había corregido una letra del de un niño después de la primera lectura, y
 un acta de la segunda fase de benjamín (que viene sin números de la federación) lo traía ya corregido. En la
-base ese partido no está en su ficha, porque el nombre no coincide; rehecha con el nombre del original, sí.
-Desde entonces la comprobación compara con el nombre de la base (arriba), y que esos partidos lleguen a su
-ficha es cosa de las reglas de las fichas ([identidad.md](identidad.md)), no de los originales.
+base ese partido no estaba en su ficha, porque el nombre no coincidía; rehecha con el nombre del original, sí.
+Desde entonces la comprobación compara con el nombre de la base (arriba). Desde el 29/11/2026 esos partidos
+llegan a su ficha por las reglas de las fichas ([identidad.md](identidad.md), «Las otras grafías»): cada acta
+apunta el nombre distinto con el que trae a un jugador con número (`grafias_con_id`), y la pasada lo recupera,
+una vez, de los originales de las actas ya importadas. La comprobación rehace también esas grafías (el
+importador al rehacer cada acta y la recuperación de los originales) y las compara; en una base de antes de
+la tabla, le hace primero lo que hará la pasada siguiente (crearla, recuperarlas y unir con ellas).
 
 ## Lo que no se puede rehacer, y por qué
 
@@ -84,6 +88,7 @@ día está en [pc/copia/README.md](../pc/copia/README.md).
 | `tournaments`, `tournament_matches`, `tournament_standings` | `maspalomas_cup_2026_raw.json` | Sí (`torneos`) |
 | `appearances`, `match_events`, `match_staff_all` | de 2026-27, `actas_bot_*.jsonl`; de antes, `fiflp_actas_*_raw.json` | 2026-27, las 402 con original: sí (`actas_bot`); las demás de 2026-27, no (sin original); las de antes, no (`actas`) |
 | `players` | las mismas actas | Los de las 402 actas de 2026-27: sí, salvo 6 grafías; los demás, no |
+| `grafias_con_id` | las mismas actas (cada una apunta los nombres distintos de sus jugadores con número) | Las de las actas de 2026-27 con original: sí (`actas_bot`); las de antes, no (`actas`) |
 | `scorers`, `fiflp_scorer_groups` | de temporadas pasadas, `fiflp_goleadores_*_raw.json` | Los de la federación: sí (`goleadores`); los de 2026-27 (en vivo) y los de futbolaspalmas, no |
 | `mygol_torneos`, `mygol_equipos`, `mygol_jugadores`, `mygol_partidos`, `mygol_participaciones` | `mygol_*_raw.json` y `mygol_torneos.json` | Sí (`mygol`) |
 | `standings_detail`, `team_seasons`, `venue_details`, `detalle_groups` | `fiflp_detalle_*_raw.json`, `fiflp_campos_raw.json` | No (`detalle`: 7 fichas de equipo); los de 2026-27, en vivo |
