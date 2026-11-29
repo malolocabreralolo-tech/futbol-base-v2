@@ -1,13 +1,14 @@
 {
  "dia": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "freno": "carril",
-  "paginas": 1972
+  "paginas": 306
  },
  "dias_frenados": [
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "ejecuciones": [
   {
@@ -1633,6 +1634,36 @@
     "20"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-11-29T01:20:55+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-11-29T00:40:38+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 4000,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -1783,10 +1814,10 @@
  ],
  "trabajos": {
   "actas:2024-2025:alevin": {
-   "actualizado": "2026-11-28T08:58:58+00:00",
+   "actualizado": "2026-11-29T01:20:55+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
-   "pendientes": 127
+   "pendientes": 744
   },
   "actas:2025-2026:alevin": {
    "actualizado": "2026-11-27T01:08:52+00:00",
