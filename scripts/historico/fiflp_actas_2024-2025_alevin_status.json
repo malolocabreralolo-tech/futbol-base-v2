@@ -1,12 +1,12 @@
 {
  "formato": 2,
  "season": "2024-2025",
- "enumerated": 2088,
- "in_raw": 1352,
- "fetched": 0,
- "pending": 744,
- "actas_por_leer": 736,
- "jornadas_por_leer": 3,
+ "enumerated": 2103,
+ "in_raw": 1649,
+ "fetched": 297,
+ "pending": 459,
+ "actas_por_leer": 454,
+ "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 5,
  "no_disponible": [],
@@ -189,13 +189,7 @@
      "GRUPO 13"
     ]
    ],
-   "pendientes": {
-    "187697": [
-     "7",
-     "8",
-     "9"
-    ]
-   }
+   "pendientes": {}
   },
   "1722": {
    "grupos": null,
@@ -219,8 +213,8 @@
   }
  },
  "paginas": {
-  "pedidas": 2,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
