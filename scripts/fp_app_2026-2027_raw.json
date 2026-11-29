@@ -50,8 +50,8 @@
   "2026-11-24": "2026-11-25T01:39:31",
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
-  "2026-11-27": "2026-11-28T23:07:05",
-  "2026-11-28": "2026-11-28T23:07:05"
+  "2026-11-27": "2026-11-28T23:59:49",
+  "2026-11-28": "2026-11-28T23:59:49"
  },
  "ligas": {
   "121": {
@@ -38550,15 +38550,15 @@
    "escudo_local": "maspaTrainingEscudo.png",
    "escudo_visitante": "200x200acodetti.png",
    "estadio": "Maspalomas 4",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-28 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 19381,
    "id_local": 1367,
@@ -38576,18 +38576,18 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
+    "D",
+    "V",
     "V",
     "D",
+    "V"
+   ],
+   "racha_visitante": [
+    "V",
+    "V",
     "V",
     "V",
     "D"
-   ],
-   "racha_visitante": [
-    "D",
-    "V",
-    "V",
-    "V",
-    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
