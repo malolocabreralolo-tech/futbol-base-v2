@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2023-2024",
- "enumerated": 452,
- "in_raw": 237,
- "fetched": 236,
- "pending": 217,
- "actas_por_leer": 215,
- "jornadas_por_leer": 0,
- "grupos_por_leer": 0,
- "unenumerated_comps": 2,
+ "enumerated": 1012,
+ "in_raw": 452,
+ "fetched": 215,
+ "pending": 573,
+ "actas_por_leer": 560,
+ "jornadas_por_leer": 6,
+ "grupos_por_leer": 6,
+ "unenumerated_comps": 1,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -27,8 +27,60 @@
    "pendientes": {}
   },
   "1323": {
-   "grupos": null,
-   "pendientes": {}
+   "grupos": [
+    [
+     "165632",
+     "GRUPO 8"
+    ],
+    [
+     "165870",
+     "GRUPO 7"
+    ],
+    [
+     "166110",
+     "GRUPO 6"
+    ],
+    [
+     "166350",
+     "GRUPO 5"
+    ],
+    [
+     "166590",
+     "GRUPO 3"
+    ],
+    [
+     "166591",
+     "GRUPO 4"
+    ],
+    [
+     "167070",
+     "GRUPO 2"
+    ],
+    [
+     "167310",
+     "GRUPO 1"
+    ],
+    [
+     "167550",
+     "GRUPO 9"
+    ]
+   ],
+   "pendientes": {
+    "166110": [
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ],
+    "166350": null,
+    "166590": null,
+    "166591": null,
+    "167070": null,
+    "167310": null,
+    "167550": null
+   }
   },
   "1228": {
    "grupos": null,
