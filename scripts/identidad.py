@@ -6,7 +6,9 @@ una principal. `resolver` decide las fichas desde cero, siempre igual para las m
 depende del orden de entrada ni de lo que se resolvió antes), con las reglas de docs/identidad.md:
 
     U0  mismo nombre con coma, mismo equipo y temporada (el id de un solo uso)    union_por 'equipo'
+        (la sin id, también con otra grafía con coma del que tiene id: Identidad.grafias)
         y, sin coma y con id, la de 1 aparición con la única asentada del cubo
+        y, sin coma y sin id, con la única ficha con id de ese nombre o grafía del equipo, temporada y categoría
     U0  de club: mismo nombre con coma, mismo club y temporada, ≤ 1 ficha con id   union_por 'club'
     U1  mismo nombre, mismo club, temporadas seguidas, no las dos con id         union_por 'club'
     U2  sin id y nombre completo, con la única otra ficha de ese nombre          union_por 'nombre'
@@ -57,6 +59,9 @@ UNIR_CORTOS_EN_CLUB = True
 # (scripts/medir_identidad.py): completos 99,4 % y un apellido 100 %, los dos ≥ 95 %.
 U0_CLUB_COMPLETOS = True
 U0_CLUB_UN_APELLIDO = True
+# U0 de los nombres sin coma sin id (la segunda fase de 2026-27 llega sin ids): medida haciendo como si la primera
+# fase de 2026-27 de benjamín y alevín no trajera ids (scripts/medir_identidad.py --sin-coma-sin-id).
+U0_CORTOS_SIN_ID = True
 
 # 'NOMBRE#id' (homónimo con id) o 'NOMBRE#2' (el segundo del mismo nombre en una alineación sin ids).
 _SUFIJO = re.compile(r"#\d+$")
@@ -143,11 +148,14 @@ class Identidad:
 
     norm: el nombre normalizado, con '#<fiflp_id>' si lo lleva o con el ordinal de la alineación ('X#2').
     vistas: ((anio, nivel, equipo, primera_fecha, ultima_fecha, apariciones), …), una por temporada,
-    categoría y equipo; fechas ISO ('2025-10-04'), None si no se saben."""
+    categoría y equipo; fechas ISO ('2025-10-04'), None si no se saben.
+    grafias: en las que tienen id, los otros nombres normalizados con los que las actas trajeron ese id (la fila
+    guarda el de su primera lectura y la federación corrige o completa nombres). Solo cuentan en la U0 de equipo."""
     id: int
     norm: str
     fiflp_id: int | None
     vistas: tuple = ()
+    grafias: tuple = ()
 
 
 # ---------------------------------------------------------------------------
@@ -373,24 +381,38 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
 
     # U0: el mismo nombre con coma (uno o más apellidos) en el mismo equipo y temporada. Si en ese equipo y
     # temporada hay dos sin id con ese nombre (el ordinal), no se sabe cuál es cuál: solo se juntan las que
-    # tienen id.
-    cubos = {}
+    # tienen id. Una con id está también en el cubo de cada una de sus otras grafías con coma (por_grafia): ahí
+    # solo atrae a las sin id (una grafía nunca junta dos ids: dos fichas de hoy no pueden juntarse por ella), y
+    # después de las que se llaman así en su fila (la sin id que hoy es de una de ellas sigue siéndolo).
+    cubos, por_grafia = {}, {}
     for i in validas:
         nombre = _nombre(i)
-        if nombre_con_coma(nombre):
-            for anio, nivel, equipo, *_ in i.vistas:
-                cubo = cubos.setdefault((_base(nombre), equipo or "", anio), {})
+        propio = _base(nombre) if nombre_con_coma(nombre) else None
+        otras = sorted({g for g in i.grafias if nombre_con_coma(g) and g != propio}) if i.fiflp_id is not None else []
+        for anio, nivel, equipo, *_ in i.vistas:
+            for n in ([propio] if propio else []) + otras:
+                cubo = cubos.setdefault((n, equipo or "", anio), {})
                 cubo[i.id] = cubo.get(i.id, False) or nivel not in NIVELES_NUEVOS
+            for n in otras:
+                por_grafia.setdefault((n, equipo or "", anio), set()).add(i.id)
     for clave in sorted(cubos):
+        de_grafia = por_grafia.get(clave, frozenset())
+
+        def puede(s, m):
+            """Una grafía no junta dos fichas con id."""
+            return not ((s in de_grafia or m in de_grafia) and fichas[raiz(s)].con_id and fichas[raiz(m)].con_id)
+
         for grupo, bloqueadas in por_edad(cubos[clave]):
             miembros = [por_id[k] for k in grupo]
             if any(fichas[raiz(m.id)].ordinal for m in miembros):
                 miembros = [m for m in miembros if m.fiflp_id is not None]
             semillas = []
             # Cada una, a la primera ficha del cubo con la que quepa; si no cabe con ninguna, empieza otra:
-            # así dos fichas que quedan en el mismo cubo no caben juntas, ni ahora ni después.
-            for m in sorted(miembros, key=_orden_principal):
-                if m.id not in bloqueadas and not any(raiz(s) == raiz(m.id) or unir(s, m.id, "equipo")
+            # así dos fichas que quedan en el mismo cubo no caben juntas, ni ahora ni después. Las que están por una
+            # grafía, detrás de las que tienen id y se llaman así (sin grafías, el orden de siempre).
+            for m in sorted(miembros, key=lambda m: (_orden_principal(m)[0], m.id in de_grafia, _orden_principal(m))):
+                if m.id not in bloqueadas and not any(raiz(s) == raiz(m.id) or (puede(s, m.id) and
+                                                                               unir(s, m.id, "equipo"))
                                                       for s in semillas):
                     semillas.append(m.id)
 
@@ -407,6 +429,37 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
                 for m in sueltas:
                     if m.id in grupo and m.id not in bloqueadas:
                         unir(suyas[0].id, m.id, "equipo")
+
+    # U0 de los nombres sin coma sin id: en un equipo, temporada y categoría con UNA sola ficha con id de ese
+    # nombre (por el de su fila o una de sus grafías sin coma), la sin id es de ella; con dos o más (dos niños con
+    # ese nombre de pila en el equipo), de ninguna, y tampoco si hay dos sin id de ese nombre (el ordinal). La
+    # categoría va en el cubo: el club es la misma fila de teams en todas, y un infantil con id no es una segunda
+    # ficha para el benjamín sin id (ni al revés). Una sin id con vistas en dos categorías (prebenjamín y benjamín
+    # del mismo equipo, una fila) se une solo si todos sus cubos con alguna ficha con id dicen la misma.
+    if U0_CORTOS_SIN_ID:
+        con_id_en, sin_id_en = {}, {}
+        for i in validas:
+            nombre = _nombre(i)
+            if i.fiflp_id is None:
+                if not nombre_con_coma(_base(nombre)):
+                    for anio, nivel, equipo, *_ in i.vistas:
+                        sin_id_en.setdefault((_base(nombre), equipo or "", anio, nivel), []).append(i.id)
+            else:
+                nombres = {n for n in (nombre, *i.grafias) if n and not nombre_con_coma(n)}
+                for anio, nivel, equipo, *_ in i.vistas:
+                    for n in nombres:
+                        con_id_en.setdefault((n, equipo or "", anio, nivel), set()).add(i.id)
+        destino = {}            # sin id -> {raíz con id, o None si en algún cubo no se sabe}
+        for clave in sorted(sin_id_en):
+            raices = {raiz(k) for k in con_id_en.get(clave, ())}
+            if not raices:
+                continue
+            dudosa = len(raices) > 1 or any(fichas[raiz(k)].ordinal for k in sin_id_en[clave])
+            for k in sin_id_en[clave]:
+                destino.setdefault(k, set()).add(None if dudosa else next(iter(raices)))
+        for k in sorted(destino):
+            if len(destino[k]) == 1 and None not in destino[k] and not fichas[raiz(k)].con_id:
+                unir(next(iter(destino[k])), k, "equipo")
 
     # U0 de club: mismo nombre con coma, mismo club y misma temporada en equipos distintos («X» y «X B»).
     # Con dos o más fichas con id en el cubo no se une nada (no se sabe de cuál es la que no lo tiene); una

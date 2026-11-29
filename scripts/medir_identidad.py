@@ -369,14 +369,185 @@ def informe_entre_categorias(db, medida):
     return "\n".join(lineas)
 
 
+# ---------------------------------------------------------------------------
+# --sin-coma-sin-id: la U0 de los nombres sin coma sin id (la segunda fase de 2026-27 llega sin ids)
+# ---------------------------------------------------------------------------
+
+SEGUNDA_FASE = ("2026-2027", ("benjamin", "alevin"))
+DEJAR_SIN_ID = 3                # de cada equipo, temporada y categoría, el último tercio de sus partidos, sin id
+
+
+def lados_del_bot(db, carpeta=SCRIPTS, temporada=SEGUNDA_FASE[0], categorias=SEGUNDA_FASE[1]):
+    """[(fecha ISO, CodActa, anio, nivel, equipo de la base, [(fiflp_id, nombre normalizado, dorsal)])] de los lados
+    de las actas del bot de esa temporada y categorías que traen ids (la primera fase: en la segunda no viene
+    ninguno), con solo sus jugadores con id; y un Counter con lo leído. Los equipos, los de la base por CodActa."""
+    conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    equipos = {cod: (local, visitante) for cod, local, visitante in conn.execute(
+        "SELECT m.cod_acta, th.name, ta.name FROM matches m JOIN teams th ON th.id = m.home_team_id "
+        "JOIN teams ta ON ta.id = m.away_team_id WHERE m.cod_acta IS NOT NULL")}
+    conn.close()
+    anio = int(temporada[:4])
+    out, cuenta = [], Counter()
+    for cat in categorias:
+        with open(os.path.join(carpeta, f"actas_bot_{temporada}_{cat}.jsonl"), encoding="utf-8") as f:
+            for linea in f:
+                if not linea.strip():
+                    continue
+                obj = json.loads(linea)
+                cod, acta = int(obj["cod_acta"]), obj["acta"]
+                cuenta["actas"] += 1
+                alineaciones = acta.get("lineups") or {}
+                if not any(p.get("fiflp_id") for lado in ("home", "away") for p in alineaciones.get(lado) or []):
+                    cuenta["actas sin ningún id (segunda fase)"] += 1
+                    continue
+                if cod not in equipos:
+                    cuenta["actas sin partido en la base"] += 1
+                    continue
+                nivel = NIVEL[cat.upper()]
+                fecha = _iso((acta.get("header") or {}).get("date"))
+                for lado, equipo in zip(("home", "away"), equipos[cod]):
+                    jugadores = []
+                    for p in alineaciones.get(lado) or []:
+                        cuenta["apariciones"] += 1
+                        if not p.get("fiflp_id") or not (p.get("name") or "").strip():
+                            cuenta["apariciones sin id en la primera fase (fuera)"] += 1
+                            continue
+                        jugadores.append((int(p["fiflp_id"]), normalizar(p["name"]), p.get("dorsal")))
+                    out.append((fecha or "", cod, anio, nivel, equipo, jugadores))
+    cuenta["lados de la primera fase"] = len(out)
+    return out, cuenta
+
+
+def segunda_fase_simulada(lados, partes=DEJAR_SIN_ID):
+    """Hace como si el último tercio de los partidos de cada equipo, temporada y categoría hubiera llegado sin ids
+    (la segunda fase): (identidades para identidad.resolver, juntas, {id de la sin id: {fiflp_id de verdad}}).
+    Con id, una identidad por fiflp_id con lo de antes: su nombre, el que más lleva, y sus grafías, los demás. Sin
+    id, una por (nombre, equipo, temporada) y el ordinal de la alineación (el segundo del mismo nombre, por
+    dorsal, 'X#2'), como el importador."""
+    por_equipo = defaultdict(list)
+    for lado in lados:
+        por_equipo[lado[2:5]].append(lado)
+    con, sin = [], []
+    for clave in sorted(por_equipo):
+        suyos = sorted(por_equipo[clave], key=lambda l: (l[0], l[1]))
+        corte = len(suyos) - len(suyos) // partes
+        con += suyos[:corte]
+        sin += suyos[corte:]
+    nombres, fechas = defaultdict(Counter), defaultdict(list)
+    juntas = set()
+    for fecha, _, anio, nivel, equipo, jugadores in con:
+        for fid, norm, _ in jugadores:
+            nombres[fid][norm] += 1
+            fechas[(fid, anio, nivel, equipo)].append(fecha or None)
+        for k, (f1, n1, _) in enumerate(jugadores):
+            juntas.update((min(f1, f2), max(f1, f2)) for f2, n2, _ in jugadores[k + 1:] if n1 == n2 and f1 != f2)
+    vistas = defaultdict(list)
+    for (fid, anio, nivel, equipo), fs in fechas.items():
+        vistas[fid].append(_vista(anio, nivel, equipo, fs))
+    identidades = []
+    for fid in nombres:
+        nombre = min(nombres[fid].items(), key=lambda kv: (-kv[1], kv[0]))[0]
+        identidades.append(Identidad(id=fid, norm=nombre, fiflp_id=fid, vistas=tuple(sorted(vistas[fid])),
+                                     grafias=tuple(sorted(set(nombres[fid]) - {nombre}))))
+    sin_id, verdad, fechas_sin = {}, defaultdict(set), defaultdict(list)
+    for fecha, _, anio, nivel, equipo, jugadores in sin:
+        en_el_lado = defaultdict(list)
+        for fid, norm, dorsal in sorted(jugadores, key=lambda j: (j[2] is None, j[2] or 0)):
+            en_el_lado[norm].append(fid)
+        for norm, fids in en_el_lado.items():
+            ids_lado = []
+            for orden, fid in enumerate(fids, start=1):
+                nombre = norm if orden == 1 else f"{norm}#{orden}"
+                k = sin_id.setdefault((nombre, equipo, anio), 10 ** 9 + len(sin_id))
+                verdad[k].add(fid)
+                fechas_sin[(k, anio, nivel, equipo)].append(fecha or None)
+                ids_lado.append(k)
+            juntas.update((a, b) for i, a in enumerate(ids_lado) for b in ids_lado[i + 1:])
+    vistas_sin = defaultdict(list)
+    for (k, anio, nivel, equipo), fs in fechas_sin.items():
+        vistas_sin[k].append(_vista(anio, nivel, equipo, fs))
+    identidades += [Identidad(id=k, norm=nombre, fiflp_id=None, vistas=tuple(sorted(vistas_sin[k])))
+                    for (nombre, _, _), k in sin_id.items()]
+    return identidades, sorted(juntas), dict(verdad)
+
+
+def medida_sin_coma_sin_id(lados, partes=DEJAR_SIN_ID):
+    """Lo que une la U0 de los nombres sin coma sin id en la segunda fase simulada, y cuántas de esas uniones son
+    del mismo niño: {'uniones', 'mismo', 'distinto', 'mezcla', 'sin coma sin id', 'su niño tiene ficha con id en su
+    equipo', 'no se unen por dos fichas con id o el ordinal'} (y 'unidas por la grafía', de las uniones). El mismo
+    niño es el mismo id o el mismo niño tras U0 entre los ids (`ninos` sobre todos los partidos, con id)."""
+    import identidad as ID
+    from identidad import UNIR_CORTOS_EN_CLUB, _base
+    identidades, juntas, verdad = segunda_fase_simulada(lados, partes)
+    filas = [(fid, norm, anio, nivel, equipo, fecha) for fecha, _, anio, nivel, equipo, js in lados
+             for fid, norm, _ in js]
+    nino = ninos(filas)
+    guardada = ID.U0_CORTOS_SIN_ID
+    try:
+        ID.U0_CORTOS_SIN_ID = False
+        sin_regla = resolver(identidades, UNIR_CORTOS_EN_CLUB, juntas=juntas)
+        ID.U0_CORTOS_SIN_ID = True
+        con_regla = resolver(identidades, UNIR_CORTOS_EN_CLUB, juntas=juntas)
+    finally:
+        ID.U0_CORTOS_SIN_ID = guardada
+    por_id = {i.id: i for i in identidades}
+    miembros = defaultdict(set)
+    for k, (p, _) in con_regla.items():
+        miembros[p].add(k)
+    out = Counter()
+    con_ficha = {(i.norm, v[2], v[0], v[1]) for i in identidades if i.fiflp_id is not None for v in i.vistas}
+    con_ficha |= {(g, v[2], v[0], v[1]) for i in identidades if i.fiflp_id is not None for g in i.grafias
+                  for v in i.vistas}
+    for k, ninos_de_verdad in sorted(verdad.items()):
+        i = por_id[k]
+        if nombre_con_coma(_base(i.norm)):
+            continue
+        out["sin coma sin id"] += 1
+        if any((_base(i.norm), v[2], v[0], v[1]) in con_ficha for v in i.vistas):
+            out["con alguna ficha con id de su nombre en su equipo"] += 1
+        p = con_regla[k][0]
+        if p == sin_regla[k][0] or por_id[p].fiflp_id is None:
+            continue
+        out["uniones"] += 1
+        de_la_ficha = {nino[m] for m in miembros[p] if por_id[m].fiflp_id is not None}
+        suyos = {nino[f] for f in ninos_de_verdad}
+        out["mismo" if len(suyos) == 1 and suyos <= de_la_ficha else "distinto" if not suyos & de_la_ficha
+            else "mezcla"] += 1
+        if _base(i.norm) not in {_base(por_id[m].norm) for m in miembros[p] if por_id[m].fiflp_id is not None}:
+            out["unidas por una grafía"] += 1
+    return out
+
+
+def informe_sin_coma_sin_id(cuenta, medida):
+    lineas = [f"U0 de los nombres sin coma sin id: la primera fase de {SEGUNDA_FASE[0]} ({', '.join(SEGUNDA_FASE[1])}),"
+              f" con el último tercio de los partidos de cada equipo y categoría sin id."]
+    for clave, valor in cuenta.items():
+        lineas.append(f"  {clave}: {valor}")
+    for clave in ("sin coma sin id", "con alguna ficha con id de su nombre en su equipo", "uniones", "mismo",
+                  "distinto", "mezcla", "unidas por una grafía"):
+        lineas.append(f"  {clave}: {medida[clave]}")
+    total = medida["uniones"]
+    p = medida["mismo"] / total if total else 0.0
+    decision = total > 0 and p >= UMBRAL
+    lineas.append(f"Precisión {100 * p:.1f} % {'≥' if decision else '<'} {100 * UMBRAL:.0f} % → "
+                  f"U0_CORTOS_SIN_ID = {decision}")
+    return "\n".join(lineas), decision
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(os.path.dirname(SCRIPTS), "futbolbase.db"))
     ap.add_argument("--entre-categorias", action="store_true",
                     help="lo que une el resolvedor al ampliar EN_WEB (paso E2-D2): solo lee la base")
+    ap.add_argument("--sin-coma-sin-id", action="store_true",
+                    help="la U0 de los nombres sin coma sin id, con la primera fase de 2026-27 como verdad")
     args = ap.parse_args(argv)
     if args.entre_categorias:
         print(informe_entre_categorias(args.db, entre_categorias(args.db)))
+        return
+    if args.sin_coma_sin_id:
+        lados, cuenta = lados_del_bot(args.db)
+        print(informe_sin_coma_sin_id(cuenta, medida_sin_coma_sin_id(lados))[0])
         return
     filas, cuenta = apariciones(args.db)
     nino = ninos(filas)

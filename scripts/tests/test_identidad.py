@@ -255,9 +255,11 @@ def test_u0_cortos_otro_equipo_u_otra_temporada_no_une():
     assert len(fichas(resolver([asentada, otra_temporada, otro_equipo], unir_cortos_en_club=False))) == 3
 
 
-def test_u0_cortos_sin_id_no_entran():
+def test_u0_cortos_sin_id_no_entran(monkeypatch):
+    # En la U0 de los cortos con id, no; la sin id va por la suya (U0_CORTOS_SIN_ID, abajo).
     asentada = corto_con_id(1, 300001, 12)
     sin_id = ident(2, "LUCAS", None, v(2022, BEN, "Teror", n=1))
+    monkeypatch.setattr(identidad, "U0_CORTOS_SIN_ID", False)
     assert len(fichas(resolver([asentada, sin_id], unir_cortos_en_club=True))) == 2
 
 
@@ -998,6 +1000,39 @@ def test_la_u0_de_club_esta_activa_por_la_medida():
     assert identidad.U0_CLUB_COMPLETOS is True and identidad.U0_CLUB_UN_APELLIDO is True
 
 
+def test_la_medida_de_la_u0_de_los_sin_coma_sin_id():
+    """La segunda fase simulada: el último tercio de los partidos de cada equipo, sin id. Cada lado: (fecha, acta,
+    año, nivel, equipo, [(id, nombre, dorsal)])."""
+    import medir_identidad as M
+
+    def lados(equipo, *alineaciones):
+        return [(f"2026-10-{k + 1:02d}", 100 * len(equipo) + k, 2026, BEN, equipo, [(f, n, d) for d, (f, n) in
+                                                                                     enumerate(js, start=1)])
+                for k, js in enumerate(alineaciones)]
+    todos = (
+        # El mismo niño en toda la primera fase: mismo.
+        lados("Teror", [(1, "LUCAS")], [(1, "LUCAS")], [(1, "LUCAS")]) +
+        # Un niño nuevo al final con el nombre del de antes: distinto (con dos partidos: uno de un solo uso sería el
+        # mismo niño tras la U0 de los cortos).
+        lados("Arucas", [(2, "TEO")], [(2, "TEO")], [(2, "TEO")], [(2, "TEO")], [(3, "TEO")], [(3, "TEO")]) +
+        # Dos con id del mismo nombre: no se une.
+        lados("Galdar", [(4, "HUGO"), (5, "HUGO")], [(4, "HUGO"), (5, "HUGO")], [(4, "HUGO")]) +
+        # Por una grafía (la que trajo una vez antes): mismo.
+        lados("Moya", [(6, "LUCA")], [(6, "LUCA")], [(6, "LUCA")], [(6, "LUCAS")], [(6, "LUCAS")], [(6, "LUCAS")]))
+    medida = M.medida_sin_coma_sin_id(todos)
+    assert medida == {"sin coma sin id": 4, "con alguna ficha con id de su nombre en su equipo": 4, "uniones": 3,
+                      "mismo": 2, "distinto": 1, "unidas por una grafía": 1}
+    texto, decision = M.informe_sin_coma_sin_id(Counter(), medida)
+    assert decision is False and "U0_CORTOS_SIN_ID = False" in texto
+    assert M.informe_sin_coma_sin_id(Counter(), Counter(uniones=100, mismo=95, distinto=5))[1] is True
+    assert M.informe_sin_coma_sin_id(Counter(), Counter())[1] is False          # sin ninguna unión, no entra
+
+
+def test_la_u0_de_los_sin_coma_sin_id_esta_activa_por_la_medida():
+    # La medida de docs/identidad.md: 72 de 72 (100 %) con la primera fase de 2026-27.
+    assert identidad.U0_CORTOS_SIN_ID is True
+
+
 # ---------------------------------------------------------------------------
 # Juntas en una alineación: nunca el mismo niño
 # ---------------------------------------------------------------------------
@@ -1304,3 +1339,216 @@ def test_las_nuevas_que_no_caben_con_ninguna_de_hoy_no_cambian_nada_de_hoy(corto
         for p, miembros in fichas(con_nuevas).items():
             if p in por_id and len(miembros) > 1:
                 assert compatibles(*(por_id[k].vistas for k in miembros)), (semilla, p)
+
+
+# ── Las otras grafías de un jugador con número y los nombres sin coma sin número (la segunda fase de 2026-27). La
+# federación publica las actas de la segunda fase de benjamín y alevín sin números: son los mismos niños de la
+# primera, que llegan como identidades sin número. La U0 los une a su fila con número por el nombre; dos casos se
+# quedaban fuera: el nombre que la federación le da hoy no es el de la fila (la fila guarda el de su primera lectura,
+# y la federación corrige o completa nombres) y el nombre sin coma (la U0 de los cortos solo miraba los que tienen
+# número). docs/identidad.md, «Las otras grafías» y «U0 de los nombres sin coma sin número». ────────────────────────
+
+def con_grafias(i, *grafias):
+    """La identidad con id `i` con otras grafías de su nombre (las que trajo en otras actas)."""
+    return Identidad(id=i.id, norm=i.norm, fiflp_id=i.fiflp_id, vistas=i.vistas, grafias=tuple(grafias))
+
+
+ANA, ANA_HOY = "PEREZ, ANA", "PEREZ ROSALES, ANA"
+
+
+def test_grafia_la_sin_id_con_el_nombre_de_hoy_es_del_jugador_con_id_de_su_equipo_y_temporada():
+    x = con_grafias(ident(1, ANA, 500001, v(2026, BEN, "Teror", n=8)), ANA_HOY)
+    s = ident(2, ANA_HOY, None, v(2026, BEN, "Teror", n=3))
+    assert resolver([x, s], unir_cortos_en_club=True) == {1: (1, None), 2: (1, "equipo")}
+    # Sin la grafía, nada (lo de antes).
+    assert resolver([ident(1, ANA, 500001, v(2026, BEN, "Teror", n=8)), s], unir_cortos_en_club=True) == \
+        {1: (1, None), 2: (2, None)}
+
+
+def test_grafia_en_otro_equipo_o_temporada_no_une():
+    x = con_grafias(ident(1, ANA, 500001, v(2026, BEN, "Teror", n=8)), ANA_HOY)
+    otro_equipo = ident(2, ANA_HOY, None, v(2026, BEN, "Arucas", n=3))
+    otra_temporada = ident(3, ANA_HOY, None, v(2027, ALE, "Galdar", n=3))
+    # Por separado: las dos sin número juntas serían una ficha por U2 (candidata única).
+    assert resolver([x, otro_equipo], unir_cortos_en_club=True) == {1: (1, None), 2: (2, None)}
+    assert resolver([x, otra_temporada], unir_cortos_en_club=True) == {1: (1, None), 3: (3, None)}
+
+
+def test_grafia_la_de_siempre_sigue_uniendo_lo_que_unia():
+    # La fila con número se llama como se llamaba en 2024 («PEREZ, ANA»); en 2026 la federación la llama con los dos
+    # apellidos. La sin número de 2024, con el nombre de entonces, sigue en su ficha; la de 2026, con el de hoy, entra.
+    x = con_grafias(ident(1, ANA, 500001, v(2024, PRE, "Teror", n=9), v(2026, BEN, "Teror", n=8)), ANA_HOY)
+    vieja = ident(2, ANA, None, v(2024, PRE, "Teror", n=2))
+    nueva = ident(3, ANA_HOY, None, v(2026, BEN, "Teror", n=3))
+    r = resolver([x, vieja, nueva], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 2: (1, "equipo"), 3: (1, "equipo")}
+
+
+def test_grafia_solo_en_la_u0_de_equipo():
+    # La sin número con el nombre de hoy en el equipo B del club (U0 de club) o el año siguiente (U1): el nombre de
+    # siempre, no la grafía.
+    x = con_grafias(ident(1, ANA, 500001, v(2026, BEN, "Teror", n=8)), ANA_HOY)
+    club_b = ident(2, ANA_HOY, None, v(2026, BEN, "Teror B", n=3))
+    siguiente = ident(3, ANA_HOY, None, v(2027, ALE, "Teror", n=3))
+    assert resolver([x, club_b], unir_cortos_en_club=True)[2] == (2, None)
+    assert resolver([x, siguiente], unir_cortos_en_club=True)[3] == (3, None)
+
+
+def test_grafia_nunca_une_dos_con_id_y_la_sin_id_va_antes_al_del_nombre():
+    # Y se llama hoy como la grafía de X. Dos con número: la grafía no los junta (la U0 de siempre los juntaría si
+    # se llamaran igual en su fila; aquí no se sabe y una unión de hoy no puede cambiar por una grafía). La sin
+    # número va a la primera ficha con la que cabe, la del nombre antes que la de la grafía.
+    x = con_grafias(ident(1, ANA, 500001, v(2026, BEN, "Teror", n=12)), ANA_HOY)
+    y = ident(2, ANA_HOY, 500002, v(2026, BEN, "Teror", n=4))
+    s = ident(3, ANA_HOY, None, v(2026, BEN, "Teror", n=2))
+    r = resolver([x, y, s], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 2: (2, None), 3: (2, "equipo")}
+    # Si en la del nombre no cabe (salieron juntas en un partido), a la de la grafía.
+    assert resolver([x, y, s], unir_cortos_en_club=True, juntas=[(2, 3)]) == {1: (1, None), 2: (2, None),
+                                                                             3: (1, "equipo")}
+    # Dos con la misma grafía: a la primera con la que cabe (la de más partidos), como la U0 con dos fichas con número
+    # que no caben juntas.
+    z = con_grafias(ident(4, "ROSALES, ANA", 500004, v(2026, BEN, "Teror", n=6)), ANA_HOY)
+    r = resolver([x, z, s], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 4: (4, None), 3: (1, "equipo")}
+
+
+def test_grafia_respeta_el_ordinal_la_edad_las_juntas_y_las_separadas():
+    x = con_grafias(ident(1, ANA, 500001, v(2026, BEN, "Teror", n=8)), ANA_HOY)
+    s = ident(2, ANA_HOY, None, v(2026, BEN, "Teror", n=3))
+    s2 = ident(3, f"{ANA_HOY}#2", None, v(2026, BEN, "Teror", n=3))
+    assert len(fichas(resolver([x, s, s2], unir_cortos_en_club=True))) == 3        # dos sin número: no se sabe
+    mayor = ident(4, ANA_HOY, None, v(2026, ALE, "Teror", n=3), v(2027, CAD, "Teror", n=3))
+    assert resolver([x, mayor], unir_cortos_en_club=True)[4] == (4, None)          # no cabe por la edad
+    assert resolver([x, s], unir_cortos_en_club=True, juntas=[(1, 2)])[2] == (2, None)
+    assert resolver([x, s], unir_cortos_en_club=True, separadas={2})[2] == (2, None)
+
+
+def test_grafia_una_de_las_nuevas_que_no_cabe_no_estorba():
+    # Un cadete con id que la federación llama hoy como la sin número de benjamín (el club es la misma fila de teams):
+    # no cabe por la edad con nada de hoy, así que la sin número de benjamín sigue con su ficha de siempre.
+    x = ident(1, ANA_HOY, 500001, v(2026, BEN, "Teror", n=8))
+    cadete = con_grafias(ident(2, "PEREZ R., ANA", 500002, v(2026, CAD, "Teror", n=8)), ANA_HOY)
+    s = ident(3, ANA_HOY, None, v(2026, BEN, "Teror", n=3))
+    r = resolver([x, cadete, s], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 2: (2, None), 3: (1, "equipo")}
+
+
+# U0 de los nombres sin coma sin número: en un equipo, temporada y categoría con UNA sola ficha con número de ese
+# nombre (o de esa grafía), la sin número es de ella; con dos o más, de ninguna.
+
+def test_sin_coma_sin_id_una_sola_ficha_con_id_del_nombre_se_une():
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    assert resolver([x, s], unir_cortos_en_club=True) == {1: (1, None), 2: (1, "equipo")}
+
+
+def test_sin_coma_sin_id_dos_fichas_con_id_del_nombre_no_une():
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    y = ident(2, "LUCAS#300002", 300002, v(2026, BEN, "Teror", n=6))
+    s = ident(3, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    assert len(fichas(resolver([x, y, s], unir_cortos_en_club=True))) == 3
+    # Pero si la U0 de los cortos ya los hizo una ficha (uno de un solo uso), es una sola: se une.
+    uno = ident(2, "LUCAS#300002", 300002, v(2026, BEN, "Teror", n=1, ini="2026-11-07", fin="2026-11-07"))
+    assert fichas(resolver([x, uno, s], unir_cortos_en_club=True)) == {1: frozenset({1, 2, 3})}
+
+
+def test_sin_coma_sin_id_otro_equipo_temporada_o_categoria_no_une():
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    otro_equipo = ident(2, "LUCAS", None, v(2026, BEN, "Arucas", n=3))
+    otra_temporada = ident(3, "LUCAS", None, v(2025, PRE, "Galdar", n=3))
+    otra_categoria = ident(4, "LUCAS", None, v(2026, PRE, "Teror", n=3))
+    r = resolver([x, otro_equipo, otra_temporada, otra_categoria], unir_cortos_en_club=False)
+    assert all(r[k] == (k, None) for k in (2, 3, 4))
+
+
+def test_sin_coma_sin_id_con_ordinal_no_une():
+    # Dos sin número del mismo nombre en una alineación (X y X#2): no se sabe cuál es el de la ficha con número.
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    s2 = ident(3, "LUCAS#2", None, v(2026, BEN, "Teror", n=2))
+    assert len(fichas(resolver([x, s, s2], unir_cortos_en_club=True))) == 3
+
+
+def test_sin_coma_sin_id_las_juntas_y_las_separadas_no_se_unen():
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    assert resolver([x, s], unir_cortos_en_club=True, juntas=[(1, 2)]) == {1: (1, None), 2: (2, None)}
+    assert resolver([x, s], unir_cortos_en_club=True, separadas={2}) == {1: (1, None), 2: (2, None)}
+
+
+def test_sin_coma_sin_id_la_edad_manda():
+    # La ficha con número jugó benjamín en 2026 y prebenjamín en 2027 (nació en 2020); la sin número jugó también
+    # alevín ese año (nació en 2017 o 2018): otro niño, aunque se llame igual.
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8), v(2027, PRE, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3), v(2026, ALE, "Teror", n=1))
+    assert resolver([x, s], unir_cortos_en_club=True)[2] == (2, None)
+
+
+def test_sin_coma_sin_id_con_la_grafia_de_hoy():
+    # La fila con número se llama «LUCA» (su primera lectura) y hoy la federación lo llama «LUCAS».
+    x = con_grafias(ident(1, "LUCA", 300001, v(2026, BEN, "Teror", n=8)), "LUCAS")
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    assert resolver([x, s], unir_cortos_en_club=True) == {1: (1, None), 2: (1, "equipo")}
+    # Con otra ficha con número que se llama así, dos: de ninguna.
+    y = ident(3, "LUCAS", 300003, v(2026, BEN, "Teror", n=5))
+    assert len(fichas(resolver([x, y, s], unir_cortos_en_club=True))) == 3
+
+
+def test_sin_coma_sin_id_una_de_las_mayores_homonima_no_estorba_ni_se_une():
+    # El club es la misma fila de teams en todas las categorías: un infantil con número «LUCAS» del club no es una
+    # segunda ficha para la de benjamín, y el infantil sin número va a la suya, no a la de benjamín.
+    ben = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    inf = ident(2, "LUCAS#300002", 300002, v(2026, INF, "Teror", n=8))
+    s = ident(3, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    s_inf = ident(4, "LUCAS", None, v(2026, INF, "Teror", n=3))
+    r = resolver([ben, inf, s, s_inf], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 2: (2, None), 3: (1, "equipo"), 4: (2, "equipo")}
+    assert resolver([ben, s_inf], unir_cortos_en_club=True)[4] == (4, None)
+
+
+def test_sin_coma_sin_id_en_dos_categorias_con_dos_fichas_distintas_no_une():
+    # Una sin número de prebenjamín y benjamín del mismo equipo (una fila): con una ficha con número distinta en
+    # cada categoría, no se sabe de cuál es.
+    ben = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    pre = ident(2, "LUCAS#300002", 300002, v(2026, PRE, "Teror", n=8))
+    s = ident(3, "LUCAS", None, v(2026, BEN, "Teror", n=3), v(2026, PRE, "Teror", n=2))
+    assert resolver([ben, pre, s], unir_cortos_en_club=True)[3] == (3, None)
+    # Con la ficha con número solo en una de las dos, de ella.
+    assert resolver([ben, s], unir_cortos_en_club=True)[3] == (1, "equipo")
+
+
+def test_sin_coma_sin_id_detras_de_su_constante(monkeypatch):
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))
+    monkeypatch.setattr(identidad, "U0_CORTOS_SIN_ID", False)
+    assert resolver([x, s], unir_cortos_en_club=True) == {1: (1, None), 2: (2, None)}
+
+
+def casos_segunda_fase():
+    """Una mezcla de lo de arriba en tres equipos, para el orden y el punto fijo."""
+    return [
+        con_grafias(ident(1, ANA, 500001, v(2024, PRE, "Teror", n=9), v(2026, BEN, "Teror", n=8)), ANA_HOY),
+        ident(2, ANA, None, v(2024, PRE, "Teror", n=2)), ident(3, ANA_HOY, None, v(2026, BEN, "Teror", n=3)),
+        ident(4, ANA_HOY, 500004, v(2026, BEN, "Arucas", n=4)), ident(5, ANA_HOY, None, v(2026, BEN, "Arucas", n=2)),
+        con_grafias(ident(6, "LUCA", 300006, v(2026, BEN, "Teror", n=8)), "LUCAS"),
+        ident(7, "LUCAS", None, v(2026, BEN, "Teror", n=3)),
+        ident(8, "TEO", 300008, v(2026, ALE, "Galdar", n=8)), ident(9, "TEO#300009", 300009, v(2026, ALE, "Galdar", n=5)),
+        ident(10, "TEO", None, v(2026, ALE, "Galdar", n=3)),
+        ident(11, "HUGO", 300011, v(2026, ALE, "Galdar", n=8)), ident(12, "HUGO", None, v(2026, ALE, "Galdar", n=3)),
+        ident(13, "HUGO#2", None, v(2026, ALE, "Galdar", n=1)),
+    ]
+
+
+@pytest.mark.parametrize("cortos", [False, True])
+def test_segunda_fase_barajado_y_punto_fijo(cortos):
+    casos = casos_segunda_fase()
+    esperado = resolver(casos, unir_cortos_en_club=cortos)
+    assert fichas(esperado) == {1: frozenset({1, 2, 3}), 4: frozenset({4, 5}), 6: frozenset({6, 7}),
+                                8: frozenset({8}), 9: frozenset({9}), 10: frozenset({10}), 11: frozenset({11}),
+                                12: frozenset({12}), 13: frozenset({13})}
+    for semilla in range(6):
+        barajados = list(casos)
+        random.Random(semilla).shuffle(barajados)
+        assert resolver(barajados, unir_cortos_en_club=cortos) == esperado
+    assert punto_fijo(casos, esperado, cortos)
