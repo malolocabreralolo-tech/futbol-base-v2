@@ -854,7 +854,8 @@
     "status": "pending"
   },
   "runHealth": {
-    "ok": true
+    "ok": true,
+    "drySince": "2026-11-29T19:51:29+00:00"
   },
   "carriles": {
     "mayores": {
@@ -956,30 +957,31 @@
     "bytes": 18471743
   },
   "run": {
-    "pass": 311,
+    "pass": 312,
     "groups": 107,
-    "refreshed": 35,
+    "refreshed": 0,
     "priority": [
-      "EL2",
-      "ALB3",
-      "ALEL2"
+      "ALC1",
+      "PG2",
+      "ALB1"
     ],
     "fresh": [
-      "PG2",
       "C1",
-      "ALB1",
+      "EL2",
       "ALB2",
-      "ALC1",
-      "ALEL1"
+      "ALB3",
+      "ALEL1",
+      "ALEL2"
     ],
     "resting": [
       "FF1",
       "FF2",
       "FF4",
       "FF5",
-      "FF7",
+      "FF8",
       "FF9",
       "FF11",
+      "FF12",
       "FF13",
       "FF15",
       "FF16",
@@ -1011,6 +1013,7 @@
       "AL19",
       "AL20",
       "AL21",
+      "AL22",
       "AL23",
       "AL24",
       "AL25",
@@ -1022,50 +1025,71 @@
       "AL32"
     ],
     "deferred": [
-      "F1",
-      "PG1",
-      "FF3",
+      "PG2",
+      "ALB1",
+      "FF7",
+      "AL11",
+      "A2",
+      "AL31",
+      "B1",
+      "ALA1",
+      "B2",
+      "PFV1",
+      "ALA2",
+      "C2",
+      "ALA3",
+      "CGC1",
+      "ALC2",
+      "D1",
+      "ALC3",
+      "PFV2",
+      "A1",
       "ALD1",
+      "E1",
+      "E2",
+      "EL1",
+      "PFV3",
+      "F1",
+      "FF3",
       "FF6",
+      "PG1",
       "D2",
-      "ALD2",
       "FF14",
-      "PG3",
+      "ALD2",
       "FV11",
       "ALD3",
+      "PG3",
       "FV12",
       "FV13",
-      "PG4",
       "ALE1",
       "FV14",
-      "LZ1",
+      "PG4",
       "ALE2",
-      "FF10"
-    ],
-    "unserved": [],
-    "extrasDeferred": [
+      "LZ1",
+      "FF10",
       "ALE3",
-      "D1"
+      "LZ2",
+      "PLZ1",
+      "ALF1",
+      "LZ3",
+      "LZ4",
+      "ALF2",
+      "LZ5",
+      "PLZ2"
     ],
-    "seconds": 849,
-    "pages": 122,
-    "extras": [
-      "competiciones",
-      "directorio"
+    "unserved": [
+      "ALC1"
     ],
-    "calendarShows": {
-      "other": 28
-    },
-    "groupSelects": {
-      "seen": 35,
-      "of": 35
-    },
-    "cloud": "azure",
-    "deadPages": 2
+    "extrasDeferred": [],
+    "seconds": 9,
+    "pages": 2,
+    "blocked": true,
+    "cloud": "aws",
+    "refusedRunner": true
   },
-  "checkedAt": "2026-11-29T19:11:20+00:00",
+  "checkedAt": "2026-11-29T19:52:36+00:00",
   "lastDataChange": "2026-11-29",
-  "dataVersion": "20261129r",
+  "dataVersion": "20261129s",
   "summary": {
     "ok": 140,
     "rejected": 0,

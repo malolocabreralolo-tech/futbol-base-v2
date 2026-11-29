@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 19435520,
+      "bytes": 19034112,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -78,6 +78,7 @@
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
+        "grafias_con_id": 138,
         "groups": 685,
         "matches": 50606,
         "mygol_enlaces": 1643,
@@ -88,7 +89,7 @@
         "mygol_torneos": 17,
         "players": 26242,
         "portal_groups": 102,
-        "raw_imports": 58,
+        "raw_imports": 59,
         "scorers": 45878,
         "seasons": 15,
         "standings": 6703,
