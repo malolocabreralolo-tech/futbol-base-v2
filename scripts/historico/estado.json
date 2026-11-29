@@ -1924,12 +1924,28 @@
     "goleadores:2020-2021"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-11-29T06:40:10+00:00",
+   "mb_antes": 59.742,
+   "mb_despues": 63.781,
+   "motivo": "",
+   "segundos": 64.0,
+   "trabajos": [
+    "actas:2024-2025:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
   "actas:2024-2025:alevin": {
-   "actualizado": "2026-11-29T06:30:58+00:00",
-   "estado": "completo",
+   "actualizado": "2026-11-29T06:40:10+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2024-2025_alevin_index.json": "045664f60d48aeada06c5909abc72a1e39bc793a",
+    "fiflp_actas_2024-2025_alevin_raw.json": "cd9ca8c75ba0d8323c9824b9e644ed36b39ca927",
+    "fiflp_actas_2024-2025_alevin_status.json": "0b495d61d7187eac7d48854a903327a63ab4483f"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
