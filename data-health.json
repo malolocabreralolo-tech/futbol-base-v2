@@ -854,7 +854,8 @@
     "status": "pending"
   },
   "runHealth": {
-    "ok": true
+    "ok": true,
+    "drySince": "2026-11-29T20:56:13+00:00"
   },
   "carriles": {
     "mayores": {
@@ -956,30 +957,31 @@
     "bytes": 18471743
   },
   "run": {
-    "pass": 313,
+    "pass": 314,
     "groups": 107,
-    "refreshed": 30,
+    "refreshed": 0,
     "priority": [
-      "C1",
-      "ALB2",
-      "ALEL1"
+      "EL2",
+      "ALB3",
+      "ALEL2"
     ],
     "fresh": [
       "PG2",
-      "EL2",
+      "C1",
       "ALB1",
-      "ALB3",
+      "ALB2",
       "ALC1",
-      "ALEL2"
+      "ALEL1"
     ],
     "resting": [
       "FF1",
       "FF2",
-      "FF4",
       "FF5",
       "FF7",
+      "FF8",
       "FF9",
       "FF11",
+      "FF12",
       "FF13",
       "FF15",
       "FF16",
@@ -991,7 +993,6 @@
       "FF22",
       "FF23",
       "FF24",
-      "AL1",
       "AL2",
       "AL3",
       "AL4",
@@ -1001,7 +1002,6 @@
       "AL8",
       "AL9",
       "AL10",
-      "AL12",
       "AL13",
       "AL14",
       "AL15",
@@ -1011,68 +1011,83 @@
       "AL19",
       "AL20",
       "AL21",
+      "AL22",
       "AL23",
       "AL24",
       "AL25",
       "AL26",
-      "AL27",
       "AL28",
       "AL29",
       "AL30",
       "AL32"
     ],
     "deferred": [
-      "LZ1",
-      "FF10",
-      "PLZ1",
-      "LZ2",
+      "ALB3",
+      "ALEL2",
+      "FF4",
+      "AL1",
+      "AL12",
+      "AL27",
+      "FF14",
+      "ALD2",
+      "FV11",
+      "ALD3",
+      "PG3",
+      "FV12",
+      "ALE1",
+      "FV13",
+      "ALE2",
+      "FV14",
       "ALE3",
-      "LZ3",
+      "LZ1",
       "ALF1",
+      "PG4",
+      "FF10",
+      "ALF2",
+      "ALA2",
+      "LZ2",
+      "PLZ1",
+      "LZ3",
       "LZ4",
       "PLZ2",
       "LZ5",
-      "ALF2",
       "CGC1",
-      "ALA2",
       "D1",
       "PFV2",
-      "A1",
       "AL11",
+      "A1",
       "A2",
-      "PFV1",
-      "B1",
       "AL31",
+      "B1",
       "B2",
+      "PFV1",
       "ALA1",
-      "C2"
-    ],
-    "unserved": [],
-    "extrasDeferred": [
+      "C2",
+      "FF3",
       "ALD1",
-      "ALD2",
-      "ALD3",
-      "ALE1",
-      "ALE2",
-      "D2"
+      "FF6",
+      "PG1",
+      "D2",
+      "ALA3",
+      "E1",
+      "E2",
+      "ALC2",
+      "EL1",
+      "PFV3",
+      "F1",
+      "ALC3"
     ],
-    "seconds": 905,
-    "pages": 130,
-    "extras": [
-      "competiciones",
-      "directorio"
+    "unserved": [
+      "EL2"
     ],
-    "calendarShows": {
-      "other": 23
-    },
-    "groupSelects": {
-      "seen": 30,
-      "of": 30
-    },
-    "cloud": "azure",
-    "deadPages": 6
+    "extrasDeferred": [],
+    "seconds": 9,
+    "pages": 2,
+    "blocked": true,
+    "cloud": "aws",
+    "refusedRunner": true
   },
-  "checkedAt": "2026-11-29T20:17:41+00:00",
+  "checkedAt": "2026-11-29T20:57:21+00:00",
   "lastDataChange": "2026-11-29",
   "dataVersion": "20261129s",
   "summary": {
