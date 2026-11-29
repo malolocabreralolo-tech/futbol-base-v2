@@ -1518,6 +1518,14 @@ def test_sin_coma_sin_id_en_dos_categorias_con_dos_fichas_distintas_no_une():
     assert resolver([ben, s], unir_cortos_en_club=True)[3] == (1, "equipo")
 
 
+def test_sin_coma_sin_id_con_una_vista_de_categoria_desconocida():
+    # Una vista sin nivel (una categoría que NIVEL no conoce) en el mismo equipo y temporada: es otro cubo, sin
+    # ninguna ficha con número, y no estorba al de benjamín (ni rompe el orden de los cubos).
+    x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
+    s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3), v(2026, None, "Teror", n=1))
+    assert resolver([x, s], unir_cortos_en_club=True) == {1: (1, None), 2: (1, "equipo")}
+
+
 def test_sin_coma_sin_id_detras_de_su_constante(monkeypatch):
     x = ident(1, "LUCAS", 300001, v(2026, BEN, "Teror", n=8))
     s = ident(2, "LUCAS", None, v(2026, BEN, "Teror", n=3))

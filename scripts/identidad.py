@@ -450,7 +450,8 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
                     for n in nombres:
                         con_id_en.setdefault((n, equipo or "", anio, nivel), set()).add(i.id)
         destino = {}            # sin id -> {raíz con id, o None si en algún cubo no se sabe}
-        for clave in sorted(sin_id_en):
+        # El nivel puede faltar (una categoría que NIVEL no conoce): None no se ordena con un número.
+        for clave in sorted(sin_id_en, key=lambda c: (c[0], c[1], c[2], c[3] or 0)):
             raices = {raiz(k) for k in con_id_en.get(clave, ())}
             if not raices:
                 continue
