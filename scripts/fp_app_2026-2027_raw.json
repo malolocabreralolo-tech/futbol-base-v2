@@ -50,9 +50,9 @@
   "2026-11-24": "2026-11-25T01:39:31",
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
-  "2026-11-27": "2026-11-29T08:50:25",
-  "2026-11-28": "2026-11-29T08:50:25",
-  "2026-11-29": "2026-11-29T08:50:25"
+  "2026-11-27": "2026-11-29T10:38:03",
+  "2026-11-28": "2026-11-29T10:38:03",
+  "2026-11-29": "2026-11-29T10:38:03"
  },
  "ligas": {
   "121": {
@@ -34528,7 +34528,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.04624120,-15.49317390",
+   "campo_gps": "https://maps.app.goo.gl/ijbNHkoXCC91cZuq5",
    "campo_latitud": "28.04624120",
    "campo_longitud": "-15.49317390",
    "club_padre_local": "Atco. Angostura",
@@ -34536,7 +34536,7 @@
    "escudo_local": "angosturaEscudo.png",
    "escudo_visitante": "200x200huracan.png",
    "estadio": "La Angostura",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-29 09:00:00",
    "goleadores_local": null,
@@ -34544,7 +34544,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 9,
    "hora_inicio": null,
    "id": 19226,
    "id_local": 1346,
@@ -34564,6 +34564,7 @@
    "racha_local": [
     "D",
     "V",
+    "D",
     "D",
     "D"
    ],
