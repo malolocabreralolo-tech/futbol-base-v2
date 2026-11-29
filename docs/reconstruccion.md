@@ -23,10 +23,12 @@ día (`tests.yml`, paso «Reconstrucción desde los originales»).
 | `detalle` | Casa/fuera, fichas de equipo y de campo de temporadas pasadas | `fiflp_detalle_*_raw.json`, `fiflp_campos_raw.json` | No |
 | `portal` | Las temporadas antiguas de futbolaspalmas (2012-13 a 2020-21) | `wayback_portal_*_raw.json` | No |
 
-En las actas de 2026-27 hay un detalle que no cambia nada de lo que se ve salvo una letra: de 4.942
-jugadores, 6 saldrían con el nombre escrito de otra forma (una tilde o una mayúscula en 5, una corrección de
-la federación en 1). La base guarda el nombre tal como venía la primera vez que se leyó un acta suya, y el
-original guarda la última lectura.
+En las actas de 2026-27 hay un detalle que no cambia nada de lo que se ve salvo una letra: de 12.797
+jugadores, 7 saldrían con el nombre escrito de otra forma (una tilde o una mayúscula en 5, una corrección de
+la federación en 2). La base guarda el nombre tal como venía la primera vez que se leyó un acta suya, y el
+original guarda la última lectura. Como de quién es un jugador que viene sin número de la federación se decide
+por el nombre, la comprobación le deja a cada jugador con número el nombre que tiene en la base antes de
+comparar las fichas: lo que cuenta aparte es solo cómo está escrito.
 
 `mygol` es entero de sus originales: el importador vacía sus cinco tablas y las vuelve a llenar en cada
 importación. En una base de antes de la primera pasada que lo importa, la comprobación le hace primero lo que
@@ -40,7 +42,12 @@ con el nombre nuevo): el acta no sabe a cuál de los dos va, y la comprobación 
 El 24/11/2026, `app` salió con 156 equipos de más en `fp_teams`: los de 10 ligas de la app (la segunda fase de
 benjamín de Gran Canaria y la eliminatoria A-B) que una pasada casaron con un grupo y la siguiente con
 ninguno; el importador no tocaba los equipos de una liga sin grupo y se quedaban los de la pasada anterior.
-Ahora los de cada liga son siempre los de su tabla en el original, con o sin grupo.
+Ahora los de cada liga son siempre los de su tabla en el original, con o sin grupo. El 28/11/2026 salió en
+rojo por un nombre: la federación había corregido una letra del de un niño después de la primera lectura, y
+un acta de la segunda fase de benjamín (que viene sin números de la federación) lo traía ya corregido. En la
+base ese partido no está en su ficha, porque el nombre no coincide; rehecha con el nombre del original, sí.
+Desde entonces la comprobación compara con el nombre de la base (arriba), y que esos partidos lleguen a su
+ficha es cosa de las reglas de las fichas ([identidad.md](identidad.md)), no de los originales.
 
 ## Lo que no se puede rehacer, y por qué
 

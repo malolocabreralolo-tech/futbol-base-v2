@@ -255,6 +255,94 @@ def test_actas_bot_con_el_partido_repetido_lo_dice(tmp_path):
     assert "acta 111" in out["detalle"] and "2 partidos" in out["detalle"], out["detalle"]
 
 
+def _acta(local, visitante):
+    """Un acta mínima de Equipo Norte – Equipo Sur con esas alineaciones: [(nombre, id de la federación o None)]."""
+    def filas(jugadores):
+        return [{"name": nombre, "dorsal": i + 1, "role": "starter", "fiflp_id": fid}
+                for i, (nombre, fid) in enumerate(jugadores)]
+    return {**_ACTA, "lineups": {"home": filas(local), "away": filas(visitante)}}
+
+
+def _base_con_actas_del_bot(tmp_path, leidas, originales):
+    """Una base de 2026-27 con un partido de Equipo Norte – Equipo Sur por acta (su enlace, el código del acta),
+    las de `leidas` ([(código, acta)]) importadas en ese orden como las importa el bot (apply_acta) y las fichas
+    resueltas como al final de cada pasada; y en <raíz>/scripts, los originales de `originales` ([(código, leída,
+    acta)]): lo que guarda el bot, la última lectura de cada acta."""
+    import copy
+    import json
+    import migrate_actas_schema
+    import migrate_compactar
+    import migrate_identidad
+    import update_fiflp
+    from db import get_connection, init_db
+    root = tmp_path / "raiz"
+    (root / "scripts").mkdir(parents=True)
+    (root / "scripts" / "actas_bot_2026-2027_benjamin.jsonl").write_text(
+        "".join(json.dumps({"cod_acta": cod, "leida": leida, "acta": acta}, ensure_ascii=False, sort_keys=True,
+                           separators=(",", ":")) + "\n" for cod, leida, acta in originales), encoding="utf-8")
+    db = tmp_path / "base.db"
+    conn = get_connection(str(db))
+    init_db(conn)
+    migrate_actas_schema.migrate(conn)
+    migrate_compactar.migrate(conn)
+    migrate_identidad.asegurar_esquema(conn)
+    conn.execute("INSERT INTO seasons(name, start_year, end_year, is_current) VALUES ('2026-2027', 2026, 2027, 1)")
+    conn.execute("INSERT INTO categories(name) VALUES ('BENJAMIN')")
+    conn.execute("INSERT INTO groups(season_id, category_id, code) VALUES (1, 1, 'FF1')")
+    conn.executemany("INSERT INTO teams(name) VALUES (?)", [("Equipo Norte",), ("Equipo Sur",)])
+    mid = {}
+    for n, cod in enumerate(sorted(cod for cod, _ in leidas), start=1):
+        mid[cod] = conn.execute(
+            """INSERT INTO matches(group_id, jornada, date, home_team_id, away_team_id, home_score, away_score,
+               fiflp_acta) VALUES (1, ?, ?, 1, 2, 1, 4, ?)""", (f"Jornada {n}", f"2026-11-{n:02d}", cod)).lastrowid
+    for cod, acta in leidas:
+        assert update_fiflp.apply_acta(conn, mid[cod], cod, copy.deepcopy(acta), log=lambda *a: None)
+        conn.commit()
+    migrate_identidad.resolver_fichas(conn, log=lambda *a: None,
+                                      separadas=str(root / "scripts" / "identidad_separadas.json"))
+    conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+    conn.close()
+    return db, root
+
+
+def test_actas_bot_con_un_nombre_que_la_federacion_corrigio_sale_igual(tmp_path):
+    """La base guarda el nombre de un jugador con id como venía la primera vez y el original, la última lectura
+    del acta: si la federación lo corrige entre las dos, no dicen lo mismo. Las fichas dependen del nombre (una
+    identidad sin id del equipo con el nombre corregido no es de él en la base; con el nombre del original lo
+    sería), así que al rehacer se calculan con el de la base: sale igual, y la grafía distinta se cuenta aparte."""
+    primera = _acta([("PEREZ LOPES, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
+    corregida = _acta([("PEREZ LOPEZ, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
+    sin_ids = _acta([("PEREZ LOPEZ, JUAN", None)], [("SOSA RUIZ, LUIS", 9002)])
+    db, root = _base_con_actas_del_bot(
+        tmp_path, leidas=[(111, primera), (112, sin_ids)],
+        originales=[(111, "2026-11-17T11:00:00+00:00", corregida), (112, "2026-11-24T11:00:00+00:00", sin_ids)])
+    conn = sqlite3.connect(db)
+    assert conn.execute("SELECT fiflp_id, ficha_id FROM players ORDER BY id").fetchall() == [
+        (9001, None), (9002, None), (None, None)]
+    conn.close()
+    out = reconstruir.comprobar(str(db), str(root), dominios=[_actas_bot()])["actas_bot"]
+    assert out["igual"] is True, out
+    assert "players (grafía del nombre) (aparte, no cuenta): 3 filas, 1 cambiadas" in out["detalle"], out["detalle"]
+
+
+def test_actas_bot_con_dos_homonimos_creados_en_otro_orden_sale_igual(tmp_path):
+    """Dos jugadores con id del mismo nombre: el que se creó antes es 'X' y el otro 'X#id'. Si el acta del primero
+    se volvió a leer después, al rehacer (por orden de lectura) se crean al revés: cada uno recupera el nombre
+    que tenía en la base, aunque de paso sea el que acaba de coger el otro."""
+    uno = _acta([("GARCIA SOSA, ANA", 9001)], [("SOSA RUIZ, LUIS", 9003)])
+    otro = _acta([("RUIZ PEREZ, EVA", 9004)], [("GARCIA SOSA, ANA", 9002)])
+    db, root = _base_con_actas_del_bot(
+        tmp_path, leidas=[(112, otro), (111, uno)],
+        originales=[(111, "2026-11-17T11:00:00+00:00", uno), (112, "2026-11-24T11:00:00+00:00", otro)])
+    conn = sqlite3.connect(db)
+    assert conn.execute("SELECT fiflp_id, norm_name FROM players WHERE fiflp_id IN (9001, 9002) ORDER BY 1"
+                        ).fetchall() == [(9001, "GARCIA SOSA, ANA#9001"), (9002, "GARCIA SOSA, ANA")]
+    conn.close()
+    out = reconstruir.comprobar(str(db), str(root), dominios=[_actas_bot()])["actas_bot"]
+    assert out["igual"] is True, out
+    assert "players (grafía del nombre) (aparte, no cuenta): 4 filas iguales" in out["detalle"], out["detalle"]
+
+
 # ------------------------------------------------------------------ lentas, sobre la base de verdad
 
 @LENTAS

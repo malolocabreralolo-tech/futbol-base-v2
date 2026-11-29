@@ -435,7 +435,8 @@ _C_JUGADORES = Consulta(
     ("jugador",))
 # La grafía del nombre, aparte: la de una fila es la de la PRIMERA lectura que la creó (_get_or_create_player no
 # la cambia después), y el original guarda la ÚLTIMA lectura de cada acta. Se mide y se dice; no es un dato del
-# original. Su norm_name, con ella: el de un jugador con id de la federación es su nombre de entonces.
+# original. Su norm_name, con ella: el de un jugador con id de la federación es su nombre de entonces (en
+# actas_bot se lo devuelve _nombres_de_la_base antes de las fichas, y aquí ya sale igual).
 _C_GRAFIAS = Consulta(
     "players (grafía del nombre)", f"""SELECT p.k AS jugador, x.full_name, x.norm_name FROM players x
                                        JOIN _p p ON p.id = x.id WHERE x.id IN {_JUGADORES_DEL_AMBITO}""",
@@ -552,13 +553,42 @@ def _ambito_bot(conn, carpeta):
                         JOIN seasons s ON s.id = g.season_id WHERE s.name = ? AND m.cod_acta = ?""", (temporada, cod))
 
 
+def _borrar_bot(conn):
+    """Lo de las actas del ámbito y, antes, el norm_name que la base les tiene a sus jugadores con id de la
+    federación (temp._nombres): _rehacer_bot se lo devuelve."""
+    conn.execute(f"""CREATE TEMP TABLE _nombres AS SELECT fiflp_id, norm_name FROM players
+                     WHERE fiflp_id IS NOT NULL AND id IN {_JUGADORES_DEL_AMBITO}""")
+    _borrar_actas_del_ambito(conn)
+
+
+def _nombres_de_la_base(conn):
+    """A cada jugador con id que el importador ha vuelto a crear, el norm_name que tenía en la base. No sale de
+    los originales (es el de la primera lectura que creó la fila, y el original guarda la última de cada acta) y
+    de él dependen las fichas: con el de la última lectura, una corrección de la federación (una letra, o el
+    nombre entero donde venía solo el de pila) cambiaría de quién es cada identidad sin id de su equipo. La
+    grafía (full_name) se queda la del original: es lo que la comparación cuenta aparte. En dos tiempos:
+    norm_name es único, y dos homónimos ('X' y 'X#id', según cuál se creó antes) pueden haberse cambiado el
+    sufijo. Si un nombre de la base lo tiene ahora una fila que la base no tenía, se quedan como han salido: la
+    comparación dice cuál sobra."""
+    filas = conn.execute("""SELECT p.id, n.norm_name FROM temp._nombres n JOIN players p ON p.fiflp_id = n.fiflp_id
+                            WHERE p.norm_name <> n.norm_name""").fetchall()
+    conn.execute("SAVEPOINT nombres")
+    try:
+        conn.executemany("UPDATE players SET norm_name = '~' || id WHERE id = ?", [(pid,) for pid, _ in filas])
+        conn.executemany("UPDATE players SET norm_name = ? WHERE id = ?", [(norm, pid) for pid, norm in filas])
+    except sqlite3.IntegrityError:
+        conn.execute("ROLLBACK TO nombres")
+    conn.execute("RELEASE nombres")
+
+
 def _rehacer_bot(conn, carpeta):
     """Cada original, por el camino del bot al leer un acta (update_fiflp._read_actas): el partido de la
     temporada que la enlaza en su calendario (fiflp_acta, lo que lee pending_actas) y apply_acta, con su
-    commit. Después, las fichas. Un original que no casa con un solo partido, o que apply_acta rechaza, no
-    entra: queda como aviso (su código y por qué) y el dominio no sale igual. Dos partidos con el mismo enlace
-    son el mismo partido entrado dos veces (docs/reconstruccion.md): el bot no sabe cuál es el bueno y le pasa
-    el acta al que la tiene pendiente, así que tampoco se puede rehacer sin elegir."""
+    commit. Después, a los jugadores con id su nombre de la base (_nombres_de_la_base) y las fichas. Un
+    original que no casa con un solo partido, o que apply_acta rechaza, no entra: queda como aviso (su código y
+    por qué) y el dominio no sale igual. Dos partidos con el mismo enlace son el mismo partido entrado dos veces
+    (docs/reconstruccion.md): el bot no sabe cuál es el bueno y le pasa el acta al que la tiene pendiente, así
+    que tampoco se puede rehacer sin elegir."""
     import update_fiflp
     for _, temporada, cod, acta in _originales_bot(carpeta):
         filas = conn.execute("""SELECT m.id FROM matches m JOIN groups g ON g.id = m.group_id
@@ -574,6 +604,8 @@ def _rehacer_bot(conn, carpeta):
                 conn.rollback()
                 _avisar(conn, f"el original del acta {cod} no se aplica ({type(e).__name__})")
         conn.commit()
+    _nombres_de_la_base(conn)
+    conn.commit()
     _fichas(conn, carpeta)
 
 
@@ -758,7 +790,7 @@ DOMINIOS: tuple = (
             borrar=_borrar_torneos, rehacer=_rehacer_torneos, consultas=_CONSULTAS_TORNEOS),
     Dominio("actas_bot", ("appearances", "match_events", "match_staff_all", "players"),
             ("scripts/actas_bot_*.jsonl",), True,
-            ambito=_ambito_bot, borrar=_borrar_actas_del_ambito, rehacer=_rehacer_bot, consultas=_C_ACTAS),
+            ambito=_ambito_bot, borrar=_borrar_bot, rehacer=_rehacer_bot, consultas=_C_ACTAS),
     Dominio("actas", ("appearances", "match_events", "match_staff_all", "players"),
             ("scripts/fiflp_actas_*_raw.json", "scripts/fiflp_actas_*_index.json"), False,
             ambito=_ambito_actas, borrar=_borrar_actas, rehacer=_pasada,
