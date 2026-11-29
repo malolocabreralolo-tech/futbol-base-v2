@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2024-2025",
- "enumerated": 2103,
- "in_raw": 1948,
- "fetched": 298,
- "pending": 160,
- "actas_por_leer": 155,
+ "enumerated": 2136,
+ "in_raw": 2136,
+ "fetched": 188,
+ "pending": 0,
+ "actas_por_leer": 0,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 5,
+ "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -192,29 +192,54 @@
    "pendientes": {}
   },
   "1722": {
-   "grupos": null,
+   "grupos": [
+    [
+     "196916",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "1720": {
-   "grupos": null,
+   "grupos": [
+    [
+     "196908",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "1721": {
-   "grupos": null,
+   "grupos": [
+    [
+     "196912",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "1723": {
-   "grupos": null,
+   "grupos": [
+    [
+     "196920",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "1724": {
-   "grupos": null,
+   "grupos": [
+    [
+     "196924",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 306,
-  "servidas": 300
+  "pedidas": 218,
+  "servidas": 214
  },
- "parada": "freno"
+ "parada": null
 }
