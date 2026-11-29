@@ -21,6 +21,7 @@ los tiene, una copia en memoria (conn.backup) de la que se han borrado, en una t
   - las fichas de la temporada (team_seasons) de los equipos que esa temporada solo salían en esos grupos,
     los equipos que solo salían en ellos y las identidades de acta (players) que solo salían en sus partidos
     (las suyas, como el que nunca las hubiera leído);
+  - las grafías de los jugadores con id que apuntaron sus actas (grafias_con_id, por CodActa);
   - y las filas de categories de esas categorías.
 
 Las tablas se descubren por sus columnas (group_id, match_id) y por PRAGMA foreign_key_list: una tabla nueva
@@ -123,6 +124,11 @@ def _quitar(conn, fuera, categorias):
         _borra(conn, t, "match_id IN (SELECT id FROM temp._fuera_partidos)", (), hijos, hechas)
     for t in por_grupo:
         _borra(conn, t, "group_id IN (SELECT id FROM temp._fuera_grupos)", (), hijos, hechas)
+    # Las grafías de los jugadores con id que apuntaron sus actas (grafias_con_id, migrate_identidad): cuelgan del
+    # acta por su CodActa, no por match_id, y son de esas actas como sus apariciones.
+    if "grafias_con_id" in tablas:
+        conn.execute("""DELETE FROM grafias_con_id WHERE cod_acta IN (SELECT cod_acta FROM matches
+                        WHERE id IN (SELECT id FROM temp._fuera_partidos) AND cod_acta IS NOT NULL)""")
     _borra(conn, "matches", "id IN (SELECT id FROM temp._fuera_partidos)", (), hijos, hechas)
     _borra(conn, "groups", "id IN (SELECT id FROM temp._fuera_grupos)", (), hijos, hechas)
 

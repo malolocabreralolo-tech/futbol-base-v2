@@ -70,11 +70,21 @@ INDICES = (
     # Dos identidades nunca comparten clave (identidad_separadas.json y la web las buscan por ella).
     "CREATE UNIQUE INDEX IF NOT EXISTS idx_players_clave ON players(clave) WHERE clave IS NOT NULL",
 )
+# Las otras grafías de un jugador con id (docs/identidad.md, «Las otras grafías»): la fila con id guarda el nombre
+# de su primera lectura y la federación corrige nombres (una letra) o los completa (el nombre entero donde venía
+# solo el de pila). Cada acta que trae a un jugador con id con un nombre normalizado distinto del de su fila apunta
+# aquí ese nombre: por id de la federación, no por id de fila (las filas se borran y se vuelven a crear), y por acta,
+# para que reimportar un acta deje lo de su última lectura (como sus apariciones). Pequeña: solo las distintas.
+GRAFIAS = """CREATE TABLE IF NOT EXISTS grafias_con_id (
+    cod_acta INTEGER NOT NULL, fiflp_id INTEGER NOT NULL, norm TEXT NOT NULL,
+    PRIMARY KEY (cod_acta, fiflp_id, norm)) WITHOUT ROWID"""
+# La marca de raw_imports de la recuperación de las grafías de las actas del bot ya importadas (recuperar_grafias).
+MARCA_GRAFIAS = "grafias:actas_bot"
 
 
 def asegurar_esquema(conn) -> bool:
-    """Las columnas e índices de las fichas, si faltan, y la clave de las identidades sin id que aún no la
-    tienen. Devuelve si añadió alguna columna. Hace commit."""
+    """Las columnas e índices de las fichas, si faltan, la tabla de las grafías de los jugadores con id y la clave
+    de las identidades sin id que aún no la tienen. Devuelve si añadió alguna columna. Hace commit."""
     if conn.in_transaction:
         conn.commit()
     tiene = {r[1] for r in conn.execute("PRAGMA table_info(players)")}
@@ -83,6 +93,7 @@ def asegurar_esquema(conn) -> bool:
         conn.execute(f"ALTER TABLE players ADD COLUMN {col} {tipo}")
     for sql in INDICES:
         conn.execute(sql)
+    conn.execute(GRAFIAS)
     poner_claves(conn)
     conn.commit()
     return bool(nuevas)
@@ -698,11 +709,26 @@ def _vistas(conn, categorias=None) -> dict:
             for pid, v in vistas.items()}
 
 
+def _tiene_tabla(conn, nombre) -> bool:
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (nombre,)).fetchone() is not None
+
+
+def grafias(conn) -> dict[int, set]:
+    """{fiflp_id: {nombre normalizado}} de grafias_con_id (vacío en una base sin la tabla)."""
+    out = defaultdict(set)
+    if _tiene_tabla(conn, "grafias_con_id"):
+        for fid, norm in conn.execute("SELECT fiflp_id, norm FROM grafias_con_id"):
+            out[fid].add(norm)
+    return out
+
+
 def identidades(conn, categorias=None) -> list[Identidad]:
     """Las identidades con alguna aparición o suceso en las categorías de las fichas (las de la web), como
     las quiere identidad.resolver: norm con '#id' en las que tienen id (el norm_name), y el nombre con su
-    ordinal ('X#2') en las sin id. Con id, sus vistas son solo las de esas categorías."""
+    ordinal ('X#2') en las sin id. Con id, sus vistas son solo las de esas categorías, y sus grafías, los otros
+    nombres con los que las actas trajeron ese id (grafias_con_id, sin el de su fila)."""
     vistas = _vistas(conn, categorias)
+    otras = grafias(conn)
     out = []
     for pid, norm_name, fid, team_id, ordinal in conn.execute(
             "SELECT id, norm_name, fiflp_id, team_id, ordinal FROM players"):
@@ -712,8 +738,74 @@ def identidades(conn, categorias=None) -> list[Identidad]:
             norm = nombre_base(norm_name) + (f"#{ordinal}" if ordinal and ordinal > 1 else "")
         else:
             norm = norm_name
-        out.append(Identidad(id=pid, norm=norm, fiflp_id=fid, vistas=tuple(vistas[pid])))
+        suyas = tuple(sorted(otras[fid] - {nombre_base(norm_name)})) if fid is not None and fid in otras else ()
+        out.append(Identidad(id=pid, norm=norm, fiflp_id=fid, vistas=tuple(vistas[pid]), grafias=suyas))
     return out
+
+
+def recuperar_grafias(conn, carpeta=None, log=print) -> int:
+    """Una vez: las grafías de las actas del bot importadas antes de que el importador las apuntara (las de 2026-27
+    hasta el 29/11/2026), desde sus originales (`carpeta`, por defecto la de actas_bot: scripts/ en el bot). De cada
+    acta importada (matches.cod_acta), cada jugador con id cuya fila existe y cuyo nombre normalizado no es el de su
+    fila. Sin red, solo lee esos ficheros. Lo marca en raw_imports (MARCA_GRAFIAS) y desde entonces no lee nada: lo
+    nuevo lo apunta el importador al importar cada acta. Sin ningún original en `carpeta`, no hace nada (ni la marca).
+    Devuelve cuántas apuntó."""
+    if conn.in_transaction:
+        conn.commit()
+    conn.execute("CREATE TABLE IF NOT EXISTS raw_imports (path TEXT PRIMARY KEY, sha1 TEXT NOT NULL, "
+                 "imported_at TEXT NOT NULL)")
+    conn.commit()
+    if conn.execute("SELECT 1 FROM raw_imports WHERE path=?", (MARCA_GRAFIAS,)).fetchone():
+        return 0
+    if carpeta is None:
+        import actas_bot
+        carpeta = str(actas_bot.carpeta())
+    ficheros = [p for p in sorted(glob.glob(os.path.join(carpeta, "actas_bot_*.jsonl")))
+                if _BOT.match(os.path.basename(p))]
+    if not ficheros:
+        return 0                # sin originales no hay nada que recuperar (ni que marcar: la base no cambia)
+    # La fila de cada id es la de id menor, como la busca el importador (_get_or_create_player).
+    de_la_fila = {}
+    for fid, norm_name in conn.execute("SELECT fiflp_id, norm_name FROM players WHERE fiflp_id IS NOT NULL "
+                                       "ORDER BY id DESC"):
+        de_la_fila[fid] = nombre_base(norm_name)
+    importadas = {cod for (cod,) in conn.execute("SELECT cod_acta FROM matches WHERE cod_acta IS NOT NULL")}
+    nuevas, rotas = set(), 0
+    for path in ficheros:
+        with open(path, encoding="utf-8") as f:
+            for linea in f:
+                if not linea.strip():
+                    continue
+                try:
+                    obj = json.loads(linea)
+                    cod, alineaciones = int(obj["cod_acta"]), (obj["acta"].get("lineups") or {})
+                except (ValueError, KeyError, TypeError, AttributeError):
+                    rotas += 1
+                    continue
+                if cod not in importadas:
+                    continue
+                for lado in ("home", "away"):
+                    for p in alineaciones.get(lado) or []:
+                        fid = p.get("fiflp_id")
+                        fid = int(fid) if fid not in (None, "", 0) else None
+                        norm = normalizar(p.get("name") or "")
+                        if fid in de_la_fila and norm and norm != de_la_fila[fid]:
+                            nuevas.add((cod, fid, norm))
+    conn.execute("BEGIN")
+    try:
+        antes = conn.execute("SELECT count(*) FROM grafias_con_id").fetchone()[0]
+        conn.executemany("INSERT OR IGNORE INTO grafias_con_id(cod_acta, fiflp_id, norm) VALUES (?, ?, ?)",
+                         sorted(nuevas))
+        puestas = conn.execute("SELECT count(*) FROM grafias_con_id").fetchone()[0] - antes
+        conn.execute("INSERT OR REPLACE INTO raw_imports(path, sha1, imported_at) VALUES (?, 'hecho', datetime('now'))",
+                     (MARCA_GRAFIAS,))
+        conn.commit()
+    except BaseException:
+        conn.rollback()
+        raise
+    log(f"  grafías de los jugadores con id: {puestas} recuperadas de los originales del bot"
+        + (f" ({rotas} líneas rotas)" if rotas else ""))
+    return puestas
 
 
 def pares_juntas(conn, categorias=None) -> list[tuple[int, int]]:
@@ -767,14 +859,17 @@ def leer_separadas(conn, ruta=SEPARADAS, log=print) -> set[int]:
     return ids
 
 
-def resolver_fichas(conn, log=print, separadas=SEPARADAS) -> dict:
+def resolver_fichas(conn, log=print, separadas=SEPARADAS, originales=None) -> dict:
     """Recalcula ficha_id y union_por de todas las filas (una transacción; solo escribe lo que cambia). Las
     filas sin aparición ni suceso en las categorías de la web (categorias.EN_WEB, leído al llamar) quedan
     sueltas (ficha_id y union_por a NULL): hasta que la web enseñe infantil, cadete y juvenil (parte E2), lo
     suyo no une ni separa a nadie. Las identidades de las claves de `separadas`
-    (scripts/identidad_separadas.json) no se unen a nadie."""
+    (scripts/identidad_separadas.json) no se unen a nadie. `originales`: la carpeta de los originales del bot de
+    los que se recuperan, una vez, las grafías de las actas ya importadas (recuperar_grafias; por defecto, la de
+    actas_bot)."""
     t0 = time.monotonic()
     asegurar_esquema(conn)
+    recuperadas = recuperar_grafias(conn, originales, log=log)
     # Antes que nada, cada identidad sin id con sus apariciones: los movimientos de equipo de la pasada
     # (merge_twin_teams y compañía) no miran players.
     t_esquema = time.monotonic()
@@ -804,7 +899,7 @@ def resolver_fichas(conn, log=print, separadas=SEPARADAS) -> dict:
     uniones = Counter(por for _, por in fichas.values() if por)
     out = {"identidades": len(ids), "fichas": sum(1 for k, (p, _) in fichas.items() if p == k),
            "uniones": dict(uniones), "cambiadas": len(cambios), "realinear": realineadas,
-           "juntas": len(juntas), "separadas": len(apartadas),
+           "juntas": len(juntas), "separadas": len(apartadas), "grafias": recuperadas,
            "segundos": round(time.monotonic() - t0, 2), "segundos_cargar": round(t1 - t0, 2),
            "segundos_resolver": round(t2 - t1, 2), "segundos_esquema": round(t_esquema - t0, 2),
            "segundos_realinear": round(t_realinear - t_esquema, 2),

@@ -168,6 +168,42 @@ def test_la_base_de_las_actas_trae_las_columnas_de_las_identidades():
     assert {"ficha_id", "union_por", "team_id", "season_id", "ordinal"} <= cols
 
 
+# ── Las otras grafías de un jugador con id (grafias_con_id) ────────────────
+
+def grafias(conn):
+    return conn.execute("SELECT cod_acta, fiflp_id, norm FROM grafias_con_id ORDER BY 1, 2, 3").fetchall()
+
+
+def test_el_importador_apunta_la_grafia_distinta_de_un_jugador_con_id_y_no_la_igual():
+    """La fila con id guarda el nombre de su primera lectura (_get_or_create_player no lo cambia después); cuando
+    otra acta trae ese id con otro nombre normalizado (la federación lo corrige o lo completa), esa grafía se apunta,
+    por id de la federación y acta. Lo que solo cambia en tildes o mayúsculas es el mismo nombre."""
+    conn = base()
+    importa(conn, 1, acta([(1, "PRUEBA, ANA", 900), (2, "LUCA", 901)], [(3, "PRUEBA MESA, EVA", 902)]))
+    assert grafias(conn) == []
+    importa(conn, 2, acta([(1, "Prueba Rosales, Ána", 900), (2, "LUCAS", 901), (4, "SIN NUMERO, IAN", None)],
+                          [(3, "PRUEBA MÉSA, eva", 902)]))
+    assert grafias(conn) == [(7002, 900, "PRUEBA ROSALES, ANA"), (7002, 901, "LUCAS")]
+    # La fila no cambia de nombre.
+    assert conn.execute("SELECT norm_name FROM players WHERE fiflp_id=900").fetchone() == ("PRUEBA, ANA",)
+    # Importar otra vez la misma acta no duplica nada.
+    importa(conn, 2, acta([(1, "Prueba Rosales, Ána", 900), (2, "LUCAS", 901)], [(3, "PRUEBA MÉSA, eva", 902)]))
+    assert grafias(conn) == [(7002, 900, "PRUEBA ROSALES, ANA"), (7002, 901, "LUCAS")]
+    # Y si se vuelve a leer con el nombre de la fila, lo de esa acta es lo de su última lectura.
+    importa(conn, 2, acta([(1, "PRUEBA, ANA", 900), (2, "LUCAS", 901)], [(3, "PRUEBA MESA, EVA", 902)]))
+    assert grafias(conn) == [(7002, 901, "LUCAS")]
+
+
+def test_el_importador_en_una_base_sin_la_tabla_de_las_grafias_no_falla():
+    conn = base()
+    conn.execute("DROP TABLE grafias_con_id")
+    importa(conn, 1, acta([(1, "PRUEBA, ANA", 900)]))
+    importa(conn, 2, acta([(1, "PRUEBA ROSALES, ANA", 900)]))
+    assert conn.execute("SELECT count(*) FROM appearances").fetchone()[0] == 2
+    M.asegurar_esquema(conn)
+    assert grafias(conn) == []
+
+
 # ── _import_one ──────────────────────────────────────────────────────────
 
 def test_dos_homonimos_sin_id_en_la_misma_alineacion_no_se_pierde_ninguno():

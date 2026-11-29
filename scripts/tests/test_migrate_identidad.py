@@ -838,3 +838,98 @@ def test_resolver_no_mira_categorias_fuera_de_la_web(monkeypatch, fijar_web):
     assert fila(conn, a)[6:] == (None, None) and fila(conn, b)[6:] == (None, None)
     assert conn.execute("SELECT count(*) FROM players WHERE fiflp_id=9001").fetchone() == (1,)
     assert fila(conn, c)[6:] == (None, None)
+
+
+# ── La segunda fase de 2026-27 sin números: las otras grafías de los jugadores con id ────────────────────────────
+# (grafias_con_id) y los nombres sin coma sin id. docs/identidad.md, «Las otras grafías».
+
+HOY = "PRUEBA ROSALES, ANA"
+
+
+def _segunda_fase(tmp_path, sin_tabla=True):
+    """2026-27, benjamín: en la primera fase (actas 8061 y 8062, con números) la niña 900 sale como «PRUEBA, ANA» y
+    luego como la llama hoy la federación (HOY), y el niño 901 como «LUCAS»; en la segunda (8063), sin números,
+    los dos con el nombre de hoy. Con `sin_tabla`, las actas se importan en una base sin la tabla de las grafías
+    (como las de la base de hoy, de antes de la tabla). Sus originales del bot, en tmp_path. Devuelve (conn,
+    {fiflp_id o nombre: id de fila})."""
+    conn = base()
+    actas = {8061: acta([(1, "PRUEBA, ANA", 900), (2, "LUCAS", 901)], [(1, "PRUEBA SOSA, LUIS", 902)]),
+             8062: acta([(1, HOY, 900), (2, "LUCAS", 901)], [(1, "PRUEBA VEGA, IKER", 903)]),
+             8063: acta([(1, HOY, None), (2, "LUCAS", None)], [(1, "PRUEBA MESA, LEO", None)])}
+    if sin_tabla:
+        conn.execute("DROP TABLE grafias_con_id")
+    for mid, (cod, visitante, fecha) in enumerate(((8061, 2, "2026-10-03"), (8062, 3, "2026-10-10"),
+                                                   (8063, 4, "2026-11-21")), start=61):
+        partido(conn, mid, 4, 1, visitante, fecha, cod)
+        assert I._import_one(conn, cod, actas[cod], mid)
+    conn.commit()
+    (tmp_path / "actas_bot_2026-2027_benjamin.jsonl").write_text("".join(
+        json.dumps({"cod_acta": cod, "leida": f"2026-11-2{k}T10:00:00+00:00", "acta": a}, ensure_ascii=False,
+                   sort_keys=True, separators=(",", ":")) + "\n" for k, (cod, a) in enumerate(sorted(actas.items()))),
+        encoding="utf-8")
+    ids = {f: p for f, p in conn.execute("SELECT fiflp_id, id FROM players WHERE fiflp_id IS NOT NULL")}
+    ids.update((M.nombre_base(n), p) for n, p in conn.execute(
+        "SELECT norm_name, id FROM players WHERE fiflp_id IS NULL AND team_id IS NOT NULL"))
+    return conn, ids
+
+
+def test_las_grafias_de_las_actas_del_bot_ya_importadas_se_recuperan_una_vez_y_sin_red(tmp_path):
+    import reconstruir
+    conn, _ = _segunda_fase(tmp_path)
+    M.asegurar_esquema(conn)
+    with reconstruir.sin_red():
+        assert M.recuperar_grafias(conn, str(tmp_path), log=quiet) == 1
+        assert conn.execute("SELECT * FROM grafias_con_id").fetchall() == [(8062, 900, HOY)]
+        # La segunda vez no lee nada: ya está hecho (la marca de raw_imports); lo nuevo lo apunta el importador.
+        (tmp_path / "actas_bot_2026-2027_benjamin.jsonl").write_text("esto no se lee\n", encoding="utf-8")
+        assert M.recuperar_grafias(conn, str(tmp_path), log=quiet) == 0
+        assert conn.execute("SELECT * FROM grafias_con_id").fetchall() == [(8062, 900, HOY)]
+
+
+def test_la_recuperacion_solo_mira_las_actas_importadas_y_los_ids_con_fila(tmp_path):
+    conn, _ = _segunda_fase(tmp_path)
+    M.asegurar_esquema(conn)
+    otra = acta([(1, "PRUEBA ROSALES, ANITA", 900), (2, "PRUEBA NADIE, IAN", 999)])
+    with open(tmp_path / "actas_bot_2026-2027_alevin.jsonl", "w", encoding="utf-8") as f:
+        f.write(json.dumps({"cod_acta": 8099, "leida": "2026-11-28T10:00:00+00:00", "acta": otra}) + "\n")
+        f.write("{rota\n")
+    assert M.recuperar_grafias(conn, str(tmp_path), log=quiet) == 1
+    assert conn.execute("SELECT * FROM grafias_con_id").fetchall() == [(8062, 900, HOY)]
+
+
+def test_la_pasada_une_la_segunda_fase_a_sus_fichas(tmp_path):
+    conn, ids = _segunda_fase(tmp_path)
+    r = M.resolver_fichas(conn, log=quiet, originales=str(tmp_path))
+    # La de HOY, a la 900 por su grafía (U0 de equipo); «LUCAS», a la única ficha con id de ese nombre del equipo.
+    assert fila(conn, ids[HOY])[6:] == (ids[900], "equipo")
+    assert fila(conn, ids["LUCAS"])[6:] == (ids[901], "equipo")
+    assert fila(conn, ids["PRUEBA MESA, LEO"])[6:] == (None, None)
+    assert r["grafias"] == 1
+    # La pasada siguiente no cambia nada.
+    r = M.resolver_fichas(conn, log=quiet, originales=str(tmp_path))
+    assert r["cambiadas"] == 0 and r["grafias"] == 0
+
+
+def test_la_pasada_en_una_base_de_antes_o_con_la_tabla_vacia_no_falla(tmp_path):
+    # Sin la tabla (una base de antes) y sin originales: la crea y sigue; solo se une «LUCAS» (sin coma).
+    conn, ids = _segunda_fase(tmp_path)
+    vacia = tmp_path / "vacia"
+    vacia.mkdir()
+    r = M.resolver_fichas(conn, log=quiet, originales=str(vacia))
+    assert r["grafias"] == 0
+    assert conn.execute("SELECT count(*) FROM grafias_con_id").fetchone()[0] == 0
+    # Sin originales no hay nada que recuperar ni que marcar: la pasada que los tenga lo hará.
+    assert not conn.execute("SELECT 1 FROM raw_imports WHERE path=?", (M.MARCA_GRAFIAS,)).fetchone()
+    assert fila(conn, ids[HOY])[6:] == (None, None)
+    assert fila(conn, ids["LUCAS"])[6:] == (ids[901], "equipo")
+    # Con la tabla vacía, igual.
+    assert M.resolver_fichas(conn, log=quiet, originales=str(vacia))["cambiadas"] == 0
+
+
+def test_con_la_tabla_el_importador_las_apunta_y_la_pasada_las_usa_sin_originales(tmp_path):
+    conn, ids = _segunda_fase(tmp_path, sin_tabla=False)
+    assert conn.execute("SELECT * FROM grafias_con_id").fetchall() == [(8062, 900, HOY)]
+    vacia = tmp_path / "vacia"
+    vacia.mkdir()
+    M.resolver_fichas(conn, log=quiet, originales=str(vacia))
+    assert fila(conn, ids[HOY])[6:] == (ids[900], "equipo")

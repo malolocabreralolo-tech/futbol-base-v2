@@ -345,6 +345,10 @@ def _borrar_actas_del_ambito(conn):
     dentro = "match_id IN (SELECT match_id FROM temp._ambito)"
     conn.execute(f"""CREATE TEMP TABLE _suyos AS SELECT player_id AS id FROM appearances WHERE {dentro}
                      UNION SELECT player_id FROM match_events WHERE {dentro}""")
+    # Las grafías de los jugadores con id que apuntaron esas actas (el importador las vuelve a apuntar).
+    if conn.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'grafias_con_id'").fetchone():
+        conn.execute("""DELETE FROM grafias_con_id WHERE cod_acta IN
+                        (SELECT cod_acta FROM matches WHERE id IN (SELECT match_id FROM temp._ambito))""")
     for tabla in ("appearances", "match_events", "match_staff_all"):
         conn.execute(f"DELETE FROM {tabla} WHERE {dentro}")
     conn.execute("UPDATE matches SET cod_acta = NULL WHERE id IN (SELECT match_id FROM temp._ambito)")
@@ -368,10 +372,11 @@ def _avisar(conn, texto):
 
 
 def _fichas(conn, carpeta):
-    """Las fichas, como al final de cada pasada del bot (fetch_futbolaspalmas.main)."""
+    """Las fichas, como al final de cada pasada del bot (fetch_futbolaspalmas.main), con los originales del bot de
+    la raíz comprobada (de ellos recupera, una vez, las grafías de las actas ya importadas)."""
     import migrate_identidad
-    migrate_identidad.resolver_fichas(conn, log=_callar,
-                                      separadas=os.path.join(carpeta, "identidad_separadas.json"))
+    migrate_identidad.resolver_fichas(conn, log=_callar, separadas=os.path.join(carpeta, "identidad_separadas.json"),
+                                      originales=carpeta)
 
 
 def _pasada(conn, carpeta):
@@ -458,7 +463,14 @@ _C_GRUPOS = Consulta(
     "groups", f"""SELECT g.k AS grupo, x.name, x.full_name, x.phase, x.island, x.url, x.current_jornada
                   FROM groups x JOIN _g g ON g.id = x.id WHERE g.k {_EN_GRUPOS}""",
     ("grupo",))
-_C_ACTAS = (_C_APARICIONES, _C_SUCESOS, _C_CUERPO, _C_JUGADORES, _C_GRAFIAS, _C_PARTIDOS)
+# Las otras grafías de los jugadores con id que apuntaron esas actas (grafias_con_id, de las que dependen las fichas):
+# las apunta el importador y, de las actas importadas antes de la tabla, la recuperación desde los originales.
+_C_GRAFIAS_CON_ID = Consulta(
+    "grafias_con_id", f"""SELECT m.k AS partido, 'fed:' || g.fiflp_id AS jugador, g.norm
+                          FROM grafias_con_id g JOIN matches x ON x.cod_acta = g.cod_acta JOIN _m m ON m.id = x.id
+                          WHERE x.id {_DENTRO}""",
+    ("partido", "jugador", "norm"))
+_C_ACTAS = (_C_APARICIONES, _C_SUCESOS, _C_CUERPO, _C_JUGADORES, _C_GRAFIAS, _C_GRAFIAS_CON_ID, _C_PARTIDOS)
 
 
 # ------------------------------------------------------------------------------------------- app
@@ -544,9 +556,17 @@ def _originales_bot(carpeta):
     return sorted(out, key=lambda r: (r[0], r[2]))
 
 
+def _como_tras_una_pasada(conn, carpeta):
+    """La base como la deja la pasada siguiente del bot (sus fichas): una de antes de la tabla de las grafías
+    (grafias_con_id) no la tiene, y la pasada la crea, recupera las de las actas ya importadas y une con ellas. Lo
+    que se comprueba es que rehacer sale igual que eso. En una base que ya es la de una pasada, no cambia nada."""
+    _fichas(conn, carpeta)
+
+
 def _ambito_bot(conn, carpeta):
     """temp._ambito: los partidos de la temporada de cada original cuya acta importada (cod_acta) es la suya.
-    Sus ids no cambian: este dominio no reinserta partidos."""
+    Sus ids no cambian: este dominio no reinserta partidos. Antes, la base como tras una pasada."""
+    _como_tras_una_pasada(conn, carpeta)
     conn.execute("CREATE TEMP TABLE _ambito (match_id INTEGER PRIMARY KEY)")
     for _, temporada, cod, _ in _originales_bot(carpeta):
         conn.execute("""INSERT OR IGNORE INTO temp._ambito SELECT m.id FROM matches m JOIN groups g ON g.id = m.group_id
@@ -559,6 +579,8 @@ def _borrar_bot(conn):
     conn.execute(f"""CREATE TEMP TABLE _nombres AS SELECT fiflp_id, norm_name FROM players
                      WHERE fiflp_id IS NOT NULL AND id IN {_JUGADORES_DEL_AMBITO}""")
     _borrar_actas_del_ambito(conn)
+    # Y la marca de la recuperación de las grafías: al rehacer, las fichas las recuperan otra vez de los originales.
+    _sin_marca(conn, "grafias:%")
 
 
 def _nombres_de_la_base(conn):
@@ -570,12 +592,18 @@ def _nombres_de_la_base(conn):
     norm_name es único, y dos homónimos ('X' y 'X#id', según cuál se creó antes) pueden haberse cambiado el
     sufijo. Si un nombre de la base lo tiene ahora una fila que la base no tenía, se quedan como han salido: la
     comparación dice cuál sobra."""
+    from migrate_identidad import nombre_base
     filas = conn.execute("""SELECT p.id, n.norm_name FROM temp._nombres n JOIN players p ON p.fiflp_id = n.fiflp_id
                             WHERE p.norm_name <> n.norm_name""").fetchall()
     conn.execute("SAVEPOINT nombres")
     try:
         conn.executemany("UPDATE players SET norm_name = '~' || id WHERE id = ?", [(pid,) for pid, _ in filas])
         conn.executemany("UPDATE players SET norm_name = ? WHERE id = ?", [(norm, pid) for pid, norm in filas])
+        # Una grafía es un nombre distinto del de la fila: la que el importador apuntó frente al nombre de la
+        # lectura que la creó y que es el de la base ya no lo es (la recuperación apunta luego la de esa lectura).
+        conn.executemany("""DELETE FROM grafias_con_id WHERE norm = ? AND fiflp_id =
+                            (SELECT fiflp_id FROM players WHERE id = ?)""",
+                         [(nombre_base(norm), pid) for pid, norm in filas])
     except sqlite3.IntegrityError:
         conn.execute("ROLLBACK TO nombres")
     conn.execute("RELEASE nombres")
@@ -615,6 +643,7 @@ _RAW_ACTAS = r"^fiflp_actas_(\d{4}-\d{4})(?:_\w+)?_raw\.json$"
 
 
 def _ambito_actas(conn, carpeta):
+    _como_tras_una_pasada(conn, carpeta)
     _ambito_grupos(conn, *_en(_temporadas_pasadas(conn, carpeta, _RAW_ACTAS)))
 
 

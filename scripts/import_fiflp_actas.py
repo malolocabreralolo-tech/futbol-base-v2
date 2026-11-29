@@ -28,7 +28,7 @@ try:
     from scripts.fiflp_acta import clean_scorer, scorer_minute
     from scripts.migrate_actas_schema import STAFF_KINDS
     from scripts import actas_lotes
-    from scripts.migrate_identidad import norm_sin_id, poner_claves
+    from scripts.migrate_identidad import nombre_base, norm_sin_id, poner_claves
     from scripts.escritura import escribir_atomico
 except ImportError:
     # Direct CLI run (`python3 scripts/import_fiflp_actas.py`): sys.path[0] is
@@ -38,7 +38,7 @@ except ImportError:
     from scripts.fiflp_acta import clean_scorer, scorer_minute
     from scripts.migrate_actas_schema import STAFF_KINDS
     from scripts import actas_lotes
-    from scripts.migrate_identidad import norm_sin_id, poner_claves
+    from scripts.migrate_identidad import nombre_base, norm_sin_id, poner_claves
     from scripts.escritura import escribir_atomico
 
 UNMATCHED_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fiflp_actas_unmatched.json")
@@ -57,6 +57,23 @@ def _norm_player(name: str) -> str:
 
 def _tiene_identidades(conn) -> bool:
     return {"team_id", "season_id", "ordinal", "clave"} <= {r[1] for r in conn.execute("PRAGMA table_info(players)")}
+
+
+def _tiene_grafias(conn) -> bool:
+    """¿Tiene la base la tabla de las grafías de los jugadores con id (migrate_identidad.asegurar_esquema)? Una base
+    de antes no la tiene: se importa igual, sin apuntarlas."""
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='grafias_con_id'").fetchone() is not None
+
+
+def _apuntar_grafia(conn, cod_acta: int, fiflp_id: int, nombre: str, pid: int) -> None:
+    """Si el acta trae al jugador con id `fiflp_id` (su fila, `pid`) con un nombre normalizado distinto del de su
+    fila, lo apunta en grafias_con_id: la fila se queda con el de su primera lectura, y la identidad sin id del
+    equipo que se llama como hoy lo llama la federación tiene que poder ser de él (identidad.resolver, U0)."""
+    norm = _norm_player(nombre or "")
+    (norm_name,) = conn.execute("SELECT norm_name FROM players WHERE id=?", (pid,)).fetchone()
+    if norm and norm != nombre_base(norm_name):
+        conn.execute("INSERT OR IGNORE INTO grafias_con_id(cod_acta, fiflp_id, norm) VALUES (?, ?, ?)",
+                     (cod_acta, fiflp_id, norm))
 
 
 def _fiflp_id(valor):
@@ -215,6 +232,10 @@ def _import_one(conn, cod_acta: int, acta: dict, mid: int = None) -> bool:
 
     # Idempotency: wipe prior rows for this match before re-inserting
     _clear_acta_rows(conn, mid)
+    # Las grafías de esta acta, también: las de su última lectura (migrate_identidad.GRAFIAS).
+    grafias = cod_acta is not None and _tiene_grafias(conn)
+    if grafias:
+        conn.execute("DELETE FROM grafias_con_id WHERE cod_acta=?", (cod_acta,))
 
     # Insert appearances and build name -> (player_id, team_id) map. ord: el orden del acta (local,
     # visitante y los que solo salen en los sucesos), que desempata la alineación publicada.
@@ -235,6 +256,8 @@ def _import_one(conn, cod_acta: int, acta: dict, mid: int = None) -> bool:
             fid = _fiflp_id(p.get("fiflp_id"))
             pid = _get_or_create_player(conn, p["name"], fid, team_id, season_id,
                                         1 if fid is not None else ordinal[(side, i)], categoria=categoria)
+            if fid is not None and grafias:
+                _apuntar_grafia(conn, cod_acta, fid, p["name"], pid)
             name_to_pid[(side, p["name"])] = (pid, team_id)
             norm_to_pids.setdefault((side, _norm_player(p["name"])), []).append((pid, team_id))
             conn.execute(

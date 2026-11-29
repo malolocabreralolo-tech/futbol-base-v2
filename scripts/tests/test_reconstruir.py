@@ -299,7 +299,8 @@ def _base_con_actas_del_bot(tmp_path, leidas, originales):
         assert update_fiflp.apply_acta(conn, mid[cod], cod, copy.deepcopy(acta), log=lambda *a: None)
         conn.commit()
     migrate_identidad.resolver_fichas(conn, log=lambda *a: None,
-                                      separadas=str(root / "scripts" / "identidad_separadas.json"))
+                                      separadas=str(root / "scripts" / "identidad_separadas.json"),
+                                      originales=str(root / "scripts"))
     conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
     conn.close()
     return db, root
@@ -307,9 +308,10 @@ def _base_con_actas_del_bot(tmp_path, leidas, originales):
 
 def test_actas_bot_con_un_nombre_que_la_federacion_corrigio_sale_igual(tmp_path):
     """La base guarda el nombre de un jugador con id como venía la primera vez y el original, la última lectura
-    del acta: si la federación lo corrige entre las dos, no dicen lo mismo. Las fichas dependen del nombre (una
-    identidad sin id del equipo con el nombre corregido no es de él en la base; con el nombre del original lo
-    sería), así que al rehacer se calculan con el de la base: sale igual, y la grafía distinta se cuenta aparte."""
+    del acta: si la federación lo corrige entre las dos, no dicen lo mismo. Al rehacer, el jugador con id recupera
+    el nombre de la base, y el corregido es una de sus grafías (grafias_con_id: la recupera la pasada de los
+    originales, como en la base): la identidad sin id del equipo con el nombre corregido es de él en la base y al
+    rehacer. Sale igual, y la grafía del nombre distinta se cuenta aparte."""
     primera = _acta([("PEREZ LOPES, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
     corregida = _acta([("PEREZ LOPEZ, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
     sin_ids = _acta([("PEREZ LOPEZ, JUAN", None)], [("SOSA RUIZ, LUIS", 9002)])
@@ -317,12 +319,37 @@ def test_actas_bot_con_un_nombre_que_la_federacion_corrigio_sale_igual(tmp_path)
         tmp_path, leidas=[(111, primera), (112, sin_ids)],
         originales=[(111, "2026-11-17T11:00:00+00:00", corregida), (112, "2026-11-24T11:00:00+00:00", sin_ids)])
     conn = sqlite3.connect(db)
-    assert conn.execute("SELECT fiflp_id, ficha_id FROM players ORDER BY id").fetchall() == [
-        (9001, None), (9002, None), (None, None)]
+    juan = conn.execute("SELECT id FROM players WHERE fiflp_id = 9001").fetchone()[0]
+    assert conn.execute("SELECT fiflp_id, ficha_id, union_por FROM players ORDER BY id").fetchall() == [
+        (9001, None, None), (9002, None, None), (None, juan, "equipo")]
+    assert conn.execute("SELECT * FROM grafias_con_id").fetchall() == [(111, 9001, "PEREZ LOPEZ, JUAN")]
     conn.close()
     out = reconstruir.comprobar(str(db), str(root), dominios=[_actas_bot()])["actas_bot"]
     assert out["igual"] is True, out
     assert "players (grafía del nombre) (aparte, no cuenta): 3 filas, 1 cambiadas" in out["detalle"], out["detalle"]
+    assert "grafias_con_id: 1 filas iguales" in out["detalle"], out["detalle"]
+
+
+def test_actas_bot_en_una_base_de_antes_de_las_grafias_sale_igual_que_tras_la_pasada(tmp_path):
+    """La base de verdad de hoy no tiene la tabla de las grafías: la comprobación la deja primero como la pasada
+    siguiente (la crea, recupera las grafías de los originales y une con ellas) y compara rehacer con eso."""
+    primera = _acta([("PEREZ LOPES, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
+    corregida = _acta([("PEREZ LOPEZ, JUAN", 9001)], [("SOSA RUIZ, LUIS", 9002)])
+    sin_ids = _acta([("PEREZ LOPEZ, JUAN", None)], [("SOSA RUIZ, LUIS", 9002)])
+    db, root = _base_con_actas_del_bot(
+        tmp_path, leidas=[(111, primera), (112, sin_ids)],
+        originales=[(111, "2026-11-17T11:00:00+00:00", corregida), (112, "2026-11-24T11:00:00+00:00", sin_ids)])
+    conn = sqlite3.connect(db)
+    conn.execute("DROP TABLE grafias_con_id")
+    conn.execute("DELETE FROM raw_imports WHERE path = 'grafias:actas_bot'")
+    conn.execute("UPDATE players SET ficha_id = NULL, union_por = NULL")
+    conn.commit()
+    conn.close()
+    antes = _sha1(db)
+    out = reconstruir.comprobar(str(db), str(root), dominios=[_actas_bot()])["actas_bot"]
+    assert _sha1(db) == antes
+    assert out["igual"] is True, out
+    assert "grafias_con_id: 1 filas iguales" in out["detalle"], out["detalle"]
 
 
 def test_actas_bot_con_dos_homonimos_creados_en_otro_orden_sale_igual(tmp_path):
