@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 19628032,
+      "bytes": 19632128,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -83,8 +83,8 @@
         "matches": 52881,
         "mygol_enlaces": 1647,
         "mygol_equipos": 329,
-        "mygol_jugadores": 5191,
-        "mygol_participaciones": 136862,
+        "mygol_jugadores": 5202,
+        "mygol_participaciones": 136890,
         "mygol_partidos": 4296,
         "mygol_torneos": 17,
         "players": 26635,
