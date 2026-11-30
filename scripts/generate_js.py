@@ -1222,6 +1222,32 @@ def _rival_y_puesto(conn):
     return pesos, percentil, mejor, mejor_liga
 
 
+def _categorias_del_club(conn):
+    """{(temporada, club): frozenset de categorías en minúsculas}: en qué categorías tiene cada club (identidad.club
+    del nombre del equipo: el A y el B son el mismo) algún equipo cada temporada (seasons.id), por los grupos en
+    los que está, por su clasificación o por sus partidos, jugados o no (como la mejor letra de _rival_y_puesto):
+    no solo los que tienen actas. Es la regla del club de ranking.plus_arriba (la mitad si su club no tiene equipo
+    de su edad)."""
+    from identidad import club                   # aquí: identidad.py importa generate_js
+    en = {(sid, cid, equipo) for sid, cid, local, visitante in conn.execute(
+              "SELECT g.season_id, g.category_id, m.home_team_id, m.away_team_id "
+              "FROM matches m JOIN groups g ON g.id = m.group_id")
+          for equipo in (local, visitante)}
+    if _has_table(conn, "standings"):
+        en |= set(conn.execute("SELECT g.season_id, g.category_id, s.team_id "
+                               "FROM standings s JOIN groups g ON g.id = s.group_id"))
+    categoria = {cid: (nombre or "").lower() for cid, nombre in conn.execute("SELECT id, name FROM categories")}
+    nombre = dict(conn.execute("SELECT id, name FROM teams"))
+    clubes, out = {}, {}
+    for sid, cid, equipo in en:
+        if equipo not in nombre or not categoria.get(cid):
+            continue
+        if equipo not in clubes:
+            clubes[equipo] = club(nombre[equipo] or "")
+        out.setdefault((sid, clubes[equipo]), set()).add(categoria[cid])
+    return {k: frozenset(v) for k, v in out.items()}
+
+
 # Las categorías de las fases del convenio (scripts/convenio.py): un grupo sin nivel propio (una copa, una fase
 # de ascenso, una eliminatoria) cuenta con el nivel de la liga de su equipo esa temporada, no con una letra de
 # Segunda Fase (no la tienen). Infantil, cadete y juvenil siempre; alevín, el de Lanzarote y Fuerteventura (el de
@@ -1284,7 +1310,9 @@ def _datos_fichas(conn, confirmados=None):
     "filas": {principal: [(clave de orden, fila publicada, grupo, fila del ranking), ...]} en orden de
     temporada y de primer día del grupo (a igualdad, la de la principal antes); la fila del ranking es
     (año de inicio, categoría en minúsculas, fase, partidos, titular, goles, goles por rival, isla,
-    percentil, temporada, equipo): las nueve primeras, una ranking.Fila. La fase es la que cuenta para el
+    percentil, del club, temporada, equipo): las diez primeras, una ranking.Fila; después, la temporada
+    («2026-2027», r[10]) y el nombre del equipo (r[11]). «Del club»: las categorías en las que el club de ese
+    equipo tiene algún equipo esa temporada (_categorias_del_club). La fase es la que cuenta para el
     nivel (ranking.fase_que_cuenta, con la mejor letra de Segunda Fase de su equipo; en infantil, cadete,
     juvenil y el alevín de islas, con la fase de su mejor liga: _cuenta_su_liga); la de la ficha ("g")
     sigue siendo la del grupo. Los goles por rival, la suma aparición a aparición de sus goles por el peso
@@ -1310,6 +1338,9 @@ def _datos_fichas(conn, confirmados=None):
     # El peso de cada gol por su rival va en una tabla temporal, para sumarlo en la misma consulta grande
     # (aparición a aparición en Python serían 400.000 vueltas). Sin fila, el gol vale 1.
     pesos, percentil, mejor, mejor_liga = _rival_y_puesto(conn)
+    del_club = _categorias_del_club(conn)
+    from identidad import club as club_de
+    club_del_equipo = {}
     abierta = conn.in_transaction            # lo que el que llama tuviera a medias no se confirma aquí
     conn.execute("DROP TABLE IF EXISTS temp._peso_rival")
     conn.execute("CREATE TEMP TABLE _peso_rival (match_id INTEGER, team_id INTEGER, peso REAL, "
@@ -1336,6 +1367,8 @@ def _datos_fichas(conn, confirmados=None):
         principal = ficha.get(pid)
         if principal not in publicadas:
             continue
+        if team not in club_del_equipo:
+            club_del_equipo[team] = club_de(team or "")
         motivo = [] if principal == pid else [1, _MOTIVO.get(f["por"].get(pid))] if f["por"].get(pid) in _MOTIVO else [1]
         por_ficha.setdefault(principal, []).append(
             ((year, first_day.get(gid, "9999"), code, team, len(motivo), motivo),
@@ -1343,7 +1376,8 @@ def _datos_fichas(conn, confirmados=None):
              (year, cat, R.fase_que_cuenta(phase, (mejor_liga if _cuenta_su_liga(cat, island) else mejor)
                                            .get((sid, cid, team_id)), por_liga=_cuenta_su_liga(cat, island)),
               pj, tit, goals,
-              round(por_rival or 0.0, 4), island, percentil.get((gid, team_id)), season, team)))
+              round(por_rival or 0.0, 4), island, percentil.get((gid, team_id)),
+              del_club.get((sid, club_del_equipo[team]), frozenset()), season, team)))
     for filas in por_ficha.values():
         filas.sort(key=lambda x: x[0])
     miembros = {}
@@ -1533,11 +1567,12 @@ def ranking_files(conn, datos=None):
     y, de cada año con alguna entrada, data-ranking-<año>.js, const RANKING_<año> = {"t": [...], "h": [...]}.
     "t" es esta temporada (sus filas, con al menos MIN_TEMPORADA partidos) y "h" toda la trayectoria (al menos
     MIN_TRAYECTORIA). Cada entrada: [clave, nombre, equipo, categoría, partidos, titular, goles, índice,
-    dudoso]: los goles, los de verdad (el índice, ranking.indice, los pondera por el rival, la liga y su
-    isla, el equipo y la edad); equipo y categoría, los de la fila más reciente de las que cuentan; dudoso,
-    1 si la ficha tiene más de un año posible (sale en el de cada uno, con el índice de ese año). Orden:
-    índice y goles de mayor
-    a menor y después la clave; como mucho TOPE por lista. data-ranking.js sale siempre que la base tenga
+    dudoso, arriba]: los goles, los de verdad (el índice, ranking.indice, los pondera por el rival, la liga y
+    su isla, el equipo y la edad, y suma el plus de los partidos con los mayores); equipo y categoría, los de la
+    fila más reciente de las que cuentan; dudoso, 1 si la ficha tiene más de un año posible (sale en el de cada
+    uno, con el índice de ese año); arriba, los partidos jugados con los mayores en esa vista para ese año
+    (ranking.partidos_arriba; 0 si ninguno). Orden: índice y goles de mayor a menor y después la clave; como
+    mucho TOPE por lista. data-ranking.js sale siempre que la base tenga
     las identidades (aunque sin años: la web lo pide para saber qué años hay); sin ellas, como las fichas,
     nada."""
     import ranking as R              # aquí, como identidad: los valores se leen al llamar
@@ -1549,14 +1584,16 @@ def ranking_files(conn, datos=None):
     temporada = actual[0] if actual else None
     listas = {}                      # año → {"t": [...], "h": [...]}
     clave, names = datos["fichas"]["clave"], datos["nombres"]
+    # Las filas del ranking de cada ficha (_datos_fichas): r[:10], la ranking.Fila; r[10], la temporada
+    # («2026-2027»); r[11], el equipo.
     filas = {p: [r for *_, r in fs] for p, fs in datos["filas"].items()}
     # La media de goles por partido de cada temporada y categoría, con las filas de todas las fichas.
-    medias = R.medias_de(r[:9] for fs in filas.values() for r in fs)
+    medias = R.medias_de(r[:10] for fs in filas.values() for r in fs)
     for principal, fs in filas.items():
         anios = datos["anios"][principal][0]
         # Las que cuentan para el índice (ranking.indice): categoría conocida y con media.
         cuentan = [r for r in fs if r[1] in VENTANA and medias.get((r[0], r[1]))]
-        vistas = (("t", [r for r in cuentan if r[9] == temporada], R.MIN_TEMPORADA),
+        vistas = (("t", [r for r in cuentan if r[10] == temporada], R.MIN_TEMPORADA),
                   ("h", cuentan, R.MIN_TRAYECTORIA))
         for vista, rs, minimo in vistas:
             partidos = sum(r[3] for r in rs)
@@ -1564,11 +1601,13 @@ def ranking_files(conn, datos=None):
                 continue
             # La más reciente: la última en el orden de la ficha (temporada y primer día del grupo).
             reciente = rs[-1]
+            de_ranking = [r[:10] for r in rs]
             for anio in anios:
                 listas.setdefault(anio, {"t": [], "h": []})[vista].append(
-                    [clave[principal], names[principal], reciente[10], reciente[1], partidos,
+                    [clave[principal], names[principal], reciente[11], reciente[1], partidos,
                      sum(r[4] for r in rs), sum(r[5] for r in rs),
-                     R.indice((r[:9] for r in rs), anio, medias), 1 if len(anios) > 1 else 0])
+                     R.indice(de_ranking, anio, medias), 1 if len(anios) > 1 else 0,
+                     R.partidos_arriba(de_ranking, anio)])
     out = {}
     resumen = {}
     for anio in sorted(listas):

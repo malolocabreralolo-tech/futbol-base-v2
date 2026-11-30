@@ -2,18 +2,21 @@
 
 100 es la media de la categoría: quien marca al ritmo medio, a rivales normales, en una liga de nivel 1 y
 en un equipo de nivel 1 (o sin cifras), siendo de los mayores. Aquí se fijan el peso del rival, el nivel de cada
-fase y de cada isla, el del equipo, el premio por edad, la corrección de los pocos partidos y qué filas no
-cuentan, con casos inventados.
+fase y de cada isla, el del equipo, el premio por edad, el plus de los partidos con los mayores, la corrección
+de los pocos partidos y qué filas no cuentan, con casos inventados.
 """
 import pytest
 
-from ranking import (PRUDENCIA, encajados_prudente, factor_edad, fase_que_cuenta, indice, letra_segunda_fase,
-                     medias_de, nivel_equipo, nivel_fase, nivel_isla, peso_rival, tiene_nivel)
+from ranking import (PLUS_ARRIBA, PLUS_ARRIBA_LEJOS, PRUDENCIA, SIN_EQUIPO_DE_SU_EDAD, anios_por_debajo,
+                     categoria_propia, encajados_prudente, factor_edad, fase_que_cuenta, indice, letra_segunda_fase,
+                     medias_de, nivel_equipo, nivel_fase, nivel_isla, partidos_arriba, peso_rival, plus_arriba,
+                     tiene_nivel)
 
 
-def fila(t, c, fase, pj, tit, g, gr=None, isla=None, pct=None):
-    """Una fila de nueve campos; sin los goles por rival, los goles tal cual (rivales de la media)."""
-    return (t, c, fase, pj, tit, g, g if gr is None else gr, isla, pct)
+def fila(t, c, fase, pj, tit, g, gr=None, isla=None, pct=None, club=frozenset()):
+    """Una fila de diez campos; sin los goles por rival, los goles tal cual (rivales de la media). `club`: las
+    categorías en las que el club de esa fila tiene equipo esa temporada."""
+    return (t, c, fase, pj, tit, g, g if gr is None else gr, isla, pct, frozenset(club))
 
 
 def test_nivel_fase():
@@ -185,3 +188,108 @@ def test_la_copa_de_campeones_de_las_nuevas_cuenta_con_su_liga():
 def test_nivel_isla_interinsular():
     """Las ligas de varias islas no se rebajan."""
     assert nivel_isla("interinsular") == 1.0
+
+
+# ------------------------------------------------------------------ jugar con los mayores
+
+def test_anios_por_debajo():
+    """Cuántos años es más joven que el más joven que admite la categoría esa temporada (no que el mayor, como
+    factor_edad): dentro de la ventana, 0 o menos."""
+    # Benjamín 2026-27 admite 2017 y 2018.
+    assert anios_por_debajo(2017, 2026, "benjamin") == -1 and anios_por_debajo(2018, 2026, "benjamin") == 0
+    assert anios_por_debajo(2019, 2026, "benjamin") == 1 and anios_por_debajo(2021, 2026, "benjamin") == 3
+    assert anios_por_debajo(2015, 2026, "benjamin") == -3
+    # Juvenil admite tres años (2008, 2009 y 2010): el de tercer año de ventana NO juega con los mayores,
+    # aunque factor_edad lo premie (dos años más joven que el mayor).
+    assert [anios_por_debajo(a, 2026, "juvenil") for a in (2008, 2009, 2010, 2011)] == [-2, -1, 0, 1]
+    assert factor_edad(2010, 2026, "juvenil") == 1.25
+
+
+def test_categoria_propia():
+    """La categoría cuya ventana contiene su año esa temporada, con los dos bordes; fuera de todas, None."""
+    esperado = {"miniprebenjamin": (2021, 2022), "prebenjamin": (2019, 2020), "benjamin": (2017, 2018),
+                "alevin": (2015, 2016), "infantil": (2013, 2014), "cadete": (2011, 2012), "juvenil": (2008, 2010)}
+    for cat, (viejo, joven) in esperado.items():
+        assert categoria_propia(viejo, 2026) == cat and categoria_propia(joven, 2026) == cat, cat
+    assert categoria_propia(2009, 2026) == "juvenil"
+    assert categoria_propia(2023, 2026) is None and categoria_propia(2007, 2026) is None
+    # Cada temporada todo se mueve un año.
+    assert categoria_propia(2017, 2025) == "benjamin" and categoria_propia(2017, 2027) == "alevin"
+
+
+def test_plus_arriba_escalones():
+    """Por partido con los mayores: 2 un año por debajo, 2,5 dos y 3 tres o más (con su club con equipo de su
+    edad, en una liga, isla y equipo de nivel 1)."""
+    assert PLUS_ARRIBA == {1: 2.0, 2: 2.5} and PLUS_ARRIBA_LEJOS == 3.0 and SIN_EQUIPO_DE_SU_EDAD == 0.5
+    # Alevín 2026-27 (2015 y 2016), 10 partidos, sin marcar.
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0, club={"benjamin"}), 2017) == pytest.approx(20.0)
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0, club={"benjamin"}), 2018) == pytest.approx(25.0)
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0, club={"prebenjamin"}), 2019) == pytest.approx(30.0)
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0, club={"prebenjamin"}), 2020) == pytest.approx(30.0)
+
+
+def test_plus_arriba_niveles():
+    """Con los niveles de esa fila: la liga, la isla y el equipo."""
+    f = fila(2026, "alevin", "Segunda Fase A", 10, 10, 0, isla="lanzarote", pct=1.0, club={"benjamin"})
+    assert plus_arriba(f, 2017) == pytest.approx(10 * 2.0 * 1.30 * 0.85 * 1.15)
+    f = fila(2026, "alevin", "Primera Fase GC", 10, 10, 0, isla="grancanaria", pct=0.0, club={"benjamin"})
+    assert plus_arriba(f, 2017) == pytest.approx(10 * 2.0 * 0.90)
+
+
+def test_plus_arriba_la_mitad_sin_equipo_de_su_edad():
+    """La mitad si su club no tiene equipo de su categoría propia esa temporada; sin categoría propia, o si la
+    suya no la juega la federación (miniprebenjamín), también."""
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0, club={"alevin", "prebenjamin"}), 2017) == pytest.approx(10.0)
+    assert plus_arriba(fila(2026, "alevin", None, 10, 10, 0), 2017) == pytest.approx(10.0)
+    # 2023 no cabe en ninguna categoría en 2026-27: 3 años por debajo del prebenjamín, la mitad.
+    assert categoria_propia(2023, 2026) is None
+    assert plus_arriba(fila(2026, "prebenjamin", None, 4, 4, 0, club={"prebenjamin"}), 2023) == pytest.approx(4 * 3.0 * 0.5)
+    # De miniprebenjamín (2021) en prebenjamín: la mitad, aunque el club la tuviera apuntada.
+    f = fila(2026, "prebenjamin", None, 4, 4, 0, club={"miniprebenjamin", "prebenjamin"})
+    assert plus_arriba(f, 2021) == pytest.approx(4 * 2.0 * 0.5)
+
+
+def test_plus_arriba_cero_dentro_de_la_ventana():
+    for anio in (2015, 2016, 2010):                            # los de alevín y uno más viejo de lo que cabe
+        assert plus_arriba(fila(2026, "alevin", "Segunda Fase A", 10, 10, 5, club={"benjamin"}), anio) == 0.0
+    # El juvenil de tercer año de ventana no juega con los mayores.
+    assert plus_arriba(fila(2026, "juvenil", None, 10, 10, 0, club={"cadete"}), 2010) == 0.0
+    # Una categoría que no es del ranking, nada.
+    assert plus_arriba(fila(2026, "veteranos", None, 10, 10, 0), 2020) == 0.0
+
+
+def test_partidos_arriba():
+    filas = [fila(2026, "benjamin", None, 12, 12, 3), fila(2026, "alevin", None, 7, 2, 0),
+             fila(2025, "alevin", None, 3, 0, 0), fila(2026, "veteranos", None, 9, 9, 0)]
+    # Nacido en 2017: benjamín es lo suyo; alevín 2026 (2015-2016) y alevín 2025 (2014-2015), con los mayores.
+    assert partidos_arriba(filas, 2017) == 10
+    # Nacido en 2016: alevín 2026 es lo suyo; alevín 2025 (2014-2015) no.
+    assert partidos_arriba(filas, 2016) == 3
+    assert partidos_arriba(filas, 2015) == 0 and partidos_arriba([], 2017) == 0
+
+
+MEDIAS_ALEVIN = {(2026, "alevin"): 0.5}
+
+
+def test_indice_suma_el_plus_de_los_mayores():
+    """La comprobación a mano: nacido en 2017, 8 partidos sin marcar en alevín 2026-27 (un año por debajo), en una
+    Segunda Fase B (1,15) de Gran Canaria, en un equipo sin puesto. Con benjamín en su club: 8 × 2 × 1,15 = 18,4 y
+    100 × (18,4 + 6) ÷ (8 + 6) = 174; sin él, 9,2 y 109. Sin el plus (como antes) tendría 43."""
+    f = fila(2026, "alevin", "Segunda Fase B", 8, 8, 0, isla="grancanaria", club={"benjamin", "alevin"})
+    assert indice([f], 2017, MEDIAS_ALEVIN) == round(100 * (18.4 + 6) / 14) == 174
+    f = fila(2026, "alevin", "Segunda Fase B", 8, 8, 0, isla="grancanaria", club={"alevin"})
+    assert indice([f], 2017, MEDIAS_ALEVIN) == round(100 * (9.2 + 6) / 14) == 109
+    assert round(100 * 6 / 14) == 43
+    # Si además marca, el plus se suma a lo de sus goles, que conservan su premio por edad (dos años más joven
+    # que el mayor de alevín: × 1,25): 4 goles ÷ 0,5 × 1,15 × 1,25 = 11,5.
+    f = fila(2026, "alevin", "Segunda Fase B", 8, 8, 4, isla="grancanaria", club={"benjamin"})
+    assert indice([f], 2017, MEDIAS_ALEVIN) == round(100 * (11.5 + 18.4 + 6) / 14) == 256
+    # Dentro de su ventana, nada: solo los goles.
+    assert indice([f], 2016, MEDIAS_ALEVIN) == round(100 * (4 / 0.5 * 1.15 * 1.10 + 6) / 14)
+
+
+def test_el_plus_solo_de_las_filas_que_cuentan():
+    """Una fila sin media (o de una categoría que no es del ranking) no suma plus, como no suma partidos."""
+    f = fila(2025, "alevin", None, 8, 8, 0, club={"benjamin"})
+    assert indice([f, fila(2026, "alevin", None, 10, 10, 5)], 2017, MEDIAS_ALEVIN) == \
+        round(100 * (5 / 0.5 * 1.25 + 10 * 2.0 * 0.5 + 6) / 16)

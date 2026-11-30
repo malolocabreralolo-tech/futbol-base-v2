@@ -198,9 +198,10 @@ def test_ranking_files():
     r = ranking(files, 2017)
     assert [e[0] for e in r["t"]] == ["1001", "1002"] and [e[0] for e in r["h"]] == ["1001", "1002"]
     t, h = r["t"][0], r["h"][0]
-    # [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso]
-    assert t[:7] == ["1001", "GOMEZ PEREZ, RAUL", "Atletico Uno", "benjamin", 4, 4, 3] and t[8] == 0
-    assert h[:7] == ["1001", "GOMEZ PEREZ, RAUL", "Atletico Uno", "benjamin", 12, 12, 9] and h[8] == 0
+    # [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso, partidos con los mayores]
+    assert t[:7] == ["1001", "GOMEZ PEREZ, RAUL", "Atletico Uno", "benjamin", 4, 4, 3] and t[8:] == [0, 0]
+    assert h[:7] == ["1001", "GOMEZ PEREZ, RAUL", "Atletico Uno", "benjamin", 12, 12, 9] and h[8:] == [0, 0]
+    assert all(len(e) == 10 for v in r.values() for e in v)
     assert t[7] > r["t"][1][7] and h[7] > r["h"][1][7]
     # Con menos de 3 partidos esta temporada no sale en «t» (sí en «h», con 12).
     files = G.ranking_files(base(RAUL, IVAN, OSCAR))
@@ -302,7 +303,7 @@ def base_liga(segunda_a=False):
 
 def _fila_ranking(datos, pid, code):
     """La fila del ranking de la ficha `pid` en el grupo `code`: (año, categoría, fase, partidos, titular,
-    goles, goles por rival, isla, percentil, temporada, equipo)."""
+    goles, goles por rival, isla, percentil, categorías del club, temporada, equipo)."""
     return next(r for _, fila, _, r in datos["filas"][pid] if fila[1] == code)
 
 
@@ -356,7 +357,86 @@ def test_el_rival_cambia_el_orden():
     orden = [e[0] for e in r["t"]]
     assert orden.index("1004") < orden.index("1003") and t["1004"][7] > t["1003"][7]
     # Lo publicado no cambia de forma: los goles, los de verdad.
-    assert all(len(e) == 9 and isinstance(e[6], int) for e in r["t"] + r["h"])
+    assert all(len(e) == 10 and isinstance(e[6], int) for e in r["t"] + r["h"])
+
+
+# ------------------------------------------------------------------ jugar con los mayores
+# Dani (confirmado de 2017: benjamín en 2026-27) juega 5 partidos en el alevín de Club Tres (AG1) y marca 1 gol,
+# el único del alevín de esa temporada (media 0,2). Club Tres (el club «tres») juega en el alevín: sus partidos
+# contra Deportivo Dos. Lo que cambia es si su club tiene equipo de benjamín esa temporada (el de Dani).
+DANI = (5, "LUNA SOTO, DANI", 1005)
+
+
+def base_arriba(benjamin_del_club=None):
+    """La base de siempre (sin jugadores) con Dani en el alevín de Club Tres. `benjamin_del_club`: dónde está
+    Club Tres B (otro equipo del mismo club) en el benjamín: None (en ninguno), "actas" (en el BG2 de 2026-27,
+    con un partido con acta), "clasificacion" (solo en la clasificación del BG2), "calendario" (un partido del
+    BG2 sin jugar, sin marcador ni acta) u "otra temporada" (con acta, pero en el BG1, de 2025-26)."""
+    conn = base()
+    conn.execute("INSERT INTO teams(id, name) VALUES (4, 'Club Tres B')")
+    pid, nombre, fid = DANI
+    conn.execute("INSERT INTO players(id, full_name, norm_name, fiflp_id) VALUES (?, ?, ?, ?)", (pid, nombre, nombre, fid))
+    for j in range(1, 6):
+        conn.execute("INSERT INTO matches(id, group_id, jornada, date, home_team_id, away_team_id) "
+                     "VALUES (?, 3, ?, ?, 3, 2)", (3000 + j, f"Jornada {j}", f"{j:02d}-10-2026"))
+        conn.execute("INSERT INTO appearances(match_id, team_id, player_id, dorsal, role, goals, ord) "
+                     "VALUES (?, 3, ?, 7, 'starter', ?, 0)", (3000 + j, pid, 1 if j == 1 else 0))
+    if benjamin_del_club in ("actas", "otra temporada"):
+        gid = 2 if benjamin_del_club == "actas" else 1
+        conn.execute("INSERT INTO players(id, full_name, norm_name, fiflp_id) VALUES "
+                     "(6, 'MESA RUIZ, PEPE', 'MESA RUIZ, PEPE', 1006)")
+        conn.execute("INSERT INTO matches(id, group_id, jornada, date, home_team_id, away_team_id) "
+                     "VALUES (4001, ?, 'Jornada 1', ?, 4, 2)", (gid, "01-10-2026" if gid == 2 else "01-10-2025"))
+        conn.execute("INSERT INTO appearances(match_id, team_id, player_id, dorsal, role, goals, ord) "
+                     "VALUES (4001, 4, 6, 9, 'starter', 0, 0)")
+    elif benjamin_del_club == "clasificacion":
+        conn.execute("INSERT INTO standings(group_id, team_id, position, points, played) VALUES (2, 4, 1, 0, 0)")
+    elif benjamin_del_club == "calendario":
+        conn.execute("INSERT INTO matches(id, group_id, jornada, date, home_team_id, away_team_id) "
+                     "VALUES (4001, 2, 'Jornada 9', '30-11-2026', 1, 4)")
+    conn.commit()
+    asegurar_esquema(conn)
+    return conn
+
+
+def test_del_club_las_categorias_de_su_club(monkeypatch):
+    """La fila del ranking lleva las categorías en las que el club del equipo de esa fila tiene algún equipo esa
+    temporada, por sus partidos (jugados o no, con acta o sin ella) o por su clasificación."""
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {})
+    assert _fila_ranking(G._datos_fichas(base_arriba()), 5, "AG1")[9] == frozenset({"alevin"})
+    for donde in ("actas", "clasificacion", "calendario"):
+        fila = _fila_ranking(G._datos_fichas(base_arriba(donde)), 5, "AG1")
+        assert fila[9] == frozenset({"alevin", "benjamin"}), donde
+        assert fila[10:] == ("2026-2027", "Club Tres"), donde
+    assert _fila_ranking(G._datos_fichas(base_arriba("otra temporada")), 5, "AG1")[9] == frozenset({"alevin"})
+
+
+def test_el_ranking_valora_jugar_con_los_mayores(monkeypatch):
+    """Dani, de 2017, en alevín: sus 5 partidos cuentan como «con los mayores» (el décimo elemento) y suman al
+    índice 5 × 2 si su club tiene benjamín esa temporada y la mitad si no. Sus goles: 1 ÷ 0,2 × 1,25 = 6,25.
+    Con benjamín: 100 × (6,25 + 10 + 6) ÷ (5 + 6) = 202; sin él, 157 (sin el plus serían 111)."""
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {"1005": 2017})
+    def dani(conn):
+        return next(e for e in ranking(G.ranking_files(conn), 2017)["t"] if e[0] == "1005")
+    sin = dani(base_arriba())
+    assert sin[3:] == ["alevin", 5, 5, 1, round(100 * (6.25 + 5 + 6) / 11), 0, 5] and sin[7] == 157
+    for donde in ("actas", "clasificacion", "calendario"):
+        con = dani(base_arriba(donde))
+        assert con[7] == round(100 * (6.25 + 10 + 6) / 11) == 202 and con[9] == 5, donde
+    assert dani(base_arriba("otra temporada"))[7] == 157
+
+
+def test_dos_categorias_la_misma_temporada(monkeypatch):
+    """Eva, de 2017, juega en 2026-27 en el benjamín (lo suyo) y en el alevín de Atletico Uno: solo los partidos
+    del alevín son con los mayores, en las dos vistas; los de 2025-26 en benjamín, tampoco."""
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {"1007": 2017})
+    eva = (7, "PAZ LEON, EVA", 1007, [(1, 1, 4, 1), (2, 1, 6, 2), (3, 1, 3, 1)])
+    r = ranking(G.ranking_files(base(eva, RAUL)), 2017)
+    t = next(e for e in r["t"] if e[0] == "1007")
+    h = next(e for e in r["h"] if e[0] == "1007")
+    assert t[4] == 9 and t[9] == 3
+    assert h[4] == 13 and h[9] == 3
+    assert next(e for e in r["t"] if e[0] == "1001")[9] == 0
 
 
 def test_write_borra_los_que_sobran(tmp_path):
