@@ -1,8 +1,8 @@
 {
  "dia": {
-  "fecha": "2026-11-29",
-  "freno": "carril",
-  "paginas": 1748
+  "fecha": "2026-11-30",
+  "freno": null,
+  "paginas": 0
  },
  "dias_frenados": [
   "2026-11-26",
@@ -1834,6 +1834,31 @@
    "relanzada": false,
    "runner_rechazado": false,
    "servidas": 300,
+   "temporadas": [
+    "19"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-11-30T00:41:01+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-11-30T00:40:50+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 4000,
+   "parada": "runner",
+   "pedidas": 2,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
    "temporadas": [
     "19"
    ],
