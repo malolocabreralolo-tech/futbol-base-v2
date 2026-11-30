@@ -585,6 +585,12 @@ def test_base_real_con_escuela(tmp_path):
     conn = sqlite3.connect(str(tmp_path / "fb.db"))
     src.backup(conn)
     src.close()
+    # La base real ya trae la escuela importada y enlazada (el bot, en su pasada): la copia empieza sin enlaces,
+    # que es el «sin escuela» con el que se compara. Así tampoco depende de que la base vaya al día con los
+    # originales del árbol: entre la subida semanal de mygol.yml y la pasada siguiente del bot van por delante.
+    conn.execute(enlace_mygol.ESQUEMA)
+    conn.execute("DELETE FROM mygol_enlaces")
+    conn.commit()
     t0 = time.monotonic()
     datos = G._datos_fichas(conn)
     t_antes = time.monotonic() - t0
