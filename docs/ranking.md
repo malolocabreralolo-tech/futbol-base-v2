@@ -7,8 +7,9 @@ en palabras de cualquiera. Las fórmulas exactas están en `scripts/ranking.py` 
 
 ## Qué mide
 
-Mide **los goles**. Compara lo que marca cada niño con lo que marca un niño normal de su categoría, en la
-misma temporada.
+Mide **los goles** y **los partidos jugados con los mayores**. Compara lo que marca cada niño con lo que marca
+un niño normal de su categoría, en la misma temporada. Y cuenta cada partido que juega en una categoría por
+encima de la suya, aunque no marque: si su club lo sube, es porque destaca.
 
 - **100 es la media.** Un niño que marca lo normal, a rivales normales, en una liga normal de Gran Canaria
   y siendo de los mayores de su categoría, tiene cerca de 100: el puesto de su equipo lo mueve un poco
@@ -16,7 +17,7 @@ misma temporada.
 - **200 es el doble de la media.** Y así.
 
 Es más difícil destacar en un equipo bueno y en una liga buena que en un equipo malo y en una liga mala.
-Por eso **un gol no vale lo mismo en todas partes**. Hay cinco cosas que suben el índice:
+Por eso **un gol no vale lo mismo en todas partes**. Hay seis cosas que suben el índice:
 
 1. **Marcar mucho por partido.**
 2. **Marcar a rivales que encajan poco.** Un gol a un equipo que casi no encaja en toda su temporada vale
@@ -27,6 +28,8 @@ Por eso **un gol no vale lo mismo en todas partes**. Hay cinco cosas que suben e
 4. **Marcar en un equipo de los de arriba.** Su equipo es de los primeros de su grupo.
 5. **Marcar siendo pequeño.** Vale más si el niño es de los pequeños de su categoría, o si juega con los
    mayores.
+6. **Jugar con los mayores, aunque no marque.** Cada partido en una categoría por encima de la suya cuenta
+   como si hubiera marcado el doble de lo normal en ella (más abajo, «Jugar con los mayores»).
 
 Y hay una corrección para quien ha jugado **pocos partidos**: así, tres goles en un partido no ponen a
 nadie primero.
@@ -43,9 +46,12 @@ La **media de la categoría** es lo que marca un niño normal en un partido de e
 Se calcula con todas las actas: todos los goles (los de verdad, sin el peso del rival) entre todos los
 partidos jugados por todos los niños.
 
-Después se suma todo y se aplica la corrección de los pocos partidos:
+A eso se le suma lo de **los partidos con los mayores** (más abajo), que va en la misma unidad: partidos de
+un niño normal. Después se suma todo y se aplica la corrección de los pocos partidos:
 
-> índice = 100 × (goles que cuentan + 6) ÷ (partidos + 6)
+> índice = 100 × (goles que cuentan + partidos con los mayores que cuentan + 6) ÷ (partidos + 6)
+
+Los partidos con los mayores también van abajo, en «partidos», como todos los demás.
 
 Los **6** son la corrección. Es como si a todos se les sumaran 6 partidos marcando justo la media. Con
 muchos partidos, esos 6 casi no se notan. Con pocos, el índice se queda cerca de 100.
@@ -183,8 +189,51 @@ que los mayores que admite su categoría esa temporada.
 |---|---|
 | De los mayores de la categoría (o más mayor) | × 1,00 |
 | Un año más joven que los mayores (de los pequeños) | × 1,10 |
-| Dos años más joven (juega con los mayores) | × 1,25 |
+| Dos años más joven (juega con los mayores; en juvenil, que admite tres años, aún está en la suya) | × 1,25 |
 | Tres años o más (dos categorías por encima de la suya) | × 1,40 |
+
+Este premio es para sus goles. Los partidos con los mayores, marque o no, cuentan aparte (lo siguiente).
+
+## Jugar con los mayores
+
+Cuando un club sube a un niño a jugar con los de una categoría por encima de la suya, es porque dentro del
+club saben que destaca. Eso cuenta, marque o no.
+
+**Cuándo juega con los mayores:** cuando es más joven que el más joven que admite la categoría esa temporada.
+Un benjamín de primer año (de los pequeños de benjamín) no juega con los mayores: está en su categoría. Uno
+de prebenjamín que juega en benjamín, sí. En juvenil, que admite tres años, los tres están en su categoría.
+
+**Cuánto cuenta cada partido con los mayores**, como si hubiera marcado este número de veces lo normal en esa
+categoría:
+
+| El niño es… | Cada partido cuenta |
+|---|---|
+| Un año más joven que el más joven de la categoría (una categoría por encima de la suya) | 2 |
+| Dos años más joven | 2,5 |
+| Tres años o más | 3 |
+
+Se multiplica, como los goles, por el nivel de la liga, el de la isla y el de su equipo.
+
+**La regla del club:** si el club del equipo con el que juega no tiene esa temporada **ningún equipo de la
+categoría del niño**, cuenta **la mitad**. Lo más probable es que juegue arriba porque no hay otro equipo, no
+porque lo hayan elegido. Cuenta cualquier equipo del club (el A, el B…) que esté en algún grupo de esa
+categoría esa temporada: en su clasificación o en su calendario, aunque aún no haya jugado. También cuenta la
+mitad si el niño no cabe en ninguna categoría (es más pequeño que todas) o si la suya es el miniprebenjamín,
+que la federación no juega.
+
+Los goles que marque con los mayores siguen valiendo como siempre, con su premio por edad: lo de los partidos
+se suma a lo de los goles.
+
+**Ejemplo, con números inventados.** Un niño nacido en 2019 es de prebenjamín en 2026-27. Juega 10 partidos
+con el prebenjamín de su club en una liga normal de Gran Canaria y marca 5 goles (la media de prebenjamín es
+0,5 goles por partido). Y juega 6 partidos con el benjamín de su club, en la Segunda Fase C, sin marcar.
+
+- Sus goles: 5 ÷ 0,5 = 10.
+- Con los mayores: benjamín admite ese año a los de 2017 y 2018, así que es un año más joven: 6 × 2 × 1,05
+  (Segunda Fase C) = 12,6.
+- Índice: 100 × (10 + 12,6 + 6) ÷ (16 + 6) = **130**.
+- Si solo contaran los goles, tendría 100 × (10 + 6) ÷ (16 + 6) = 73: jugar con los mayores le restaba.
+- Si su club no tuviera equipo de prebenjamín, los 6 partidos valdrían 6,3, y el índice sería **101**.
 
 ## Quién sale en cada lista
 
@@ -295,3 +344,10 @@ más. Por eso:
   nivel de la liga.
 - **El año es una estimación.** Un niño mal estimado sale en un año que no es el suyo. Por eso existe la
   marca de año dudoso, y la forma de confirmarlo de arriba.
+- **Un niño que solo ha jugado con los mayores no se distingue de uno de esa edad.** El año se estima por las
+  categorías en las que ha jugado: si no hay más temporadas suyas, la web lo cree de la edad de esa categoría,
+  y sus partidos no cuentan como jugados con los mayores. Lo arreglan sus otras temporadas, la liga de escuelas
+  o confirmar su año.
+- **No se sabe por qué un niño juega arriba.** Se supone que su club lo sube porque destaca. Si su club no
+  tiene equipo de su edad, se cuenta la mitad; pero puede haber otras razones (faltan niños un día, un
+  hermano mayor en el equipo) que las actas no dicen.
