@@ -18,7 +18,8 @@ const text = (h) => s(h).replace(/<[^>]*>/g, ' ').replace(/&quot;/g, '"').replac
 // data-ranking.js: cada año con [entradas en "t", entradas en "h"]. Como hoy: los mayores (2012) solo
 // con trayectoria; los pequeños (2020), solo con esta temporada.
 const RANKING = { temporada: '2026-2027', anios: { 2012: [0, 1], 2017: [1, 1], 2018: [3, 2], 2020: [1, 0] } };
-// [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso]
+// [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso]: las de antes del décimo
+// elemento (los partidos con los mayores), que siguen valiendo.
 const YEARS = {
   2018: {
     t: [
@@ -82,6 +83,35 @@ test('una fila de infantil, cadete o juvenil dice su categoría con el nombre de
   ], h: [] } };
   const out = render({ y: '2011' }, { ranking, years });
   assert.deepEqual(rows(out).map((r) => r[4]), ['Club Uno · Cadete', 'Club Dos · Juvenil', 'Club Tres · Infantil']);
+});
+
+// [.., dudoso, partidos con los mayores]: con alguno, una línea propia debajo del equipo; con 0 o en una entrada
+// de nueve elementos (los datos de antes), nada.
+const UP = {
+  temporada: '2026-2027', anios: { 2017: [4, 0] },
+};
+const UP_YEARS = { 2017: { t: [
+  ['3001', 'ROCA DIAZ, LUIS', 'Club Uno', 'alevin', 12, 10, 6, 210, 0, 7],
+  ['3002', 'SANZ GIL, MARIO', 'Club Dos', 'alevin', 9, 9, 3, 150, 1, 1],
+  ['3003', 'LEON PAZ, ALEX', 'Club Tres', 'benjamin', 10, 8, 5, 120, 0, 0],
+  ['3004', 'VERA SOSA, IKER', 'Club Cuatro', 'benjamin', 8, 8, 4, 110, 0],
+], h: [] } };
+const ups = (out) => [...out.matchAll(/<span class="rank-team">([^<]*)<\/span>(?:<span class="rank-up">([^<]*)<\/span>)?<\/a>/g)]
+  .map((m) => [m[1], m[2] ?? '']);
+
+test('«Con los mayores: 7 partidos» debajo del equipo, solo con partidos con los mayores (singular con 1)', () => {
+  const out = render({ y: '2017' }, { ranking: UP, years: UP_YEARS });
+  assert.deepEqual(ups(out), [
+    ['Club Uno · Alevín', 'Con los mayores: 7 partidos'],
+    ['Club Dos · Alevín', 'Con los mayores: 1 partido'],
+    ['Club Tres · Benjamín', ''],
+    ['Club Cuatro · Benjamín', ''],
+  ]);
+  assert.equal((out.match(/class="rank-up"/g) || []).length, 2);
+  // Dentro del enlace a su ficha, después del equipo; el resto de la fila, igual.
+  assert.match(out, /<a class="rank-link" href="#\/jugador\?id=3001"><span class="rank-line"><span class="rank-name">Luis Roca Diaz<\/span><\/span><span class="rank-team">Club Uno · Alevín<\/span><span class="rank-up">Con los mayores: 7 partidos<\/span><\/a><\/th><td class="sc-goals">6<\/td><td class="rank-pj">12<\/td><td class="rank-tit">10<\/td><td class="rank-idx">210<\/td><\/tr>/);
+  // Las entradas de nueve elementos de siempre, sin ella.
+  assert.doesNotMatch(render({ y: '2018' }), /rank-up|Con los mayores:/);
 });
 
 test('los años, de más joven a más mayor, con el elegido marcado; las dos vistas, con el año', () => {
@@ -171,7 +201,7 @@ test('«Cómo se calcula», bajo la lista, con su texto', () => {
   const out = render({ y: '2018' });
   const how = out.match(/<details class="rank-how"><summary>Cómo se calcula<\/summary><p>([^<]+)<\/p><\/details>/);
   assert.ok(how, 'falta el desplegable');
-  assert.equal(how[1], 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.');
+  assert.equal(how[1], 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cada partido que juega por encima de su categoría cuenta aunque no marque, porque su club lo sube cuando destaca; cuenta la mitad si su club no tiene equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.');
   assert.ok(out.indexOf('rank-how') > out.indexOf('</table>'));
   // También con la lista vacía.
   assert.match(render({ y: '2012' }), /<summary>Cómo se calcula<\/summary>/);
@@ -256,7 +286,8 @@ test('con el router: desde «Más» de Explorar se abre con una entrada nueva; c
 test('el CSS: solo clases que existen; a 320 px se quitan partidos y titularidades; los años se deslizan en su fila', () => {
   const rules = cssRules();
   // (La caja de error es la de shell.js, la de todas las pantallas.)
-  const out = [render({ y: '2018' }), render({ y: '2012' }), render({ y: '2008' }), render({}, { ranking: { temporada: null, anios: {} } })].join('');
+  const out = [render({ y: '2018' }), render({ y: '2012' }), render({ y: '2008' }), render({}, { ranking: { temporada: null, anios: {} } }),
+    render({ y: '2017' }, { ranking: UP, years: UP_YEARS })].join('');
   const used = new Set(out.match(/class="[^"]+"/g).flatMap((m) => m.slice(7, -1).split(/\s+/)));
   assert.deepEqual([...used].filter((c) => !rules.classes.has(c)), []);
   const narrow = rules.filter((r) => r.media && /max-width:\s*479\.98px/.test(r.media) && /\.rank-pj/.test(r.selector) && /\.rank-tit/.test(r.selector));
@@ -264,6 +295,10 @@ test('el CSS: solo clases que existen; a 320 px se quitan partidos y titularidad
   const decl = (sel) => rules.filter((r) => r.media === null && r.selector.split(/\s*,\s*/).includes(sel)).map((r) => r.body).join(';');
   assert.match(decl('.rank-link'), /min-height:\s*44px/);
   assert.match(decl('.rank-name'), /text-overflow:\s*ellipsis/);
+  // «Con los mayores», en su línea, sobria como la del equipo, y sin ensanchar la tabla en un móvil.
+  assert.match(decl('.rank-up'), /text-overflow:\s*ellipsis/);
+  assert.match(decl('.rank-up'), /white-space:\s*nowrap/);
+  assert.match(decl('.rank-up'), /color:\s*var\(--/);
   assert.match(decl('.rank-how summary'), /min-height:\s*44px/);
   assert.match(decl('.group-scroll'), /overflow-x:\s*auto/, 'la fila de años se desliza, no la página');
   // Colores solo de las variables de acta.css.

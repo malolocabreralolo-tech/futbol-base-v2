@@ -1,6 +1,6 @@
 // Pantalla «Los mejores de cada año», `#/ranking?y&v`: los niños de un año de nacimiento, ordenados por el
 // índice de scripts/ranking.py (los goles por partido frente a la media de su categoría, con el nivel de la
-// liga y la edad; docs/ranking.md), esta temporada (v sin escribir) o en toda su trayectoria (v=h). La web
+// liga y la edad, y los partidos jugados con los mayores; docs/ranking.md), esta temporada (v sin escribir) o en toda su trayectoria (v=h). La web
 // no calcula nada: pinta data-ranking.js (qué años hay y cuántos niños tiene cada vista) y
 // data-ranking-<año>.js (las dos listas del año), que pide needs, perezosos (la portada no los carga). Sin
 // `y`, el año más reciente que tenga a alguien en la vista. Cuelga de Explorar («Más») y de la ficha del
@@ -19,7 +19,7 @@ const viewOf = (params) => (params && params.v === 'h' ? 'h' : 't');
 const otherView = (v) => (v === 'h' ? 't' : 'h');
 const hrefFor = (y, v) => routeHref('ranking', { y: y || '', v: v === 'h' ? 'h' : '' });
 
-const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.';
+const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cada partido que juega por encima de su categoría cuenta aunque no marque, porque su club lo sube cuando destaca; cuenta la mitad si su club no tiene equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.';
 
 // Los años de data-ranking.js, de más joven a más mayor: [{ year, t, h }], con cuántos tiene cada vista.
 function yearsOf(ranking) {
@@ -70,12 +70,21 @@ function yearStrip(years, year, v) {
   return html`<nav class="group-strip" aria-label="Año de nacimiento"><div class="group-scroll">${chips}</div></nav>`;
 }
 
+// «Con los mayores: 7 partidos» («1 partido»): los partidos que ha jugado por encima de su categoría (el
+// décimo elemento de la entrada). Sin ninguno, o en una entrada de nueve (los datos de antes), nada.
+function upLine(up) {
+  const n = Number(up);
+  if (!Number.isInteger(n) || n <= 0) return '';
+  return html`<span class="rank-up">Con los mayores: ${n} ${n === 1 ? 'partido' : 'partidos'}</span>`;
+}
+
 // Un niño: su puesto, su nombre (a su ficha) con la marca del año dudoso (puede ser de dos años y sale en
-// los dos; la entrada no trae cuáles), su equipo y categoría debajo, y a la derecha goles, partidos, de
-// titular y el índice. Partidos y titularidades, solo desde 480 px (acta.css).
+// los dos; la entrada no trae cuáles), su equipo y categoría debajo (y, si ha jugado con los mayores, cuántos
+// partidos, en otra línea), y a la derecha goles, partidos, de titular y el índice. Partidos y titularidades,
+// solo desde 480 px (acta.css).
 function rankRow(entry, i) {
-  const [key, name, team, cat, pj, tit, goals, index, doubtful] = entry;
-  const inner = html`<span class="rank-line"><span class="rank-name">${playerName(name)}</span>${doubtful ? html` <span class="rank-mark">año dudoso</span>` : ''}</span><span class="rank-team">${[team, cat ? categoryName(cat) : ''].filter(Boolean).join(' · ')}</span>`;
+  const [key, name, team, cat, pj, tit, goals, index, doubtful, up] = entry;
+  const inner = html`<span class="rank-line"><span class="rank-name">${playerName(name)}</span>${doubtful ? html` <span class="rank-mark">año dudoso</span>` : ''}</span><span class="rank-team">${[team, cat ? categoryName(cat) : ''].filter(Boolean).join(' · ')}</span>${upLine(up)}`;
   const href = playerHref(key);
   const who = href ? html`<a class="rank-link" href="${href}">${inner}</a>` : html`<span class="rank-link">${inner}</span>`;
   return html`<tr><td class="st-pos">${i + 1}</td><th scope="row" class="rank-player">${who}</th><td class="sc-goals">${goals}</td><td class="rank-pj">${pj}</td><td class="rank-tit">${tit}</td><td class="rank-idx">${index}</td></tr>`;
