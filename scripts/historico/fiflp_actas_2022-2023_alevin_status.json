@@ -1,0 +1,39 @@
+{
+ "formato": 2,
+ "season": "2022-2023",
+ "enumerated": 553,
+ "in_raw": 229,
+ "fetched": 229,
+ "pending": 325,
+ "actas_por_leer": 324,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 1,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "1086": {
+   "grupos": [
+    [
+     "135827",
+     "GRUPO 1"
+    ],
+    [
+     "136133",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1088": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 306,
+  "servidas": 300
+ },
+ "parada": "freno"
+}
