@@ -753,6 +753,11 @@ def _fp_goal_entries(conn, category=None):
     if not (_has_table(conn, "fp_goals") and _has_table(conn, "fp_matches")):
         return []
     where, args = _category_filter(category)
+    # Los partidos sin cronología del portal antiguo, con NOT IN y no con un NOT EXISTS correlacionado: goals no
+    # tiene índice por match_id y SQLite recorre matches entera, así que el NOT EXISTS leía goals entera por cada
+    # partido de la base (~45 s cada llamada con la base de hoy, cuatro llamadas por pasada, y creciendo con cada
+    # temporada de actas); el NOT IN la lee una vez. El mismo resultado: m.id nunca es NULL y los NULL de
+    # goals.match_id se quedan fuera (con uno dentro, NOT IN no dejaría pasar ningún partido).
     rows = conn.execute(
         f"""SELECT m.id, h.name, a.name, m.home_score, m.away_score, s.name, g.code, f.fp_id, m.cod_acta,
                   m.home_team_id
@@ -761,7 +766,7 @@ def _fp_goal_entries(conn, category=None):
            JOIN seasons s ON s.id = g.season_id
            JOIN teams h ON h.id = m.home_team_id JOIN teams a ON a.id = m.away_team_id
            WHERE m.home_score IS NOT NULL AND m.away_score IS NOT NULL
-             AND NOT EXISTS (SELECT 1 FROM goals x WHERE x.match_id = m.id)
+             AND m.id NOT IN (SELECT match_id FROM goals WHERE match_id IS NOT NULL)
              AND {where}
            ORDER BY m.id""", args).fetchall()
     pairs = []
