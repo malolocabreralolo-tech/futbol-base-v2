@@ -201,7 +201,9 @@ test('jugadoresShard da lo mismo que identidad.trozo con 200 claves de identidad
 });
 
 // Una ficha unida, con su alias en otro trozo: la del id de la federación (ID), que fue SIN_ID la temporada
-// anterior (unida por nombre) y que tuvo otro id de un solo uso (ALIAS_UN_USO, unido por equipo).
+// anterior (unida por nombre) y que tuvo otro id de un solo uso (ALIAS_UN_USO, unido por equipo). UNIDA es
+// como la publicaban los datos de antes (una fila por identidad, grupo y equipo); UNIDA_HOY, como hoy
+// (generate_js._juntar_filas: una por temporada, grupo y equipo, con los partidos unidos).
 const ALIAS_UN_USO = '55181090';
 const OTRA = 'n0k3z9q2b0';
 const UNIDA = {
@@ -214,6 +216,14 @@ const UNIDA = {
   ],
   h: [[OTRA, 'Guayarmina', '2025-2026'], ['900001', 'UD Guía', '2023-2024']],
   al: [SIN_ID, ALIAS_UN_USO],
+};
+const UNIDA_HOY = {
+  ...UNIDA,
+  c: [
+    ['2024-2025', 'PGC2', 'Las Mesas Hu.', 12, 10, 3, 1, 0, 1, 'n', 12],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 21, 18, 8, 0, 0, 1, 'e', 1],
+    ['2025-2026', 'BCB1', 'Las Mesas Hu.', 2, 2, 0, 0, 0, 1, 'c', 2],
+  ],
 };
 const shardsWith = (entries) => {
   const out = {};
@@ -235,19 +245,24 @@ test('los alias de la prueba caen en otro trozo que su ficha', () => {
   assert.notEqual(jugadoresShard(ALIAS_UN_USO), jugadoresShard(ID));
 });
 
-test('ficha unida: cada fila unida dice por qué; ninguna se suma a otra; las otras fichas del mismo nombre al pie', () => {
-  const out = s(screen.render(ctxShards({ id: ID }, shardsWith({ [ID]: UNIDA }))));
+// Las filas de la trayectoria: [equipo, detalle, goles, partidos] de cada una (el «Resumen» usa las mismas
+// clases: lo de después de «Trayectoria»).
+const careerRows = (out) => [...out.slice(out.indexOf('Trayectoria')).matchAll(
+  /<a class="traj-row" href="#\/equipo[^"]*"><span class="traj-team">([^<]+)<\/span><span class="traj-group">([^<]+)<\/span><span class="traj-pos">([^<]+)<\/span><span class="traj-pts">([^<]+)<\/span><\/a>/g)].map(m => m.slice(1));
+
+test('ficha unida: una fila por temporada, grupo y equipo, que dice la unión una vez; con los datos de hoy y con los de antes, igual; las otras fichas del mismo nombre al pie', () => {
+  const out = s(screen.render(ctxShards({ id: ID }, shardsWith({ [ID]: UNIDA_HOY }))));
   assert.match(out, /<h1>Leyre Serrano Dominguez<\/h1>/);
   assert.match(out, /2 temporadas · 35 partidos · 11 goles/);
-  // Las filas de la trayectoria (el «Resumen» de antes usa las mismas clases).
-  const career = out.slice(out.indexOf('Trayectoria'));
-  const groups = [...career.matchAll(/<span class="traj-group">([^<]+)<\/span>/g)].map(m => m[1]);
-  assert.deepEqual(groups.slice(0, 4), [
-    'Prebenjamín, Grupo 2 de Gran Canaria · 18 de titular',
-    'Prebenjamín, Grupo 2 de Gran Canaria · unido por nombre (mismo equipo y temporada)',
-    'BCB1 · 2 de titular · unido por nombre (mismo club)',
-    'Prebenjamín, Grupo 2 de Gran Canaria · 10 de titular · 1 amarilla · unido por nombre',
+  assert.match(out, /<h3 class="traj-season">2025\/26 · 23 partidos · 8 goles<\/h3>/);
+  // Con partidos de la principal y de una unida, cuántos son los unidos; todos unidos, como siempre.
+  assert.deepEqual(careerRows(out), [
+    ['Las Mesas Hu.', 'Prebenjamín, Grupo 2 de Gran Canaria · 18 de titular · 1 partido unido por nombre (mismo equipo y temporada)', '8 goles', '21 partidos'],
+    ['Las Mesas Hu.', 'BCB1 · 2 de titular · unido por nombre (mismo club)', 'sin goles', '2 partidos'],
+    ['Las Mesas Hu.', 'Prebenjamín, Grupo 2 de Gran Canaria · 10 de titular · 1 amarilla · unido por nombre', '3 goles', '12 partidos'],
   ]);
+  // Los datos de antes (una fila por identidad): la web nueva los junta igual (durante un despliegue conviven).
+  assert.equal(s(screen.render(ctxShards({ id: ID }, shardsWith({ [ID]: UNIDA })))), out);
   assert.doesNotMatch(out, /En las actas figura solo con este nombre/);
   // Al pie, las otras fichas del mismo nombre: cada una a su ficha, con su último equipo y temporada.
   const at = out.indexOf('Otras fichas con este mismo nombre');
@@ -381,11 +396,39 @@ test('plantilla: agrupa por la clave de la ficha (dos niños con el mismo nombre
   assert.deepEqual(playerMatches(lineups, { group, team: 'A', player: 'DANIEL', id: SIN_ID }).map(x => x.goals), [1, 2]);
 });
 
-test('fila unida sin motivo conocido: «unido por nombre», como las demás', () => {
+test('fila unida sin motivo conocido: «unido por nombre», como las demás (y dos así, una fila)', () => {
   const entry = { n: 'RUIZ, LEO', c: [['2025-2026', 'PG2', 'Las Mesas Hu.', 1, 0, 0, 0, 0, 1], ['2025-2026', 'PG2', 'Las Mesas Hu.', 1, 0, 0, 0, 0, 1, 'x']] };
   const out = s(screen.render(ctxShards({ id: SIN_ID }, shardsWith({ [SIN_ID]: entry }))));
   const groups = [...out.matchAll(/<span class="traj-group">([^<]+)<\/span>/g)].map(m => m[1]);
-  assert.deepEqual(groups, ['Prebenjamín, Grupo 2 de Gran Canaria · unido por nombre', 'Prebenjamín, Grupo 2 de Gran Canaria · unido por nombre']);
+  assert.deepEqual(groups, ['Prebenjamín, Grupo 2 de Gran Canaria · unido por nombre']);
+  // Los datos de hoy: sin motivo conocido, null.
+  const today = { n: 'RUIZ, LEO', c: [['2025-2026', 'PG2', 'Las Mesas Hu.', 2, 0, 0, 0, 0, 1, null, 2]] };
+  assert.equal(s(screen.render(ctxShards({ id: SIN_ID }, shardsWith({ [SIN_ID]: today })))), out);
+});
+
+// Varias identidades en el mismo grupo y equipo, con dos motivos distintos: con goles y partidos de la
+// principal (2025-26) y sin goles ni principal (2024-25). Una fila cada una, que dice los motivos distintos
+// una vez; los datos de antes (cuatro filas en 2025-26 y dos en 2024-25) dan lo mismo.
+test('varias identidades en el mismo grupo y equipo, con dos motivos: una fila, los motivos distintos una vez', () => {
+  const today = { n: 'MORA, NOE', c: [
+    ['2024-2025', 'PGC2', 'Las Mesas Hu.', 3, 1, 0, 0, 0, 1, 'e', 3, ['e', 'n']],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 14, 10, 5, 1, 0, 1, 'e', 4, ['e', 'c']],
+  ] };
+  const before = { n: 'MORA, NOE', c: [
+    ['2024-2025', 'PGC2', 'Las Mesas Hu.', 1, 0, 0, 0, 0, 1, 'n'],
+    ['2024-2025', 'PGC2', 'Las Mesas Hu.', 2, 1, 0, 0, 0, 1, 'e'],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 10, 8, 3, 1, 0],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 1, 1, 0, 0, 0, 1, 'e'],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 2, 1, 2, 0, 0, 1, 'c'],
+    ['2025-2026', 'PG2', 'Las Mesas Hu.', 1, 0, 0, 0, 0, 1, 'e'],
+  ] };
+  const out = s(screen.render(ctxShards({ id: ID }, shardsWith({ [ID]: today }))));
+  assert.deepEqual(careerRows(out), [
+    ['Las Mesas Hu.', 'Prebenjamín, Grupo 2 de Gran Canaria · 10 de titular · 1 amarilla · 4 partidos unidos por nombre (mismo equipo y temporada; mismo club)', '5 goles', '14 partidos'],
+    ['Las Mesas Hu.', 'Prebenjamín, Grupo 2 de Gran Canaria · 1 de titular · unido por nombre (mismo equipo y temporada; único con ese nombre)', 'sin goles', '3 partidos'],
+  ]);
+  assert.match(out, /2 temporadas · 17 partidos · 5 goles/);
+  assert.equal(s(screen.render(ctxShards({ id: ID }, shardsWith({ [ID]: before })))), out);
 });
 
 test('título de la pestaña: el nombre del jugador; sin jugador, el de la pantalla (null)', () => {
