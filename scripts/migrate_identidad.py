@@ -945,7 +945,8 @@ def medida_fichas(conn) -> dict:
         out["fichas con id" if con_id else "fichas sin ningún id"] += 1
         todas = [v for m in miembros for v in vistas.get(m, ())]
         edad = _edad_imposible(todas)
-        if edad or not compatibles(todas):
+        # Cada identidad, su grupo: el solape propio de un id no es imposible (identidad.compatibles).
+        if edad or not compatibles(*(vistas.get(m, ()) for m in miembros)):
             out["imposibles por edad" if edad else "imposibles por solape"] += 1
             imposibles.append((principal, "edad" if edad else "solape", miembros, todas, con_id))
     if "team_id" in tiene:

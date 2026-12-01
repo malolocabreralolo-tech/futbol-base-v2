@@ -193,8 +193,10 @@ def _se_cruzan(a_ini, a_fin, b_ini, b_fin) -> bool:
 class _Ficha:
     """Lo que se mira de un conjunto de identidades para saber si cabe con otro. veta: las identidades que
     salieron en la misma alineación que alguna de las suyas (otro niño, seguro). sola: separada a mano
-    (scripts/identidad_separadas.json), no cabe con ninguna."""
-    __slots__ = ("miembros", "con_id", "asentada", "ordinal", "lo", "hi", "tramos", "solape", "veta", "sola")
+    (scripts/identidad_separadas.json), no cabe con ninguna. ya: los pares de clubes que ya juegan a la vez dentro de
+    una de sus identidades (solape propio: un id en dos clubes a la vez es el mismo niño, seguro; casi siempre el
+    mismo club escrito de dos maneras o un convenio), que no son un solape imposible al unirla con otra."""
+    __slots__ = ("miembros", "con_id", "asentada", "ordinal", "lo", "hi", "tramos", "solape", "ya", "veta", "sola")
 
     def __init__(self, miembros, vistas, con_id=False, ordinal=False, veta=(), sola=False, asentada=None):
         self.miembros = list(miembros)
@@ -206,26 +208,35 @@ class _Ficha:
         self.lo, self.hi = -_INF, _INF
         self.tramos = {}            # (anio, nivel) -> [(club, primera, ultima)]
         self.solape = False
+        self.ya = {}                # (anio, nivel) -> {frozenset de dos clubes que ya se cruzan}
         for anio, nivel, equipo, ini, fin, _ in vistas:
             if nivel in _EDAD:
                 lo, hi = intervalo(anio, nivel)
                 self.lo, self.hi = max(self.lo, lo), min(self.hi, hi)
             tramo = (club(equipo or ""), ini, fin)
             otros = self.tramos.setdefault((anio, nivel), [])
-            if any(c != tramo[0] and _se_cruzan(i, f, ini, fin) for c, i, f in otros):
-                self.solape = True
+            for c, i, f in otros:
+                if c != tramo[0] and _se_cruzan(i, f, ini, fin):
+                    self.solape = True
+                    self.ya.setdefault((anio, nivel), set()).add(frozenset((c, tramo[0])))
             otros.append(tramo)
 
     def cabe_con(self, otra) -> bool:
-        if self.sola or otra.sola or self.solape or otra.solape or max(self.lo, otra.lo) > min(self.hi, otra.hi):
+        """Edad, juntas, separadas a mano y el solape que crearía la unión: dos clubes a la vez en la misma
+        temporada y categoría, uno de cada ficha, salvo que ese par de clubes ya se cruce dentro de una de las dos
+        (su solape propio, `ya`: no lo crea la unión). El solape propio de una ficha no le impide unirse (hasta el
+        1/12/2026, sí: una ficha con un id en dos clubes a la vez no juntaba nada)."""
+        if self.sola or otra.sola or max(self.lo, otra.lo) > min(self.hi, otra.hi):
             return False
         if (self.veta and not self.veta.isdisjoint(otra.miembros)) or \
                 (otra.veta and not otra.veta.isdisjoint(self.miembros)):
             return False
         menor, mayor = sorted((self.tramos, otra.tramos), key=len)
         for clave, tramos in menor.items():
+            conocidos = self.ya.get(clave, set()) | otra.ya.get(clave, set())
             for c, i, f in mayor.get(clave, ()):
-                if any(c != c2 and _se_cruzan(i, f, i2, f2) for c2, i2, f2 in tramos):
+                if any(c != c2 and frozenset((c, c2)) not in conocidos and _se_cruzan(i, f, i2, f2)
+                       for c2, i2, f2 in tramos):
                     return False
         return True
 
@@ -236,16 +247,32 @@ class _Ficha:
         self.ordinal = self.ordinal or otra.ordinal
         self.lo, self.hi = max(self.lo, otra.lo), min(self.hi, otra.hi)
         self.veta |= otra.veta
+        for clave, pares in otra.ya.items():
+            self.ya.setdefault(clave, set()).update(pares)
         for clave, tramos in otra.tramos.items():
             self.tramos.setdefault(clave, []).extend(tramos)
 
 
 def compatibles(*grupos_de_vistas) -> bool:
     """¿Pueden ser del mismo niño todas estas vistas? (a) los intervalos de edad de todas se cruzan y
-    (b) no hay solape imposible: misma temporada y categoría, dos clubes, fechas que se cruzan."""
-    todas = [vista for grupo in grupos_de_vistas for vista in grupo]
-    ficha = _Ficha((), todas)
-    return not ficha.solape and ficha.lo <= ficha.hi
+    (b) no hay solape imposible: misma temporada y categoría, dos clubes, fechas que se cruzan, de dos grupos
+    distintos, salvo que ese par de clubes ya se cruce dentro de un grupo (cada grupo, las vistas de una identidad o
+    de una ficha: su solape propio, como en _Ficha.cabe_con). Un solo grupo no tiene solape imposible."""
+    fichas = [_Ficha((), grupo) for grupo in grupos_de_vistas]
+    if max((f.lo for f in fichas), default=-_INF) > min((f.hi for f in fichas), default=_INF):
+        return False
+    conocidos = {}
+    for f in fichas:
+        for clave, pares in f.ya.items():
+            conocidos.setdefault(clave, set()).update(pares)
+    for n, f in enumerate(fichas):
+        for g in fichas[n + 1:]:
+            for clave, tramos in f.tramos.items():
+                for c, i, fin in g.tramos.get(clave, ()):
+                    if any(c != c2 and frozenset((c, c2)) not in conocidos.get(clave, ()) and _se_cruzan(i, fin, i2, f2)
+                           for c2, i2, f2 in tramos):
+                        return False
+    return True
 
 
 # ---------------------------------------------------------------------------

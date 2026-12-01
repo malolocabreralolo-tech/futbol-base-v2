@@ -134,6 +134,11 @@ def test_compatibles_por_edad_y_solape():
     assert compatibles([v(2024, PRE, "Arucas")], [v(2024, PRE, "Arucas B")])
     # Sin fechas no se puede descartar el cruce: no se une.
     assert not compatibles([(2024, PRE, "Arucas", None, None, 3)], [v(2024, PRE, "Teror")])
+    # El solape propio de un grupo (un id en dos clubes a la vez) no es imposible, ni con otro grupo de uno de esos
+    # dos clubes; con un tercer club a la vez, sí.
+    nino = [v(2024, PRE, "Las Longueras"), v(2024, PRE, "Longueras B")]
+    assert compatibles(nino) and compatibles(nino, [v(2024, PRE, "Longueras B", n=1)])
+    assert not compatibles(nino, [v(2024, PRE, "Teror")])
 
 
 # Clave pública y trozo. TABLA_CLAVES es la que copia la prueba de Node:
@@ -581,6 +586,30 @@ def test_un_club_de_nombre_generico_es_un_club():
     ben = ident(4, "ROSALES DIAZ, TEO#300004", 300004, v(2026, BEN, "Atlético B", n=1))
     r = resolver([pre, ben, otro_lado(5, "ROSALES DIAZ, TEO", 300005)], unir_cortos_en_club=True)
     assert r[3] == (4, "club") and r[4] == (4, None)
+
+
+def test_el_solape_propio_de_un_id_no_bloquea_sus_uniones():
+    """El caso real (1/12/2026): un id juega en cadete en «Las Longueras» y en «Longueras B» a la vez (dos clubes
+    para identidad.club: el mismo club escrito de dos maneras). Es el mismo niño, seguro: ese solape no le impide
+    juntar su id de un solo uso de benjamín (U0), ni la sin id de un partido en uno de sus dos equipos."""
+    nino = ident(1, "SOSA VEGA, ANA#300001", 300001, v(2019, BEN, "Yoñé", n=5),
+                 v(2026, 5, "Las Longueras", ini="2026-10-17", fin="2026-10-17", n=1),
+                 v(2026, 5, "Longueras B", ini="2026-09-19", fin="2026-11-28", n=8))
+    un_uso = ident(2, "SOSA VEGA, ANA#300002", 300002, v(2019, BEN, "Yoñé", n=1))
+    sin = ident(3, "SOSA VEGA, ANA", None, v(2026, 5, "Longueras B", ini="2026-11-21", fin="2026-11-21", n=1))
+    r = resolver([nino, un_uso, sin], unir_cortos_en_club=True)
+    assert r == {1: (1, None), 2: (1, "equipo"), 3: (1, "equipo")}
+
+
+def test_el_solape_que_crearia_la_union_si_la_bloquea():
+    # El mismo niño en dos clubes a la vez (lo dice su id); la sin id de un tercer club a la vez, no: ese par de
+    # clubes no lo trae ninguna de las dos (ni por U2, la única otra ficha de ese nombre).
+    nino = ident(1, "SOSA VEGA, ANA#300001", 300001, v(2026, 5, "Las Longueras", n=3), v(2026, 5, "Longueras B", n=8))
+    otra = ident(2, "SOSA VEGA, ANA", None, v(2026, 5, "Arucas", n=6))
+    assert len(fichas(resolver([nino, otra], unir_cortos_en_club=True))) == 2
+    # Y lo de antes sigue igual: sin solape propio, dos clubes a la vez no se unen.
+    solo = ident(1, "SOSA VEGA, ANA#300001", 300001, v(2026, 5, "Longueras B", n=8))
+    assert len(fichas(resolver([solo, otra], unir_cortos_en_club=True))) == 2
 
 
 def test_u0_club_dos_sin_id_en_x_y_x_b_son_una():

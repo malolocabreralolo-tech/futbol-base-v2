@@ -217,8 +217,9 @@ def test_ninguna_ficha_imposible_ni_dos_ids_nuevos_juntos(fabricadas):
     """(b) Con el EN_WEB de después: ninguna ficha junta dos identificadores que con el de antes estaban en fichas
     distintas (los «ids de un solo uso» que ya juntaba la U0 de hoy siguen como estaban), ni tiene un intervalo de
     edad vacío, ni dos categorías no contiguas en una temporada; y ninguna de dos o más identidades (las que junta
-    el resolvedor) es incompatible (identidad.compatibles de todas sus vistas: la edad y el solape de clubes). De
-    una identidad sola, lo que no es del resolvedor no se mira: su solape (una fila con id en dos clubes a la vez la
+    el resolvedor) es incompatible (identidad.compatibles de las vistas de sus identidades: la edad y el solape de
+    clubes entre dos de ellas, que no traiga ya una sola). De una identidad sola, lo que no es del resolvedor no se
+    mira: su solape (una fila con id en dos clubes a la vez la
     misma temporada: la base real tiene ~90 desde antes de la parte E), lo que ya era imposible solo con
     prebenjamín, benjamín y alevín, y la fila «sin nombre publicado» (identidad._fuera: no es un niño). Solo las fichas
     con filas de los grupos fabricados: lo demás es lo de hoy, que no cambia (las demás pruebas de este fichero)."""
@@ -237,7 +238,8 @@ def test_ninguna_ficha_imposible_ni_dos_ids_nuevos_juntos(fabricadas):
         vistas = [v for i in miembros for v in i.vistas]
         lo, hi = _edad(vistas)
         ya_antes = _edad([v for v in vistas if v[1] not in NIVELES_NUEVOS])
-        if (len(miembros) > 1 and not compatibles(vistas)) or (lo > hi and ya_antes[0] <= ya_antes[1]):
+        if (len(miembros) > 1 and not compatibles(*(i.vistas for i in miembros))) or \
+                (lo > hi and ya_antes[0] <= ya_antes[1]):
             vacias.append(p)
         por_temporada = {}
         for anio, nivel, *_ in vistas:
