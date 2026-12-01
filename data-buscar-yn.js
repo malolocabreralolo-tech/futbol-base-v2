@@ -1,1 +1,1 @@
-const BUSCAR_YN = [["220468","CUESTA YNCHAUSTI, ENEKO","Muelle Grande","2023-2024",[2012,2013]]];
+const BUSCAR_YN = [["220468","CUESTA YNCHAUSTI, ENEKO","Muelle Grande","2023-2024",[2012]]];
