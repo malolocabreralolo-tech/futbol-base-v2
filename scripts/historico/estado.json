@@ -2936,12 +2936,28 @@
     "actas:2022-2023:alevin"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-01T15:39:35+00:00",
+   "mb_antes": 71.59,
+   "mb_despues": 75.031,
+   "motivo": "",
+   "segundos": 73.1,
+   "trabajos": [
+    "actas:2021-2022:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
   "actas:2021-2022:alevin": {
-   "actualizado": "2026-12-01T15:28:39+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-01T15:39:35+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2021-2022_alevin_index.json": "8f70e1deba1b57a74b8b992b95c0dd60cb6ecca9",
+    "fiflp_actas_2021-2022_alevin_raw.json": "3947d183c2b4c4d4ac636ae51014acafb27336a5",
+    "fiflp_actas_2021-2022_alevin_status.json": "16032e52f90afd3138766e27b5afd132d561980c"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
