@@ -33,13 +33,17 @@ Por eso **un gol no vale lo mismo en todas partes**. Hay seis cosas que suben el
    como si hubiera marcado el doble de lo normal en ella; y cada partido de primer año en el equipo de los
    mayores de su categoría, como si hubiera marcado lo normal (más abajo, «Jugar con los mayores»).
 
-Y hay una corrección para quien ha jugado **pocos partidos**: así, tres goles en un partido no ponen a
-nadie primero.
+Y dos frenos:
+
+- **Como mucho 4 goles de un mismo partido** cuentan en el índice: los de más en una goleada no suman (más abajo,
+  «Las goleadas»). La columna «Goles» enseña todos.
+- Una corrección para quien ha jugado **pocos partidos**: así, tres goles en un partido no ponen a nadie primero.
+  En «toda su trayectoria» es más fuerte que en «esta temporada».
 
 ## La fórmula, con un ejemplo
 
-Primero, cada gol se multiplica por **el peso de su rival** en ese partido (la tabla de más abajo). La suma
-son sus **goles por rival**. Después, para cada temporada y cada grupo en el que ha jugado el niño:
+Primero, de cada partido se toman **como mucho 4 goles** y cada uno se multiplica por **el peso de su rival** en
+ese partido (la tabla de más abajo). La suma son sus **goles por rival**. Después, para cada temporada y cada grupo en el que ha jugado el niño:
 
 > goles que cuentan = goles por rival ÷ media de la categoría × nivel de la liga × nivel de la isla × nivel
 > del equipo × premio por edad
@@ -56,7 +60,8 @@ un niño normal. Después se suma todo y se aplica la corrección de los pocos p
 Los partidos con los mayores también van abajo, en «partidos», como todos los demás.
 
 Los **6** son la corrección. Es como si a todos se les sumaran 6 partidos marcando justo la media. Con
-muchos partidos, esos 6 casi no se notan. Con pocos, el índice se queda cerca de 100.
+muchos partidos, esos 6 casi no se notan. Con pocos, el índice se queda cerca de 100. En **toda su
+trayectoria** no son 6 sino **20** (más abajo, «Los pocos partidos en toda su trayectoria»).
 
 **Ejemplo, con números inventados.** Un niño nacido en 2017 juega en benjamín la temporada 2025-26, en la
 Segunda Fase B de Gran Canaria, en el equipo que va primero de su grupo. Juega 20 partidos y marca 15
@@ -77,6 +82,64 @@ goles en 3 partidos a rivales normales:
 - Índice: 100 × (12,3 + 6) ÷ (3 + 6) = **203**.
 
 Marca muchísimo por partido, pero ha jugado tan poco que la corrección lo frena.
+
+## Las goleadas: como mucho 4 goles de un partido
+
+Al principio de la temporada casi todos los partidos son de la primera fase, que mezcla equipos de niveles muy
+distintos, y hay goleadas de 15-0 o 26-0. Un gol a un rival que lo encaja todo vale la mitad (el peso del rival,
+más abajo), pero eso no bastaba: un niño con 40 goles en 9 partidos, 33 de ellos en cuatro goleadas, era el 1.º
+de su año. Por eso **de cada partido cuentan como mucho 4 goles** para el índice (`ranking.TOPE_GOLES_PARTIDO`). Los
+de más no suman. La columna «Goles» de la lista sigue enseñando todos, y la media de la categoría se sigue
+calculando con todos: un niño normal no marca más de 4 en un partido, así que 100 sigue siendo la media.
+
+**Ejemplo, con números inventados.** Un niño marca en seis partidos 7, 2, 4, 5, 0 y 0 goles (18): los 7 a un rival
+que lo encaja todo (× 0,5), los 2 al que menos encaja (× 1,5) y los demás a rivales normales. Sin tope, sus goles
+por rival serían 7 × 0,5 + 2 × 1,5 + 4 + 5 = 15,5; con él, 4 × 0,5 + 2 × 1,5 + 4 + 4 = **13**. Con una media de
+0,5 en benjamín y siendo de los mayores, en una liga normal, su índice de esta temporada pasa de 100 × (31 + 6) ÷ 12
+= 308 a 100 × (26 + 6) ÷ 12 = **267**.
+
+**La medida** (base del 1 de diciembre de 2026): el tope deja fuera el **1,5 %** de los goles (3.247 de 221.083; el
+2 % de los de esta temporada) y toca a 1.194 fichas. De los 250 puestos de los 10 primeros de las 25 listas, 45 eran
+de niños con la mitad o más de sus goles en partidos ganados por 10 o más:
+
+| Tope | De esos 45, siguen en su top 10 | Niños que entran en las listas de 100 | De los 141 puestos del top 10 de quien marca repartido, salen |
+|---|---|---|---|
+| 3 | 31 | 101 (hasta 10 en una) | 11 |
+| **4** | **34** | **41 (hasta 5)** | **5** |
+| 5 | 39 | 14 (hasta 2) | 3 |
+| 6 | 41 | 7 (hasta 1) | 2 |
+| Sin tope, con el peso mínimo del rival en 0,35 en vez de 0,5 | 44 | 25 (hasta 3) | 0 |
+| 4 y 0,35 | 34 | 53 (hasta 5) | 5 |
+
+«Marca repartido»: menos de la cuarta parte de sus goles en partidos ganados por 10 o más. Con 4, los 5 que salen
+tienen partidos de cinco goles o más (uno, 15 goles de más con partidos de hasta 9). Los 34 que siguen bajan de
+índice: el 1.º de 2014 en esta temporada, de 1.342 a 987. Siguen arriba porque también marcan mucho en los partidos
+normales: el tope quita lo que sobra de las goleadas, no a quien las gana. Bajar el peso mínimo del rival casi no
+cambia nada (solo saca a 1 de los 45), por eso se queda en 0,5.
+
+## Los pocos partidos en toda su trayectoria
+
+En «esta temporada» todos llevan pocos partidos (el 1 de diciembre, de 3 a 18) y la corrección es de 6. En «toda su
+trayectoria» se juntan niños de 10 partidos y de más de 100, y con 6 un niño con 16 partidos salía primero por
+delante de otros con 111 y 148. Por eso ahí la corrección es de **20 partidos** (`ranking.PRUDENCIA_TRAYECTORIA`).
+
+**Ejemplo, con números inventados** (benjamín, media 0,5, de los mayores, liga normal): uno marca 32 goles en 16
+partidos (2 por partido) y otro 165 en 110 (1,5 por partido).
+
+| | 16 partidos, 32 goles | 110 partidos, 165 goles |
+|---|---|---|
+| Con 6 | 100 × (64 + 6) ÷ (16 + 6) = **318** | 100 × (330 + 6) ÷ (110 + 6) = 290 |
+| Con 20 | 100 × (64 + 20) ÷ (16 + 20) = 233 | 100 × (330 + 20) ÷ (110 + 20) = **269** |
+
+Con 6 va delante el de 16 partidos; con 20, el de 110. El de 16 no desaparece: sigue arriba si de verdad marca
+mucho más.
+
+**La medida** (base del 1/12, ya con el tope de 4 goles): la mediana de partidos de los 10 primeros de «toda su
+trayectoria» pasa de 38 a **56** (con 12, 53; con 30, 57). En los años con varias temporadas (2011 a 2017) quedan
+en los 10 primeros 2 puestos de niños con menos de 20 partidos (el mismo niño, 34 goles en 16, en dos listas),
+frente a 6 con la de 6. En las listas de 100 entran 89 niños (hasta 17 en una) y 18 en algún top 10. Con 30 entrarían
+118 y 23 en algún top 10: 20 es el punto en el que se corrige lo que chocaba sin vaciar las listas de
+los que llevan pocas temporadas.
 
 ## El peso del rival
 
@@ -308,13 +371,34 @@ algún top 10.
 
 - **Esta temporada:** quien tiene al menos **3 partidos** esta temporada. Solo cuentan sus partidos de esta
   temporada.
-- **Toda su trayectoria:** quien tiene al menos **10 partidos** en total. Cuenta todo lo que ha jugado.
+- **Toda su trayectoria:** quien tiene al menos **10 partidos** en total. Cuenta todo lo que ha jugado. El mínimo
+  no sube con la corrección de 20: en los años sin temporadas de antes (los juveniles de 2008 a 2010, los de 2019)
+  la mitad de la lista tiene de 11 a 19 partidos, y con un mínimo de 20 se quedarían a medias. Con la corrección de
+  20, un niño de 10 partidos ya queda cerca de 100.
 - Como mucho salen **100 niños** por lista.
 - Para ordenar: primero el índice y, a igual índice, más goles.
 - Al principio de una temporada, la lista de «esta temporada» tiene poca gente: casi nadie llega todavía a
   los 3 partidos.
 - Un año sin nadie en «toda su trayectoria» (los más pequeños, que solo llevan una temporada, y los que solo
   tienen partidos de la temporada en curso) no ofrece esa vista: la pantalla enseña solo «esta temporada».
+
+**El equipo y la categoría de cada fila** (debajo del nombre) son los de **su última temporada** en esa vista: la
+categoría en la que jugó **más partidos** y, en ella, el equipo con más partidos. Si en esa categoría jugó con
+equipos de dos clubes (cambió de club a mitad de temporada), el del último. Un prebenjamín con 10 partidos en el
+suyo y 3 en el benjamín de su club sale como «Prebenjamín», que es donde juega. No cambia el índice. Antes se
+enseñaba el de la fila más reciente (el grupo que empezó más tarde): con la base del 1/12, de 2.500 entradas
+cambian 121 categorías (65 enseñaban una más alta y 56 una más baja) y 121 equipos (117 del mismo club). Su límite:
+«el último» es el del grupo que empezó más tarde, no el del último partido, y en 29 entradas es un equipo con
+menos partidos que el otro (a veces, uno solo).
+
+**El aviso del año dudoso.** Cuando en la lista que se ve 3 de cada 5 entradas o más llevan «año dudoso», la web
+pone encima: «De 64 de los 100 de esta lista aún no se sabe el año: no hay temporadas suyas de antes, y quien
+puede ser de varios años sale en todos ellos» («De todos…» si lo son todos). Pasa en las de 2008, 2009 y 2010 (los
+juveniles de 2026-27, que aún no tienen temporadas de infantil y cadete, tienen tres años posibles y salen en los
+tres: las de 2008 y 2009 son casi la misma) y en «esta temporada» de 2020 (los más pequeños, en su primera
+temporada). Con la base del 1/12 las listas se parten en las de 64 % o más y las de 49 % o menos: el umbral está
+en medio (con 3 de cada 4, la de 2010 quedaba en el borde, con el 75 %). Irá saliendo menos según entren las
+temporadas de antes. Los datos no cambian.
 
 ## De dónde sale el año de nacimiento
 
