@@ -247,10 +247,11 @@ def test_update_has_concurrency_and_timeout():
     conc = data["jobs"]["update"].get("concurrency")
     assert conc, "update.yml must declare a concurrency group"
     assert conc == {"group": "update-data", "cancel-in-progress": False}
-    # 40 min: pasadas cortas (16 min de plazo; una espera del freno por pasada: la federación sirve ~15
-    # páginas por IP y frena ~5 min), y el resto del job son 4-8 min más. Las lanza reloj.yml: cada 2 h, y
-    # cada hora en las ventanas de partidos.
-    assert data["jobs"]["update"].get("timeout-minutes") == 40
+    # 49 min desde el 1/12/2026 (40 hasta entonces): 16 min de plazo de la federación más el resto del job, que
+    # crece con la base (el generador y las pruebas sobre la base real: las pasadas completas, 24-31 min hoy, y
+    # ~37-41 con el histórico de infantil, cadete y juvenil, informe F). El máximo que cabe en la cadencia más
+    # corta del reloj, la de las ventanas, menos su holgura (test_the_clock_cadence_…: 60 - 10, sin llegar).
+    assert data["jobs"]["update"].get("timeout-minutes") == 49
 
 
 def test_the_federation_budget_fits_in_the_update_job():
@@ -2272,9 +2273,10 @@ ENTRADA_REINTENTO = {"description": "Relanzamientos seguidos tras un runner rech
 # de su YAML (json.dumps(…, sort_keys=True, ensure_ascii=False), sha256), como PASOS_DEL_RELOJ. Y activar.yml entero,
 # que el relanzamiento no toca. Un cambio en ellos se hace a propósito, y entonces se cambia aquí: la parte D, fase 2
 # (docs/almacenamiento.md), «Montar la base» y el paso de las piezas que bloquea; la tarea 5, «Base completa del día»;
-# la 6, «Poner al día la rama web»; la fase 3, montar sin --contra y la base solo en sus piezas.
+# la 6, «Poner al día la rama web»; la fase 3, montar sin --contra y la base solo en sus piezas; el job, su
+# timeout-minutes de 40 a 49 (1/12/2026, informe F).
 HUELLA_PASOS_DEL_BOT = "2719374c08e1048dec815913eb99349bfd26d094e543adddb9e04481a627855b"
-HUELLA_JOB_DEL_BOT = "67d027495a3a775d6d3fc58c7e0d434b1916440a200bbae1b45a36add49589c3"
+HUELLA_JOB_DEL_BOT = "d3edf57c43e1985641fa7f75dd82e859411dcf92dfe4cb88651b666812e7dc71"
 HUELLA_ACTIVAR = "9734de402ecc455079e85caaaccb04eb4bbc41c4a1b706039d8c3c9b346dc8ae"
 
 

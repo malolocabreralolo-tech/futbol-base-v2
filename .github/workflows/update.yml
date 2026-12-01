@@ -81,8 +81,12 @@ jobs:
     # dentro, y ninguna página empieza después), más preparación, app, importaciones, generate_js, pruebas y
     # commit. Eso se contaba en 4-8 min, pero solo las pruebas ya pasan de ahí: en el PC, el 26/11, ~13 min la
     # de Python con la base de hoy y ~1 min la de Node, y desde el paso D3 algo más (docs/categorias-mayores.md);
-    # en el runner, sin medir. Hasta el 16/10/2026, 55 (33 min de plazo).
-    timeout-minutes: 40
+    # en el runner, sin medir. Hasta el 16/10/2026, 55 (33 min de plazo). Desde el 1/12/2026, 49 (40 hasta
+    # entonces): las pasadas completas ya tardaban 24-31 min (las del carril de las mayores, hasta 32) y lo que
+    # crece con la base (el generador y las pruebas sobre la base real) las llevaría a ~37-41 con el histórico
+    # de infantil, cadete y juvenil. 49 es lo más que cabe en la cadencia de las ventanas de partidos del reloj
+    # (una cada 60 min, menos su holgura de 10: test_workflows), así que una pasada nunca retrasa la siguiente.
+    timeout-minutes: 49
 
     steps:
       # ref: main, el main de AHORA: un workflow_dispatch en cola (el carril del histórico lanza el bot)

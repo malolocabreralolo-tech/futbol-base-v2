@@ -34,7 +34,7 @@ import piezas  # noqa: E402
 from escritura import escribir_atomico  # noqa: E402
 from source_health import MB  # noqa: E402
 
-# El job del bot dura 40 min y una pasada, ~20-26: una importación de más de 10 min no cabe en la primera
+# El job del bot dura 49 min y una pasada, ~24-31: una importación de más de 10 min no cabe en la primera
 # pasada que la haga (y esa pasada no publicaría nada).
 IMPORTACION_MAX_S = 600
 # Desde AVISO_MB (80) la web avisa del tamaño; el bot no sube una pieza desde PARADA_MB (95: GitHub no admite

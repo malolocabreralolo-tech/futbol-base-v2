@@ -68,7 +68,7 @@ ACTA_RETRY_AFTER = timedelta(hours=4)
 # min, ~15, más que el plazo), y cada ejecución de GitHub tiene IP nueva; así que cada pasada espera solo el
 # 1.º freno (fiflp_carga.BRAKE_PAUSES) y acaba en el 2.º. El plazo (FIFLP_BUDGET_MIN, desde que arranca
 # update_groups) es el de una pasada sin freno (~130 páginas a 7 s); con los 4-8 min del resto del job, cabe
-# con holgura en los 40 de update.yml. La espera del freno va dentro del plazo: no lo alarga.
+# con holgura en los 49 de update.yml. La espera del freno va dentro del plazo: no lo alarga.
 DEADLINE_SECONDS = 16 * 60
 # El final del plazo en el que ya no empieza ningún grupo (FIFLP_RESERVE_MIN): es de los goleadores y las
 # actas del que se está leyendo (cada grupo, completo: run_passes) y de las competiciones nuevas.
