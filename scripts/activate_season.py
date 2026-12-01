@@ -461,8 +461,16 @@ def season_fed_names(conn, season):
     """{clave del club (fiflp_names._club_key): {nombres de la base}}: el equipo de la base de cada nombre
     de la federación en las fichas (team_seasons, el directorio de cada grupo) de `season`, como
     import_fiflp_detalle._season_fed_teams. Solo los nombres con forma de portal: una fila con la grafía
-    de la federación es un resto, no el nombre del club."""
+    de la federación es un resto, no el nombre del club. Con varias temporadas (una lista, la primera manda),
+    las de cada una para lo que no tengan las de antes (import_fiflp_grupos: la de la temporada que rehace y, después,
+    la que está en curso)."""
     from fiflp_names import _club_key
+    if isinstance(season, (list, tuple)):
+        merged = {}
+        for one in season:
+            for key, names in season_fed_names(conn, one).items():
+                merged.setdefault(key, names)
+        return merged
     if not season or not conn.execute(
             "SELECT 1 FROM sqlite_master WHERE type='table' AND name='team_seasons'").fetchone():
         return {}
@@ -542,7 +550,9 @@ def known_names(raw, conn, years=None, keep_existing=False, season=None):
     (raw_team_names): al añadir una fase, la misma; al activar la siguiente, la que se cierra. El club que
     juega en ella con el mismo nombre de la federación es esa fila: 'VICTORIA, REAL CLUB "A"' es 'RC
     Victoria', como en benjamín y prebenjamín de 2025-27, no 'Victoria' (2014-25, la de la tabla
-    revisada). Sin `season` (import_fiflp_grupos, que rehace temporadas pasadas), la tabla y las palabras."""
+    revisada). Puede ser una lista (season_fed_names: la primera manda): import_fiflp_grupos, que rehace temporadas
+    pasadas, pasa la que rehace y la que está en curso (desde el 1/12/2026: hasta entonces, ninguna, y los equipos de
+    infantil, cadete y juvenil de una temporada pasada no sabían el nombre que ya tienen sus clubes)."""
     from import_fiflp_cups_2324 import clean_team_name
     from fiflp_names import _club_key as club, canonical_names, fed_alias, is_bye, team_key, team_score, MIN_TEAM_SCORE
 

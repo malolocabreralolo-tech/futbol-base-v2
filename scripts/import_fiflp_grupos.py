@@ -691,7 +691,9 @@ def import_season(conn, folder, season, log=print):
         report["season_created"] = True
 
     # Los nombres de los equipos, todos los grupos nuevos de la temporada a la vez.
-    pseudo = [{"island": island, "standings": entry.get("standings") or [],
+    # Con la categoría de cada grupo: un nombre de la base es, en cada categoría, de un solo club
+    # (activate_season.known_names; en otra categoría, sí, el mismo club con otro nombre).
+    pseudo = [{"island": island, "standings": entry.get("standings") or [], "cat": _category(entry.get("comp_name")),
                "jornadas": [{"matches": [{"home": m[1], "away": m[2]} for m in matches]}]}
               for entry, code, n, phase, island, matches in plans]
     # Los nombres de la base: primero los de la propia temporada (los de una que se rehace), después los
@@ -702,7 +704,13 @@ def import_season(conn, folder, season, log=print):
     if start not in ARCHIVE_YEARS:
         all_years -= ARCHIVE_YEARS
     years = sorted(all_years, key=lambda y: (y != start, y in ARCHIVE_YEARS, abs(y - start), y < start))
-    names = unique_names(known_names(pseudo, conn, years=years, keep_existing=True), conn)
+    # Y las fichas de la federación (team_seasons) de la propia temporada y, para lo que no tengan, las de la que
+    # está en curso: el club que hoy se llama así es esa fila. Sin ellas (hasta el 1/12/2026), los equipos de
+    # infantil, cadete y juvenil de una temporada pasada se emparejaban solo por palabras con los de la base y
+    # salían con otro nombre que el de hoy (el ensayo de la parte F: 11 de 43 grupos de 2025-26).
+    current = conn.execute("SELECT name FROM seasons WHERE is_current=1").fetchone()
+    cards = [season] + ([current[0]] if current and current[0] != season else [])
+    names = unique_names(known_names(pseudo, conn, years=years, keep_existing=True, season=cards), conn)
     if archived:
         names.update({k: v for k, v in ARCHIVE_NAMES.items() if k in names})
     name = lambda raw_name: names.get(clean_team_name(raw_name), clean_team_name(raw_name))

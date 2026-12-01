@@ -177,6 +177,34 @@ def test_pretty_names_capitalise_every_part_of_a_hyphenated_word():
 
 
 
+def test_una_temporada_pasada_nombra_con_las_fichas_de_la_federacion(tmp_path):
+    """Los equipos de una temporada pasada se nombran también con las fichas de la federación (team_seasons) de esa
+    temporada y, para lo que no tengan, de la que está en curso: el club que hoy se llama así es esa fila. Solo por
+    palabras, 'SAN PEDRO ATALAYA' y 'SAN PEDRO MARTIR' empataban con 'San Pedro' (la fila del Mártir: su ficha) y se
+    la llevaba el primero por orden alfabético (alevín 2021-22, en el ensayo de la parte F): dos clubes en una fila."""
+    conn = base()
+    conn.executescript("""
+      INSERT INTO seasons(id, name, start_year, end_year, is_current) VALUES (2, '2026-2027', 2026, 2027, 1);
+      INSERT INTO groups(id, season_id, category_id, code, name, phase, island) VALUES
+        (2, 2, 1, 'FF1', 'Grupo 1', 'Primera Fase GC', 'grancanaria');
+      INSERT INTO teams(id, name) VALUES (20, 'San Pedro');
+      INSERT INTO standings(group_id, team_id, position) VALUES (2, 20, 1);
+    """)
+    D = __import__("import_fiflp_detalle")
+    D.migrate(conn)
+    conn.execute("""INSERT INTO team_seasons(team_id, season_id, fiflp_name) VALUES (20, 2, 'SAN PEDRO MARTIR, C.D.')""")
+    raw = {"893:1": entry("893", "1", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 1",
+                          ["TAMARACEITE, U.D. A", "HURACAN, A.D. A", "MOYA, U.D.", "ARUCAS, C.F."]),
+           "893:2": entry("893", "2", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 2",
+                          ["SAN PEDRO ATALAYA, C.D.", "SAN PEDRO MARTIR, C.D.", "GUIA, U.D.", "TEROR, C.F."])}
+    write(tmp_path, raw, {}, {})
+    GR.import_changed_grupos(conn, str(tmp_path), log=lambda *a: None)
+    gc2 = conn.execute("SELECT id FROM groups WHERE code='GC2'").fetchone()[0]
+    rows = dict(conn.execute("""SELECT st.position, t.name FROM standings st JOIN teams t ON t.id=st.team_id
+                                WHERE st.group_id=?""", (gc2,)))
+    assert rows[2] == "San Pedro" and rows[1] != "San Pedro", rows
+
+
 def test_a_team_written_two_ways_in_one_group_gets_one_name():
     """'TINAJOB "B"' en la clasificación y 'TINAJO "B"' en las actas: el mismo equipo, un nombre."""
     name = lambda raw: {"TINAJOB, C.D. \"B\"": "Tinajob B", "TINAJO \"B\", C.D. B": "Tinajo B"}.get(raw, raw.title())
