@@ -657,9 +657,14 @@ def import_season(conn, folder, season, log=print):
         else:
             missing.append(entry)
 
+    # Los que no llevan número en su nombre, detrás y por su nombre («FASE B» antes que «FASE C»): van detrás de los
+    # de su competición (abajo).
+    missing.sort(key=lambda e: (not re.search(r"\d", e.get("grupo_name") or ""),
+                                "" if re.search(r"\d", e.get("grupo_name") or "") else e.get("grupo_name") or ""))
     plans = []
     codes = {r[0]: r[1] for r in conn.execute("SELECT code, id FROM groups WHERE season_id=?", (season_id,))} \
         if season_id else {}
+    code_of = {gid: code for code, gid in codes.items()}
     for entry in missing:
         ident = (str(entry["comp"]), str(entry["grupo"]))
         # Una competición que no se publica (categorias.category_of) no tiene código.
@@ -677,6 +682,16 @@ def import_season(conn, folder, season, log=print):
         prefix, phase, island = meta
         n = group_number(entry.get("grupo_name"))
         code = f"{prefix}{n}"
+        own_code = code_of.get(owned.get(ident))
+        if own_code and re.fullmatch(re.escape(prefix) + r"\d+", own_code):
+            # Uno que ya creamos conserva su código (también el de uno sin número, que va detrás: abajo).
+            code, n = own_code, int(own_code[len(prefix):])
+        elif code in codes and codes[code] != owned.get(ident) and not re.search(r"\d", entry.get("grupo_name") or ""):
+            # Sin número en su nombre («FASE B», «DESEMPATE…», una eliminatoria dentro de una liga): detrás de los de su
+            # competición (los de su prefijo en la temporada), no el 1, que es de otro grupo. Hasta el 1/12/2026 se
+            # saltaba con sus actas (alevín 2025-26: el desempate de la Fase Liga B y las Copas de Campeones B y C).
+            n = 1 + max(int(c[len(prefix):]) for c in codes if re.fullmatch(re.escape(prefix) + r"\d+", c))
+            code = f"{prefix}{n}"
         if code in codes and codes[code] != owned.get(ident):
             report["clash"] += 1
             log(f"  ! {season} {entry.get('comp_name')} {entry.get('grupo_name')}: el código {code} ya es de otro grupo")
@@ -735,8 +750,12 @@ def import_season(conn, folder, season, log=print):
         teams = ({name_g(m[1]) for m in matches} | {name_g(m[2]) for m in matches}
                  | {name_g(r["team"]) for r in standings})
         team_ids = {t: get_or_create_team(conn, t) for t in sorted(teams)}
+        # Uno sin número que va detrás de los de su competición, con el nombre de la federación («Fase B»).
+        label = entry.get("grupo_name") or ""
+        numbered = n == 1 or re.search(r"\d", label)
         group_id = get_or_create_group(
-            conn, season_id, cat_id, code, name=f"Grupo {n}", full_name=f"{cat} {phase.upper()} - GRUPO {n}",
+            conn, season_id, cat_id, code, name=f"Grupo {n}" if numbered else label.strip().title(),
+            full_name=f"{cat} {phase.upper()} - {f'GRUPO {n}' if numbered else label.strip().upper()}",
             phase=phase, island=island, url="", current_jornada=matches[-1][0] if matches else "")
         redo = ident in owned
         before = {r[0] for r in conn.execute("""SELECT team_id FROM standings WHERE group_id=?

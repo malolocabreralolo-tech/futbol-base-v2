@@ -214,6 +214,39 @@ def test_a_team_written_two_ways_in_one_group_gets_one_name():
     assert fixed('TINAJOB, C.D. "B"') == "Tinajo B" and fixed("HARIA, C.F.") == "Haria, C.F."
 
 
+def test_un_grupo_sin_numero_va_detras_de_los_de_su_competicion(tmp_path):
+    """Un grupo de la federación sin número en su nombre («FASE B», un «DESEMPATE» dentro de una liga) daba el
+    número 1 y chocaba con el grupo 1 de su competición: se saltaba con sus actas (alevín 2025-26: el desempate de
+    la Fase Liga B y las Copas de Campeones B y C). Ahora va detrás de los de su competición, con el nombre de la
+    federación; el que ya está en la base conserva su código, y uno solo sin número sigue siendo el 1."""
+    conn = base()
+    raw = {"893:1": entry("893", "1", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 1",
+                          ["TAMARACEITE, U.D. A", "HURACAN, A.D. A", "MOYA, U.D.", "ARUCAS, C.F."]),
+           "893:2": entry("893", "2", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 2",
+                          ["GUIA, U.D.", "GALDAR, C.D.", "FIRGAS, U.D.", "TEROR, C.F."]),
+           "893:9": entry("893", "9", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "DESEMPATE",
+                          ["GUIA, U.D.", "MOYA, U.D.", "TEROR, C.F."]),
+           "893:8": entry("893", "8", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "FASE B",
+                          ["GALDAR, C.D.", "ARUCAS, C.F.", "FIRGAS, U.D."]),
+           "956:7": entry("956", "7", "FINAL LIGA PRIMERA BENJAMIN LANZAROTE", "GRUPO ÚNICO",
+                          ["HARIA, C.D.", "TEGUISE, U.D.", "SAN ISIDRO, U.D."])}
+    write(tmp_path, raw, {}, {})
+    lines = []
+    report = GR.import_changed_grupos(conn, str(tmp_path), log=lines.append)["2021-2022"]
+    assert report["clash"] == 0 and report["created"] == 4, (report, lines)
+    groups = dict(conn.execute("SELECT code, name FROM groups"))
+    # Por su nombre (DESEMPATE, FASE B), detrás de GC1 y GC2.
+    assert {k: groups[k] for k in ("GC3", "GC4")} == {"GC3": "Desempate", "GC4": "Fase B"}
+    assert groups["LZ1F1"] == "Grupo 1"
+    owned = conn.execute("SELECT g.code, f.grupo FROM fiflp_groups f JOIN groups g ON g.id=f.group_id").fetchall()
+    # Una fuente que cambia rehace los grupos con los mismos códigos (no se corren).
+    raw["893:8"]["standings"][0]["pts"] = 7
+    write(tmp_path, raw, {}, {})
+    again = GR.import_changed_grupos(conn, str(tmp_path), log=lines.append)["2021-2022"]
+    assert again["redone"] == 4 and again["clash"] == 0
+    assert conn.execute("SELECT g.code, f.grupo FROM fiflp_groups f JOIN groups g ON g.id=f.group_id").fetchall() == owned
+
+
 def test_la_a_del_primer_equipo_en_las_actas_es_el_de_la_clasificacion():
     """Las actas de las mayores escriben el primer equipo con la A suelta ('BAÑADEROS, C.D. UNION COSTA A') y la
     clasificación lo trae con su nombre de la base ('Bañaderos'): la A restaba lo justo para no emparejarlos y, con
