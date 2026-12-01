@@ -80,7 +80,8 @@ def test_missing_groups_are_created_with_their_matches_lineups_and_table(tmp_pat
     write(tmp_path, raw, index, actas)
     lines = []
     reports = GR.import_changed_grupos(conn, str(tmp_path), log=lines.append)
-    assert reports["2021-2022"] == {"created": 2, "redone": 0, "existing": 1, "no_meta": 1, "clash": 0, "empty": 0}
+    assert reports["2021-2022"] == {"created": 2, "redone": 0, "existing": 1, "no_meta": 1, "clash": 0, "empty": 0,
+                                    "with_actas": 0}
     groups = conn.execute("SELECT code, phase, island, name FROM groups ORDER BY id").fetchall()
     assert groups == [("GC1", "Primera Fase GC", "grancanaria", "Grupo 1"),
                       ("GC2", "Primera Fase GC", "grancanaria", "Grupo 2"),
@@ -102,15 +103,40 @@ def test_missing_groups_are_created_with_their_matches_lineups_and_table(tmp_pat
     names = {r[0] for r in conn.execute("""SELECT DISTINCT t.name FROM matches m JOIN groups g ON g.id=m.group_id
         JOIN teams t ON t.id IN (m.home_team_id, m.away_team_id) WHERE g.code='LZ1F1'""")}
     assert names == {"Haría", "Teguise", "FUTBOL P.D.C. 2016, C.D.", "San Isidro"}
-    # Sin cambios en las fuentes, nada; con una acta nueva, el grupo se rehace sin duplicar.
+    # Sin cambios en las fuentes, nada. Con una fuente que cambia, un grupo con actas no se rehace (sus filas no se
+    # borran: db.MATCH_CHILD_TABLES), y se dice; antes lo intentaba, creaba los equipos de los nombres nuevos (que se
+    # quedaban sin grupo) y fallaba en el borrado, con un «código ocupado» que no lo era.
     assert GR.import_changed_grupos(conn, str(tmp_path), log=lines.append) == {}
     index["703"] = {"comp_id": "893", "grupo": "2", "jornada": "2"}
     actas["703"] = acta(703, "2", "13-11-2021", "GALDAR, C.D.", "FIRGAS, U.D.", 2, 2)
+    raw["893:2"]["standings"][0]["team"] = "GUIA NUEVO NOMBRE, U.D."
     write(tmp_path, raw, index, actas)
+    teams = conn.execute("SELECT count(*) FROM teams").fetchone()[0]
+    lines.clear()
     again = GR.import_changed_grupos(conn, str(tmp_path), log=lines.append)["2021-2022"]
-    assert again["redone"] == 2 and again["created"] == 0
-    assert conn.execute("SELECT count(*) FROM matches WHERE group_id=?", (gc2,)).fetchone()[0] == 3
+    assert again["redone"] == 0 and again["created"] == 0 and again["with_actas"] == 2 and again["clash"] == 0
+    assert sum("con actas, no se rehace" in line for line in lines) == 2, lines
+    assert conn.execute("SELECT count(*) FROM matches WHERE group_id=?", (gc2,)).fetchone()[0] == 2
+    assert conn.execute("SELECT count(*) FROM teams").fetchone()[0] == teams
     assert conn.execute("SELECT count(*) FROM groups").fetchone()[0] == 3
+
+
+def test_un_grupo_de_la_federacion_sin_actas_se_rehace_sin_duplicar(tmp_path):
+    """Uno sin actas (solo la clasificación y el calendario de las actas que no se leyeron) sí se rehace."""
+    conn = base()
+    raw = {"893:1": entry("893", "1", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 1",
+                          ["TAMARACEITE, U.D. A", "HURACAN, A.D. A", "MOYA, U.D.", "ARUCAS, C.F."]),
+           "893:2": entry("893", "2", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 2",
+                          ["GUIA, U.D.", "GALDAR, C.D.", "FIRGAS, U.D.", "TEROR, C.F."])}
+    write(tmp_path, raw, {}, {})
+    assert GR.import_changed_grupos(conn, str(tmp_path), log=lambda *a: None)["2021-2022"]["created"] == 1
+    raw["893:2"]["standings"][0]["pts"] = 7
+    write(tmp_path, raw, {}, {})
+    again = GR.import_changed_grupos(conn, str(tmp_path), log=lambda *a: None)["2021-2022"]
+    assert again["redone"] == 1 and again["with_actas"] == 0
+    assert conn.execute("SELECT count(*) FROM groups").fetchone()[0] == 2
+    assert conn.execute("SELECT points FROM standings st JOIN groups g ON g.id=st.group_id "
+                        "WHERE g.code='GC2' AND st.position=1").fetchone()[0] == 7
 
 
 def test_a_missing_group_whose_code_is_taken_is_skipped(tmp_path):
@@ -427,7 +453,9 @@ def test_an_archived_season_is_created_with_its_first_group_once_its_actas_are_d
         (ARCHIVED,))}
     assert gc2 == {"Arucas B", "Moya", "Valleseco"}
     assert conn.execute("SELECT 1 FROM raw_imports WHERE path=?", (f"grupos:{ARCHIVED}",)).fetchone()
-    # Sin cambios, nada; con un acta más, los mismos grupos y los mismos nombres.
+    # Sin cambios, nada; con un acta más, los mismos grupos y los mismos nombres. GC1 tiene actas y no se rehace (el
+    # acta nueva no entra; antes lo intentaba y, con cuerpo técnico, como en las de verdad, fallaba igual); GC2, sin
+    # ninguna, se rehace.
     ids = conn.execute("SELECT id, code FROM groups ORDER BY id").fetchall()
     teams = conn.execute("SELECT id, name FROM teams ORDER BY id").fetchall()
     assert GR.import_changed_grupos(conn, str(tmp_path), log=lines.append) == {}
@@ -435,10 +463,11 @@ def test_an_archived_season_is_created_with_its_first_group_once_its_actas_are_d
     actas["903"] = archive_acta(903, "2", "13-10-2018", "FIRGAS, C.D.", "TEROR BALOMPIE A, U.D.", 0, 2, None)
     write_archive(tmp_path, archive_raw(), actas)
     again = GR.import_changed_grupos(conn, str(tmp_path), log=lines.append)[ARCHIVED]
-    assert again["redone"] == 2 and again["created"] == 0 and not again.get("season_created")
+    assert again["with_actas"] == 1 and again["redone"] == 1 and again["created"] == 0
+    assert not again.get("season_created")
     assert conn.execute("SELECT id, code FROM groups ORDER BY id").fetchall() == ids
     assert conn.execute("SELECT id, name FROM teams ORDER BY id").fetchall() == teams
-    assert conn.execute("SELECT count(*) FROM matches WHERE cod_acta IS NOT NULL").fetchone()[0] == 3
+    assert conn.execute("SELECT count(*) FROM matches WHERE cod_acta IS NOT NULL").fetchone()[0] == 2
 
 
 def test_an_archived_season_waits_for_its_actas_and_leaves_no_fingerprint(tmp_path):

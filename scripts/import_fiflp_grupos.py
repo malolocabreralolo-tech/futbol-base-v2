@@ -611,6 +611,14 @@ def _move_teams(conn, gid, season_id, mapping):
     return names
 
 
+def _with_actas(conn, group_id):
+    """Si algún partido del grupo tiene su acta leída (alineaciones o cuerpo técnico)."""
+    return any(conn.execute(f"""SELECT 1 FROM {table} x JOIN matches m ON m.id=x.match_id WHERE m.group_id=?
+                                LIMIT 1""", (group_id,)).fetchone()
+               for table in ("appearances", "match_staff_all")
+               if conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone())
+
+
 def import_season(conn, folder, season, log=print):
     """Crea (o rehace) los grupos de la federación de `season` que la base no
     tiene. Una temporada archivada que no está en la base se da de alta con su
@@ -620,7 +628,7 @@ def import_season(conn, folder, season, log=print):
     activate_season con la URL de la federación, que es lo que pone al día el bot
     (un raw de goleadores de 2026-27 crearía grupos sin URL que nadie actualiza)."""
     from activate_season import known_names
-    report = {"created": 0, "redone": 0, "existing": 0, "no_meta": 0, "clash": 0, "empty": 0}
+    report = {"created": 0, "redone": 0, "existing": 0, "no_meta": 0, "clash": 0, "empty": 0, "with_actas": 0}
     archived = season in ARCHIVE_SEASONS
     row = conn.execute("SELECT id, start_year, is_current FROM seasons WHERE name=?", (season,)).fetchone()
     if (not row and not archived) or (row and row[2]):
@@ -647,6 +655,14 @@ def import_season(conn, folder, season, log=print):
         if not entry.get("ok"):
             continue
         ident = (str(entry["comp"]), str(entry["grupo"]))
+        if ident in owned and _with_actas(conn, owned[ident]):
+            # Un grupo con actas no se rehace: sus filas (el cuerpo técnico de match_staff_all) no se borran
+            # (db.MATCH_CHILD_TABLES), y lo que hay es lo que se leyó con todas las actas descargadas. Hasta el
+            # 1/12/2026 se intentaba: los equipos de los nombres nuevos se creaban antes del borrado, que fallaba, y se
+            # quedaban sin grupo; y el registro decía «código ocupado». Desde entonces sus nombres quedan fijos.
+            report["with_actas"] += 1
+            log(f"  {season} {entry.get('comp_name')} {entry.get('grupo_name')}: con actas, no se rehace")
+            continue
         if ident in owned or season_id is None:
             missing.append(entry)
             continue
@@ -862,7 +878,8 @@ def import_changed_grupos(conn, folder=SCRIPTS_DIR, log=print):
             conn.commit()
         log(f"  {season}: {'temporada nueva; ' if report.get('season_created') else ''}{report['created']} grupos "
             f"nuevos, {report['redone']} rehechos, {report['existing']} ya estaban; {report['no_meta']} sin código, "
-            f"{report['clash']} con el código ocupado, {report['empty']} sin clasificación ni actas")
+            f"{report['clash']} con el código ocupado, {report['empty']} sin clasificación ni actas, "
+            f"{report['with_actas']} con actas (no se rehacen)")
         reports[season] = report
     return reports
 
