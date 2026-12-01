@@ -293,9 +293,9 @@ algún top 10.
 **Sus límites:**
 
 - **Se mide con los años estimados.** Si el año de un niño está mal estimado y en realidad es de segundo año,
-  cuenta como si lo hubieran puesto con los mayores. De esos 564, en unos 80 el segundo año más probable del niño
-  es el mayor, y en 26 de ellos está cerca (menos de diez veces menos probable). Al revés, si en realidad es más
-  joven, juega una categoría por encima de la suya y le tocaría más.
+  cuenta como si lo hubieran puesto con los mayores. De los 543 niños de esos 564 casos, en 82 el segundo año más
+  probable del niño es el mayor, y en 26 de ellos está cerca (menos de diez veces menos probable). Al revés, si en
+  realidad es más joven, juega una categoría por encima de la suya y le tocaría más.
 - **En cadete y juvenil casi nunca cuenta, de momento.** Las actas empiezan en 2019-20 y solo en benjamín y
   alevín: casi ningún cadete o juvenil del año mayor tiene un año firme, así que casi ningún equipo llega al 70 %
   (en 2026-27, 3 niños en cadete y ninguno en juvenil). Irá entrando con las temporadas.
