@@ -201,10 +201,39 @@ test('«Cómo se calcula», bajo la lista, con su texto', () => {
   const out = render({ y: '2018' });
   const how = out.match(/<details class="rank-how"><summary>Cómo se calcula<\/summary><p>([^<]+)<\/p><\/details>/);
   assert.ok(how, 'falta el desplegable');
-  assert.equal(how[1], 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cuentan aunque no marque los partidos que juega con los mayores, porque su club lo pone con ellos cuando destaca: cada partido por encima de su categoría (la mitad si su club no tiene equipo de su edad) y, con menos peso, cada partido de primer año en el equipo de los de segundo año de su club, si el club tenía otro equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.');
+  assert.equal(how[1], 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cuentan aunque no marque los partidos que juega con los mayores, porque su club lo pone con ellos cuando destaca: cada partido por encima de su categoría (la mitad si su club no tiene equipo de su edad) y, con menos peso, cada partido de primer año en el equipo de los de segundo año de su club, si el club tenía otro equipo de su edad. En un mismo partido cuentan como mucho cuatro goles: los de más en una goleada no suman (la columna de goles enseña todos). Se corrige a quien ha jugado pocos partidos, y más en toda su trayectoria, donde unos llevan diez y otros más de cien. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de varios años sale en todos ellos.');
   assert.ok(out.indexOf('rank-how') > out.indexOf('</table>'));
   // También con la lista vacía.
   assert.match(render({ y: '2012' }), /<summary>Cómo se calcula<\/summary>/);
+});
+
+// Una lista de juveniles: [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso, con los mayores].
+const juveniles = (dudosos, total) => Array.from({ length: total }, (_, i) =>
+  [String(5000 + i), `APELLIDO${i} OTRO, NOMBRE`, 'Club Uno', 'juvenil', 12, 10, 20 - (i % 20), 300 - i, i < dudosos ? 1 : 0, 0]);
+const DOUBT = (out) => (out.match(/<p class="notice rank-doubt">([^<]+)<\/p>/) || [])[1];
+
+test('el aviso de las listas en las que la mayoría lleva «año dudoso» (3 de cada 5 o más), encima de la tabla', () => {
+  const ranking = { temporada: '2026-2027', anios: { 2008: [100, 10], 2010: [10, 10], 2011: [10, 10] } };
+  const years = {
+    2008: { t: juveniles(100, 100), h: juveniles(6, 10) },
+    2010: { t: juveniles(64, 100), h: juveniles(5, 10) },
+    2011: { t: juveniles(4, 10), h: juveniles(0, 10) },
+  };
+  const at = (y, v) => render({ y, v }, { ranking, years });
+  // Todos dudosos: «De todos los de esta lista…»; con 64 de 100, con las cifras.
+  assert.equal(DOUBT(at('2008', 't')), 'De todos los de esta lista aún no se sabe el año: no hay temporadas suyas de antes, y quien puede ser de varios años sale en todos ellos.');
+  assert.equal(DOUBT(at('2010', 't')), 'De 64 de los 100 de esta lista aún no se sabe el año: no hay temporadas suyas de antes, y quien puede ser de varios años sale en todos ellos.');
+  assert.equal(DOUBT(at('2008', 'h')), 'De 6 de los 10 de esta lista aún no se sabe el año: no hay temporadas suyas de antes, y quien puede ser de varios años sale en todos ellos.');
+  // Por debajo de 3 de cada 5 (5 de 10, 4 de 10, ninguno), nada: las listas normales no lo llevan.
+  for (const [y, v] of [['2010', 'h'], ['2011', 't'], ['2011', 'h']]) assert.doesNotMatch(at(y, v), /rank-doubt/, `${y} ${v}`);
+  assert.doesNotMatch(render({ y: '2018' }), /rank-doubt/);
+  // Encima de la tabla, dentro de su bloque; ni sin lista ni con la lista vacía.
+  const out = at('2008', 't');
+  assert.ok(out.indexOf('rank-doubt') < out.indexOf('<table'));
+  assert.match(out, /<section class="block"><p class="notice rank-doubt">/);
+  assert.doesNotMatch(render({ y: '2012' }), /rank-doubt/);
+  // Las entradas de nueve elementos de antes (sin «con los mayores») también cuentan su marca.
+  assert.match(render({ y: '2017' }), /<p class="notice rank-doubt">De todos los de esta lista/);
 });
 
 test('title: «Los mejores de <año>»; el de la ruta, «Los mejores de cada año»', () => {
@@ -287,7 +316,7 @@ test('el CSS: solo clases que existen; a 320 px se quitan partidos y titularidad
   const rules = cssRules();
   // (La caja de error es la de shell.js, la de todas las pantallas.)
   const out = [render({ y: '2018' }), render({ y: '2012' }), render({ y: '2008' }), render({}, { ranking: { temporada: null, anios: {} } }),
-    render({ y: '2017' }, { ranking: UP, years: UP_YEARS })].join('');
+    render({ y: '2017' }, { ranking: UP, years: UP_YEARS }), render({ y: '2017' })].join('');
   const used = new Set(out.match(/class="[^"]+"/g).flatMap((m) => m.slice(7, -1).split(/\s+/)));
   assert.deepEqual([...used].filter((c) => !rules.classes.has(c)), []);
   const narrow = rules.filter((r) => r.media && /max-width:\s*479\.98px/.test(r.media) && /\.rank-pj/.test(r.selector) && /\.rank-tit/.test(r.selector));
@@ -300,6 +329,10 @@ test('el CSS: solo clases que existen; a 320 px se quitan partidos y titularidad
   assert.match(decl('.rank-up'), /white-space:\s*nowrap/);
   assert.match(decl('.rank-up'), /color:\s*var\(--/);
   assert.match(decl('.rank-how summary'), /min-height:\s*44px/);
+  // El aviso del año dudoso: el de .notice, con el texto en color de texto y fondo y raya de las variables.
+  assert.match(out, /class="notice rank-doubt"/);
+  assert.match(decl('.notice.rank-doubt'), /background:\s*var\(--mark\)/);
+  assert.match(decl('.notice.rank-doubt'), /color:\s*var\(--text\)/);
   assert.match(decl('.group-scroll'), /overflow-x:\s*auto/, 'la fila de años se desliza, no la página');
   // Colores solo de las variables de acta.css.
   const own = rules.filter((r) => /\.rank-/.test(r.selector)).map((r) => r.body).join(';');

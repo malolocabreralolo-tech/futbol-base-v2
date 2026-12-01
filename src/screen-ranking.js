@@ -19,7 +19,7 @@ const viewOf = (params) => (params && params.v === 'h' ? 'h' : 't');
 const otherView = (v) => (v === 'h' ? 't' : 'h');
 const hrefFor = (y, v) => routeHref('ranking', { y: y || '', v: v === 'h' ? 'h' : '' });
 
-const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cuentan aunque no marque los partidos que juega con los mayores, porque su club lo pone con ellos cuando destaca: cada partido por encima de su categoría (la mitad si su club no tiene equipo de su edad) y, con menos peso, cada partido de primer año en el equipo de los de segundo año de su club, si el club tenía otro equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.';
+const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cuentan aunque no marque los partidos que juega con los mayores, porque su club lo pone con ellos cuando destaca: cada partido por encima de su categoría (la mitad si su club no tiene equipo de su edad) y, con menos peso, cada partido de primer año en el equipo de los de segundo año de su club, si el club tenía otro equipo de su edad. En un mismo partido cuentan como mucho cuatro goles: los de más en una goleada no suman (la columna de goles enseña todos). Se corrige a quien ha jugado pocos partidos, y más en toda su trayectoria, donde unos llevan diez y otros más de cien. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de varios años sale en todos ellos.';
 
 // Los años de data-ranking.js, de más joven a más mayor: [{ year, t, h }], con cuántos tiene cada vista.
 function yearsOf(ranking) {
@@ -78,6 +78,19 @@ function upLine(up) {
   return html`<span class="rank-up">Con los mayores: ${n} ${n === 1 ? 'partido' : 'partidos'}</span>`;
 }
 
+// Las listas en las que la mayoría lleva «año dudoso» (hoy, las de los juveniles, que aún no tienen temporadas de
+// antes y salen en sus tres años posibles, y la de los más pequeños): un aviso encima de la lista. Con 3 de cada 5
+// o más; con la base del 1/12/2026 las listas se parten en las de 64 % o más (2008, 2009, 2010 y «esta temporada» de
+// 2020) y las de 49 % o menos. Los datos no cambian.
+const DOUBTFUL_SHARE = 0.6;
+
+function doubtfulNotice(list) {
+  const n = list.filter((e) => Array.isArray(e) && e[8]).length;
+  if (!list.length || n < DOUBTFUL_SHARE * list.length) return '';
+  const who = n === list.length ? 'De todos los de esta lista' : `De ${n} de los ${list.length} de esta lista`;
+  return html`<p class="notice rank-doubt">${who} aún no se sabe el año: no hay temporadas suyas de antes, y quien puede ser de varios años sale en todos ellos.</p>`;
+}
+
 // Un niño: su puesto, su nombre (a su ficha) con la marca del año dudoso (puede ser de dos años y sale en
 // los dos; la entrada no trae cuáles), su equipo y categoría debajo (y, si ha jugado con los mayores, cuántos
 // partidos, en otra línea), y a la derecha goles, partidos, de titular y el índice. Partidos y titularidades,
@@ -122,7 +135,7 @@ function render(ctx) {
   const how = html`<details class="rank-how"><summary>Cómo se calcula</summary><p>${HOW}</p></details>`;
   if (known && !data) return wrap(html`${head}${controls}${errorBox('este ranking')}`);
   const list = data && Array.isArray(data[v]) ? data[v] : [];
-  const body = list.length ? block(null, rankTable(list, year, v, ranking.temporada)) : emptyList(year, v, data);
+  const body = list.length ? block(null, html`${doubtfulNotice(list)}${rankTable(list, year, v, ranking.temporada)}`) : emptyList(year, v, data);
   return wrap(html`${head}${controls}${body}${how}`);
 }
 
