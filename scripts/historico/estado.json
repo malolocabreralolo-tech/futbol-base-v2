@@ -16,27 +16,6 @@
   {
    "accion": "descargar",
    "esperas": 0,
-   "fin": "2026-11-25T15:52:17+00:00",
-   "frenos": 0,
-   "frenos_tras": [],
-   "inicio": "2026-11-25T15:39:10+00:00",
-   "lote": null,
-   "muertas": 1,
-   "nube": "azure",
-   "paginas": 2000,
-   "parada": null,
-   "pedidas": 113,
-   "relanzada": true,
-   "runner_rechazado": false,
-   "servidas": 112,
-   "temporadas": [
-    "21"
-   ],
-   "trabajo": "goleadores"
-  },
-  {
-   "accion": "descargar",
-   "esperas": 0,
    "fin": "2026-11-25T15:56:41+00:00",
    "frenos": 0,
    "frenos_tras": [],
@@ -2713,6 +2692,31 @@
    "relanzada": false,
    "runner_rechazado": false,
    "servidas": 300,
+   "temporadas": [
+    "17"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-01T06:56:34+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-01T06:56:30+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 2633,
+   "parada": "runner",
+   "pedidas": 1,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
    "temporadas": [
     "17"
    ],
