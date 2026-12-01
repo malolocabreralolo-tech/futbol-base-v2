@@ -287,7 +287,20 @@ def test_source_overlap_only_compares_the_same_island():
     assert grupos_repetidos(_base_dos_grupos(_FUTBOLASPALMAS, _FIFLP, "fuerteventura")) == []
 
 
-def test_lineup_keys_point_at_teams_that_played(conn):
+@pytest.fixture(scope="module")
+def lineups_publicados():
+    """{ruta: el objeto de su const LINEUPS_… (None si no se encuentra)} de cada data-lineups-*.js del árbol, en
+    orden: leídos y descifrados UNA vez para las dos pruebas que los miran (g e i). Son cientos de ficheros (más de
+    100 MB, y crecen con cada temporada de actas) y descifrarlos era lo más caro de las dos."""
+    import glob
+    out = {}
+    for ruta in sorted(glob.glob(os.path.join(ROOT, "data-lineups-*.js"))):
+        with open(ruta, encoding="utf-8") as f:
+            out[ruta] = _lineup_obj(f.read())
+    return out
+
+
+def test_lineup_keys_point_at_teams_that_played(conn, lineups_publicados):
     """(g) Las claves de data-lineups-*.js nombran equipos de esa temporada.
 
     La clave es '<local>|<visitante>|<goles>', así que un nombre desactualizado
@@ -295,23 +308,24 @@ def test_lineup_keys_point_at_teams_that_played(conn):
     (2022-23, 2024-25) con CERO actas en la base: sus ficheros publicados son de
     una generación anterior y generate_js.py ya no los reescribe, así que un
     renombrado de equipos los deja atrás sin que nada falle (pasó al fusionar clubes duplicados).
+    Los equipos de cada temporada, una vez por temporada (no por fichero: son cientos).
     """
-    import glob
     import re
 
     problemas = []
-    for ruta in sorted(glob.glob(os.path.join(ROOT, "data-lineups-*.js"))):
+    vivos_de = {}
+    for ruta, objeto in lineups_publicados.items():
         temporada = re.search(r"data-lineups-(\d{4}-\d{4})-\w+\.js", ruta).group(1)
         fila = conn.execute("SELECT id FROM seasons WHERE name=?", (temporada,)).fetchone()
         if not fila:
             continue
-        vivos = {r[0] for r in conn.execute(
-            """SELECT DISTINCT t.name FROM matches m
-               JOIN teams t ON t.id IN (m.home_team_id, m.away_team_id)
-               JOIN groups g ON g.id=m.group_id WHERE g.season_id=?""", (fila[0],))}
-        with open(ruta, encoding="utf-8") as f:
-            texto = f.read()
-        nombres = {n for clave in _lineup_keys(texto)
+        if fila[0] not in vivos_de:
+            vivos_de[fila[0]] = {r[0] for r in conn.execute(
+                """SELECT DISTINCT t.name FROM matches m
+                   JOIN teams t ON t.id IN (m.home_team_id, m.away_team_id)
+                   JOIN groups g ON g.id=m.group_id WHERE g.season_id=?""", (fila[0],))}
+        vivos = vivos_de[fila[0]]
+        nombres = {n for clave in (list(objeto) if objeto is not None else [])
                    for n in clave.split("|")[:2]}
         muertos = sorted(n for n in nombres if n not in vivos)
         if muertos:
@@ -377,8 +391,8 @@ def test_interinsular_solo_en_las_mayores(monkeypatch, en_web):
         ("PREBENJAMIN", "interinsular")]
 
 
-def _lineup_keys(texto):
-    """Claves de un data-lineups-*.js, parseando el JSON de verdad.
+def _lineup_obj(texto):
+    """El objeto de la const LINEUPS_… de un data-lineups-*.js, parseando el JSON de verdad (None si no está).
 
     Con una regex ingenua se pierden los equipos cuyo nombre lleva comillas
     ('VETERANOS DEL PILA., C.D. "A"'), que son justo los que peor reconcilian.
@@ -386,23 +400,30 @@ def _lineup_keys(texto):
     import json
     import re as _re
     m = _re.search(r"const LINEUPS_\d{4}_\d{4}_\w+\s*=\s*(\{[\s\S]*?\});\s*$", texto.strip())
-    return list(json.loads(m.group(1))) if m else []
+    return json.loads(m.group(1)) if m else None
 
 
-def _lineup_count(texto):
-    """Partidos publicados en un data-lineups-*.js (no claves).
+def _lineup_keys(texto):
+    """Claves de un data-lineups-*.js (_lineup_obj)."""
+    objeto = _lineup_obj(texto)
+    return list(objeto) if objeto is not None else []
+
+
+def _cuenta(objeto):
+    """Partidos de un objeto LINEUPS_… (None: ninguno).
 
     Dos partidos con la misma clave `local|visitante|gl-gv`
     salen como {"dup": true, "list": [...]} en vez de pisarse, así que una clave
     repetida vale tantos partidos como su lista.
     """
-    import json
-    import re as _re
-    m = _re.search(r"const LINEUPS_\d{4}_\d{4}_\w+\s*=\s*(\{[\s\S]*?\});\s*$", texto.strip())
-    if not m:
+    if objeto is None:
         return 0
-    return sum(len(v["list"]) if v.get("dup") else 1
-               for v in json.loads(m.group(1)).values())
+    return sum(len(v["list"]) if v.get("dup") else 1 for v in objeto.values())
+
+
+def _lineup_count(texto):
+    """Partidos publicados en un data-lineups-*.js (no claves): _cuenta de su objeto."""
+    return _cuenta(_lineup_obj(texto))
 
 
 def test_lineup_count_counts_every_match_of_a_dup_key():
@@ -415,21 +436,20 @@ def test_lineup_count_counts_every_match_of_a_dup_key():
     assert _lineup_count(texto) == 3
 
 
-def test_published_lineups_match_the_database(conn):
+def test_published_lineups_match_the_database(conn, lineups_publicados):
     """(i) Cada data-lineups-<S>-<grupo>.js tiene EXACTAMENTE las actas que dice la base.
 
     Las temporadas 2022-23 y 2024-25 llegaron a tener 0 actas en la base
     mientras el sitio seguía sirviendo ficheros de una generación anterior: la
     'fuente de verdad' no respaldaba lo publicado, así que auditar contra la DB
     daba un falso negativo y cualquier renombrado dejaba atrás los ficheros sin
-    que nada fallara. Este test ata las dos cosas.
+    que nada fallara. Este test ata las dos cosas. (Los ficheros, descifrados una vez: lineups_publicados.)
     """
-    import glob
     import re as _re
 
     descuadres = []
     publicados = set()
-    for ruta in sorted(glob.glob(os.path.join(ROOT, "data-lineups-*.js"))):
+    for ruta, objeto in lineups_publicados.items():
         nombre = _re.search(r"data-lineups-(\d{4}-\d{4})-(\w+)\.js$", ruta)
         assert nombre, f"{os.path.basename(ruta)}: las actas van por grupo (data-lineups-<S>-<grupo>.js)"
         temporada, grupo = nombre.groups()
@@ -438,8 +458,7 @@ def test_published_lineups_match_the_database(conn):
             """SELECT COUNT(*) FROM matches m JOIN groups g ON g.id=m.group_id
                JOIN seasons s ON s.id=g.season_id
                WHERE s.name=? AND g.code=? AND m.cod_acta IS NOT NULL""", (temporada, grupo)).fetchone()[0]
-        with open(ruta, encoding="utf-8") as f:
-            publicadas = _lineup_count(f.read())
+        publicadas = _cuenta(objeto)
         if en_db != publicadas:
             descuadres.append(f"{temporada} {grupo}: base={en_db} publicado={publicadas}")
     # Y ningún grupo con actas en la base se queda sin su fichero, si es de una categoría que enseña la web
