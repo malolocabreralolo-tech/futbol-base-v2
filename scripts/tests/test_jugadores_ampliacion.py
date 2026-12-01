@@ -840,7 +840,10 @@ def test_base_real_con_escuela(tmp_path):
     import_mygol.importar(conn)
     conn.execute(enlace_mygol.ESQUEMA)
     conn.commit()
-    assert _tres(conn) == antes                     # las tablas de MyGol llenas, sin enlaces: igual
+    # Las tablas de MyGol llenas, sin enlaces: igual. Con las fichas calculadas una vez para los tres, como el
+    # generador (_tres las calcula en cada uno: tres veces lo más caro con la base real, ~10-20 s cada vez).
+    datos_m = G._datos_fichas(conn)
+    assert (G.jugadores_files(conn, datos_m), G.buscar_files(conn, datos_m), G.ranking_files(conn, datos_m)) == antes
     enlace_mygol.guardar_enlaces(conn, registro=quiet)
     t0 = time.monotonic()
     datos_e = G._datos_fichas(conn)
