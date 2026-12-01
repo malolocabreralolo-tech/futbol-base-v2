@@ -646,6 +646,17 @@ def test_base_real(tmp_path):
     assert sin == []
     # Ninguna clave se pierde: las mismas que las de las fichas publicadas.
     assert set(p) == set(G.claves_de_ficha(conn).values())
+    # La trayectoria: una fila por temporada, grupo y equipo (_juntar_filas), con lo mismo que las filas de cada
+    # identidad (las del ranking); los partidos unidos, de 1 a los de la fila, y la lista de motivos, solo con
+    # dos distintos o más.
+    clave = datos["fichas"]["clave"]
+    for principal, filas in datos["filas"].items():
+        c = p[clave[principal]]["c"]
+        assert len({tuple(f[:3]) for f in c}) == len(c), clave[principal]
+        for i in range(3, 8):
+            assert sum(f[i] for f in c) == sum(f[i] for _, f, _, _ in filas), (clave[principal], i)
+        for f in c:
+            assert len(f) == 8 or (f[8] == 1 and 1 <= f[10] <= f[3] and (len(f) == 11 or len(set(f[11])) >= 2)), f
     # La búsqueda.
     en_buscar = {e[0] for name, t in bus.items()
                  for e in _const(t, "BUSCAR_" + name[len("data-buscar-"):-3].upper())}

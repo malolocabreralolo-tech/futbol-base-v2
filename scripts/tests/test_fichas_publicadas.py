@@ -1,5 +1,6 @@
 """La web publica una ficha por FICHA: data-jugadores-<k>.js con la clave pública de la
-principal, alias en el trozo del alias, la marca de cada fila unida y las otras fichas del mismo nombre; las
+principal, alias en el trozo del alias, una fila por temporada, grupo y equipo (lo de todas sus identidades
+sumado) con la marca de los partidos unidos y las otras fichas del mismo nombre; las
 alineaciones y los sucesos con la clave de la ficha de cada jugador; la cobertura cuenta fichas.
 
 Sobre una base pequeña montada aquí con ficha_id y union_por ya puestos (lo que dejaría resolver_fichas).
@@ -93,14 +94,14 @@ def test_una_entrada_por_ficha_en_el_trozo_de_su_clave_con_todas_sus_apariciones
     assert claves == sorted([ANA, LEO_DOS, LEO_TRES, PABLO])
     for clave in claves:
         assert clave in shards[trozo(clave, 64)]["p"]
-    # Ana: su fila con id (u = 0, 8 valores) y las unidas, cada una con u = 1 y el motivo; las del mismo grupo y
-    # equipo no se suman. En orden de temporada.
+    # Ana: una fila por temporada, grupo y equipo, con lo de sus tres identidades sumado; la que tiene partidos
+    # de una unida, 1, el motivo y esos partidos (en 2024-25, todos: es solo la sin id; en 2025-26, el del id de
+    # un solo uso, junto a su fila con id). En orden de temporada.
     ana = ficha(shards, ANA)
     assert ana["n"] == "PEREZ LOPEZ, ANA"
     assert ana["c"] == [
-        ["2024-2025", "PG1", "Atletico Uno", 2, 2, 2, 0, 0, 1, "n"],
-        ["2025-2026", "BG1", "Atletico Uno", 1, 1, 2, 0, 0],
-        ["2025-2026", "BG1", "Atletico Uno", 1, 0, 1, 0, 0, 1, "e"],
+        ["2024-2025", "PG1", "Atletico Uno", 2, 2, 2, 0, 0, 1, "n", 2],
+        ["2025-2026", "BG1", "Atletico Uno", 2, 1, 3, 0, 0, 1, "e", 1],
     ]
     assert "s" not in ana and "h" not in ana
     assert sorted(ana["al"]) == sorted([ANA_SIN_ID, ANA_UN_USO])
@@ -131,6 +132,67 @@ def test_sin_ningun_id_s_1_y_las_otras_fichas_del_mismo_nombre_con_su_ultimo_equ
     pablo = ficha(shards, PABLO)
     assert pablo == {"n": "SANCHEZ, PABLO", "c": [["2024-2025", "PG1", "Deportivo Dos", 1, 0, 0, 0, 0]], "s": 1,
                      "y": [2017, 2018]}
+
+
+# Noe: cinco identidades de un mismo niño en los dos grupos de Atletico Uno, con dos motivos de unión en cada
+# uno. 2025-26 (BG1, con goles): la principal con id (30), un id de un solo uso (31, U0: 'equipo') y la sin id
+# de su club (32, 'club'). 2024-25 (PG1, sin goles y sin la principal): la sin id (33, U2: 'nombre') y otro id
+# (34, 'club').
+NOE = """
+INSERT INTO matches(id, group_id, jornada, date, home_team_id, away_team_id, home_score, away_score, cod_acta) VALUES
+  (4, 2, 'Jornada 2', '11-10-2025', 3, 1, 0, 2, 1004), (5, 2, 'Jornada 3', '18-10-2025', 1, 3, 1, 1, 1005);
+INSERT INTO players(id, full_name, norm_name, fiflp_id, ficha_id, union_por, team_id, season_id, ordinal) VALUES
+  (30, 'MORA, NOE', 'MORA, NOE', 600001, NULL, NULL, NULL, NULL, NULL),
+  (31, 'MORA, NOE', 'MORA, NOE#600002', 600002, 30, 'equipo', NULL, NULL, NULL),
+  (32, 'MORA, NOE', 'MORA, NOE@1.2', NULL, 30, 'club', 1, 2, NULL),
+  (33, 'MORA, NOE', 'MORA, NOE@1.1', NULL, 30, 'nombre', 1, 1, NULL),
+  (34, 'MORA, NOE', 'MORA, NOE#600003', 600003, 30, 'club', NULL, NULL, NULL);
+INSERT INTO appearances(match_id, team_id, player_id, dorsal, role, goals, yellow, red, ord) VALUES
+  (3, 1, 30, 9, 'starter', 1, 0, 0, 5), (4, 1, 31, 9, 'sub', 2, 1, 0, 0), (5, 1, 32, 9, 'starter', 0, 0, 0, 0),
+  (5, 1, 30, 10, 'starter', 0, 0, 1, 1), (1, 1, 33, 9, 'sub', 0, 0, 0, 5), (2, 1, 34, 9, 'sub', 0, 0, 0, 5);
+"""
+
+
+def test_varias_identidades_en_el_mismo_grupo_y_equipo_una_fila_con_los_motivos_distintos():
+    conn = base()
+    conn.executescript(NOE)
+    conn.commit()
+    noe = ficha(trozos(G.jugadores_files(conn)), "600001")
+    # Una fila por temporada, grupo y equipo: todo sumado; 1, el primer motivo (_ORDEN_MOTIVO), los partidos
+    # de las unidas y, con dos motivos distintos, la lista. Sin la principal, todos sus partidos son unidos.
+    assert noe["c"] == [
+        ["2024-2025", "PG1", "Atletico Uno", 2, 0, 0, 0, 0, 1, "c", 2, ["c", "n"]],
+        ["2025-2026", "BG1", "Atletico Uno", 4, 3, 3, 1, 1, 1, "e", 2, ["e", "c"]],
+    ]
+    assert sorted(noe["al"]) == sorted(["600002", "600003", clave_publica(None, "MORA, NOE", "Atletico Uno", 2024),
+                                        clave_publica(None, "MORA, NOE", "Atletico Uno", 2025)])
+    # Nada se pierde: lo mismo que las filas de cada identidad (las que sigue usando el ranking).
+    datos = G._datos_fichas(conn)
+    por_identidad = [fila for _, fila, _, _ in datos["filas"][30]]
+    assert len(por_identidad) == 5
+    for i in range(3, 8):
+        assert sum(f[i] for f in noe["c"]) == sum(f[i] for f in por_identidad)
+
+
+def test_juntar_filas():
+    """Las filas de las identidades (las de _datos_fichas) juntas por temporada, grupo y equipo, en el sitio de
+    la primera; una sola fila de la principal sale igual; un motivo que no se conoce, None (al final)."""
+    principal = ["2025-2026", "BG1", "Uno", 5, 4, 3, 1, 0]
+    assert G._juntar_filas([principal]) == [principal]
+    assert G._juntar_filas([
+        ["2024-2025", "PG1", "Uno", 1, 1, 0, 0, 0, 1],                     # sin motivo conocido
+        principal,
+        ["2025-2026", "BG1", "Dos", 2, 0, 0, 0, 0],                        # el mismo grupo, otro equipo
+        ["2025-2026", "BG1", "Uno", 1, 0, 2, 0, 1, 1, "n"],
+        ["2025-2026", "BG1", "Uno", 2, 1, 0, 0, 0, 1, "n"],
+        ["2024-2025", "PG1", "Uno", 3, 3, 1, 0, 0, 1, "e"],
+    ]) == [
+        ["2024-2025", "PG1", "Uno", 4, 4, 1, 0, 0, 1, "e", 4, ["e", None]],
+        ["2025-2026", "BG1", "Uno", 8, 5, 5, 1, 1, 1, "n", 3],
+        ["2025-2026", "BG1", "Dos", 2, 0, 0, 0, 0],
+    ]
+    assert G._juntar_filas([["2024-2025", "PG1", "Uno", 1, 1, 0, 0, 0, 1]]) == [
+        ["2024-2025", "PG1", "Uno", 1, 1, 0, 0, 0, 1, None, 1]]
 
 
 def publicado(conn):
@@ -188,7 +250,7 @@ def test_una_principal_sin_clave_publica_su_ficha_con_la_de_otra_identidad_suya(
     shards = trozos(G.jugadores_files(conn))
     iris = clave_publica(None, "MOYA, IRIS", "Club Tres", 2025)
     entrada = ficha(shards, iris)
-    assert entrada["c"] == [["2025-2026", "BG1", "Club Tres", 1, 0, 0, 0, 0, 1, "c"]]
+    assert entrada["c"] == [["2025-2026", "BG1", "Club Tres", 1, 0, 0, 0, 0, 1, "c", 1]]
     assert "al" not in entrada and iris not in shards[trozo(iris, 64)]["a"]
     assert G.claves_de_ficha(conn)[21] == iris
 

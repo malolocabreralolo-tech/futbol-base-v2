@@ -1001,6 +1001,35 @@ def write_lineups(conn, root=None):
 JUGADORES_SHARDS = 64
 # union_por → el motivo corto de una fila unida en data-jugadores (la ficha lo dice en esa línea).
 _MOTIVO = {"equipo": "e", "club": "c", "nombre": "n"}
+# El orden de los motivos de una fila con varios (_juntar_filas): el de _MOTIVO, del más concreto al menos; uno
+# sin motivo conocido, al final.
+_ORDEN_MOTIVO = {m: i for i, m in enumerate(_MOTIVO.values())}
+
+
+def _juntar_filas(filas):
+    """Las filas de una ficha (las de _datos_fichas, una por identidad, grupo y equipo, en su orden) juntas en
+    una por temporada, grupo y equipo, en el sitio de la primera: [temporada, grupo, equipo, partidos, titular,
+    goles, amarillas, rojas] con todo sumado, sea de la identidad que sea. Si alguna de las que se juntan es de
+    una identidad unida, la fila lleva además 1, el motivo, los partidos de las identidades unidas (todos si no
+    hay ninguno de la principal) y, solo con dos motivos distintos o más, la lista de los distintos
+    (_ORDEN_MOTIVO); el motivo es el primero de ellos, o None si no se conoce. Los índices 8 y 9 dicen lo mismo
+    que cuando cada identidad tenía su fila (la web de antes, que lee solo esos, sigue entendiendo la fila); los
+    totales de la ficha no cambian."""
+    juntas = {}
+    for fila in filas:
+        j = juntas.setdefault(tuple(fila[:3]), [*fila[:3], 0, 0, 0, 0, 0, 0, set()])
+        for i in range(3, 8):
+            j[i] += fila[i]
+        if len(fila) > 8:                    # la de una identidad unida: 1 y, si se conoce, el motivo
+            j[8] += fila[3]
+            j[9].add(fila[9] if len(fila) > 9 else None)
+    out = []
+    for j in juntas.values():                # en el orden de su primera fila
+        fila, unidos, motivos = j[:8], j[8], sorted(j[9], key=lambda m: _ORDEN_MOTIVO.get(m, len(_ORDEN_MOTIVO)))
+        if motivos:
+            fila += [1, motivos[0], unidos] + ([motivos] if len(motivos) > 1 else [])
+        out.append(fila)
+    return out
 
 
 def _orden_clave(k):
@@ -1457,9 +1486,10 @@ def jugadores_files(conn, datos=None):
         "g": {"<temporada>/<grupo>": [categoría, nombre, fase, isla]}}.
        Una entrada por ficha con alguna aparición, en el trozo de su clave (la de su principal), con las
        apariciones de todas sus identidades: una fila [temporada, grupo, equipo, partidos, titular, goles,
-       amarillas, rojas] por identidad, grupo y equipo, en orden de temporada y de primer partido del grupo;
-       la de una identidad unida lleva además 1 y el motivo ("e" equipo, "c" club, "n" nombre) y no se suma
-       a la de la principal. "y": los años de nacimiento posibles, de uno a tres y en orden (sin la clave si
+       amarillas, rojas] por temporada, grupo y equipo, con lo de todas sus identidades sumado
+       (_juntar_filas), en orden de temporada y de primer partido del grupo; si tiene partidos de una
+       identidad unida, además 1, el motivo ("e" equipo, "c" club, "n" nombre; null si no se conoce), esos
+       partidos y, con dos motivos distintos o más, la lista de los distintos. "y": los años de nacimiento posibles, de uno a tres y en orden (sin la clave si
        no se puede estimar; con la escuela, si la tiene); "yc": 1, el año es confirmado (anios_confirmados).
        "e": la liga de escuelas (MyGol) de una ficha enlazada por el nombre (_escuela), una fila por temporada
        y equipo; sin enlace, la ficha no la lleva. "s": 1, ninguna identidad
@@ -1486,7 +1516,9 @@ def jugadores_files(conn, datos=None):
     for principal in sorted(por_ficha, key=lambda p: _orden_clave(clave[p])):
         k = clave[principal]
         shard = shards[trozo(k, JUGADORES_SHARDS)]
-        entry = {"n": names[principal], "c": [fila for _, fila, _, _ in por_ficha[principal]]}
+        # Una fila por temporada, grupo y equipo (las de sus identidades, juntas); el ranking sigue con las de
+        # cada identidad (_datos_fichas), que suman lo mismo.
+        entry = {"n": names[principal], "c": _juntar_filas(fila for _, fila, _, _ in por_ficha[principal])}
         anios, confirmado = datos["anios"][principal]
         if anios:
             entry["y"] = list(anios)

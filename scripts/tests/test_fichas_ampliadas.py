@@ -38,8 +38,9 @@ from categorias import MAYORES
 from identidad import NIVELES_NUEVOS
 
 # Las filas de una ficha en data-jugadores: [temporada, grupo, equipo, partidos, titular, goles, amarillas, rojas]
-# y, en la de una identidad unida, 1 y el motivo. Lo que se compara es lo primero: el motivo cambia si cambia la
-# principal (lo que era la principal pasa a ser una unida), y eso no es perder nada.
+# (una por temporada, grupo y equipo) y, si tiene partidos de una identidad unida, 1, el motivo y esos partidos
+# (generate_js._juntar_filas). Lo que se compara es lo primero: lo demás cambia si cambia la principal (lo que
+# era la principal pasa a ser una unida), y eso no es perder nada.
 CAMPOS_DE_FILA = 8
 
 
