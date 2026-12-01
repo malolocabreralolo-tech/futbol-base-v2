@@ -19,7 +19,7 @@ const viewOf = (params) => (params && params.v === 'h' ? 'h' : 't');
 const otherView = (v) => (v === 'h' ? 't' : 'h');
 const hrefFor = (y, v) => routeHref('ranking', { y: y || '', v: v === 'h' ? 'h' : '' });
 
-const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cada partido que juega por encima de su categoría cuenta aunque no marque, porque su club lo sube cuando destaca; cuenta la mitad si su club no tiene equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.';
+const HOW = 'El índice compara los goles por partido de cada niño con la media de su categoría (100 es la media). Un gol vale más si el rival encaja poco, si la liga es de más nivel y si su equipo es de los de arriba de su grupo, y también si el niño es de los pequeños de la categoría o juega con los mayores. Además, cuentan aunque no marque los partidos que juega con los mayores, porque su club lo pone con ellos cuando destaca: cada partido por encima de su categoría (la mitad si su club no tiene equipo de su edad) y, con menos peso, cada partido de primer año en el equipo de los de segundo año de su club, si el club tenía otro equipo de su edad. Se corrige a quien ha jugado pocos partidos. Sale solo de las actas de la federación: no hay minutos, ni se sabe quién es portero o defensa, así que favorece a quien marca. El año de nacimiento es una estimación por las categorías en las que ha jugado; quien puede ser de dos años sale en los dos.';
 
 // Los años de data-ranking.js, de más joven a más mayor: [{ year, t, h }], con cuántos tiene cada vista.
 function yearsOf(ranking) {
@@ -70,8 +70,8 @@ function yearStrip(years, year, v) {
   return html`<nav class="group-strip" aria-label="Año de nacimiento"><div class="group-scroll">${chips}</div></nav>`;
 }
 
-// «Con los mayores: 7 partidos» («1 partido»): los partidos que ha jugado por encima de su categoría (el
-// décimo elemento de la entrada). Sin ninguno, o en una entrada de nueve (los datos de antes), nada.
+// «Con los mayores: 7 partidos» («1 partido»): los partidos que ha jugado por encima de su categoría y los de
+// primer año en el equipo de los mayores de la suya (el décimo elemento de la entrada). Sin ninguno, o en una entrada de nueve (los datos de antes), nada.
 function upLine(up) {
   const n = Number(up);
   if (!Number.isInteger(n) || n <= 0) return '';
