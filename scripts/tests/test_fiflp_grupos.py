@@ -186,6 +186,38 @@ def test_a_team_written_two_ways_in_one_group_gets_one_name():
     assert fixed('TINAJOB, C.D. "B"') == "Tinajo B" and fixed("HARIA, C.F.") == "Haria, C.F."
 
 
+def test_muchos_grupos_con_un_equipo_escrito_de_dos_formas_no_se_encadenan(tmp_path, monkeypatch):
+    """Cada grupo con un equipo escrito de dos formas (la clasificación y las actas) arregla solo sus nombres. Hasta
+    el 1/12/2026 cada uno envolvía la función de nombres del anterior y cada envoltorio la llamaba dos veces: el
+    coste se doblaba en cada grupo así. Con las mayores, 2025-26 tenía 26 y la importación no acababa (el ensayo
+    de la parte F). Aquí, 12 grupos: con la cadena, más de 2^12 llamadas por nombre."""
+    llamadas = []
+    limpio = GR.clean_team_name
+    monkeypatch.setattr(GR, "clean_team_name", lambda n: llamadas.append(1) or limpio(n))
+    conn = base()
+    # El grupo 1, ya en la base (GC1): da a sus hermanos el prefijo, la fase y la isla.
+    raw = {"893:1": entry("893", "1", "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", "GRUPO 1",
+                          ["TAMARACEITE, U.D. A", "HURACAN, A.D. A", "MOYA, U.D.", "ARUCAS, C.F."])}
+    index, actas = {}, {}
+    for g in range(2, 14):
+        equipos = [f'EQUIPO{g}X, C.D. "B"', f"RIVAL{g}A, U.D.", f"RIVAL{g}B, U.D.", f"RIVAL{g}C, U.D."]
+        raw[f"893:{g}"] = entry("893", str(g), "LIGA PRIMERA BENJAMIN F-8 GRAN CANARIA", f"GRUPO {g}", equipos)
+        cod = 1000 + g
+        index[str(cod)] = {"comp_id": "893", "grupo": str(g), "jornada": "1"}
+        # En el acta, el primero escrito de otra forma (como 'TINAJOB "B"' y 'TINAJO "B"').
+        actas[str(cod)] = acta(cod, "1", "06-11-2021", f'EQUIPO{g} "B", C.D. B', f"RIVAL{g}A, U.D.", 1, 0)
+    write(tmp_path, raw, index, actas)
+    report = GR.import_changed_grupos(conn, str(tmp_path), log=lambda *a: None)["2021-2022"]
+    assert report["created"] == 12
+    assert len(llamadas) < 5000, len(llamadas)
+    # Cada grupo, con su equipo una sola vez (el de la clasificación es el del acta).
+    for g in range(2, 14):
+        gid = conn.execute("SELECT id FROM groups WHERE code=?", (f"GC{g}",)).fetchone()[0]
+        en_tabla = {r[0] for r in conn.execute("SELECT team_id FROM standings WHERE group_id=?", (gid,))}
+        en_partidos = {r[0] for r in conn.execute("SELECT home_team_id FROM matches WHERE group_id=?", (gid,))}
+        assert len(en_tabla) == 4 and en_partidos <= en_tabla
+
+
 # ── Temporadas archivadas (2017-18 a 2020-21): alta perezosa desde la federación ──
 
 ARCHIVE_COMPS = [

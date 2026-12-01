@@ -423,7 +423,11 @@ def _same_team_in_group(name, entry, matches):
         pairs[rest_t[0]] = rest_c[0]
     if not pairs:
         return name
-    return lambda raw_name: pairs.get(name(raw_name), name(raw_name))
+
+    def nombre(raw_name):
+        n = name(raw_name)
+        return pairs.get(n, n)
+    return nombre
 
 
 def _referenced(conn, team_id):
@@ -685,9 +689,12 @@ def import_season(conn, folder, season, log=print):
         ident = (str(entry["comp"]), str(entry["grupo"]))
         # La federación escribe a veces un equipo de dos formas en el mismo grupo ('TINAJOB "B"' en la
         # clasificación y 'TINAJO "B"' en las actas): el que solo sale en la tabla es el que solo sale en
-        # el calendario (match_teams, y si queda uno a cada lado, ese).
-        name = _same_team_in_group(name, entry, matches)
-        rows = [name(r["team"]) for r in entry.get("standings") or [] if clean_team_name(r.get("team"))]
+        # el calendario (match_teams, y si queda uno a cada lado, ese). Solo en ese grupo: hasta el 1/12/2026
+        # cada grupo envolvía la función del anterior (name = …) y cada envoltorio la llamaba dos veces: con una
+        # temporada de cuatro categorías (26 grupos así en 2025-26 con las mayores) el coste se doblaba en cada
+        # grupo y la importación no acababa; y el arreglo de un grupo valía también para los siguientes.
+        name_g = _same_team_in_group(name, entry, matches)
+        rows = [name_g(r["team"]) for r in entry.get("standings") or [] if clean_team_name(r.get("team"))]
         if len(rows) != len(set(rows)):
             report["clash"] += 1
             log(f"  ! [{code}] dos equipos de la clasificación acabarían con el mismo nombre: se salta")
@@ -695,7 +702,8 @@ def import_season(conn, folder, season, log=print):
         cat = _category(entry.get("comp_name"))
         cat_id = get_or_create_category(conn, cat)
         standings = [r for r in entry.get("standings") or [] if clean_team_name(r.get("team"))]
-        teams = {name(m[1]) for m in matches} | {name(m[2]) for m in matches} | {name(r["team"]) for r in standings}
+        teams = ({name_g(m[1]) for m in matches} | {name_g(m[2]) for m in matches}
+                 | {name_g(r["team"]) for r in standings})
         team_ids = {t: get_or_create_team(conn, t) for t in sorted(teams)}
         group_id = get_or_create_group(
             conn, season_id, cat_id, code, name=f"Grupo {n}", full_name=f"{cat} {phase.upper()} - GRUPO {n}",
@@ -712,13 +720,13 @@ def import_season(conn, folder, season, log=print):
                 cur = conn.execute(
                     """INSERT INTO matches (group_id, jornada, date, time, home_team_id, away_team_id,
                        home_score, away_score, venue, cod_acta) VALUES (?,?,?,?,?,?,?,?,?,?)""",
-                    (group_id, jornada, date, time, team_ids[name(home)], team_ids[name(away)],
+                    (group_id, jornada, date, time, team_ids[name_g(home)], team_ids[name_g(away)],
                      hs if both else None, as_ if both else None, venue, cod))
                 import_fiflp_actas._import_one(conn, cod, acta, mid=cur.lastrowid)
             for r in standings:
                 conn.execute("""INSERT INTO standings (group_id, team_id, position, points, played, won, drawn,
                                 lost, gf, gc, gd) VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
-                             (group_id, team_ids[name(r["team"])], r.get("pos"), r.get("pts"), r.get("j"), r.get("g"),
+                             (group_id, team_ids[name_g(r["team"])], r.get("pos"), r.get("pts"), r.get("j"), r.get("g"),
                               r.get("e"), r.get("p"), r.get("gf"), r.get("gc"), r.get("df")))
             conn.execute("INSERT OR REPLACE INTO fiflp_groups(group_id, season_id, comp, grupo) VALUES (?,?,?,?)",
                          (group_id, season_id, *ident))
