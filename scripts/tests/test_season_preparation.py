@@ -142,31 +142,51 @@ def test_seed_creates_a_missing_category_and_rolls_back_if_something_fails():
     conn.close()
 
 
-def test_activation_generates_new_season_and_retains_every_old_sporting_row(tmp_path):
-    # Exercise the complete staged generator using a SQLite snapshot, not the live DB.
-    (tmp_path / 'src').mkdir()
-    for file in [*ROOT.glob('data-*.js'), ROOT / 'index.html', ROOT / 'sw.js', ROOT / 'src/config.js']:
-        shutil.copy2(file, tmp_path / file.relative_to(ROOT))
-    source, target = get_connection(ROOT / 'futbolbase.db'), sqlite3.connect(tmp_path / 'futbolbase.db')
+@pytest.fixture(scope="module")
+def activada(tmp_path_factory):
+    """La activación de la temporada siguiente (apply_manifest) sobre una copia del árbol entero y de la base real,
+    UNA vez para las dos pruebas de abajo: lo caro es la generación entera de la web que hace apply_manifest, y la
+    puerta de pruebas del bot pasa la suite en cada pasada. Antes eran dos activaciones idénticas (la misma base, el
+    mismo manifiesto) en dos copias; la de la primera, sin dist/, fonts/ ni icons/, y ninguna de sus comprobaciones
+    mira eso (activar un árbol parcial lo prueba test_activation_on_a_synthetic_tree_archives_the_closing_season). Lo
+    que cada prueba miraba ANTES de activar se apunta aquí antes de activar, y lo comprueba ella. Nadie la cambia."""
+    root = tmp_path_factory.mktemp('activada')
+    for name in ('src', 'dist', 'fonts', 'icons'):
+        shutil.copytree(ROOT / name, root / name)
+    for file in [*ROOT.glob('data-*.js'), ROOT / 'index.html', ROOT / 'sw.js', ROOT / 'acta.css', ROOT / 'manifest.json']:
+        shutil.copy2(file, root / file.relative_to(ROOT))
+    source, target = get_connection(ROOT / 'futbolbase.db'), sqlite3.connect(root / 'futbolbase.db')
     source.backup(target)
     source.close()
-    before = {table: target.execute(f'SELECT * FROM {table} ORDER BY id').fetchall() for table in ['groups', 'standings', 'matches', 'goals', 'scorers']}
+    hecho = {'root': root,
+             'before': {table: target.execute(f'SELECT * FROM {table} ORDER BY id').fetchall()
+                        for table in ['groups', 'standings', 'matches', 'goals', 'scorers']}}
     target.close()
+    hecho['codigo_antes'] = codigo.main(['--check', '--root', str(root)])
+    hecho['precache_antes'] = precache.comprobar(root)
+    hecho['dist'] = {path.name: path.read_bytes() for path in (root / 'dist').iterdir()}
+    hecho['entradas_antes'] = precache.entradas(root)[0]
     # Activate whatever season comes right after the copied tree's own portal
     # season (today 2025-2026 -> 2026-2027; the day the live tree is really on
     # 2026-2027, this activates 2027-2028 instead of re-activating the season
     # already current, which validate_manifest rejects).
-    portal_season = load_config(tmp_path / 'src/config.js')['season']
-    season = next_season(portal_season)
-    manifest = manifest_for(season)
-    old_groups = [g for g in (first_group_and_team(tmp_path / 'data-prebenjamin.js'),
-                               first_group_and_team(tmp_path / 'data-benjamin.js')) if g]
-    assert old_groups, 'la copia no tiene ningún grupo con clasificación que archivar'
-    backup = apply_manifest(manifest, evidence_for(manifest), tmp_path)
-    assert (backup / 'futbolbase.db').exists()
-    assert load_config(tmp_path / 'src/config.js')['season'] == season
-    conn = sqlite3.connect(tmp_path / 'futbolbase.db')
-    for table, rows in before.items():
+    hecho['closing'] = load_config(root / 'src/config.js')['season']
+    hecho['season'] = next_season(hecho['closing'])
+    hecho['old_groups'] = [g for g in (first_group_and_team(root / 'data-prebenjamin.js'),
+                                       first_group_and_team(root / 'data-benjamin.js')) if g]
+    manifest = manifest_for(hecho['season'])
+    hecho['backup'] = apply_manifest(manifest, evidence_for(manifest), root)
+    return hecho
+
+
+def test_activation_generates_new_season_and_retains_every_old_sporting_row(activada):
+    # Exercise the complete staged generator using a SQLite snapshot, not the live DB (the copy of `activada`).
+    root, portal_season, season = activada['root'], activada['closing'], activada['season']
+    assert activada['old_groups'], 'la copia no tiene ningún grupo con clasificación que archivar'
+    assert (activada['backup'] / 'futbolbase.db').exists()
+    assert load_config(root / 'src/config.js')['season'] == season
+    conn = sqlite3.connect(root / 'futbolbase.db')
+    for table, rows in activada['before'].items():
         last = max((r[0] for r in rows), default=0)
         assert conn.execute(f'SELECT * FROM {table} WHERE id<=? ORDER BY id', (last,)).fetchall() == rows
     assert conn.execute('SELECT name FROM seasons WHERE is_current=1').fetchall() == [(season,)]
@@ -175,11 +195,11 @@ def test_activation_generates_new_season_and_retains_every_old_sporting_row(tmp_
     # The archive keeps the copy's own outgoing season: its group ids and team
     # names come from the copied tree itself, not from a 2025-2026 literal that
     # stops being true once the portal moves past that season.
-    archive = (tmp_path / f'data-season-{portal_season}.js').read_text()
-    for group_id, team in old_groups:
+    archive = (root / f'data-season-{portal_season}.js').read_text()
+    for group_id, team in activada['old_groups']:
         assert group_id in archive and team in archive
-    assert 'NEW1' in (tmp_path / 'data-prebenjamin.js').read_text()
-    assert json.loads((tmp_path / 'data-health.json').read_text())['season'] == season
+    assert 'NEW1' in (root / 'data-prebenjamin.js').read_text()
+    assert json.loads((root / 'data-health.json').read_text())['season'] == season
 
 
 # Un sw.js sintético de un árbol parcial (sin el bloque del precache ni dist/): activar solo le sube CACHE_NAME.
@@ -226,33 +246,20 @@ def test_activation_on_a_synthetic_tree_archives_the_closing_season(tmp_path):
     assert not list(tmp_path.glob("data-lineups-2029-2030*.js"))
 
 
-def test_apply_manifest_deja_el_bloque_al_dia(tmp_path):
+def test_apply_manifest_deja_el_bloque_al_dia(activada):
     # --apply reescribe src/config.js, que se queda fuera del paquete (scripts/codigo.py): activar no
     # empaqueta, y dist/ y sus rutas en index.html siguen al día; y escribe el archivo de la temporada que
     # cierra: el manifiesto del precache de sw.js, con las huellas nuevas de config.js e index.html y ese
-    # archivo, queda al día. Una copia del árbol entero, la que leen codigo.py --check y precache.py.
-    for name in ('src', 'dist', 'fonts', 'icons'):
-        shutil.copytree(ROOT / name, tmp_path / name)
-    for file in [*ROOT.glob('data-*.js'), ROOT / 'index.html', ROOT / 'sw.js', ROOT / 'acta.css', ROOT / 'manifest.json']:
-        shutil.copy2(file, tmp_path / file.relative_to(ROOT))
-    source, target = get_connection(ROOT / 'futbolbase.db'), sqlite3.connect(tmp_path / 'futbolbase.db')
-    source.backup(target)
-    source.close()
-    target.close()
-    assert codigo.main(['--check', '--root', str(tmp_path)]) == 0, 'la copia empieza con dist/ al día'
-    assert precache.comprobar(tmp_path) == [], 'y con el precache al día'
-    dist = {path.name: path.read_bytes() for path in (tmp_path / 'dist').iterdir()}
-    antes, _ = precache.entradas(tmp_path)
-    # Same reasoning as the test above: activate the season after the copy's own
-    # portal season, not a season fixed at 2026-2027.
-    closing = load_config(tmp_path / 'src/config.js')['season']
-    season = next_season(closing)
-    manifest = manifest_for(season)
-    apply_manifest(manifest, evidence_for(manifest), tmp_path)
-    assert load_config(tmp_path / 'src/config.js')['season'] == season
-    assert codigo.main(['--check', '--root', str(tmp_path)]) == 0
-    assert {path.name: path.read_bytes() for path in (tmp_path / 'dist').iterdir()} == dist
-    assert precache.comprobar(tmp_path) == []
-    despues, opcionales = precache.entradas(tmp_path)
-    assert despues['src/config.js'] != antes['src/config.js']
+    # archivo, queda al día. Una copia del árbol entero, la que leen codigo.py --check y precache.py (la de
+    # `activada`, que apuntó cómo estaba antes de activar). Same reasoning as the test above: it activates the
+    # season after the copy's own portal season, not a season fixed at 2026-2027.
+    root, closing, season = activada['root'], activada['closing'], activada['season']
+    assert activada['codigo_antes'] == 0, 'la copia empieza con dist/ al día'
+    assert activada['precache_antes'] == [], 'y con el precache al día'
+    assert load_config(root / 'src/config.js')['season'] == season
+    assert codigo.main(['--check', '--root', str(root)]) == 0
+    assert {path.name: path.read_bytes() for path in (root / 'dist').iterdir()} == activada['dist']
+    assert precache.comprobar(root) == []
+    despues, opcionales = precache.entradas(root)
+    assert despues['src/config.js'] != activada['entradas_antes']['src/config.js']
     assert f'data-season-{closing}.js' in opcionales
