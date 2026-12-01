@@ -334,20 +334,35 @@ def test_como_mucho_cuatro_goles_de_un_partido(monkeypatch):
     """Los goles por rival de la fila suman como mucho TOPE_GOLES_PARTIDO (4) goles de cada partido; los goles de la
     fila y los publicados, los de verdad. Raul marca 6 en un partido de 2025-26 (y 3 en uno de 2026-27); Ivan, 2 y
     1. Con el tope, en toda su trayectoria cuentan 4 + 3 = 7 de los 9 de Raul. Sin marcadores, la media de benjamín de
-    2025-26 es 8 ÷ 16 = 0,5 y la de 2026-27, 4 ÷ 8 = 0,5; en 2025-26 es de los pequeños (× 1,10). Su índice:
-    100 × (4 ÷ 0,5 × 1,10 + 3 ÷ 0,5 + 6) ÷ (12 + 6) = 116; sin el tope, con 6 ÷ 0,5 × 1,10, 140."""
+    2025-26 es 8 ÷ 16 = 0,5 y la de 2026-27, 4 ÷ 8 = 0,5; en 2025-26 es de los pequeños (× 1,10). Su índice, con la
+    prudencia de la trayectoria (20): 100 × (4 ÷ 0,5 × 1,10 + 3 ÷ 0,5 + 20) ÷ (12 + 20) = 109."""
     import ranking as R
-    assert R.TOPE_GOLES_PARTIDO == 4
+    assert R.TOPE_GOLES_PARTIDO == 4 and R.PRUDENCIA_TRAYECTORIA == 20
     datos = G._datos_fichas(base(RAUL, IVAN))
     raul = _fila_ranking(datos, 1, "BG1")
     assert raul[5] == 6 and raul[6] == 4
     assert _fila_ranking(datos, 1, "BG2")[5:7] == (3, 3)
     h = next(e for e in ranking(G.ranking_files(base(RAUL, IVAN)), 2017)["h"] if e[0] == "1001")
-    assert h[6] == 9 and h[7] == round(100 * (4 / 0.5 * 1.10 + 3 / 0.5 + 6) / 18) == 116
+    assert h[6] == 9 and h[7] == 109
+    # Sin el tope, los 6 cuentan y el índice sube.
     monkeypatch.setattr(R, "TOPE_GOLES_PARTIDO", 99)
     assert _fila_ranking(G._datos_fichas(base(RAUL, IVAN)), 1, "BG1")[6] == 6
-    h = next(e for e in ranking(G.ranking_files(base(RAUL, IVAN)), 2017)["h"] if e[0] == "1001")
-    assert h[6] == 9 and h[7] == round(100 * (6 / 0.5 * 1.10 + 3 / 0.5 + 6) / 18) == 140
+    sin = next(e for e in ranking(G.ranking_files(base(RAUL, IVAN)), 2017)["h"] if e[0] == "1001")
+    assert sin[6] == 9 and sin[7] > h[7]
+
+
+def test_cada_vista_con_su_prudencia(monkeypatch):
+    """«Esta temporada» se corrige con PRUDENCIA (6) y «toda su trayectoria» con PRUDENCIA_TRAYECTORIA (20). Raul, de
+    2017: esta temporada, 3 goles en 4 partidos con una media de 0,5: 100 × (6 + 6) ÷ (4 + 6) = 120. En toda su
+    trayectoria (arriba), 109; con la de 6 serían 100 × (8,8 + 6 + 6) ÷ (12 + 6) = 116."""
+    import ranking as R
+    r = ranking(G.ranking_files(base(RAUL, IVAN)), 2017)
+    assert next(e for e in r["t"] if e[0] == "1001")[7] == 120
+    assert next(e for e in r["h"] if e[0] == "1001")[7] == 109
+    monkeypatch.setattr(R, "PRUDENCIA_TRAYECTORIA", 6)
+    r = ranking(G.ranking_files(base(RAUL, IVAN)), 2017)
+    assert next(e for e in r["t"] if e[0] == "1001")[7] == 120
+    assert next(e for e in r["h"] if e[0] == "1001")[7] == 116
 
 
 def test_la_fase_buena_de_su_equipo():

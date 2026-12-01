@@ -8,6 +8,7 @@ de los pocos partidos y qué filas no cuentan, con casos inventados.
 import pytest
 
 from ranking import (MIN_PARTIDOS_COMPOSICION, PLUS_ARRIBA, PLUS_ARRIBA_LEJOS, PLUS_PRIMER_ANIO, PRUDENCIA,
+                     PRUDENCIA_TRAYECTORIA,
                      SIN_EQUIPO_DE_SU_EDAD, SIN_EQUIPOS, TOPE_GOLES_PARTIDO, UMBRAL_MAYORES, anios_por_debajo,
                      categoria_propia, cuota_de, cuota_mayores, encajados_prudente, factor_edad, fase_que_cuenta,
                      goles_por_rival, goles_que_cuentan, indice,
@@ -63,6 +64,20 @@ def test_pocos_partidos_no_gana():
     uno = indice([fila(2026, "benjamin", "Primera Fase GC", 1, 1, 3)], 2017, MEDIAS)      # 3 goles en 1 partido
     veinte = indice([fila(2026, "benjamin", "Primera Fase GC", 20, 20, 30)], 2017, MEDIAS)
     assert uno == round(100 * (6 + 6) / 7) == 171 and uno < veinte
+
+
+def test_la_prudencia_de_la_trayectoria():
+    # En toda la trayectoria se juntan niños de 16 partidos y de 110: ahí la corrección es de 20 partidos, no de 6.
+    assert PRUDENCIA == 6 and PRUDENCIA_TRAYECTORIA == 20
+    corto = [fila(2026, "benjamin", "Primera Fase GC", 16, 16, 32)]      # 2 por partido: GP = 32 ÷ 0,5 = 64
+    largo = [fila(2026, "benjamin", "Primera Fase GC", 110, 110, 165)]   # 1,5 por partido: GP = 330
+    # Con 6: 100 × (64 + 6) ÷ (16 + 6) = 318 frente a 100 × (330 + 6) ÷ (110 + 6) = 290: el de 16, delante.
+    assert indice(corto, 2017, MEDIAS) == 318 and indice(largo, 2017, MEDIAS) == 290
+    # Con 20: 100 × (64 + 20) ÷ (16 + 20) = 233 frente a 100 × (330 + 20) ÷ (110 + 20) = 269: el de 110, delante.
+    assert indice(corto, 2017, MEDIAS, prudencia=PRUDENCIA_TRAYECTORIA) == 233
+    assert indice(largo, 2017, MEDIAS, prudencia=PRUDENCIA_TRAYECTORIA) == 269
+    # La media sigue siendo 100 con cualquier prudencia.
+    assert indice([fila(2026, "benjamin", "Primera Fase GC", 20, 20, 10)], 2017, MEDIAS, prudencia=20) == 100
 
 
 def test_filas_que_no_cuentan():

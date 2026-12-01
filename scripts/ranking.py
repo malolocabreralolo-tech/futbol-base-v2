@@ -34,6 +34,9 @@ Y se corrige a quien ha jugado muy pocos partidos, para que tres goles en un par
 
     índice = 100 × (GP + PRUDENCIA) / (PJ + PRUDENCIA)
 
+(PRUDENCIA en esta temporada; en toda la trayectoria, PRUDENCIA_TRAYECTORIA, más grande: ahí se juntan niños con
+diez partidos y con más de cien.)
+
 PJ son los partidos jugados y GP los goles «que cuentan» de cada fila (temporada, categoría y grupo):
 goles por rival / media de goles por partido de esa temporada y categoría × nivel de la fase × nivel de la
 isla × nivel del equipo × premio por edad, más el plus de los partidos con los mayores (plus_arriba) y el de los
@@ -51,9 +54,17 @@ from typing import Iterable, Mapping
 
 from nacimiento import VENTANA
 
-# Partidos «a ritmo medio» que se suman a todos: con pocos partidos, el índice se acerca a 100.
+# Partidos «a ritmo medio» que se suman a todos: con pocos partidos, el índice se acerca a 100. En «esta
+# temporada», PRUDENCIA; en «toda su trayectoria», PRUDENCIA_TRAYECTORIA: ahí hay niños con más de 100 partidos, y
+# con 6 uno de 16 salía primero por delante de ellos. Con la base del 1/12/2026 (docs/ranking.md): con 20, la
+# mediana de partidos de los 10 primeros de la trayectoria pasa de 38 a 56, y en los de los años con historia
+# (2011-2017) quedan 2 puestos de niños de menos de 20 partidos (el mismo, 34 goles en 16, en dos listas), frente a 6.
 PRUDENCIA = 6
-# Partidos mínimos para salir en el ranking de esta temporada y en el de toda la trayectoria.
+PRUDENCIA_TRAYECTORIA = 20
+# Partidos mínimos para salir en el ranking de esta temporada y en el de toda la trayectoria. El de la trayectoria
+# no sube con su prudencia: en los años sin historia (los juveniles de 2008-2010, los de 2019) casi nadie tiene 20
+# partidos (la mediana de las listas es de 11 a 19) y las listas se quedarían a medias; con 20 de prudencia, uno de
+# 10 partidos ya queda cerca de 100.
 MIN_TEMPORADA = 3
 MIN_TRAYECTORIA = 10
 # Como mucho estos niños por lista.
@@ -382,8 +393,9 @@ def nivel_isla(isla: str | None) -> float:
 
 
 def indice(filas: Iterable[Fila], anio: int, medias: Mapping[tuple[int, str], float], *,
-           dudoso: bool = False) -> int:
-    """round(100 × (GP + PRUDENCIA) / (PJ + PRUDENCIA)) de un niño nacido en `anio`: GP, sus goles que cuentan
+           dudoso: bool = False, prudencia: float = PRUDENCIA) -> int:
+    """round(100 × (GP + prudencia) / (PJ + prudencia)) de un niño nacido en `anio` (`prudencia`: PRUDENCIA en
+    esta temporada, PRUDENCIA_TRAYECTORIA en toda su trayectoria; la elige quien llama): GP, sus goles que cuentan
     más el plus de sus partidos con los mayores (plus_arriba) y, si su año no es dudoso (`dudoso`: la ficha tiene
     más de un año posible y `anio` es uno de ellos), el de sus partidos de primer año en el equipo de los mayores
     de su categoría (plus_primer_anio). Una fila de categoría que no está en VENTANA o cuya (temporada, categoría)
@@ -404,7 +416,7 @@ def indice(filas: Iterable[Fila], anio: int, medias: Mapping[tuple[int, str], fl
             gp += plus_primer_anio(fila, anio)
     if not cuenta:
         return 0
-    return round(100 * (gp + PRUDENCIA) / (pj + PRUDENCIA))
+    return round(100 * (gp + prudencia) / (pj + prudencia))
 
 
 def medias_de(filas_de_todos: Iterable[Fila]) -> dict[tuple[int, str], float]:

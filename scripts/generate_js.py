@@ -1591,8 +1591,8 @@ def ranking_files(conn, datos=None):
                                       "anios": {"<año>": [entradas en "t", entradas en "h"], ...}};
     y, de cada año con alguna entrada, data-ranking-<año>.js, const RANKING_<año> = {"t": [...], "h": [...]}.
     "t" es esta temporada (sus filas, con al menos MIN_TEMPORADA partidos) y "h" toda la trayectoria (al menos
-    MIN_TRAYECTORIA). Cada entrada: [clave, nombre, equipo, categoría, partidos, titular, goles, índice,
-    dudoso, arriba]: los goles, los de verdad (el índice, ranking.indice, los pondera por el rival, la liga y
+    MIN_TRAYECTORIA), cada una con su corrección de los pocos partidos (PRUDENCIA y PRUDENCIA_TRAYECTORIA).
+    Cada entrada: [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso, arriba]: los goles, los de verdad (el índice, ranking.indice, los pondera por el rival, la liga y
     su isla, el equipo y la edad, y suma el plus de los partidos con los mayores); equipo y categoría, los de la
     fila más reciente de las que cuentan; dudoso, 1 si la ficha tiene más de un año posible (sale en el de cada
     uno, con el índice de ese año); arriba, los partidos jugados con los mayores en esa vista para ese año: los
@@ -1619,9 +1619,9 @@ def ranking_files(conn, datos=None):
         anios = datos["anios"][principal][0]
         # Las que cuentan para el índice (ranking.indice): categoría conocida y con media.
         cuentan = [r for r in fs if r[1] in VENTANA and medias.get((r[0], r[1]))]
-        vistas = (("t", [r for r in cuentan if r[11] == temporada], R.MIN_TEMPORADA),
-                  ("h", cuentan, R.MIN_TRAYECTORIA))
-        for vista, rs, minimo in vistas:
+        vistas = (("t", [r for r in cuentan if r[11] == temporada], R.MIN_TEMPORADA, R.PRUDENCIA),
+                  ("h", cuentan, R.MIN_TRAYECTORIA, R.PRUDENCIA_TRAYECTORIA))
+        for vista, rs, minimo, prudencia in vistas:
             partidos = sum(r[3] for r in rs)
             if not rs or partidos < minimo:
                 continue
@@ -1637,7 +1637,8 @@ def ranking_files(conn, datos=None):
                 listas.setdefault(anio, {"t": [], "h": []})[vista].append(
                     [clave[principal], names[principal], reciente[12], reciente[1], partidos,
                      sum(r[4] for r in rs), sum(r[5] for r in rs),
-                     R.indice(de_ranking, anio, medias, dudoso=dudoso), 1 if dudoso else 0, arriba])
+                     R.indice(de_ranking, anio, medias, dudoso=dudoso, prudencia=prudencia), 1 if dudoso else 0,
+                     arriba])
     out = {}
     resumen = {}
     for anio in sorted(listas):
