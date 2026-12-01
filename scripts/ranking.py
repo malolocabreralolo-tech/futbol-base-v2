@@ -22,14 +22,23 @@ anios_por_debajo) suma como si hubiera marcado PLUS_ARRIBA veces lo normal, con 
 mitad (SIN_EQUIPO_DE_SU_EDAD) si su club no tiene equipo de su categoría propia (categoria_propia) esa
 temporada: lo más probable es que juegue arriba porque no hay otro equipo (plus_arriba).
 
+El otro «jugar con los mayores» es dentro de su propia categoría: cada una admite dos años (tres en juvenil) y los
+clubes con dos equipos suelen hacer uno con los de segundo año y otro con los de primero. Cada partido de un niño
+de año firme (no dudoso) del año más joven de la categoría en un equipo de los mayores (al menos UMBRAL_MAYORES de
+sus partidos los juegan niños de año firme mayores que él: cuota_mayores), cuando su club tenía esa temporada otro
+equipo en la categoría con más niños de su año (cuota_de), suma PLUS_PRIMER_ANIO veces lo normal, con los niveles de
+su fila (plus_primer_anio). Si el club no tenía otro equipo, no pudo elegir: nada. La composición de cada equipo
+por años la pone el generador en la fila (Equipos).
+
 Y se corrige a quien ha jugado muy pocos partidos, para que tres goles en un partido no lo pongan primero:
 
     índice = 100 × (GP + PRUDENCIA) / (PJ + PRUDENCIA)
 
 PJ son los partidos jugados y GP los goles «que cuentan» de cada fila (temporada, categoría y grupo):
 goles por rival / media de goles por partido de esa temporada y categoría × nivel de la fase × nivel de la
-isla × nivel del equipo × premio por edad, más el plus de los partidos con los mayores (plus_arriba), en la
-misma unidad: partidos de un niño normal. Los goles por rival son la suma, partido a partido, de cada gol
+isla × nivel del equipo × premio por edad, más el plus de los partidos con los mayores (plus_arriba) y el de los
+de primer año en el equipo de los mayores (plus_primer_anio, solo con un año firme), en la misma unidad: partidos
+de un niño normal. Los goles por rival son la suma, partido a partido, de cada gol
 por el peso de su rival. 100 es la media de la categoría: quien marca al ritmo medio, a rivales normales,
 en una liga de nivel 1, en un equipo de nivel 1 (o sin cifras) y siendo de los mayores, tiene 100. Los
 PRUDENCIA partidos de más, a ritmo medio, son la corrección: con pocos partidos el índice se queda cerca de
@@ -67,10 +76,17 @@ EQUIPO_MAX = 1.15
 # juvenil), explícitas: no se rebajan.
 NIVEL_ISLA = {"grancanaria": 1.0, "lanzarote": 0.85, "fuerteventura": 0.85, "interinsular": 1.0}
 
-# (temporada, categoría, fase, partidos, titular, goles, goles por rival, isla, percentil, del club): «del club»,
-# las categorías (en minúsculas, como en VENTANA) en las que el club del equipo de esa fila tiene algún equipo
-# esa temporada.
-Fila = tuple[int, str, str | None, int, int, int, float, str | None, float | None, frozenset[str]]
+# La composición de un equipo en una temporada y categoría por año de nacimiento: ((año, partidos), ...) de sus
+# niños de año firme (un solo año posible, estimado o confirmado), en orden de año, y los partidos de todos sus
+# niños (también los de año dudoso). Los partidos son apariciones en sus actas: un partido de doce niños cuenta 12.
+Composicion = tuple[tuple[tuple[int, int], ...], int]
+# Su equipo y los otros equipos de su club (identidad.club) con actas esa temporada en esa categoría.
+Equipos = tuple[Composicion, tuple[Composicion, ...]]
+SIN_EQUIPOS: Equipos = (((), 0), ())
+# (temporada, categoría, fase, partidos, titular, goles, goles por rival, isla, percentil, del club, equipos): «del
+# club», las categorías (en minúsculas, como en VENTANA) en las que el club del equipo de esa fila tiene algún
+# equipo esa temporada; «equipos», la composición por años de su equipo y la de los otros de su club.
+Fila = tuple[int, str, str | None, int, int, int, float, str | None, float | None, frozenset[str], Equipos]
 
 # El nivel de cada grupo de la segunda fase (A el más fuerte) y el de Preferente y la Copa de Campeones,
 # que juntan a los mejores equipos. Lo que no se reconoce es una liga normal: 1.
@@ -112,6 +128,16 @@ SIN_EQUIPO_DE_SU_EDAD = 0.5
 # Las categorías de VENTANA que no juega la federación (la liga de escuelas, nacimiento.VENTANA): ningún club
 # tiene equipo federado de ellas.
 _NO_FEDERADAS = frozenset({"miniprebenjamin"})
+
+# El primer año en el equipo de los mayores de su categoría (plus_primer_anio): cada partido cuenta como marcar lo
+# normal (1), claramente menos que subir de categoría (PLUS_ARRIBA, 2). Un equipo es «de los mayores» si al menos
+# UMBRAL_MAYORES de sus partidos los juegan niños de año firme mayores que los de primer año (los de año dudoso
+# cuentan en el total, no como mayores: el umbral no se cumple por un año mal estimado), y solo se mira con
+# MIN_PARTIDOS_COMPOSICION partidos o más entre todos sus niños (unos tres partidos). Con la base del 1/12/2026: con
+# el 70 %, unos 560 niños-temporada y 7.600 partidos; en las listas de 100 entran de 0 a 6 nuevos.
+PLUS_PRIMER_ANIO = 1.0
+UMBRAL_MAYORES = 0.70
+MIN_PARTIDOS_COMPOSICION = 30
 
 
 def _normalizar(texto: str) -> str:
@@ -187,7 +213,7 @@ def plus_arriba(fila: Fila, anio: int) -> float:
     isla × nivel del equipo, y × SIN_EQUIPO_DE_SU_EDAD si el club de esa fila no tiene esa temporada equipo de
     su categoría propia (o no tiene categoría propia, o la suya no la juega la federación). 0.0 si no juega con
     los mayores en esa fila o la categoría no es del ranking."""
-    temporada, categoria, fase, partidos, _titular, _goles, _por_rival, isla, percentil, del_club = fila
+    temporada, categoria, fase, partidos, _titular, _goles, _por_rival, isla, percentil, del_club, _equipos = fila
     if categoria not in VENTANA:
         return 0.0
     debajo = anios_por_debajo(anio, temporada, categoria)
@@ -203,6 +229,60 @@ def partidos_arriba(filas: Iterable[Fila], anio: int) -> int:
     """Los partidos jugados con los mayores (anios_por_debajo de 1 o más) de quien nació en `anio`, en estas
     filas: las que cuentan para indice (el que llama las elige); una de categoría que no es del ranking, no."""
     return sum(f[3] for f in filas if f[1] in VENTANA and anios_por_debajo(anio, f[0], f[1]) >= 1)
+
+
+def cuota_mayores(comp: Composicion, temporada: int, categoria: str) -> float | None:
+    """La parte de los partidos de un equipo (`comp`) que juegan niños de año firme mayores que el más joven que
+    admite `categoria` esa temporada (en juvenil, los de los dos años mayores; uno más viejo de lo que cabe, también):
+    sus partidos entre los de todos sus niños, también los de año dudoso. None con menos de
+    MIN_PARTIDOS_COMPOSICION partidos entre todos: aún no se sabe de quién es el equipo."""
+    anios, total = comp
+    if total < MIN_PARTIDOS_COMPOSICION:
+        return None
+    _, menor = VENTANA[categoria]
+    return sum(n for a, n in anios if a < temporada - menor) / total
+
+
+def cuota_de(comp: Composicion, anio: int) -> float:
+    """La parte de los partidos de un equipo que juegan niños de año firme nacidos en `anio`; sin partidos, 0."""
+    anios, total = comp
+    return sum(n for a, n in anios if a == anio) / total if total else 0.0
+
+
+def primer_anio_con_los_mayores(fila: Fila, anio: int) -> bool:
+    """¿Juega quien nació en `anio` esta fila de primer año en el equipo de los mayores de su categoría, elegido por
+    su club? Es del año más joven que admite la categoría (anios_por_debajo 0: el de más abajo juega con los
+    mayores de otra categoría y suma por plus_arriba, no por esto); su equipo es de los mayores (cuota_mayores de
+    UMBRAL_MAYORES o más); y su club tenía esa temporada otro equipo en la categoría, con MIN_PARTIDOS_COMPOSICION
+    partidos o más, con más niños de su año que el suyo (cuota_de). Sin otro equipo, el club no pudo elegir: no.
+    El año tiene que ser firme: eso lo mira quien llama (indice, con dudoso)."""
+    temporada, categoria, *_, (suyo, otros) = fila
+    if categoria not in VENTANA or categoria in _NO_FEDERADAS:
+        return False
+    if anios_por_debajo(anio, temporada, categoria) != 0:
+        return False
+    cuota = cuota_mayores(suyo, temporada, categoria)
+    if cuota is None or cuota < UMBRAL_MAYORES:
+        return False
+    mia = cuota_de(suyo, anio)
+    return any(otro[1] >= MIN_PARTIDOS_COMPOSICION and cuota_de(otro, anio) > mia for otro in otros)
+
+
+def plus_primer_anio(fila: Fila, anio: int) -> float:
+    """Lo que suman al índice (a GP) los partidos de esta fila si los jugó de primer año en el equipo de los
+    mayores de su categoría (primer_anio_con_los_mayores), marque o no: partidos × PLUS_PRIMER_ANIO × nivel de la
+    fase × nivel de la isla × nivel del equipo. 0.0 si no."""
+    if not primer_anio_con_los_mayores(fila, anio):
+        return 0.0
+    _t, _c, fase, partidos, _titular, _goles, _por_rival, isla, percentil, *_ = fila
+    return partidos * PLUS_PRIMER_ANIO * nivel_fase(fase) * nivel_isla(isla) * nivel_equipo(percentil)
+
+
+def partidos_primer_anio(filas: Iterable[Fila], anio: int) -> int:
+    """Los partidos jugados de primer año en el equipo de los mayores de su categoría (primer_anio_con_los_mayores)
+    de quien nació en `anio`, en estas filas (las que cuentan para indice: el que llama las elige, y no las pide
+    para un año dudoso)."""
+    return sum(f[3] for f in filas if primer_anio_con_los_mayores(f, anio))
 
 
 def tiene_nivel(fase: str | None) -> bool:
@@ -279,14 +359,17 @@ def nivel_isla(isla: str | None) -> float:
     return NIVEL_ISLA.get(isla, 1.0) if isla else 1.0
 
 
-def indice(filas: Iterable[Fila], anio: int, medias: Mapping[tuple[int, str], float]) -> int:
+def indice(filas: Iterable[Fila], anio: int, medias: Mapping[tuple[int, str], float], *,
+           dudoso: bool = False) -> int:
     """round(100 × (GP + PRUDENCIA) / (PJ + PRUDENCIA)) de un niño nacido en `anio`: GP, sus goles que cuentan
-    más el plus de sus partidos con los mayores (plus_arriba). Una fila de categoría que no está en VENTANA o
-    cuya (temporada, categoría) no tiene media (o la tiene a 0) no cuenta: ni sus partidos, ni sus goles, ni su
-    plus. Sin ninguna fila que cuente, 0."""
+    más el plus de sus partidos con los mayores (plus_arriba) y, si su año no es dudoso (`dudoso`: la ficha tiene
+    más de un año posible y `anio` es uno de ellos), el de sus partidos de primer año en el equipo de los mayores
+    de su categoría (plus_primer_anio). Una fila de categoría que no está en VENTANA o cuya (temporada, categoría)
+    no tiene media (o la tiene a 0) no cuenta: ni sus partidos, ni sus goles, ni su plus. Sin ninguna fila que
+    cuente, 0."""
     pj, gp, cuenta = 0, 0.0, False
     for fila in filas:
-        temporada, categoria, fase, partidos, _titular, _goles, por_rival, isla, percentil, _del_club = fila
+        temporada, categoria, fase, partidos, _titular, _goles, por_rival, isla, percentil, *_ = fila
         media = medias.get((temporada, categoria))
         if categoria not in VENTANA or not media:
             continue
@@ -295,6 +378,8 @@ def indice(filas: Iterable[Fila], anio: int, medias: Mapping[tuple[int, str], fl
         gp += (por_rival / media * nivel_fase(fase) * nivel_isla(isla) * nivel_equipo(percentil)
                * factor_edad(anio, temporada, categoria))
         gp += plus_arriba(fila, anio)
+        if not dudoso:
+            gp += plus_primer_anio(fila, anio)
     if not cuenta:
         return 0
     return round(100 * (gp + PRUDENCIA) / (pj + PRUDENCIA))

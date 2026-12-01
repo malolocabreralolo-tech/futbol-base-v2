@@ -7,16 +7,19 @@ de los pocos partidos y qué filas no cuentan, con casos inventados.
 """
 import pytest
 
-from ranking import (PLUS_ARRIBA, PLUS_ARRIBA_LEJOS, PRUDENCIA, SIN_EQUIPO_DE_SU_EDAD, anios_por_debajo,
-                     categoria_propia, encajados_prudente, factor_edad, fase_que_cuenta, indice, letra_segunda_fase,
-                     medias_de, nivel_equipo, nivel_fase, nivel_isla, partidos_arriba, peso_rival, plus_arriba,
+from ranking import (MIN_PARTIDOS_COMPOSICION, PLUS_ARRIBA, PLUS_ARRIBA_LEJOS, PLUS_PRIMER_ANIO, PRUDENCIA,
+                     SIN_EQUIPO_DE_SU_EDAD, SIN_EQUIPOS, UMBRAL_MAYORES, anios_por_debajo, categoria_propia,
+                     cuota_de, cuota_mayores, encajados_prudente, factor_edad, fase_que_cuenta, indice,
+                     letra_segunda_fase, medias_de, nivel_equipo, nivel_fase, nivel_isla, partidos_arriba,
+                     partidos_primer_anio, peso_rival, plus_arriba, plus_primer_anio, primer_anio_con_los_mayores,
                      tiene_nivel)
 
 
-def fila(t, c, fase, pj, tit, g, gr=None, isla=None, pct=None, club=frozenset()):
-    """Una fila de diez campos; sin los goles por rival, los goles tal cual (rivales de la media). `club`: las
-    categorías en las que el club de esa fila tiene equipo esa temporada."""
-    return (t, c, fase, pj, tit, g, g if gr is None else gr, isla, pct, frozenset(club))
+def fila(t, c, fase, pj, tit, g, gr=None, isla=None, pct=None, club=frozenset(), equipos=SIN_EQUIPOS):
+    """Una fila de once campos; sin los goles por rival, los goles tal cual (rivales de la media). `club`: las
+    categorías en las que el club de esa fila tiene equipo esa temporada; `equipos`: la composición por años de
+    su equipo y la de los otros equipos de su club en esa temporada y categoría (sin ella, ninguna)."""
+    return (t, c, fase, pj, tit, g, g if gr is None else gr, isla, pct, frozenset(club), equipos)
 
 
 def test_nivel_fase():
@@ -293,3 +296,110 @@ def test_el_plus_solo_de_las_filas_que_cuentan():
     f = fila(2025, "alevin", None, 8, 8, 0, club={"benjamin"})
     assert indice([f, fila(2026, "alevin", None, 10, 10, 5)], 2017, MEDIAS_ALEVIN) == \
         round(100 * (5 / 0.5 * 1.25 + 10 * 2.0 * 0.5 + 6) / 16)
+
+
+# ------------------------------------------------------------------ primer año en el equipo de los mayores
+# Benjamín 2026-27 admite 2017 (los mayores) y 2018 (los de primer año). Un club con dos equipos de benjamín: el A,
+# de los mayores (80 de sus 100 partidos los juegan niños de 2017; 12, uno de 2018; 8, niños de año dudoso), y el
+# B, de los de primer año (60 de sus 90 partidos, niños de 2018).
+EQ_A = (((2017, 80), (2018, 12)), 100)
+EQ_B = (((2017, 10), (2018, 60)), 90)
+EN_EL_A = (EQ_A, (EQ_B,))
+
+
+def test_primer_anio_constantes():
+    assert PLUS_PRIMER_ANIO == 1.0 and UMBRAL_MAYORES == 0.70 and MIN_PARTIDOS_COMPOSICION == 30
+    assert SIN_EQUIPOS == (((), 0), ())
+
+
+def test_cuota_mayores():
+    """La parte de los partidos del equipo que juegan niños de año firme mayores que el más joven que admite la
+    categoría; los de año dudoso cuentan en el total, no como mayores. Con menos de 30 partidos, None."""
+    assert cuota_mayores(EQ_A, 2026, "benjamin") == pytest.approx(0.80)
+    assert cuota_mayores(EQ_B, 2026, "benjamin") == pytest.approx(10 / 90)
+    # Uno más viejo de lo que cabe también es de los mayores.
+    assert cuota_mayores((((2016, 5), (2017, 65), (2018, 30)), 100), 2026, "benjamin") == pytest.approx(0.70)
+    # Los dudosos (40 partidos sin año firme) restan.
+    assert cuota_mayores((((2017, 60),), 100), 2026, "benjamin") == pytest.approx(0.60)
+    assert cuota_mayores((((2017, 29),), 29), 2026, "benjamin") is None
+    assert cuota_mayores((((2017, 30),), 30), 2026, "benjamin") == 1.0
+    assert cuota_mayores(SIN_EQUIPOS[0], 2026, "benjamin") is None
+    # Juvenil 2026-27 admite 2008, 2009 y 2010: los mayores son los dos primeros.
+    assert cuota_mayores((((2008, 30), (2009, 40), (2010, 30)), 100), 2026, "juvenil") == pytest.approx(0.70)
+
+
+def test_cuota_de():
+    assert cuota_de(EQ_A, 2018) == pytest.approx(0.12) and cuota_de(EQ_B, 2018) == pytest.approx(60 / 90)
+    assert cuota_de(EQ_A, 2019) == 0.0 and cuota_de(SIN_EQUIPOS[0], 2018) == 0.0
+
+
+def test_primer_anio_con_los_mayores():
+    def f(equipos, cat="benjamin"):
+        return fila(2026, cat, None, 12, 12, 0, equipos=equipos)
+    assert primer_anio_con_los_mayores(f(EN_EL_A), 2018)
+    # El de segundo año en el de los mayores está en lo suyo.
+    assert not primer_anio_con_los_mayores(f(EN_EL_A), 2017)
+    # El de prebenjamín en el benjamín juega con los mayores de otra categoría (plus_arriba): esto no suma.
+    assert not primer_anio_con_los_mayores(f(EN_EL_A), 2019)
+    # En el B, el de los de su año, no.
+    assert not primer_anio_con_los_mayores(f((EQ_B, (EQ_A,))), 2018)
+    # Sin otro equipo en la categoría, el club no pudo elegir: nada (no hay mitad).
+    assert not primer_anio_con_los_mayores(f((EQ_A, ())), 2018)
+    # Otro equipo con menos niños de su año que el suyo, o con menos de 30 partidos: tampoco.
+    assert not primer_anio_con_los_mayores(f((EQ_A, ((((2017, 95), (2018, 5)), 100),))), 2018)
+    assert not primer_anio_con_los_mayores(f((EQ_A, ((((2018, 29),), 29),))), 2018)
+    assert primer_anio_con_los_mayores(f((EQ_A, ((((2018, 30),), 30),))), 2018)
+    # El umbral: 70 % de los partidos de su equipo, de los mayores; 69 %, no.
+    assert primer_anio_con_los_mayores(f(((((2017, 70), (2018, 12)), 100), (EQ_B,))), 2018)
+    assert not primer_anio_con_los_mayores(f(((((2017, 69), (2018, 12)), 100), (EQ_B,))), 2018)
+    # Su equipo con menos de 30 partidos entre todos sus niños: aún no se sabe de quién es.
+    assert not primer_anio_con_los_mayores(f(((((2017, 25), (2018, 3)), 28), (EQ_B,))), 2018)
+    # Sin composición (SIN_EQUIPOS), nada.
+    assert not primer_anio_con_los_mayores(f(SIN_EQUIPOS), 2018)
+    # Juvenil (2008, 2009 y 2010): solo el más joven (2010) en un equipo de los dos años mayores.
+    j = ((((2008, 50), (2009, 30), (2010, 5)), 100), ((((2009, 10), (2010, 60)), 80),))
+    assert primer_anio_con_los_mayores(f(j, "juvenil"), 2010)
+    assert not primer_anio_con_los_mayores(f(j, "juvenil"), 2009)
+    # Una categoría que no es del ranking, o que la federación no juega, nada.
+    assert not primer_anio_con_los_mayores(f(EN_EL_A, "veteranos"), 2018)
+    assert not primer_anio_con_los_mayores(fila(2026, "miniprebenjamin", None, 5, 5, 0, equipos=EN_EL_A), 2022)
+
+
+def test_plus_primer_anio():
+    """Por partido, PLUS_PRIMER_ANIO (1: como marcar lo normal), por los niveles de la fila."""
+    f = fila(2026, "benjamin", "Segunda Fase C", 12, 12, 0, isla="lanzarote", pct=0.5, equipos=EN_EL_A)
+    assert plus_primer_anio(f, 2018) == pytest.approx(12 * 1.0 * 1.05 * 0.85 * 1.025)
+    assert plus_primer_anio(f, 2017) == 0.0
+    # No se cuenta dos veces: el de prebenjamín en ese equipo suma por jugar con los mayores, no por esto.
+    f = fila(2026, "benjamin", None, 12, 12, 0, club={"prebenjamin"}, equipos=EN_EL_A)
+    assert plus_primer_anio(f, 2019) == 0.0 and plus_arriba(f, 2019) == pytest.approx(24.0)
+    # Y el de primer año no suma por jugar con los mayores de otra categoría.
+    assert plus_arriba(f, 2018) == 0.0
+
+
+def test_partidos_primer_anio():
+    filas = [fila(2026, "benjamin", None, 12, 12, 3, equipos=EN_EL_A),
+             fila(2026, "benjamin", None, 5, 5, 0, equipos=(EQ_B, (EQ_A,))),
+             fila(2025, "prebenjamin", None, 9, 9, 0), fila(2026, "veteranos", None, 4, 4, 0, equipos=EN_EL_A)]
+    assert partidos_primer_anio(filas, 2018) == 12
+    assert partidos_primer_anio(filas, 2017) == 0 and partidos_primer_anio([], 2018) == 0
+
+
+MEDIAS_BENJAMIN = {(2026, "benjamin"): 0.25}
+
+
+def test_indice_suma_el_primer_anio():
+    """La cuenta a mano: nacido en 2018 (de primer año en benjamín 2026-27), 12 partidos y 3 goles en el A de su club
+    (el de los mayores: EN_EL_A), en una Segunda Fase C (1,05) de Gran Canaria, a mitad de tabla (1,025); la media
+    de benjamín es 0,25. Sus goles: 3 ÷ 0,25 × 1,05 × 1,025 × 1,10 (de los pequeños) = 14,2065. Con el plus:
+    12 × 1 × 1,05 × 1,025 = 12,915. Índice: 100 × (14,2065 + 12,915 + 6) ÷ (12 + 6) = 184; sin el plus, 112."""
+    f = fila(2026, "benjamin", "Segunda Fase C", 12, 12, 3, isla="grancanaria", pct=0.5, equipos=EN_EL_A)
+    assert indice([f], 2018, MEDIAS_BENJAMIN) == round(100 * (14.2065 + 12.915 + 6) / 18) == 184
+    # Con un año dudoso no suma: el año es la base de todo.
+    assert indice([f], 2018, MEDIAS_BENJAMIN, dudoso=True) == round(100 * (14.2065 + 6) / 18) == 112
+    # En el B, el de su edad, solo sus goles.
+    g = fila(2026, "benjamin", "Segunda Fase C", 12, 12, 3, isla="grancanaria", pct=0.5, equipos=(EQ_B, (EQ_A,)))
+    assert indice([g], 2018, MEDIAS_BENJAMIN) == 112
+    # Una fila sin media no suma plus, como no suma partidos.
+    h = fila(2025, "benjamin", None, 8, 8, 0, equipos=EN_EL_A)
+    assert indice([f, h], 2018, MEDIAS_BENJAMIN) == 184

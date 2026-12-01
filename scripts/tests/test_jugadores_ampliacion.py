@@ -303,7 +303,7 @@ def base_liga(segunda_a=False):
 
 def _fila_ranking(datos, pid, code):
     """La fila del ranking de la ficha `pid` en el grupo `code`: (año, categoría, fase, partidos, titular,
-    goles, goles por rival, isla, percentil, categorías del club, temporada, equipo)."""
+    goles, goles por rival, isla, percentil, categorías del club, equipos, temporada, equipo)."""
     return next(r for _, fila, _, r in datos["filas"][pid] if fila[1] == code)
 
 
@@ -407,7 +407,7 @@ def test_del_club_las_categorias_de_su_club(monkeypatch):
     for donde in ("actas", "clasificacion", "calendario"):
         fila = _fila_ranking(G._datos_fichas(base_arriba(donde)), 5, "AG1")
         assert fila[9] == frozenset({"alevin", "benjamin"}), donde
-        assert fila[10:] == ("2026-2027", "Club Tres"), donde
+        assert fila[11:] == ("2026-2027", "Club Tres"), donde
     assert _fila_ranking(G._datos_fichas(base_arriba("otra temporada")), 5, "AG1")[9] == frozenset({"alevin"})
 
 
@@ -437,6 +437,72 @@ def test_dos_categorias_la_misma_temporada(monkeypatch):
     assert t[4] == 9 and t[9] == 3
     assert h[4] == 13 and h[9] == 3
     assert next(e for e in r["t"] if e[0] == "1001")[9] == 0
+
+
+# ------------------------------------------------------------------ primer año en el equipo de los mayores
+# Benjamín 2026-27 (BG2) admite 2017 y 2018. Club Tres (el A) tiene cuatro niños de 2017 (de año firme: benjamín
+# también en 2025-26) con 8 partidos cada uno, y Leo, de 2018 (firme: prebenjamín en 2025-26), con 6. Club Tres B,
+# tres niños de 2018 con 12 partidos cada uno. El A: 32 de sus 38 partidos, de los mayores (84 %); el B, 36 de 36
+# de 2018.
+_ANIO[7] = 2025                      # el prebenjamín de 2025-26 (base_primer_anio)
+MAYORES_A = [(30 + i, f"APELLIDO{chr(65 + i)} MAYOR, NOMBRE", 1100 + i, [(1, 1, 5, 0), (2, 3, 8, 1)]) for i in range(4)]
+def pequenos(equipo=4):
+    """Los tres niños de 2018 del benjamín de 2026-27, en Club Tres B (el 4) o en el de otro club (Deportivo Dos, 2)."""
+    return [(40 + i, f"APELLIDO{chr(65 + i)} PEQUE, NOMBRE", 1200 + i, [(7, 1, 4, 0), (2, equipo, 12, 1)])
+            for i in range(3)]
+
+
+PEQUENOS_B = pequenos()
+LEO = (50, "RIOS LUZ, LEO", 1300, [(7, 1, 5, 2), (2, 3, 6, 1)])
+LEO_DUDOSO = (50, "RIOS LUZ, LEO", 1300, [(2, 3, 6, 1)])         # sin el prebenjamín: 2017 o 2018
+
+
+def base_primer_anio(*jugadores):
+    """La base de siempre con Club Tres B (equipo 4) y un grupo de prebenjamín de 2025-26 (el 7)."""
+    conn = base(*jugadores)
+    conn.execute("INSERT INTO teams(id, name) VALUES (4, 'Club Tres B')")
+    conn.execute("INSERT INTO groups(id, season_id, category_id, code, name, phase, island) VALUES "
+                 "(7, 1, 1, 'PG1', 'Grupo 1', 'Gran Canaria', 'grancanaria')")
+    conn.commit()
+    return conn
+
+
+def test_la_fila_lleva_la_composicion_de_su_equipo_y_de_los_otros_de_su_club(monkeypatch):
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {})
+    datos = G._datos_fichas(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO))
+    assert datos["anios"][50] == ((2018,), False) and datos["anios"][30] == ((2017,), False)
+    leo = _fila_ranking(datos, 50, "BG2")
+    assert len(leo) == 13 and leo[11:] == ("2026-2027", "Club Tres")
+    assert leo[10] == ((((2017, 32), (2018, 6)), 38), ((((2018, 36),), 36),))
+    # La del B lleva al A entre los otros; la del prebenjamín, sola (su club no tiene otro equipo allí).
+    assert _fila_ranking(datos, 40, "BG2")[10] == ((((2018, 36),), 36), ((((2017, 32), (2018, 6)), 38),))
+    assert _fila_ranking(datos, 50, "PG1")[10] == ((((2018, 17),), 17), ())
+    # Los dudosos cuentan en el total de su equipo, no en sus años.
+    datos = G._datos_fichas(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO_DUDOSO))
+    assert _fila_ranking(datos, 50, "BG2")[10][0] == (((2017, 32),), 38)
+
+
+def test_el_ranking_valora_el_primer_anio_con_los_mayores(monkeypatch):
+    """Leo cuenta sus 6 partidos en el A como «con los mayores» (el décimo elemento) y su índice sube. Sin el B
+    (su club no tenía otro equipo de benjamín), nada; con un año dudoso, tampoco, en ninguno de sus dos años."""
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {})
+    def leo(conn, anio=2018):
+        return next(e for e in ranking(G.ranking_files(conn), anio)["t"] if e[0] == "1300")
+    con = leo(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO))
+    # Los mismos niños, con los de 2018 en otro club: la misma media, y Club Tres sin otro equipo de benjamín.
+    sin_b = leo(base_primer_anio(*MAYORES_A, *pequenos(2), LEO))
+    assert con[3:7] == sin_b[3:7] == ["benjamin", 6, 6, 1] and con[8] == sin_b[8] == 0
+    assert con[9] == 6 and sin_b[9] == 0
+    # El plus: 6 partidos × 1, sin niveles (liga normal, sin puesto) en la misma unidad que los goles.
+    assert (con[7] - sin_b[7]) == pytest.approx(100 * 6 / (6 + 6), abs=1)
+    for anio in (2017, 2018):
+        dudoso = leo(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO_DUDOSO), anio)
+        assert dudoso[8] == 1 and dudoso[9] == 0, anio
+    # Los del B, en su equipo, nada; los mayores del A, tampoco.
+    r = ranking(G.ranking_files(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO)), 2018)
+    assert all(e[9] == 0 for e in r["t"] if e[0] != "1300")
+    assert all(e[9] == 0 for v in ranking(G.ranking_files(base_primer_anio(*MAYORES_A, *PEQUENOS_B, LEO)),
+                                          2017).values() for e in v)
 
 
 def test_write_borra_los_que_sobran(tmp_path):
