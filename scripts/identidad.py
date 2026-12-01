@@ -11,6 +11,7 @@ depende del orden de entrada ni de lo que se resolvió antes), con las reglas de
         y, sin coma y sin id, con la única ficha con id de ese nombre o grafía del equipo, temporada y categoría
     U0  de club: mismo nombre con coma, mismo club y temporada, ≤ 1 ficha con id   union_por 'club'
     U1  mismo nombre, mismo club, temporadas seguidas, no las dos con id         union_por 'club'
+        (asentado: una ficha hecha solo de ids de un solo uso de temporadas cerradas cuenta como sin id)
     U2  sin id y nombre completo, con la única otra ficha de ese nombre          union_por 'nombre'
 
 y ninguna unión entre conjuntos incompatibles (edad imposible o dos clubes a la vez en la misma
@@ -193,11 +194,13 @@ class _Ficha:
     """Lo que se mira de un conjunto de identidades para saber si cabe con otro. veta: las identidades que
     salieron en la misma alineación que alguna de las suyas (otro niño, seguro). sola: separada a mano
     (scripts/identidad_separadas.json), no cabe con ninguna."""
-    __slots__ = ("miembros", "con_id", "ordinal", "lo", "hi", "tramos", "solape", "veta", "sola")
+    __slots__ = ("miembros", "con_id", "asentada", "ordinal", "lo", "hi", "tramos", "solape", "veta", "sola")
 
-    def __init__(self, miembros, vistas, con_id=False, ordinal=False, veta=(), sola=False):
+    def __init__(self, miembros, vistas, con_id=False, ordinal=False, veta=(), sola=False, asentada=None):
         self.miembros = list(miembros)
         self.con_id, self.ordinal = con_id, ordinal
+        # asentada: con algún id que no es de un solo uso (_asentada); lo que mira U1 en vez de con_id.
+        self.asentada = con_id if asentada is None else asentada
         self.veta = set(veta)
         self.sola = sola
         self.lo, self.hi = -_INF, _INF
@@ -229,6 +232,7 @@ class _Ficha:
     def absorbe(self, otra):
         self.miembros += otra.miembros
         self.con_id = self.con_id or otra.con_id
+        self.asentada = self.asentada or otra.asentada
         self.ordinal = self.ordinal or otra.ordinal
         self.lo, self.hi = max(self.lo, otra.lo), min(self.hi, otra.hi)
         self.veta |= otra.veta
@@ -264,6 +268,20 @@ def _fuera(i: Identidad) -> bool:
 
 def _apariciones(i: Identidad) -> int:
     return sum(vista[5] or 0 for vista in i.vistas)
+
+
+def _asentada(i: Identidad, ultima) -> bool:
+    """¿Tiene `i` un id asentado? Uno de un solo uso es el que tiene exactamente una aparición en total (sumando
+    todas sus vistas) y esa aparición es de una temporada cerrada (no de `ultima`, la temporada más reciente de
+    las identidades: en la que está en curso, un id de un partido aún puede jugar más y, si se contara como de un
+    solo uso, la ficha cambiaría de un día para otro). En las temporadas antiguas la federación daba a veces un
+    id nuevo en cada acta (en 2021-22, el 44 % de los de prebenjamín y el 21 % de los de benjamín tienen una sola
+    aparición): la U0 los junta en su equipo y temporada, y U1 trata la ficha que forman como si no tuviera id."""
+    if i.fiflp_id is None:
+        return False
+    if _apariciones(i) != 1:
+        return True
+    return any(vista[0] == ultima for vista in i.vistas if vista[5])
 
 
 def _orden_principal(i: Identidad):
@@ -328,9 +346,11 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
             veta.setdefault(a, set()).add(b)
             veta.setdefault(b, set()).add(a)
     padre = {k: k for k in ids}
+    # La temporada más reciente: la de los ids que aún pueden asentarse (_asentada).
+    ultima = max((vista[0] for i in identidades for vista in i.vistas), default=None)
     fichas = {k: _Ficha([k], por_id[k].vistas, con_id=por_id[k].fiflp_id is not None,
                         ordinal=por_id[k].fiflp_id is None and bool(_SUFIJO.search(por_id[k].norm)),
-                        veta=veta.get(k, ()), sola=k in separadas)
+                        veta=veta.get(k, ()), sola=k in separadas, asentada=_asentada(por_id[k], ultima))
               for k in ids}
     uniones = []            # (regla, a, b) en el orden en que se hicieron
 
@@ -511,8 +531,8 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
                 if not any(raiz(s) == raiz(m) or unir(s, m, "club") for s in semillas):
                     semillas.append(m)
 
-    # U1: mismo nombre, mismo club, temporadas seguidas, entre dos fichas que no tienen id las dos (manda
-    # el id). Solo de uno a uno: con dos fichas de ese nombre en el club en una de las dos temporadas (con
+    # U1: mismo nombre, mismo club, temporadas seguidas, entre dos fichas que no tienen id asentado las dos
+    # (manda el id; una hecha solo de ids de un solo uso de temporadas cerradas cuenta como sin id: _asentada). Solo de uno a uno: con dos fichas de ese nombre en el club en una de las dos temporadas (con
     # id o sin él) no se sabe cuál es. Y si los enlaces llevan de una ficha con id a otra con otro id
     # (con id → sin id → con id), la sin id puede ser de cualquiera de los dos: ese grupo no se une.
     lados = {}
@@ -535,7 +555,7 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
             if len(aqui) == 1 and len(despues) == 1 and not bloqueadas:
                 a, b = aqui[0], despues[0]
                 fa, fb = fichas[a], fichas[b]
-                if a != b and not (fa.con_id and fb.con_id) and not (fa.ordinal or fb.ordinal) and fa.cabe_con(fb):
+                if a != b and not (fa.asentada and fb.asentada) and not (fa.ordinal or fb.ordinal) and fa.cabe_con(fb):
                     enlaces.append((a, b))
     grupo_u1 = {}
 
@@ -548,7 +568,7 @@ def resolver(identidades: list[Identidad], unir_cortos_en_club: bool,
         grupo_u1[raiz_u1(a)] = raiz_u1(b)
     con_id_u1 = {}
     for r in {k for par in enlaces for k in par}:
-        con_id_u1[raiz_u1(r)] = con_id_u1.get(raiz_u1(r), 0) + fichas[r].con_id
+        con_id_u1[raiz_u1(r)] = con_id_u1.get(raiz_u1(r), 0) + fichas[r].asentada
     for a, b in enlaces:
         if con_id_u1[raiz_u1(a)] <= 1:
             unir(a, b, "club")

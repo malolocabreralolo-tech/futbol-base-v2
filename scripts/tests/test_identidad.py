@@ -440,6 +440,31 @@ def test_u1_con_id_y_con_id_no_se_unen():
     assert len(fichas(resolver([a, b], unir_cortos_en_club=True))) == 2
 
 
+def test_u1_ids_de_un_solo_uso_cuentan_como_sin_id():
+    """El caso real (1/12/2026): en 2021-22 la federación dio al niño un id nuevo en cada acta. La U0 junta esos
+    ids de un partido en su equipo y temporada, y U1 une esa ficha con la del id de verdad de la temporada
+    siguiente en el club. La temporada más reciente (2026) es la que marca qué está cerrado."""
+    un_uso = [ident(k, f"ALVAREZ PENA, JOSE#30000{k}", 300000 + k, v(2021, BEN, "Goleta", n=1)) for k in (1, 2, 3)]
+    bueno = ident(4, "ALVAREZ PENA, JOSE", 300004, v(2022, BEN, "Goleta", n=26), v(2026, 4, "Santidad", n=7))
+    r = resolver([*un_uso, bueno], unir_cortos_en_club=True)
+    assert all(r[k] == (4, "club") for k in (1, 2, 3)) and r[4] == (4, None)
+
+
+def test_u1_un_id_de_un_partido_de_la_temporada_en_curso_aun_cuenta():
+    # Su partido es de la temporada más reciente: puede jugar más (y sería otro niño): manda el id.
+    bueno = ident(1, "ALVAREZ PENA, JOSE", 300001, v(2025, BEN, "Goleta", n=20))
+    nuevo = ident(2, "ALVAREZ PENA, JOSE#300002", 300002, v(2026, BEN, "Goleta", n=1))
+    assert len(fichas(resolver([bueno, nuevo], unir_cortos_en_club=True))) == 2
+
+
+def test_u1_ids_de_un_solo_uso_no_unen_dos_ids_asentados():
+    # Asentado (2020) → un solo uso (2021) → asentado (2022) en el club: la del medio puede ser de cualquiera.
+    a = ident(1, "ALVAREZ PENA, JOSE", 300001, v(2020, BEN, "Goleta", n=9))
+    b = ident(2, "ALVAREZ PENA, JOSE#300002", 300002, v(2021, BEN, "Goleta", n=1))
+    c = ident(3, "ALVAREZ PENA, JOSE#300003", 300003, v(2022, BEN, "Goleta", n=9), v(2026, 4, "Goleta", n=3))
+    assert len(fichas(resolver([a, b, c], unir_cortos_en_club=True))) == 3
+
+
 def test_u1_con_id_dos_fichas_del_nombre_en_el_club_no_une():
     # Sin coma (la U0 de club no los toca): dos «LUCAS» del club en 2025 → U1 no sabe cuál es.
     con = ident(1, "LUCAS", 300001, v(2024, PRE, "Teror"))
