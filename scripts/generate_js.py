@@ -1317,8 +1317,9 @@ def _datos_fichas(conn, confirmados=None):
     (ranking.Equipos; con los años de todas las fichas: solo cuentan por años los de un año posible). La fase es la que cuenta para el
     nivel (ranking.fase_que_cuenta, con la mejor letra de Segunda Fase de su equipo; en infantil, cadete,
     juvenil y el alevín de islas, con la fase de su mejor liga: _cuenta_su_liga); la de la ficha ("g")
-    sigue siendo la del grupo. Los goles por rival, la suma aparición a aparición de sus goles por el peso
-    de su rival en ese partido (_rival_y_puesto), con 4 cifras.
+    sigue siendo la del grupo. Los goles por rival, la suma aparición a aparición de sus goles que cuentan
+    (como mucho ranking.TOPE_GOLES_PARTIDO en un partido: ranking.goles_por_rival) por el peso de su rival en ese
+    partido (_rival_y_puesto), con 4 cifras; los goles de la fila, los de verdad.
     "anios": {principal: (años, confirmado)}, los de nacimiento.estimar con todas sus filas (y sus
     temporadas de escuela) o el confirmado (anios_confirmados, o `confirmados` si se pasa) de su clave o de uno
     de sus alias.
@@ -1351,14 +1352,15 @@ def _datos_fichas(conn, confirmados=None):
     rows = conn.execute("""
         SELECT p.id, s.name, s.start_year, g.id, g.code, t.name, COUNT(*),
                SUM(a.role='starter'), SUM(a.goals), SUM(a.yellow), SUM(a.red),
-               LOWER(c.name), g.name, g.phase, g.island, a.team_id, SUM(a.goals * COALESCE(w.peso, 1.0)),
+               LOWER(c.name), g.name, g.phase, g.island, a.team_id,
+               SUM(MIN(a.goals, :tope) * COALESCE(w.peso, 1.0)),
                g.season_id, g.category_id
           FROM appearances a JOIN players p ON p.id=a.player_id
           JOIN matches m ON m.id=a.match_id JOIN groups g ON g.id=m.group_id
           JOIN seasons s ON s.id=g.season_id JOIN teams t ON t.id=a.team_id
           JOIN categories c ON c.id=g.category_id
           LEFT JOIN temp._peso_rival w ON w.match_id=a.match_id AND w.team_id=a.team_id
-         GROUP BY p.id, g.id, a.team_id""").fetchall()
+         GROUP BY p.id, g.id, a.team_id""", {"tope": R.TOPE_GOLES_PARTIDO}).fetchall()
     conn.execute("DROP TABLE temp._peso_rival")
     if not abierta and conn.in_transaction:
         conn.commit()

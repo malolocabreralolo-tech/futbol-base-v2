@@ -8,8 +8,9 @@ de los pocos partidos y qué filas no cuentan, con casos inventados.
 import pytest
 
 from ranking import (MIN_PARTIDOS_COMPOSICION, PLUS_ARRIBA, PLUS_ARRIBA_LEJOS, PLUS_PRIMER_ANIO, PRUDENCIA,
-                     SIN_EQUIPO_DE_SU_EDAD, SIN_EQUIPOS, UMBRAL_MAYORES, anios_por_debajo, categoria_propia,
-                     cuota_de, cuota_mayores, encajados_prudente, factor_edad, fase_que_cuenta, indice,
+                     SIN_EQUIPO_DE_SU_EDAD, SIN_EQUIPOS, TOPE_GOLES_PARTIDO, UMBRAL_MAYORES, anios_por_debajo,
+                     categoria_propia, cuota_de, cuota_mayores, encajados_prudente, factor_edad, fase_que_cuenta,
+                     goles_por_rival, goles_que_cuentan, indice,
                      letra_segunda_fase, medias_de, nivel_equipo, nivel_fase, nivel_isla, partidos_arriba,
                      partidos_primer_anio, peso_rival, plus_arriba, plus_primer_anio, primer_anio_con_los_mayores,
                      tiene_nivel)
@@ -107,6 +108,24 @@ def test_indice_pondera_rival_liga_y_equipo():
     assert indice([fila(2026, "benjamin", "Primera Fase GC", 20, 20, 30, gr=30.0, isla="grancanaria", pct=1.0)], 2017, medias) == round(100 * (69 + 6) / 26) == 288
     # En el último: 60 × 0,90.
     assert indice([fila(2026, "benjamin", "Primera Fase GC", 20, 20, 30, gr=30.0, pct=0.0)], 2017, medias) == round(100 * (54 + 6) / 26) == 231
+
+
+def test_como_mucho_cuatro_goles_de_un_partido():
+    # Los goles de más en un mismo partido no suman.
+    assert TOPE_GOLES_PARTIDO == 4
+    assert [goles_que_cuentan(g) for g in (None, 0, 1, 3, 4, 5, 7, 26)] == [0, 0, 1, 3, 4, 4, 4, 4]
+    # Cuenta a mano: 7 goles a un rival que lo encaja todo (× 0,5), 2 al que menos encaja (× 1,5), 4 y 5 a rivales
+    # de la media, y dos partidos sin goles. Sin tope serían 7 × 0,5 + 2 × 1,5 + 4 + 5 = 15,5; con él,
+    # 4 × 0,5 + 2 × 1,5 + 4 + 4 = 13.
+    apariciones = [(7, 0.5), (2, 1.5), (4, 1.0), (5, 1.0), (0, 1.2), (None, 1.0)]
+    assert goles_por_rival(apariciones) == pytest.approx(13.0)
+    assert goles_por_rival([]) == 0
+    # En el índice: 6 partidos, esos goles (18 de verdad) con una media de 0,5 en benjamín, de los mayores.
+    # 100 × (13 ÷ 0,5 + 6) ÷ (6 + 6) = 267; sin el tope, 100 × (31 + 6) ÷ 12 = 308. Los goles de la fila (18), los de
+    # verdad: la media (medias_de) también sale con ellos.
+    f = fila(2026, "benjamin", "Primera Fase GC", 6, 6, 18, gr=goles_por_rival(apariciones))
+    assert indice([f], 2017, MEDIAS) == round(100 * (26 + 6) / 12) == 267
+    assert medias_de([f]) == {(2026, "benjamin"): 3.0}
 
 
 def test_medias_de_con_los_goles_sin_ponderar():

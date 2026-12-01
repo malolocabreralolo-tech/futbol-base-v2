@@ -39,7 +39,8 @@ goles por rival / media de goles por partido de esa temporada y categoría × ni
 isla × nivel del equipo × premio por edad, más el plus de los partidos con los mayores (plus_arriba) y el de los
 de primer año en el equipo de los mayores (plus_primer_anio, solo con un año firme), en la misma unidad: partidos
 de un niño normal. Los goles por rival son la suma, partido a partido, de cada gol
-por el peso de su rival. 100 es la media de la categoría: quien marca al ritmo medio, a rivales normales,
+por el peso de su rival, con como mucho TOPE_GOLES_PARTIDO goles de un partido (goles_por_rival): los de más en
+una goleada no suman. 100 es la media de la categoría: quien marca al ritmo medio, a rivales normales,
 en una liga de nivel 1, en un equipo de nivel 1 (o sin cifras) y siendo de los mayores, tiene 100. Los
 PRUDENCIA partidos de más, a ritmo medio, son la corrección: con pocos partidos el índice se queda cerca de
 100; con muchos, manda lo que el niño ha hecho.
@@ -58,6 +59,14 @@ MIN_TRAYECTORIA = 10
 # Como mucho estos niños por lista.
 TOPE = 100
 
+# Como mucho estos goles de un niño en un mismo partido cuentan para el índice (goles_que_cuentan): los de más no
+# suman, para que no ganen las goleadas (un 26-0 de la primera fase, con siete goles de uno). La columna «Goles»
+# sigue con los de verdad, y la media de la categoría (medias_de) también. Medido con la base del 1/12/2026
+# (docs/ranking.md): deja fuera el 1,5 % de los goles; de los 45 puestos de los 10 primeros de niños con la mitad o
+# más de sus goles en partidos ganados por 10 o más, 11 salen de su top 10 y los demás bajan de índice (el 1.º de
+# 2014 en esta temporada, de 1.342 a 987); de los 141 puestos de quienes marcan repartido, 5 (con partidos de
+# cinco goles o más) salen. Con 3 salen 14 y 11; con 5, 6 y 3.
+TOPE_GOLES_PARTIDO = 4
 # Un gol vale la media de lo que se encaja en el grupo entre lo que encaja ese rival, entre estos dos topes:
 # al rival que lo encaja todo, la mitad; al que no encaja nada, una vez y media.
 RIVAL_MIN = 0.5
@@ -342,6 +351,19 @@ def peso_rival(encajados: float | None, media: float | None) -> float:
     if encajados <= 0:
         return RIVAL_MAX
     return min(RIVAL_MAX, max(RIVAL_MIN, media / encajados))
+
+
+def goles_que_cuentan(goles: int | None) -> int:
+    """Los goles de un niño en un partido que cuentan para el índice: como mucho TOPE_GOLES_PARTIDO. Sin goles
+    (None o 0), 0."""
+    return min(goles or 0, TOPE_GOLES_PARTIDO)
+
+
+def goles_por_rival(apariciones: Iterable[tuple[int | None, float]]) -> float:
+    """Los goles por rival de una fila: la suma, aparición a aparición, de los goles que cuentan
+    (goles_que_cuentan) por el peso de su rival en ese partido (peso_rival). `apariciones`: (goles, peso). Es lo
+    que suma la consulta grande del generador (generate_js._datos_fichas, con MIN(goles, TOPE_GOLES_PARTIDO))."""
+    return sum(goles_que_cuentan(g) * peso for g, peso in apariciones)
 
 
 def nivel_equipo(percentil: float | None) -> float:

@@ -323,9 +323,31 @@ def test_goles_por_rival_y_percentil():
 
 
 def test_un_rival_sin_partidos_con_marcador_pesa_1():
-    # La base de siempre no tiene marcadores: sin media de la temporada, todos los goles valen 1.
+    # La base de siempre no tiene marcadores: sin media de la temporada, todos los goles valen 1 (como mucho
+    # TOPE_GOLES_PARTIDO de un partido: en esta base, los de una fila van todos en su primer partido).
+    import ranking as R
     datos = G._datos_fichas(base(RAUL, HUGO))
-    assert all(r[6] == r[5] for fs in datos["filas"].values() for *_, r in fs)
+    assert all(r[6] == min(r[5], R.TOPE_GOLES_PARTIDO) for fs in datos["filas"].values() for *_, r in fs)
+
+
+def test_como_mucho_cuatro_goles_de_un_partido(monkeypatch):
+    """Los goles por rival de la fila suman como mucho TOPE_GOLES_PARTIDO (4) goles de cada partido; los goles de la
+    fila y los publicados, los de verdad. Raul marca 6 en un partido de 2025-26 (y 3 en uno de 2026-27); Ivan, 2 y
+    1. Con el tope, en toda su trayectoria cuentan 4 + 3 = 7 de los 9 de Raul. Sin marcadores, la media de benjamín de
+    2025-26 es 8 ÷ 16 = 0,5 y la de 2026-27, 4 ÷ 8 = 0,5; en 2025-26 es de los pequeños (× 1,10). Su índice:
+    100 × (4 ÷ 0,5 × 1,10 + 3 ÷ 0,5 + 6) ÷ (12 + 6) = 116; sin el tope, con 6 ÷ 0,5 × 1,10, 140."""
+    import ranking as R
+    assert R.TOPE_GOLES_PARTIDO == 4
+    datos = G._datos_fichas(base(RAUL, IVAN))
+    raul = _fila_ranking(datos, 1, "BG1")
+    assert raul[5] == 6 and raul[6] == 4
+    assert _fila_ranking(datos, 1, "BG2")[5:7] == (3, 3)
+    h = next(e for e in ranking(G.ranking_files(base(RAUL, IVAN)), 2017)["h"] if e[0] == "1001")
+    assert h[6] == 9 and h[7] == round(100 * (4 / 0.5 * 1.10 + 3 / 0.5 + 6) / 18) == 116
+    monkeypatch.setattr(R, "TOPE_GOLES_PARTIDO", 99)
+    assert _fila_ranking(G._datos_fichas(base(RAUL, IVAN)), 1, "BG1")[6] == 6
+    h = next(e for e in ranking(G.ranking_files(base(RAUL, IVAN)), 2017)["h"] if e[0] == "1001")
+    assert h[6] == 9 and h[7] == round(100 * (6 / 0.5 * 1.10 + 3 / 0.5 + 6) / 18) == 140
 
 
 def test_la_fase_buena_de_su_equipo():
