@@ -2,10 +2,10 @@
  "formato": 2,
  "season": "2021-2022",
  "enumerated": 1829,
- "in_raw": 1810,
- "fetched": 299,
- "pending": 19,
- "actas_por_leer": 19,
+ "in_raw": 1829,
+ "fetched": 19,
+ "pending": 0,
+ "actas_por_leer": 0,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 0,
@@ -65,8 +65,8 @@
   }
  },
  "paginas": {
-  "pedidas": 306,
-  "servidas": 300
+  "pedidas": 20,
+  "servidas": 20
  },
- "parada": "freno"
+ "parada": null
 }
