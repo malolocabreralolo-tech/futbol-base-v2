@@ -397,6 +397,54 @@ def test_el_rival_cambia_el_orden():
     assert all(len(e) == 10 and isinstance(e[6], int) for e in r["t"] + r["h"])
 
 
+# ------------------------------------------------------------------ el equipo y la categoría de la entrada
+def _r(anio, cat, pj, equipo):
+    """Una fila del ranking con lo que mira _equipo_y_categoria: año, categoría, partidos y equipo (r[12])."""
+    return (anio, cat, None, pj, pj, 0, 0.0, None, None, frozenset(), None, f"{anio}-{anio + 1}", equipo)
+
+
+def test_equipo_y_categoria_los_de_mas_partidos_de_su_ultima_temporada():
+    from identidad import club
+    def ec(*rs):
+        return G._equipo_y_categoria(list(rs), club)
+    # La categoría de más partidos de la última temporada, aunque su fila no sea la última; la de antes no cuenta.
+    assert ec(_r(2025, "benjamin", 30, "Club Tres"), _r(2026, "alevin", 8, "Club Tres"),
+              _r(2026, "benjamin", 3, "Club Tres")) == ("Club Tres", "alevin")
+    # En ella, el equipo de más partidos (los de varios grupos, sumados: 2 + 3 frente a 4).
+    assert ec(_r(2026, "benjamin", 2, "Club Tres"), _r(2026, "benjamin", 4, "Club Tres B"),
+              _r(2026, "benjamin", 3, "Club Tres")) == ("Club Tres", "benjamin")
+    # A igualdad, el más reciente (la categoría y el equipo).
+    assert ec(_r(2026, "benjamin", 4, "Club Tres"), _r(2026, "alevin", 4, "Club Tres B")) == ("Club Tres B", "alevin")
+    # Con equipos de dos clubes en esa categoría (cambió de club), el de la última fila, aunque tenga menos.
+    assert ec(_r(2026, "benjamin", 6, "Atletico Uno"), _r(2026, "benjamin", 2, "Deportivo Dos")) == ("Deportivo Dos", "benjamin")
+    # Otro club en otra categoría no es un cambio de club: en la de más partidos, solo uno.
+    assert ec(_r(2026, "benjamin", 6, "Atletico Uno"), _r(2026, "alevin", 2, "Deportivo Dos")) == ("Atletico Uno", "benjamin")
+
+
+def test_la_entrada_enseña_lo_de_mas_partidos(monkeypatch):
+    """Ana (2017, confirmada) juega en 2026-27 8 partidos en el alevín de Club Tres (AG1) y 3 en el benjamín (BG2), que
+    es su última fila: sale «alevín». Bea juega 8 en Club Tres y 2 en Club Tres B (el mismo club), en el BG2: sale
+    Club Tres. Carla, 8 en Atletico Uno y 2 en Deportivo Dos, en el BG2: cambió de club, sale el último (Deportivo
+    Dos). En las dos vistas."""
+    monkeypatch.setattr(G, "anios_confirmados", lambda path=None: {"1401": 2017, "1402": 2017, "1403": 2017})
+    ana = (61, "ROCA PINO, ANA", 1401, [(3, 3, 8, 2), (2, 3, 3, 1)])
+    bea = (62, "VEGA SOL, BEA", 1402, [(2, 3, 8, 1), (2, 4, 2, 1)])
+    carla = (63, "LUZ MAR, CARLA", 1403, [(2, 1, 8, 1), (2, 2, 2, 0)])
+    conn = base(ana, bea, carla)
+    conn.execute("INSERT INTO teams(id, name) VALUES (4, 'Club Tres B')")
+    conn.commit()
+    r = ranking(G.ranking_files(conn), 2017)
+    for v in ("t", "h"):
+        e = {x[0]: x for x in r[v]}
+        assert e["1401"][2:5] == ["Club Tres", "alevin", 11], v
+        assert e["1402"][2:5] == ["Club Tres", "benjamin", 10], v
+        assert e["1403"][2:5] == ["Deportivo Dos", "benjamin", 10], v
+    # La fila más reciente de Ana es la del benjamín (el BG2 va detrás del AG1 en su ficha): antes salía «benjamín».
+    datos = G._datos_fichas(conn)
+    assert [r[1] for *_, r in datos["filas"][61]] == ["alevin", "benjamin"]
+    assert [r[12] for *_, r in datos["filas"][62]] == ["Club Tres", "Club Tres B"]
+
+
 # ------------------------------------------------------------------ jugar con los mayores
 # Dani (confirmado de 2017: benjamín en 2026-27) juega 5 partidos en el alevín de Club Tres (AG1) y marca 1 gol,
 # el único del alevín de esa temporada (media 0,2). Club Tres (el club «tres») juega en el alevín: sus partidos

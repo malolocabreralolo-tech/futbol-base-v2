@@ -1585,6 +1585,33 @@ def write_buscar(conn, root=None, datos=None):
     return files
 
 
+def _equipo_y_categoria(rs, club):
+    """El equipo y la categoría que enseña una entrada del ranking, de las filas que cuentan en esa vista (`rs`, filas
+    del ranking de _datos_fichas en el orden de la ficha: r[0] el año, r[1] la categoría, r[3] los partidos, r[12] el
+    equipo); `club`, el club de un nombre de equipo (identidad.club). De su última temporada, la categoría en la que
+    jugó más partidos y, en ella, el equipo con más partidos (los de un equipo en varios grupos, sumados); si en esa
+    categoría jugó con equipos de más de un club (cambió de club dentro de la temporada), el de su última fila. A
+    igualdad de partidos, el de la fila más reciente. No toca el índice: un prebenjamín con diez partidos en el suyo y
+    tres en el benjamín de su club sale como «prebenjamín», que es donde más juega."""
+    ultima = max(r[0] for r in rs)
+    de_ella = [r for r in rs if r[0] == ultima]
+    categoria = _mas_jugado(de_ella, lambda r: r[1])
+    en_ella = [r for r in de_ella if r[1] == categoria]
+    if len({club(r[12] or "") for r in en_ella}) > 1:
+        return en_ella[-1][12], categoria
+    return _mas_jugado(en_ella, lambda r: r[12]), categoria
+
+
+def _mas_jugado(filas, clave):
+    """El valor de clave(fila) con más partidos (fila[3]) entre `filas`, sumados; a igualdad, el de la fila más
+    reciente (la última de las suyas, más abajo en `filas`)."""
+    cuenta = {}
+    for i, r in enumerate(filas):
+        n, _ = cuenta.get(clave(r), (0, -1))
+        cuenta[clave(r)] = (n + r[3], i)
+    return max(cuenta, key=cuenta.get)
+
+
 def ranking_files(conn, datos=None):
     """{fichero: contenido} del ranking por año de nacimiento (ranking.py; docs/ranking.md):
     data-ranking.js, const RANKING = {"temporada": <la de seasons.is_current, o null>,
@@ -1593,8 +1620,8 @@ def ranking_files(conn, datos=None):
     "t" es esta temporada (sus filas, con al menos MIN_TEMPORADA partidos) y "h" toda la trayectoria (al menos
     MIN_TRAYECTORIA), cada una con su corrección de los pocos partidos (PRUDENCIA y PRUDENCIA_TRAYECTORIA).
     Cada entrada: [clave, nombre, equipo, categoría, partidos, titular, goles, índice, dudoso, arriba]: los goles, los de verdad (el índice, ranking.indice, los pondera por el rival, la liga y
-    su isla, el equipo y la edad, y suma el plus de los partidos con los mayores); equipo y categoría, los de la
-    fila más reciente de las que cuentan; dudoso, 1 si la ficha tiene más de un año posible (sale en el de cada
+    su isla, el equipo y la edad, y suma el plus de los partidos con los mayores); equipo y categoría, los de más
+    partidos de su última temporada de las filas que cuentan (_equipo_y_categoria); dudoso, 1 si la ficha tiene más de un año posible (sale en el de cada
     uno, con el índice de ese año); arriba, los partidos jugados con los mayores en esa vista para ese año: los
     de una categoría por encima de la suya (ranking.partidos_arriba) más, con un año que no es dudoso, los de
     primer año en el equipo de los mayores de su categoría (ranking.partidos_primer_anio); 0 si ninguno. Orden: índice y goles de mayor a menor y después la clave; como
@@ -1602,7 +1629,10 @@ def ranking_files(conn, datos=None):
     las identidades (aunque sin años: la web lo pide para saber qué años hay); sin ellas, como las fichas,
     nada."""
     import ranking as R              # aquí, como identidad: los valores se leen al llamar
+    from functools import lru_cache
+    from identidad import club
     from nacimiento import VENTANA
+    club_de = lru_cache(maxsize=None)(club)
     datos = _datos_fichas(conn) if datos is None else datos
     if datos is None:
         return {}
@@ -1625,8 +1655,7 @@ def ranking_files(conn, datos=None):
             partidos = sum(r[3] for r in rs)
             if not rs or partidos < minimo:
                 continue
-            # La más reciente: la última en el orden de la ficha (temporada y primer día del grupo).
-            reciente = rs[-1]
+            equipo, categoria = _equipo_y_categoria(rs, club_de)
             de_ranking = [r[:11] for r in rs]
             # Con un año dudoso no cuenta el primer año en el equipo de los mayores: con otro de sus años no lo es.
             dudoso = len(anios) > 1
@@ -1635,7 +1664,7 @@ def ranking_files(conn, datos=None):
                 if not dudoso:
                     arriba += R.partidos_primer_anio(de_ranking, anio)
                 listas.setdefault(anio, {"t": [], "h": []})[vista].append(
-                    [clave[principal], names[principal], reciente[12], reciente[1], partidos,
+                    [clave[principal], names[principal], equipo, categoria, partidos,
                      sum(r[4] for r in rs), sum(r[5] for r in rs),
                      R.indice(de_ranking, anio, medias, dudoso=dudoso, prudencia=prudencia), 1 if dudoso else 0,
                      arriba])
