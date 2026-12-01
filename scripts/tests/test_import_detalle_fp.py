@@ -579,3 +579,20 @@ def test_los_goles_de_la_app_ponen_nombre_a_los_que_el_acta_no_publica(tmp_path)
     (_, entry), = G._fp_goal_entries(conn)
     assert [g[1] for g in entry["g"]] == ["Dylan", "PEREZ, HUGO", "RUIZ, LEO", "Dylan"]
     assert [g[2] for g in entry["g"]] == ["1-0", "1-1", "2-1", "3-1"]
+
+
+def test_con_la_cronologia_del_portal_antiguo_no_salen_los_goles_de_la_app(tmp_path):
+    """Un partido que ya tiene cronología del portal antiguo (goals) no sale con la de la app: sería el mismo
+    partido dos veces en MATCH_DETAIL (con dup). Solo el que no la tiene. (La consulta de _fp_goal_entries que lo
+    filtra se reescribió para que no leyera goals entera por cada partido de la base: esto la vigila.)"""
+    import generate_js as G
+    conn = base_2627()
+    (tmp_path / "fp_app_2026-2027_raw.json").write_text(json.dumps(fp_raw()), encoding="utf-8")
+    A.import_changed_fp_app(conn, folder=str(tmp_path), log=lambda *a: None)
+    assert [k for k, _ in G._fp_goal_entries(conn)] == ["Las Mesas Hu.|Acodetti B|3-1"]
+    conn.execute("INSERT INTO goals(match_id, minute, player_name, running_score, side, type) "
+                 "VALUES (1, 5, 'Dylan', '1-0', 'h', 'r')")
+    assert G._fp_goal_entries(conn) == []
+    # Un gol del portal antiguo de OTRO partido no lo tapa.
+    conn.execute("UPDATE goals SET match_id = 2 WHERE match_id = 1")
+    assert [k for k, _ in G._fp_goal_entries(conn)] == ["Las Mesas Hu.|Acodetti B|3-1"]
