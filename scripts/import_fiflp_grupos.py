@@ -406,10 +406,19 @@ def group_matches(index, actas, comp, grupo):
     return sorted(out, key=key)
 
 
+def _sin_la_a(name):
+    """El nombre sin la letra A del final ('BAÑADEROS, C.D. UNION COSTA A', '… "A"'): la A es el primer equipo,
+    como sin letra (fiflp_names._club_key), y la letra suelta le resta al emparejamiento lo justo para no llegar."""
+    return re.sub(r'\s+"?A"?$', "", name)
+
+
 def _same_team_in_group(name, entry, matches):
     """`name` con los equipos de la clasificación que no salen en el calendario llevados a los del
-    calendario que no salen en la clasificación."""
+    calendario que no salen en la clasificación (o al revés, si el del calendario tiene la grafía de la
+    federación y el de la clasificación no: 'Bañaderos' y 'BAÑADEROS, C.D. UNION COSTA A' de las actas de las
+    mayores son el mismo equipo, y con su nombre de la base)."""
     from fiflp_names import match_teams
+    from activate_season import _portal_style
     table = {name(r["team"]): r["team"] for r in entry.get("standings") or [] if clean_team_name(r.get("team"))}
     calendar = {name(m[1]) for m in matches} | {name(m[2]) for m in matches}
     only_table = sorted(set(table) - calendar)
@@ -419,14 +428,27 @@ def _same_team_in_group(name, entry, matches):
     pairs = match_teams(only_table, only_calendar)
     rest_t = [t for t in only_table if t not in pairs]
     rest_c = [c for c in only_calendar if c not in pairs.values()]
+    # Lo que queda, otra vez con la A del primer equipo como sin letra (si no junta dos nombres en uno).
+    llaves_t, llaves_c = {_sin_la_a(t): t for t in rest_t}, {_sin_la_a(c): c for c in rest_c}
+    if rest_t and rest_c and len(llaves_t) == len(rest_t) and len(llaves_c) == len(rest_c):
+        for t, c in match_teams(list(llaves_t), list(llaves_c)).items():
+            pairs[llaves_t[t]] = llaves_c[c]
+        rest_t = [t for t in only_table if t not in pairs]
+        rest_c = [c for c in only_calendar if c not in pairs.values()]
     if len(rest_t) == 1 and len(rest_c) == 1:
         pairs[rest_t[0]] = rest_c[0]
     if not pairs:
         return name
+    alias = {}
+    for t, c in pairs.items():
+        if _portal_style(t) and not _portal_style(c):
+            alias[c] = t
+        else:
+            alias[t] = c
 
     def nombre(raw_name):
         n = name(raw_name)
-        return pairs.get(n, n)
+        return alias.get(n, n)
     return nombre
 
 

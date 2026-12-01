@@ -186,6 +186,21 @@ def test_a_team_written_two_ways_in_one_group_gets_one_name():
     assert fixed('TINAJOB, C.D. "B"') == "Tinajo B" and fixed("HARIA, C.F.") == "Haria, C.F."
 
 
+def test_la_a_del_primer_equipo_en_las_actas_es_el_de_la_clasificacion():
+    """Las actas de las mayores escriben el primer equipo con la A suelta ('BAÑADEROS, C.D. UNION COSTA A') y la
+    clasificación lo trae con su nombre de la base ('Bañaderos'): la A restaba lo justo para no emparejarlos y, con
+    otro equipo así en el grupo, ninguno se emparejaba (el ensayo de la parte F: INF1G1, y test_db_sanity en rojo).
+    El grupo queda con un nombre por equipo, el de la base si uno de los dos tiene la grafía de la federación."""
+    name = lambda raw: raw
+    entry = {"standings": [{"team": "Bañaderos"}, {"team": "Gáldar CF"}, {"team": "Moya"}]}
+    matches = [("1", "BAÑADEROS, C.D. UNION COSTA A", "HM-ROQUE AMAGRO, C.D. A", 1, 0, "", "", "", 1, {}),
+               ("2", "Moya", "BAÑADEROS, C.D. UNION COSTA A", 0, 2, "", "", "", 2, {})]
+    fixed = GR._same_team_in_group(name, entry, matches)
+    assert {fixed(n) for n in ("Bañaderos", "BAÑADEROS, C.D. UNION COSTA A")} == {"Bañaderos"}
+    assert {fixed(n) for n in ("Gáldar CF", "HM-ROQUE AMAGRO, C.D. A")} == {"Gáldar CF"}
+    assert fixed("Moya") == "Moya"
+
+
 def test_muchos_grupos_con_un_equipo_escrito_de_dos_formas_no_se_encadenan(tmp_path, monkeypatch):
     """Cada grupo con un equipo escrito de dos formas (la clasificación y las actas) arregla solo sus nombres. Hasta
     el 1/12/2026 cada uno envolvía la función de nombres del anterior y cada envoltorio la llamaba dos veces: el
