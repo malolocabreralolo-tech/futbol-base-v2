@@ -1,0 +1,30 @@
+{
+ "formato": 2,
+ "season": "2019-2020",
+ "enumerated": 0,
+ "in_raw": 0,
+ "fetched": 0,
+ "pending": 2,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 2,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "453": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "454": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 2,
+  "servidas": 0
+ },
+ "parada": "runner"
+}
