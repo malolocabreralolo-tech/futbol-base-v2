@@ -206,11 +206,22 @@ def write_standings_detail(conn, gid, rows):
     return n
 
 
-def write_group(conn, season_id, gid, det, entry, archived, log=print, calendar=False, acta_scores=None):
+def write_group(conn, season_id, gid, det, entry, archived, log=print, calendar=False, acta_scores=None,
+                fichas=None):
     """standings_detail, team_seasons y (si el grupo no tiene partidos) su
-    calendario. Devuelve (filas de detalle, equipos con ficha, partidos nuevos)."""
+    calendario. Devuelve (filas de detalle, equipos con ficha, partidos nuevos).
+
+    `fichas`: los equipos cuya ficha de la temporada (team_seasons, una por equipo y temporada, no por
+    categoría: el club es la misma fila de teams en todas) ya ha escrito esta importación. Una entrada de
+    una categoría sin portal (alevín, infantil, cadete, juvenil) no pisa la de otra entrada: el raw de una
+    temporada trae todas las categorías y, en el orden de sus claves, la ficha de benjamín de un club acababa
+    siendo la de su juvenil (otro campo, otra equipación). Así manda la de benjamín y prebenjamín, como hasta
+    ahora entre ellas, y si no la hay, la primera de las demás; como en la temporada en curso, donde el bot
+    solo pone la ficha a quien no la tiene (update_fiflp.update_directorio)."""
     from update_fiflp import write_round, reconcile_with_table, current_round
     from fiflp_names import is_bye
+    from categorias import category_of
+    con_portal = category_of(det.get("comp_name")) in CON_PORTAL
     rows = det.get("clasificacion") or []
     directory = det.get("directorio") or []
     rounds = det.get("jornadas") or {}
@@ -235,6 +246,10 @@ def write_group(conn, season_id, gid, det, entry, archived, log=print, calendar=
         tid = ids.get(name)
         if not tid or name not in group_teams:
             continue
+        if fichas is not None and tid in fichas and not con_portal:
+            continue
+        if fichas is not None:
+            fichas.add(tid)
         conn.execute(
             """INSERT OR REPLACE INTO team_seasons(team_id, season_id, fiflp_code, fiflp_name, crest_url,
                    shirt, shorts, socks, venue_code, venue_name, surface)
@@ -537,6 +552,7 @@ def import_raw(conn, path, log=print, calendar_seasons=None):
     from categorias import category_of
     current = bool(conn.execute("SELECT is_current FROM seasons WHERE id=?", (season_id,)).fetchone()[0])
     claimed, cups = set(), []
+    fichas = set()                   # los equipos con su ficha de la temporada ya escrita aquí (write_group)
     cache = []
 
     def scores():
@@ -572,7 +588,8 @@ def import_raw(conn, path, log=print, calendar_seasons=None):
         category = category_of(det.get("comp_name"))
         calendar = season in calendar_seasons or (not current and category not in (None, *CON_PORTAL))
         detail, cards, new = write_group(conn, season_id, gid, det, entry, archived, log,
-                                         calendar=calendar, acta_scores=scores() if calendar else {})
+                                         calendar=calendar, acta_scores=scores() if calendar else {},
+                                         fichas=fichas)
         report["groups"] += 1
         report["detail"] += detail
         report["cards"] += cards

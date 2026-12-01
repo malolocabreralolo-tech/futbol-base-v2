@@ -717,7 +717,7 @@ def test_the_alevin_calendar_of_the_detail_uses_the_scores_of_the_alevin_raw(tmp
     monkeypatch.setattr(G, "match_group", lambda *a: 2)
     got = {}
 
-    def write_group(conn, season_id, gid, det, entry, archived, log, calendar=False, acta_scores=None):
+    def write_group(conn, season_id, gid, det, entry, archived, log, calendar=False, acta_scores=None, fichas=None):
         got.update(gid=gid, calendar=calendar, scores=acta_scores)
         return 0, 0, 0
     monkeypatch.setattr(D, "write_group", write_group)

@@ -81,6 +81,57 @@ def test_detalle_casa_fuera_y_ficha_de_cada_equipo(tmp_path):
     assert D.import_changed_detalle(conn, folder=str(tmp_path), log=lambda *a: None) == {}
 
 
+def test_la_ficha_del_equipo_no_la_pisa_otra_categoria_de_la_temporada(tmp_path):
+    """La ficha de la temporada (team_seasons) es una por equipo y temporada, y el club es la misma fila de teams
+    en todas las categorías: con el histórico de infantil, cadete y juvenil (parte F), el raw del detalle de una
+    temporada pasada trae todas, y en el orden de sus claves la ficha de benjamín de un club acababa siendo la de
+    su juvenil (otro campo, otra equipación). Manda la de benjamín (y prebenjamín) y, sin ella, la primera de las
+    demás; las de benjamín y prebenjamín entre sí, como siempre."""
+    def base_con(*categorias):
+        conn, rows = base_2526()
+        for gid, (cat_id, cat, code) in enumerate(categorias, start=2):
+            conn.execute("INSERT INTO categories(id, name) VALUES (?, ?)", (cat_id, cat))
+            conn.execute("INSERT INTO groups(id, season_id, category_id, code, name, phase) VALUES (?, 1, ?, ?, "
+                         "'Grupo 1', 'Preferente GC')", (gid, cat_id, code))
+            conn.execute("""INSERT INTO standings(group_id, team_id, position, points, played, won, drawn, lost, gf,
+                            gc, gd) SELECT ?, team_id, position, points, played, won, drawn, lost, gf, gc, gd
+                            FROM standings WHERE group_id=1""", (gid,))
+        return conn, rows
+
+    def entrada(rows, comp, nombre, camiseta, campo):
+        directorio = [{**t, "shirt": camiseta, "venue_code": campo, "venue": f"CAMPO {campo}"}
+                      for t in parse_directorio((FIX / "directorio_2526_A2.html").read_text(encoding="utf-8"))]
+        return {f"{comp}:1": {"comp": comp, "comp_name": nombre, "grupo": "1", "grupo_name": "GRUPO 1", "ok": True,
+                              "fetched": "2026-12-01", "clasificacion": rows, "directorio": directorio}}
+
+    def fichas(conn):
+        return set(conn.execute("SELECT shirt, venue_code FROM team_seasons WHERE season_id=1"))
+
+    # Las claves de infantil y cadete van detrás de la de benjamín (54422953): antes, la última escribía.
+    conn, rows = base_con((3, "INFANTIL", "INFPG1"), (4, "CADETE", "CADPG1"))
+    raw = detalle_raw(rows)
+    raw.update(entrada(rows, "54999990", "LIGA INFANTIL PREFERENTE DE GRAN CANARIA", "VERDE", 9001))
+    raw.update(entrada(rows, "54999995", "LIGA CADETE PREFERENTE GRAN CANARIA", "NEGRA", 9002))
+    (tmp_path / "fiflp_detalle_2025-2026_raw.json").write_text(json.dumps(raw), encoding="utf-8")
+    report = D.import_changed_detalle(conn, folder=str(tmp_path), log=lambda *a: None)
+    assert report["fiflp_detalle_2025-2026_raw.json"]["groups"] == 3
+    mesas = conn.execute("""SELECT shirt, venue_code FROM team_seasons ts JOIN teams t ON t.id=ts.team_id
+                            WHERE t.name='Las Mesas Hu.'""").fetchone()
+    assert mesas == ("BLANCA CON FRANJA ROJA", 148)
+    assert not {s for s, _ in fichas(conn)} & {"VERDE", "NEGRA"}
+    # Las de cada grupo (casa y fuera) sí son de cada uno.
+    assert conn.execute("SELECT count(DISTINCT group_id) FROM standings_detail").fetchone()[0] == 3
+
+    # Sin benjamín: la primera de las demás en el orden de las claves (infantil), no la última (cadete).
+    conn, rows = base_con((3, "INFANTIL", "INFPG1"), (4, "CADETE", "CADPG1"))
+    raw = {"_grupos": {}}
+    raw.update(entrada(rows, "54999990", "LIGA INFANTIL PREFERENTE DE GRAN CANARIA", "VERDE", 9001))
+    raw.update(entrada(rows, "54999995", "LIGA CADETE PREFERENTE GRAN CANARIA", "NEGRA", 9002))
+    (tmp_path / "fiflp_detalle_2025-2026_raw.json").write_text(json.dumps(raw), encoding="utf-8")
+    D.import_changed_detalle(conn, folder=str(tmp_path), log=lambda *a: None)
+    assert fichas(conn) == {("VERDE", 9001)}
+
+
 def test_los_goles_a_favor_que_la_tabla_guardada_no_cuadra_son_los_de_la_federacion(tmp_path):
     """PG2 de 2025-26: la tabla del portal daba 10 goles a favor de más a Santa Brígida y a Las Huesas (la
     suma de GF del grupo no era la de GC). Con el detalle, sus GF y DF son los de la federación en las filas
