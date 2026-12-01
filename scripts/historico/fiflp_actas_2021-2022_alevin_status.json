@@ -1,0 +1,30 @@
+{
+ "formato": 2,
+ "season": "2021-2022",
+ "enumerated": 0,
+ "in_raw": 0,
+ "fetched": 0,
+ "pending": 2,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 2,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "885": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "887": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 2,
+  "servidas": 0
+ },
+ "parada": "runner"
+}
