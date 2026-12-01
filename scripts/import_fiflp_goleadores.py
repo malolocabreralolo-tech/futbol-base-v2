@@ -18,7 +18,9 @@ de los mismos equipos. Una competición que no se publica no casa con nada.
 
 Solo se escriben los goleadores de un grupo de la base que no tenga ninguno o
 cuyos goleadores vengan de aquí (tabla fiflp_scorer_groups): los que ya trae
-futbolaspalmas se quedan. El bot (fetch_futbolaspalmas.py) llama a
+futbolaspalmas se quedan, salvo en una temporada cerrada si su lista se quedó
+atrás (portal_behind: la de la federación suma más goles, y no más que los
+marcadores del grupo). El bot (fetch_futbolaspalmas.py) llama a
 import_changed_goleadores: solo los raws cuyo sha1 no está en raw_imports.
 """
 import hashlib
@@ -37,7 +39,9 @@ from categorias import category_of  # noqa: E402
 
 SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_FILE = re.compile(r"^fiflp_goleadores_(\d{4}-\d{4})_raw\.json$")
-GOLEADORES_VERSION = "3"   # en la huella: subirla reimporta los goleadores de todas las temporadas
+# En la huella: subirla reimporta los goleadores de todas las temporadas. 4 (1/12/2026): las listas del portal que se
+# quedaron atrás (portal_behind), con la federación que ya estaba descargada.
+GOLEADORES_VERSION = "4"
 
 
 def _category(comp_name):
@@ -248,12 +252,30 @@ def _retired_names(conn, season_id, rows, known, words):
     return [(r[0], resolved.get(r[1], r[1]), *r[2:]) for r in rows]
 
 
+def portal_behind(conn, group_id, entry):
+    """¿La lista de goleadores del portal de un grupo de una temporada cerrada se quedó atrás? Si la de la
+    federación (`entry`) suma más goles que ella y no más que los marcadores del grupo (si los pasa, no es la de
+    ese grupo, o no cuadra: se queda la del portal). futbolaspalmas dejó de poner al día las listas de benjamín y
+    prebenjamín de 2025-26 a mitad de temporada: 21 grupos con 3.148 goles menos que la federación (medido el
+    1/12/2026), cuando la federación ya estaba descargada. En la temporada en curso, nunca: su lista la lee el bot."""
+    row = conn.execute("""SELECT s.is_current FROM groups g JOIN seasons s ON s.id=g.season_id WHERE g.id=?""",
+                       (group_id,)).fetchone()
+    if not row or row[0]:
+        return False
+    fed = sum(int(r[3] or 0) for r in entry.get("scorers") or [] if len(r) > 3 and str(r[3]).isdigit())
+    portal = conn.execute("SELECT coalesce(sum(goals), 0) FROM scorers WHERE group_id=?", (group_id,)).fetchone()[0]
+    marcadores = conn.execute("""SELECT coalesce(sum(home_score + away_score), 0) FROM matches
+                                 WHERE group_id=? AND home_score IS NOT NULL AND away_score IS NOT NULL""",
+                              (group_id,)).fetchone()[0]
+    return portal < fed <= marcadores
+
+
 def import_raw(conn, path, log=print):
     """Escribe los goleadores de cada grupo del raw que case con uno de la base
     sin goleadores (o con los de aquí). Devuelve {escritos, sin_grupo, ya_tenían}."""
     season = RAW_FILE.match(os.path.basename(path)).group(1)
     row = conn.execute("SELECT id FROM seasons WHERE name=?", (season,)).fetchone()
-    report = {"written": 0, "unmatched": 0, "kept": 0, "tables": 0}
+    report = {"written": 0, "unmatched": 0, "kept": 0, "tables": 0, "behind": 0}
     if not row:
         return report
     season_id = row[0]
@@ -289,8 +311,10 @@ def import_raw(conn, path, log=print):
         mine = conn.execute("SELECT 1 FROM fiflp_scorer_groups WHERE group_id=?", (gid,)).fetchone()
         has = conn.execute("SELECT 1 FROM scorers WHERE group_id=? LIMIT 1", (gid,)).fetchone()
         if has and not mine:
-            report["kept"] += 1
-            continue
+            if not portal_behind(conn, gid, entry):
+                report["kept"] += 1
+                continue
+            report["behind"] += 1
         teams = sorted(_db_groups_one(conn, gid))
         bridge = team_bridge(conn, gid, entry)
         rows = [(r[0], scorer_team(r[1], bridge), *r[2:]) for r in entry["scorers"]]
@@ -341,7 +365,8 @@ def import_changed_goleadores(conn, folder=SCRIPTS_DIR, log=print):
                      (name, digest))
         conn.commit()
         log(f"  {name}: goleadores de {report['written']} grupos; {report['unmatched']} grupos sin pareja en la base; "
-            f"{report['kept']} ya tenían los de futbolaspalmas; {report['tables']} clasificaciones oficiales")
+            f"{report['kept']} ya tenían los de futbolaspalmas ({report['behind']} más con su lista atrás, cambiados); "
+            f"{report['tables']} clasificaciones oficiales")
         reports[name] = report
     return reports
 

@@ -67,7 +67,8 @@ def test_groups_match_by_their_teams_or_their_actas_and_scorers_land_with_base_n
               "503": {"comp_id": "900", "grupo": "2"}})
     lines = []
     reports = G.import_changed_goleadores(conn, str(tmp_path), log=lines.append)
-    assert reports["fiflp_goleadores_2024-2025_raw.json"] == {"written": 2, "unmatched": 1, "kept": 1, "tables": 2}
+    assert reports["fiflp_goleadores_2024-2025_raw.json"] == {"written": 2, "unmatched": 1, "kept": 1, "tables": 2,
+                                                             "behind": 0}
     rows = lambda gid: conn.execute("""SELECT s.player_name, t.name, s.goals, s.games FROM scorers s
         JOIN teams t ON t.id=s.team_id WHERE s.group_id=? ORDER BY s.goals DESC""", (gid,)).fetchall()
     assert rows(1) == [("GARCIA, LUIS", "Tamaraceite", 5, 3), ("#1", "AD Huracán", 4, 3)]
@@ -82,6 +83,41 @@ def test_groups_match_by_their_teams_or_their_actas_and_scorers_land_with_base_n
     G.import_changed_goleadores(conn, str(tmp_path), log=lines.append)
     assert rows(1)[0] == ("GARCIA, LUIS", "Tamaraceite", 6, 3)
     assert rows(3) == [("PEREZ, JUAN", "Tamaraceite", 7, 3)]
+
+
+def test_la_lista_del_portal_que_se_quedo_atras_la_sustituye_la_de_la_federacion(tmp_path):
+    """Una temporada cerrada cuya lista de goleadores del portal se quedó a mitad de temporada (benjamín y
+    prebenjamín de 2025-26: 21 grupos, 3.148 goles menos que la de la federación) toma la de la federación, ya
+    descargada, si suma más goles y no más que los marcadores del grupo. Si no, se queda la del portal: también en
+    la temporada en curso (la lee el bot) y con una lista de la federación que no cuadra con los marcadores."""
+    conn = base()
+    conn.executescript("""
+      INSERT INTO matches(id, group_id, jornada, date, home_team_id, away_team_id, home_score, away_score) VALUES
+        (10, 3, 'Jornada 1', '2024-10-05', 1, 2, 6, 2), (11, 3, 'Jornada 2', '2024-10-12', 3, 1, 1, 3);
+    """)                                                     # A1: 12 goles en los marcadores; su lista, 7
+    raw = {"901:1": entry("901", "1", "LIGA BENJAMIN FASE A", FED_P1,
+                          [["PEREZ, JUAN", "TAMARACEITE, U.D. A", 3, 9, 0], ["LOPEZ, ANA", "MOYA, U.D.", 2, 2, 0]])}
+    write(tmp_path, raw)
+    report = G.import_changed_goleadores(conn, str(tmp_path), log=lambda *a: None)["fiflp_goleadores_2024-2025_raw.json"]
+    assert report["written"] == 1 and report["kept"] == 0 and report["behind"] == 1
+    assert conn.execute("SELECT sum(goals), count(*) FROM scorers WHERE group_id=3").fetchone() == (11, 2)
+    assert conn.execute("SELECT 1 FROM fiflp_scorer_groups WHERE group_id=3").fetchone()
+    # Más goles que los marcadores: no cuadra, se queda la del portal.
+    conn = base()
+    conn.execute("INSERT INTO matches(group_id, jornada, home_team_id, away_team_id, home_score, away_score) "
+                  "VALUES (3, 'Jornada 1', 1, 2, 6, 2)")      # 8 goles
+    write(tmp_path, raw)
+    report = G.import_changed_goleadores(conn, str(tmp_path), log=lambda *a: None)["fiflp_goleadores_2024-2025_raw.json"]
+    assert report["kept"] == 1 and report["behind"] == 0
+    assert conn.execute("SELECT sum(goals) FROM scorers WHERE group_id=3").fetchone()[0] == 7
+    # En la temporada en curso, tampoco.
+    conn = base()
+    conn.execute("UPDATE seasons SET is_current=1")
+    conn.execute("INSERT INTO matches(group_id, jornada, home_team_id, away_team_id, home_score, away_score) "
+                  "VALUES (3, 'Jornada 1', 1, 2, 10, 2)")
+    write(tmp_path, raw)
+    report = G.import_changed_goleadores(conn, str(tmp_path), log=lambda *a: None)["fiflp_goleadores_2024-2025_raw.json"]
+    assert report["kept"] == 1 and conn.execute("SELECT sum(goals) FROM scorers WHERE group_id=3").fetchone()[0] == 7
 
 
 def test_a_tie_between_two_groups_matches_none():
