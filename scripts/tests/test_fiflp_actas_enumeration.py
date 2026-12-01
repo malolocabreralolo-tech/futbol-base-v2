@@ -297,6 +297,37 @@ def test_un_estado_antiguo_da_por_enumeradas_las_competiciones_del_indice(tanda)
     assert set(tanda.index()) == todas("900")
 
 
+def test_con_completar_un_estado_antiguo_pide_solo_las_jornadas_que_le_faltan(tanda):
+    """--completar (el carril del histórico, desde el 1/12/2026): con un estado sin `formato` (el de benjamín y
+    prebenjamín de 2016-17 a 2025-26), una competición del índice vuelve a pedir su lista de grupos y la de
+    jornadas de cada grupo, y lee solo las jornadas que no están en el índice (una que está se leyó entera) y las
+    actas que no están en el raw. Sin él, nada de eso se pedía: las jornadas que faltaban (2025-26, la Fase Liga C
+    benjamín, 6 de 18) no se iban a bajar nunca."""
+    leidas = {cod: {"comp_id": "900", "grupo": "G1", "jornada": str(j)} for j in (1, 2) for cod in actas_de("900", "G1", j)}
+    (tanda.dir / "fiflp_actas_2025-2026_index.json").write_text(json.dumps(leidas), encoding="utf-8")
+    (tanda.dir / "fiflp_actas_2025-2026_raw.json").write_text(json.dumps(
+        {cod: {"header": {"season": "2025/2026"}, "consistent": True} for cod in leidas}), encoding="utf-8")
+    (tanda.dir / "fiflp_actas_2025-2026_status.json").write_text(json.dumps(
+        {"season": "2025-2026", "enumerated": 4, "in_raw": 4, "pending": 0, "unenumerated_comps": 0, "fetched": 4}),
+        encoding="utf-8")
+    f = FederacionFalsa(sitio_actas(), Reloj())
+    tanda.run(f, "--comps", "900", "--completar")
+    base = f"{BASE}/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=21&CodCompeticion=900"
+    jornadas = [u for u in f.pedidas if "CodJornada" in u]
+    assert jornadas == [f"{base}&CodGrupo=G1&CodJornada={j}" for j in (3, 4)] + \
+                       [f"{base}&CodGrupo=G2&CodJornada={j}" for j in range(1, 5)]
+    actas = {re.search(r"CodActa=(\d+)", u).group(1) for u in f.pedidas if "NFG_CmpPartido" in u}
+    assert actas == todas("900") - set(leidas)
+    assert set(tanda.index()) == todas("900") and set(tanda.raw()) == todas("900")
+    status = tanda.status()
+    assert status["formato"] == 2 and status["pending"] == 0
+    # Completa: otra tanda con --completar no pide nada de la competición.
+    tanda.run(f, "--comps", "900", "--completar")
+    assert not [u for u in f.pedidas if "CodCompeticion" in u or "NFG_CmpPartido" in u]
+    # Con un estado nuevo (formato 2), --completar no cambia nada: lo pendiente es lo del estado.
+    assert tanda.status()["enumeracion"]["900"]["pendientes"] == {}
+
+
 def test_un_corte_en_cualquier_peticion_no_deja_nada_mal_leido(tanda):
     """La pregunta de la parte G para las actas: si la federación deja de servir en CUALQUIER petición (la de
     una competición, la de un grupo, cada jornada, cada acta), ¿qué queda escrito y qué pide la siguiente? Para

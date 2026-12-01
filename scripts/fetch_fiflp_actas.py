@@ -617,7 +617,9 @@ def enumerar(page, F, season, comp_id, ledger, index, intentos, no_disponible, l
                 if anotar_intento(intentos, no_disponible, f"grupo:{comp_id}:{grupo}"):
                     del pendientes[grupo]
                 continue
-            pendientes[grupo] = list(valores)
+            # Las jornadas que ya están en el índice (--completar sobre un estado antiguo), no.
+            ya = set((ledger.get("leidas") or {}).get(str(grupo)) or ())
+            pendientes[grupo] = [j for j in valores if str(j) not in ya]
         jornadas = pendientes[grupo]
         for jornada in list(jornadas):
             if not F.goto(page, f"{base}&CodGrupo={grupo}&CodJornada={jornada}"):
@@ -838,6 +840,10 @@ def parse_args():
                     help="Dónde escribir el resumen de la tanda (JSON: fiflp_carga.guardar_resumen)")
     ap.add_argument("--reindex", action="store_true",
                     help="Volver a enumerar aunque haya índice (una fase nueva publicada)")
+    ap.add_argument("--completar", action="store_true",
+                    help="Con un estado antiguo (sin formato 2), volver a pedir la lista de grupos y de jornadas de "
+                         "las competiciones del índice y leer solo las jornadas que no están en él (el carril del "
+                         "histórico)")
     ap.add_argument("--grupos", default="",
                     help="Solo estos grupos: 'GRUPO 5', '54422885:GRUPO 13' o el CodGrupo, separados por comas")
     ap.add_argument("--dump-fixture", default="",
@@ -1024,7 +1030,21 @@ def _tanda(page, F, season, lote, categories, comps_arg, args, over, resumen):
         if comp in enumeracion:
             continue
         known = sorted({str(e.get("grupo")) for e in index.values() if str(e.get("comp_id")) == comp})
-        if not nuevo and known and not args.reindex and not GROUP_FILTER:
+        if not nuevo and known and not args.reindex and not GROUP_FILTER and args.completar:
+            # Un estado antiguo con --completar (el carril del histórico): sus listas de grupos y de jornadas otra
+            # vez, pero sin las jornadas que ya están en el índice (`leidas`: una jornada se lee entera, con todos
+            # sus enlaces). Los estados antiguos (benjamín y prebenjamín de 2016-17 a 2025-26, de antes de la
+            # parte G) no dicen qué jornadas se leyeron, y las enumeraciones de entonces dejaron jornadas y grupos
+            # sin leer (2025-26: 12 de las 18 jornadas de un grupo de la Fase Liga C; dos grupos de la liga
+            # prebenjamín de Gran Canaria). Cuesta una página por competición, una por grupo y una por jornada
+            # que falta, más las actas nuevas.
+            leidas = {}
+            for e in index.values():
+                if str(e.get("comp_id")) == comp:
+                    leidas.setdefault(str(e.get("grupo")), set()).add(str(e.get("jornada")))
+            enumeracion[comp] = {"grupos": None, "pendientes": {},
+                                 "leidas": {g: sorted(v) for g, v in sorted(leidas.items())}}
+        elif not nuevo and known and not args.reindex and not GROUP_FILTER:
             # Un estado antiguo (sin formato): una competición que ya está en el índice se da por enumerada,
             # como hasta ahora (con --reindex, no).
             enumeracion[comp] = {"grupos": [[g, ""] for g in known], "pendientes": {}}

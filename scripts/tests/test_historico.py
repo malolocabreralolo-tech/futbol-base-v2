@@ -863,10 +863,13 @@ def test_argumentos_de_cada_trabajo():
     assert H.argumentos({**base, "trabajo": "actas", "temporadas": ["21"], "lote": "alevin",
                          "comps": ["54422939", "54422881"]}, "R.json") == [
         "scripts/fetch_fiflp_actas.py", "--temporada", "21", "--categorias", "alevin", "--lote", "alevin",
-        "--comps", "54422939,54422881"] + cola
+        "--comps", "54422939,54422881", "--completar"] + cola
+    # --completar, siempre (desde el 1/12/2026): solo cambia algo con un estado antiguo, el de benjamín y prebenjamín
+    # de las temporadas pasadas (fetch_fiflp_actas: las jornadas que le faltan al índice).
     assert H.argumentos({**base, "trabajo": "actas", "temporadas": ["20"], "lote": "siempre",
-                         "categorias": ["benjamin", "prebenjamin"], "comps": ["1"]}, "R.json")[1:9] == [
-        "--temporada", "20", "--categorias", "benjamin,prebenjamin", "--lote", "siempre", "--comps", "1"]
+                         "categorias": ["benjamin", "prebenjamin"], "comps": ["1"]}, "R.json")[1:10] == [
+        "--temporada", "20", "--categorias", "benjamin,prebenjamin", "--lote", "siempre", "--comps", "1",
+        "--completar"]
 
 
 def test_la_orden_de_las_actas_la_aceptan_las_actas(monkeypatch):

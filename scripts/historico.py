@@ -562,8 +562,10 @@ def argumentos(accion, resumen):
     temporadas = ",".join(accion["temporadas"])
     categorias = ",".join(accion["categorias"])
     if tipo == "actas":
+        # --completar: con el estado antiguo de benjamín y prebenjamín de una temporada pasada, las jornadas que le
+        # faltan al índice (fetch_fiflp_actas); con uno nuevo no cambia nada.
         args = ["scripts/fetch_fiflp_actas.py", "--temporada", accion["temporadas"][0], "--categorias", categorias,
-                "--lote", accion["lote"], "--comps", ",".join(accion.get("comps") or [])]
+                "--lote", accion["lote"], "--comps", ",".join(accion.get("comps") or []), "--completar"]
     elif tipo in ("goleadores", "escudos"):
         args = ["scripts/fetch_fiflp_goleadores.py", "--temporadas", temporadas, "--categorias", categorias,
                 "--sin-escudos" if tipo == "goleadores" else "--escudos"]
