@@ -88,6 +88,14 @@ def test_nombre_completo(norm, esperado):
     ("Gran Canaria F", "gran canaria f"),        # la letra de filial va de la A a la E, como en la web
     ("B", "b"),                                  # una sola palabra no pierde su letra
     ("", ""),
+    # Un nombre hecho solo de palabras que la normalización quita (atlético, deportivo, unión…): sin ellas no
+    # quedaba nada («Atlético») o solo la letra («Atlético B» era el club «b»), y el A y sus filiales eran cuatro
+    # clubes, uno de ellos sin nombre. Esas palabras son entonces el club.
+    ("Atlético", "atletico"),
+    ("Atlético B", "atletico"),
+    ("Atlético D", "atletico"),
+    ('ATLETICO, C.D. "C"', "atletico"),
+    ("Unión Deportiva", "union deportiva"),
 ])
 def test_club_es_el_nombre_sin_la_letra_de_filial(equipo, esperado):
     assert club(equipo) == esperado
@@ -532,6 +540,22 @@ def caso_real():
 def test_u0_club_el_caso_real_es_una_ficha_con_la_principal_del_id():
     r = resolver(caso_real(), unir_cortos_en_club=False)
     assert r == {1: (3, "club"), 2: (3, "club"), 3: (3, None)}
+
+
+def test_un_club_de_nombre_generico_es_un_club():
+    """El caso real (1/12/2026): un infantil con id juega en «Atlético» y en «Atlético B» la misma temporada. Con
+    el club «» para el A y «b» para el B era un solape imposible (dos clubes a la vez) y su ficha no podía
+    juntar nada: ni su id de un solo uso de alevín (U0), ni el prebenjamín sin id del A con el benjamín del B
+    (U0 de club)."""
+    nino = ident(1, "SOSA VEGA, ANA#300001", 300001, v(2024, ALE, "Vallinamar", n=9),
+                 v(2026, 4, "Atlético", ini="2026-10-01", fin="2026-11-28", n=2),
+                 v(2026, 4, "Atlético B", ini="2026-10-03", fin="2026-11-21", n=7))
+    un_uso = ident(2, "SOSA VEGA, ANA#300002", 300002, v(2024, ALE, "Vallinamar", n=1))
+    assert resolver([nino, un_uso], unir_cortos_en_club=True) == {1: (1, None), 2: (1, "equipo")}
+    pre = ident(3, "ROSALES DIAZ, TEO", None, v(2026, PRE, "Atlético", n=7))
+    ben = ident(4, "ROSALES DIAZ, TEO#300004", 300004, v(2026, BEN, "Atlético B", n=1))
+    r = resolver([pre, ben, otro_lado(5, "ROSALES DIAZ, TEO", 300005)], unir_cortos_en_club=True)
+    assert r[3] == (4, "club") and r[4] == (4, None)
 
 
 def test_u0_club_dos_sin_id_en_x_y_x_b_son_una():

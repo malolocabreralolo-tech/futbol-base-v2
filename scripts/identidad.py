@@ -67,6 +67,9 @@ U0_CORTOS_SIN_ID = True
 _SUFIJO = re.compile(r"#\d+$")
 # Siglas que normalize_for_teams_mapping no quita y la web sí (src/myteam.js, SIGLAS).
 _SIGLAS = {"rc", "us", "cda", "cef"}
+# Las palabras (no siglas) que normalize_for_teams_mapping quita (acta_reconciler._CLUB_SUFFIX): club solo cuando
+# no queda nada más (club).
+_GENERICAS = frozenset({"club", "deportivo", "atletico", "deportiva", "sociedad", "union"})
 _LETRA_FILIAL = re.compile(r"^[a-e]$")
 _BASE36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 _CIFRAS_SHA1 = 31          # cifras en base 36 de un SHA-1 (36**31 > 2**160): el relleno con ceros
@@ -101,11 +104,28 @@ def nombre_con_coma(nombre_normalizado: str) -> bool:
 def club(nombre_equipo: str) -> str:
     """El club de un equipo: su nombre sin la letra de filial. Es baseKey de src/myteam.js (la clave
     con la que la web agrupa los equipos de un club, sin escudos ni alias), sobre la misma
-    normalización de club que ya tiene Python (generate_js.normalize_for_teams_mapping)."""
+    normalización de club que ya tiene Python (generate_js.normalize_for_teams_mapping).
+
+    Un nombre hecho solo de palabras genéricas («Atlético», «Atlético B»): la normalización las quita y no
+    quedaba nada o solo la letra, así que el A no tenía club (U0 de club y U1 no lo miraban) y cada filial era
+    un club aparte («b», «c»: un niño en el A y en el B la misma temporada era un solape imposible). Entonces
+    el club son esas palabras."""
     tokens = [t for t in normalize_for_teams_mapping(nombre_equipo).split(" ") if t and t not in _SIGLAS]
+    if not tokens or (len(tokens) == 1 and _LETRA_FILIAL.match(tokens[0])):
+        genericas = _palabras_genericas(nombre_equipo)
+        if genericas:
+            tokens = genericas + tokens
     if len(tokens) > 1 and _LETRA_FILIAL.match(tokens[-1]):
         tokens.pop()
     return " ".join(tokens)
+
+
+def _palabras_genericas(nombre_equipo: str) -> list[str]:
+    """Las palabras de _GENERICAS del nombre, en su orden: minúsculas, sin tildes ni puntuación, como
+    normalize_for_teams_mapping antes de quitarlas."""
+    s = re.sub(r"[\"'‘’“”.,;:]", " ", nombre_equipo or "")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return [t for t in s.split() if t in _GENERICAS]
 
 
 def intervalo(anio: int, nivel: int) -> tuple[int, int]:
