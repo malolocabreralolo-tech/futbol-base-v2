@@ -60,6 +60,14 @@ TEAM_FIXES = {
     ("2026-2027", "ALEVIN", "AL17"): {"Puertos de B": "Puertos LP B"},
     ("2026-2027", "ALEVIN", "AL19"): {"Alcotan Canarias": "Alcotán Can."},
     ("2026-2027", "ALEVIN", "AL20"): {"Huracán B": "Las Mesas Hu. B", "Puertos de": "Puertos LP"},
+    # Las mayores (activación del 26/11/2026; informe F2): dos clubes en una fila. 'PALMAS, U.D. LAS "B"' y
+    # 'PALMAS, U.D.LAS "C"' (los filiales de juvenil de la UD Las Palmas) casaron por la palabra PALMAS y la letra
+    # con Siete Palmas B (cadete e infantil de 2026-27) y con el C del Puertos (alevín de 2025-26): la familia de
+    # 'PALMAS, U.D. LAS', fijado en la tabla revisada, no cuenta. 'FUNDACION CANARIA GUINIGUADA, C.D. DE LA' es la
+    # Fundación Guiniguada, no GUINIGUADA APOLINARIO.
+    ("2026-2027", "JUVENIL", "JUVI1"): {"Siete Palmas B": "Las Palmas B"},
+    ("2026-2027", "JUVENIL", "JUVPG1"): {"Puertos de Las Palmas C": "Las Palmas C"},
+    ("2026-2027", "CADETE", "CADNG4"): {"Guiniguada": "Fundación Guini."},
 }
 
 # Lo que apunta a un equipo dentro de un grupo: (tabla, filtro por grupo). Los partidos, aparte (dos columnas).

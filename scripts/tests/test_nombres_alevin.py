@@ -512,12 +512,32 @@ def test_the_real_table_on_a_copy_of_the_base(tmp_path):
         for name in names:
             seen.setdefault(name, []).append(code)
     assert {n: c for n, c in seen.items() if len(c) > 1} == {}
-    for (_, _, code), renames in TEAM_FIXES.items():
-        assert not set(renames) & previa[code] and set(renames.values()) <= previa[code], code
+    # Cada arreglo, en su grupo (de cualquier categoría de 2026-27): el nombre malo ya no está y el bueno sí.
+    del_curso = {(cat, code): in_group(conn, gid) for gid, cat, code in conn.execute(
+        """SELECT g.id, c.name, g.code FROM groups g JOIN seasons s ON s.id=g.season_id
+           JOIN categories c ON c.id=g.category_id WHERE s.name='2026-2027'""")}
+    for (_, cat, code), renames in TEAM_FIXES.items():
+        names = del_curso[(cat, code)]
+        assert not set(renames) & names and set(renames.values()) <= names, code
     keys = priority_keys(["Las Mesas Hu."])
     assert sorted(code for code, names in previa.items() if any(is_priority(n, keys) for n in names)) == [
         "AL18", "AL20", "AL4", "AL9"]
-    assert fixed <= set(previa)
+    assert fixed <= {code for _, code in del_curso}
+    # Los de las mayores que la activación del 26/11/2026 llevó a la fila de otro club (dos clubes en una fila): el
+    # B y el C de juvenil de la UD Las Palmas en las de Siete Palmas B y del C del Puertos (alevín 2025-26), y la
+    # Fundación Canaria Guiniguada de cadete en la de Guiniguada. Las filas de antes siguen con lo suyo.
+    assert {"Las Palmas B"} <= del_curso[("JUVENIL", "JUVI1")] and "Siete Palmas B" not in del_curso[("JUVENIL", "JUVI1")]
+    assert "Las Palmas C" in del_curso[("JUVENIL", "JUVPG1")]
+    assert "Puertos de Las Palmas C" not in del_curso[("JUVENIL", "JUVPG1")]
+    assert "Fundación Guini." in del_curso[("CADETE", "CADNG4")] and "Guiniguada" not in del_curso[("CADETE", "CADNG4")]
+    assert "Siete Palmas B" in del_curso[("CADETE", "CADNG5")] and "Guiniguada" in del_curso[("JUVENIL", "JUVPG1")]
+    al4 = conn.execute("""SELECT g.id FROM groups g JOIN seasons s ON s.id=g.season_id
+                          WHERE s.name='2025-2026' AND g.code='AL4'""").fetchone()[0]
+    assert "Puertos de Las Palmas C" in in_group(conn, al4)
+    # La ficha de 2026-27 del C de la UD Las Palmas (la del directorio de JUVPG1) va con él.
+    assert conn.execute("""SELECT ts.fiflp_name FROM team_seasons ts JOIN teams t ON t.id=ts.team_id
+                           JOIN seasons s ON s.id=ts.season_id WHERE s.name='2026-2027' AND t.name='Las Palmas C'
+                           """).fetchone() == ('PALMAS, U.D.LAS "C"',)
     conn.close()
 
 
