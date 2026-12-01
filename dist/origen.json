@@ -1,7 +1,7 @@
 {
-  "codigo": "d48fd2da",
-  "app": "dist/app-a65d5d8b.js",
-  "css": "dist/acta-c356ceb1.css",
+  "codigo": "256c4b40",
+  "app": "dist/app-99f18baf.js",
+  "css": "dist/acta-b1a411c8.css",
   "externos": [
     "src/config.js"
   ]

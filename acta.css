@@ -1557,6 +1557,9 @@ abbr[title] { text-decoration: none; }
 .rank-mark { flex: none; font-size: 0.71875rem; color: var(--mute); }
 .rank-team { font-size: 0.78125rem; color: var(--mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rank-up { font-size: 0.71875rem; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* El aviso de las listas en las que la mayoría lleva «año dudoso»: encima de la tabla, el de .notice con la marca de
+ * la casa (fondo suave y raya a la izquierda) para que se lea antes que la lista. */
+.notice.rank-doubt { margin: 0 0 10px; padding: 8px 10px; font-size: 0.8125rem; line-height: 1.45; color: var(--text); background: var(--mark); border-left: 3px solid var(--ink); border-radius: 4px; }
 /* «Cómo se calcula»: un desplegable sin caja, con el resumen de 44 px. */
 .rank-how { margin-top: 16px; }
 .rank-how summary { min-height: 44px; padding: 12px 0; font-weight: 700; color: var(--ink); cursor: pointer; }
