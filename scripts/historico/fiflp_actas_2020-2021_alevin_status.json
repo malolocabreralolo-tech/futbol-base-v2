@@ -2,10 +2,10 @@
  "formato": 2,
  "season": "2020-2021",
  "enumerated": 815,
- "in_raw": 315,
- "fetched": 0,
- "pending": 500,
- "actas_por_leer": 500,
+ "in_raw": 614,
+ "fetched": 298,
+ "pending": 201,
+ "actas_por_leer": 201,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 0,
@@ -69,8 +69,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
