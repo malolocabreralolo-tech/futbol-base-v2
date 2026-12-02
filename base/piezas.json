@@ -42,11 +42,11 @@
       }
     },
     "actas-2024-2025.db": {
-      "bytes": 6311936,
+      "bytes": 6377472,
       "filas": {
-        "appearances": 130347,
-        "match_events": 40329,
-        "match_staff_all": 17842
+        "appearances": 131677,
+        "match_events": 40673,
+        "match_staff_all": 18021
       }
     },
     "actas-2025-2026.db": {
@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 20779008,
+      "bytes": 20799488,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -78,7 +78,7 @@
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
-        "grafias_con_id": 554,
+        "grafias_con_id": 633,
         "groups": 690,
         "matches": 58968,
         "mygol_enlaces": 1649,
