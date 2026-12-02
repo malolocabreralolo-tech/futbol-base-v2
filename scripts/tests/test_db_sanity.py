@@ -104,6 +104,50 @@ def test_la_base_publicada_pasa_base_sana(tmp_path):
     assert r["ok"], r["motivos"]
 
 
+def grupos_duplicados(conn):
+    """Los pares de grupos de la misma temporada y categoría con el 90 % del calendario (jornada, local, visitante)
+    en común, con 10 partidos o más: test_no_duplicate_groups."""
+    fixtures = {}
+    for gid, code, season, category in conn.execute(
+            """SELECT g.id, g.code, s.name, g.category_id FROM groups g
+               JOIN seasons s ON s.id=g.season_id"""):
+        rows = conn.execute(
+            """SELECT jornada, home_team_id, away_team_id FROM matches
+               WHERE group_id=?""", (gid,)).fetchall()
+        if len(rows) >= 10:
+            fixtures[(season, category, code)] = set(rows)
+
+    duplicados = []
+    claves = sorted(fixtures)
+    for i, a in enumerate(claves):
+        for b in claves[i + 1:]:
+            if a[:2] != b[:2]:                     # distinta temporada o categoría
+                continue
+            comun = len(fixtures[a] & fixtures[b])
+            if comun and comun / min(len(fixtures[a]), len(fixtures[b])) >= 0.9:
+                duplicados.append(f"{a[0]}: {a[2]} ~ {b[2]} ({comun} partidos comunes)")
+
+    return duplicados
+
+
+def test_grupos_duplicados_solo_en_su_categoria():
+    """El mismo calendario en alevín y en benjamín de una isla no es un grupo fantasma; en la misma categoría, sí."""
+    import sqlite3
+    c = sqlite3.connect(":memory:")
+    c.executescript("""CREATE TABLE seasons (id INTEGER PRIMARY KEY, name TEXT);
+        CREATE TABLE groups (id INTEGER PRIMARY KEY, season_id INTEGER, category_id INTEGER, code TEXT);
+        CREATE TABLE matches (group_id INTEGER, jornada TEXT, home_team_id INTEGER, away_team_id INTEGER);
+        INSERT INTO seasons VALUES (1, '2023-2024');
+        INSERT INTO groups VALUES (1, 1, 1, 'LZ11'), (2, 1, 3, 'AL1L1');""")
+    calendario = [(str(j), j, j + 100) for j in range(12)]
+    for gid in (1, 2):
+        c.executemany("INSERT INTO matches VALUES (?, ?, ?, ?)", [(gid, *m) for m in calendario])
+    assert grupos_duplicados(c) == []
+    c.execute("INSERT INTO groups VALUES (3, 1, 1, 'LZ12')")
+    c.executemany("INSERT INTO matches VALUES (?, ?, ?, ?)", [(3, *m) for m in calendario])
+    assert grupos_duplicados(c) == ["2023-2024: LZ11 ~ LZ12 (12 partidos comunes)"]
+
+
 def test_no_duplicate_groups(conn):
     """(f) Ningún grupo repite el calendario de otro de su misma temporada.
 
@@ -115,27 +159,13 @@ def test_no_duplicate_groups(conn):
 
     Se compara el CALENDARIO (jornada + local + visitante), no la plantilla:
     una copa la juegan los mismos equipos de su liga y sería un falso positivo.
+    Y solo dentro de la misma categoría: el club es la misma fila de teams en
+    todas, y en una isla la federación puede dar a sus equipos de alevín y de
+    benjamín el mismo calendario (el ensayo del paso D6, con el alevín de las
+    islas de 2023-24 fabricado con el benjamín de esa temporada, lo daba por
+    trece grupos duplicados); un grupo fantasma es siempre de su categoría.
     """
-    fixtures = {}
-    for gid, code, season in conn.execute(
-            """SELECT g.id, g.code, s.name FROM groups g
-               JOIN seasons s ON s.id=g.season_id"""):
-        rows = conn.execute(
-            """SELECT jornada, home_team_id, away_team_id FROM matches
-               WHERE group_id=?""", (gid,)).fetchall()
-        if len(rows) >= 10:
-            fixtures[(season, code)] = set(rows)
-
-    duplicados = []
-    claves = sorted(fixtures)
-    for i, a in enumerate(claves):
-        for b in claves[i + 1:]:
-            if a[0] != b[0]:                       # distinta temporada
-                continue
-            comun = len(fixtures[a] & fixtures[b])
-            if comun and comun / min(len(fixtures[a]), len(fixtures[b])) >= 0.9:
-                duplicados.append(f"{a[0]}: {a[1]} ~ {b[1]} ({comun} partidos comunes)")
-
+    duplicados = grupos_duplicados(conn)
     assert not duplicados, "Grupos duplicados: " + "; ".join(duplicados)
 
 
