@@ -126,6 +126,42 @@
       "island": "grancanaria",
       "fullName": "CADETE INSULAR GC FASE PLATA - GRUPO 2",
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004201&CodGrupo=55345423"
+    },
+    {
+      "id": "CADNGFB1",
+      "cat": "cadete",
+      "name": "Grupo 1",
+      "phase": "Insular GC Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE BRONCE - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004209&CodGrupo=55345424"
+    },
+    {
+      "id": "CADNGFB2",
+      "cat": "cadete",
+      "name": "Grupo 2",
+      "phase": "Insular GC Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE BRONCE - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004209&CodGrupo=55345425"
+    },
+    {
+      "id": "CADNGFB3",
+      "cat": "cadete",
+      "name": "Grupo 3",
+      "phase": "Insular GC Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE BRONCE - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004209&CodGrupo=55345426"
+    },
+    {
+      "id": "CADNGFB4",
+      "cat": "cadete",
+      "name": "Grupo 4",
+      "phase": "Insular GC Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE BRONCE - GRUPO 4",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004209&CodGrupo=55345428"
     }
   ]
 }
