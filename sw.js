@@ -1,4 +1,4 @@
-const CACHE_NAME = 'futbolbase2-v20261202r';
+const CACHE_NAME = 'futbolbase2-v20261202s';
 const CRESTS_CACHE = 'futbolbase2-escudos-21f9b5f8';
 
 // El service worker de Fútbol Base v2. La línea 1 la sube el bot con cada versión de datos
@@ -15,9 +15,9 @@ const PRECACHE_CACHE = 'futbolbase2-precache';
 
 // >>> precache: lo escribe scripts/precache.py
 const PRECACHE = {
-  "index.html": "af1cf01d",
+  "index.html": "fc952121",
   "dist/acta-b1a411c8.css": "b1a411c8",
-  "dist/app-99f18baf.js": "99f18baf",
+  "dist/app-0a7f7570.js": "0a7f7570",
   "src/config.js": "34193a4f",
   "manifest.json": "823d3903",
   "fonts/PublicSans-latin.woff2": "fd76a14f",
