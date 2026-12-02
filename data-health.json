@@ -994,35 +994,36 @@
     }
   },
   "activation": {
-    "at": "2026-12-02T16:59:45+00:00",
+    "at": "2026-12-02T18:00:08+00:00",
     "activated": [
       {
-        "competition": "54976933",
-        "name": "LIGA ALEVIN LANZAROTE FASE 1",
+        "competition": "55004186",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE ORO",
         "codes": [
-          "ALUL1",
-          "ALUL2",
-          "ALUL3",
-          "ALUL4",
-          "ALUL5",
-          "ALUL6"
+          "CADNGFO1",
+          "CADNGFO2"
         ]
       },
       {
-        "competition": "54976977",
-        "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+        "competition": "55004201",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE PLATA",
         "codes": [
-          "ALUF1",
-          "ALUF2",
-          "ALUF3",
-          "ALUF4"
+          "CADNGFP1",
+          "CADNGFP2"
         ]
       }
     ],
-    "failed": [],
+    "failed": [
+      {
+        "competition": "55004209",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE",
+        "reason": "sin convenio de código: LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE"
+      }
+    ],
     "tried": [
-      "54976933",
-      "54976977"
+      "55004186",
+      "55004201",
+      "55004209"
     ],
     "attempts": 1
   },
@@ -1032,16 +1033,6 @@
     "bytes": 23711014
   },
   "newCompetitions": [
-    {
-      "id": "55004186",
-      "name": "LIGA CADETE INSULAR GRAN CANARIA FASE ORO",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "55004201",
-      "name": "LIGA CADETE INSULAR GRAN CANARIA FASE PLATA",
-      "firstSeen": "2026-12-02"
-    },
     {
       "id": "55004209",
       "name": "LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE",
