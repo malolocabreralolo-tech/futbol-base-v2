@@ -2982,6 +2982,17 @@
     "actas:2025-2026:siempre"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-02T10:59:42+00:00",
+   "mb_antes": 79.973,
+   "mb_despues": 80.113,
+   "motivo": "",
+   "segundos": 61.6,
+   "trabajos": [
+    "actas:2024-2025:siempre"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3052,8 +3063,13 @@
    "pendientes": 0
   },
   "actas:2024-2025:siempre": {
-   "actualizado": "2026-12-02T10:51:28+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-02T10:59:42+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2024-2025_index.json": "fa434b8b0a365f0b40a7f206db7000682dcf5a9a",
+    "fiflp_actas_2024-2025_raw.json": "a4bee8a6a4488ee02a88b8c592fdb24e168504e0",
+    "fiflp_actas_2024-2025_status.json": "312b630b839f69e6453f71f19facde136bb7e580"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
