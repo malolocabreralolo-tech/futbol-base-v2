@@ -2967,6 +2967,17 @@
     "actas:2019-2020:alevin"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-02T10:27:16+00:00",
+   "mb_antes": 79.973,
+   "mb_despues": 80.168,
+   "motivo": "",
+   "segundos": 65.4,
+   "trabajos": [
+    "actas:2025-2026:siempre"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3048,8 +3059,13 @@
    "pendientes": 0
   },
   "actas:2025-2026:siempre": {
-   "actualizado": "2026-12-02T10:16:54+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-02T10:27:16+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2025-2026_index.json": "997b359281c5edb27f2d93a67749ab81bd460b89",
+    "fiflp_actas_2025-2026_raw.json": "3657888b57b54a52931fcb5ffcffbc7c141e591d",
+    "fiflp_actas_2025-2026_status.json": "88ddad5e025df33aac68da9b5b952147dec4d64b"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
