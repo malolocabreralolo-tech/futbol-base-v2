@@ -3056,6 +3056,17 @@
     "goleadores:2023-2024"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-02T16:48:31+00:00",
+   "mb_antes": 80.898,
+   "mb_despues": 82.68,
+   "motivo": "",
+   "segundos": 26.5,
+   "trabajos": [
+    "goleadores:2022-2023"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3237,16 +3248,16 @@
    "pendientes": 0
   },
   "goleadores:2022-2023": {
-   "actualizado": "2026-12-02T16:20:29+00:00",
+   "actualizado": "2026-12-02T16:48:31+00:00",
    "categorias": [
     "alevin",
     "infantil",
     "cadete",
     "juvenil"
    ],
-   "estado": "completo",
+   "estado": "promovido",
    "huellas": {
-    "fiflp_goleadores_2022-2023_raw.json": "1259a4ca001880742116d9efde48d446d259de31"
+    "fiflp_goleadores_2022-2023_raw.json": "38428c503e44ad3ed5e2256c098688068e4ee47c"
    },
    "no_disponible": 2,
    "pendientes": 0
