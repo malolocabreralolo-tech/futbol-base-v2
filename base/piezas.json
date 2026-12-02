@@ -58,7 +58,7 @@
       }
     },
     "actas-2026-2027.db": {
-      "bytes": 5853184,
+      "bytes": 5857280,
       "filas": {
         "appearances": 109893,
         "match_events": 29036,
@@ -70,7 +70,7 @@
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
-        "fiflp_full_pending": 14,
+        "fiflp_full_pending": 12,
         "fiflp_groups": 679,
         "fiflp_scorer_groups": 778,
         "fp_goals": 318,
@@ -78,7 +78,7 @@
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
-        "grafias_con_id": 634,
+        "grafias_con_id": 636,
         "groups": 1096,
         "matches": 59581,
         "mygol_enlaces": 1649,
