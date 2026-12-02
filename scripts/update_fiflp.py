@@ -1186,6 +1186,10 @@ def write_round(conn, group_id, label, matches, log=print):
         # lectura de la jornada, que puede venir con una cifra de más. Pero si
         # la discrepancia no se explica por una cifra de más (Competición cambia
         # un resultado, la federación rehace el acta), el acta se vuelve a leer.
+        # Un acta que entró sin marcador (el histórico importa las incoherentes
+        # con sus alineaciones y no toca el del partido) no comprueba ninguno:
+        # vale el de la jornada, como en un partido sin acta.
+        verified = verified and old_hs is not None
         if hs is not None and (hs, as_) != (old_hs, old_as) and verified:
             # Una cifra de más o de menos en la lectura (21 leído 1, 4 leído 41).
             near = lambda a, b: a == b or a in _drop_one_digit(b) or b in _drop_one_digit(a)

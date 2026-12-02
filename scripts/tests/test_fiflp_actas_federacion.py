@@ -310,6 +310,21 @@ def test_a_round_that_contradicts_a_checked_score_asks_for_the_acta_again():
     assert conn.execute("SELECT home_score, away_score FROM matches").fetchone() == (3, 21)
 
 
+def test_a_round_gives_its_score_to_a_match_whose_acta_came_without_one():
+    # El histórico importa un acta incoherente con sus alineaciones y no toca el marcador (import_raw solo
+    # propone el de las coherentes): si el partido no lo tenía, queda con cod_acta y sin marcador. No hay
+    # marcador comprobado que proteger: vale el de la jornada, y la lectura del grupo no se cae (INF1G2,
+    # del 28/11 al 2/12/2026: «invalid literal for int() with base 10: 'one'» en cada pasada).
+    conn = base()
+    conn.execute("UPDATE matches SET home_score=NULL, away_score=NULL, cod_acta=280291, fiflp_acta=NULL WHERE id=1")
+    row = [{"home": "San Bartolomé D", "away": "Puerto del Carmen", "hs": 0, "as": 3,
+            "date": "2026-10-03", "time": "", "venue": "", "fiflp_acta": 280291}]
+    assert U.write_round(conn, 1, "Jornada 1", row, log=lambda *_: None) == (0, 1, 1)
+    assert conn.execute("SELECT home_score, away_score, cod_acta, fiflp_acta, acta_recheck FROM matches"
+                        ).fetchone() == (0, 3, 280291, 280291, 0)
+    assert U.write_round(conn, 1, "Jornada 1", row, log=lambda *_: None) == (0, 0, 0)      # y ya no cambia
+
+
 def test_a_first_name_alone_does_not_inherit_an_old_players_history():
     # Una fila vieja sin id no se adopta nunca, tampoco con nombre completo: pegarla por el nombre le
     # daría al niño la historia de otro. Las une, si acaso, resolver_fichas.
