@@ -1,1 +1,1 @@
-const BUSCAR_TM = [["235383","TMARI EL FENICH, OSAMA","Sporting Tías","2025-2026",[2016]]];
+const BUSCAR_TM = [["235383","TMARI EL FENICH, OSAMA","Sporting Tías D","2026-2027",[2016]]];
