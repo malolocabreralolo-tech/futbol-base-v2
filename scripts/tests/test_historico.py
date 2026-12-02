@@ -379,6 +379,31 @@ def test_lo_promovido_se_mira_en_lo_publicado(tmp_path, monkeypatch):
     assert H.siguiente(plan, e, MIERCOLES, env={}) == {"accion": "probar", "trabajos": ["actas:2025-2026:alevin"]}
 
 
+def test_un_detalle_de_alevin_sin_las_islas_no_queda_cojo(tmp_path, monkeypatch):
+    """El detalle de alevín que el paso D6 pille a medias o bajado sin probar (sin las islas: su raw en la cuarentena
+    no tiene sus competiciones en «_grupos»): a medias, sigue «pendiente» y el descargador, con el catálogo de
+    después del paso, baja también las islas; «completo» sin ellas, vuelve a «pendiente» y no se prueba cojo; ya con
+    ellas, a probar."""
+    _alevin_de_islas(monkeypatch)
+    carpeta = Path(H.carpeta())
+    carpeta.mkdir(parents=True)
+    raw = carpeta / "fiflp_detalle_2025-2026_raw.json"
+    raw.write_text(json.dumps({"_grupos": {c: [["1", "GRUPO 1"]] for c in ALEVIN_GC_2526},
+                               **{f"{c}:1": {"ok": True} for c in ALEVIN_GC_2526}}))
+    plan = H.encargar(None, "21", "alevin", "detalle", "", MIERCOLES)
+    e = H.estado_vacio()
+    e["trabajos"]["detalle:2025-2026"] = {"estado": "pendiente", "pendientes": 3, "no_disponible": 0}
+    e["trabajos"]["campos"] = {"estado": "promovido", "pendientes": 0, "no_disponible": 0}
+    a = H.siguiente(plan, e, MIERCOLES, env={})
+    assert (a["trabajo"], a["temporadas"], a["categorias"]) == ("detalle", ["21"], ["alevin"])
+    e["trabajos"]["detalle:2025-2026"] = {"estado": "completo", "pendientes": 0, "no_disponible": 0,
+                                          "categorias": ["alevin"]}
+    assert H._islas_sin_cubrir(e, "detalle:2025-2026", plan) == ALEVIN_ISLAS_2526
+    assert H.siguiente(plan, e, MIERCOLES, env={})["trabajo"] == "detalle"
+    raw.write_text(json.dumps({"_grupos": {c: [["1", "GRUPO 1"]] for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526}}))
+    assert H.siguiente(plan, e, MIERCOLES, env={}) == {"accion": "probar", "trabajos": ["detalle:2025-2026"]}
+
+
 def test_sin_sus_ficheros_no_se_reabre_a_ciegas(tmp_path, monkeypatch):
     """Un trabajo promovido sin ningún fichero (no se sabe qué recorrió): se queda como está."""
     _alevin_de_islas(monkeypatch)
