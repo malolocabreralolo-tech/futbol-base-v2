@@ -94,6 +94,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
 import actas_lotes  # noqa: E402
+import categorias  # noqa: E402
 import cuarentena  # noqa: E402
 import reloj_pasadas  # noqa: E402
 from categorias import DB_NAME, DEFAULT_CATEGORIES, parse_categories  # noqa: E402
@@ -378,13 +379,119 @@ def _falta_para(estado, clave, plan):
     return [c for c in plan.get("categorias") or [] if c not in suyas]
 
 
+# Lo leído de los ficheros de un trabajo para _comps_cubiertas: {ruta: ((mtime, tamaño), datos)}. siguiente() pregunta
+# por cada trabajo varias veces, y el raw de goleadores de una temporada pesa ~1 MB.
+_LEIDOS = {}
+
+
+def _leer_del_trabajo(nombre):
+    """Un fichero de un trabajo como lo ve su descargador (cuarentena.leer): la copia de la cuarentena si está y si
+    no la publicada (scripts/, la carpeta de encima). None si no está en ninguna o no se entiende."""
+    ruta = cuarentena.leer(nombre, carpeta(), carpeta().parent)
+    if ruta is None:
+        return None
+    try:
+        st = ruta.stat()
+        marca = (st.st_mtime_ns, st.st_size)
+    except OSError:
+        return None
+    guardado = _LEIDOS.get(str(ruta))
+    if guardado is None or guardado[0] != marca:
+        guardado = _LEIDOS[str(ruta)] = (marca, _leer_json(ruta))
+    return guardado[1]
+
+
+def _comps_de_claves(datos):
+    """Las competiciones de las entradas «comp:grupo» de un raw de goleadores o de detalle."""
+    return {k.split(":")[0] for k in (datos or {}) if ":" in k and not k.startswith("_")}
+
+
+def _comps_cubiertas(clave):
+    """Las competiciones (ids, texto) que el trabajo ya recorrió, de sus ficheros: el estado.json del carril no lo
+    apunta. Las actas, las de la enumeración de su estado (formato 2: una competición que la federación no sirvió
+    está, con «grupos» vacío) o, con uno antiguo, las de su índice. Los goleadores, las de su lista de grupos
+    (fiflp_goleadores_<S>_grupos.json, que se queda en la cuarentena; una que nunca dio grupos está, vacía) y las
+    del raw; los escudos, de esas, las que no tienen ningún grupo leído sin escudos. El detalle, las de «_grupos»
+    del raw y las de sus entradas; el calendario, de esas, las que no tienen ningún grupo sin el calendario entero
+    («jornadas») ni «no disponible». None si no hay ningún fichero: no se sabe, y no se reabre nada a ciegas."""
+    tipo = clave.split(":")[0]
+    temporada = _temporada(clave)
+    if tipo == "actas":
+        lote = "" if clave.split(":")[2] == "siempre" else clave.split(":")[2]
+        status = _leer_del_trabajo(actas_lotes.file_name(temporada, "status", lote))
+        if isinstance(status, dict) and status.get("formato") == 2:
+            return {str(c) for c in status.get("enumeracion") or {}}
+        index = _leer_del_trabajo(actas_lotes.file_name(temporada, "index", lote))
+        if not isinstance(index, dict):
+            return None
+        return {str(e.get("comp_id")) for e in index.values() if isinstance(e, dict)}
+    if tipo in ("goleadores", "escudos"):
+        raw = _leer_del_trabajo(f"fiflp_goleadores_{temporada}_raw.json")
+        listas = _leer_del_trabajo(f"fiflp_goleadores_{temporada}_grupos.json")
+        if not isinstance(raw, dict) and not isinstance(listas, dict):
+            return None
+        raw = raw if isinstance(raw, dict) else {}
+        grupos = {str(c): [str(g) for g, _ in v or []] for c, v in ((listas or {}).get("grupos") or {}).items()}
+        for c in _comps_de_claves(raw):
+            grupos.setdefault(c, [k.split(":", 1)[1] for k in raw if k.split(":")[0] == c])
+        if tipo == "goleadores":
+            return set(grupos)
+        return {c for c, gs in grupos.items()
+                if not any((raw.get(f"{c}:{g}") or {}).get("ok") and "crests" not in raw[f"{c}:{g}"] for g in gs)}
+    if tipo in ("detalle", "calendario"):
+        raw = _leer_del_trabajo(f"fiflp_detalle_{temporada}_raw.json")
+        if not isinstance(raw, dict):
+            return None
+        grupos = {str(c): [str(g) for g, _ in v or []] for c, v in (raw.get("_grupos") or {}).items()}
+        for c in _comps_de_claves(raw):
+            grupos.setdefault(c, [k.split(":", 1)[1] for k in raw if k.split(":")[0] == c])
+        if tipo == "detalle":
+            return set(grupos)
+        return {c for c, gs in grupos.items()
+                if all("jornadas" in (raw.get(f"{c}:{g}") or {}) or (raw.get(f"{c}:{g}") or {}).get("no_disponible")
+                       for g in gs)}
+    return None
+
+
+def _islas_sin_cubrir(estado, clave, plan):
+    """Las competiciones de alevín de Lanzarote y Fuerteventura del catálogo de la temporada que un trabajo de
+    alevín ya hecho no recorrió (D6, docs/categorias-mayores.md). Lo de alevín de 2025-26 a 2019-20 se bajó con
+    categorias.ALEVIN_ISLAS a False, sin ellas; desde el paso cuentan como alevín (category_of), y el encargo
+    siguiente de alevín tiene que bajarlas sin volver a bajar lo de Gran Canaria. Por eso solo ellas: es el único
+    cambio de categorias.py que mete competiciones nuevas en lo que ya está hecho, y cualquier otra que falte (el
+    catálogo de la temporada en curso crece cada mes; los estados antiguos de benjamín no dicen qué recorrieron)
+    reabriría trabajos de otras categorías sin que nadie lo pidiera. Con ALEVIN_ISLAS a False, category_of las da
+    None: [] siempre, sin leer ningún fichero. Solo para un encargo con alevín, y solo en un trabajo que ya lo tiene
+    (las actas de su lote; los ficheros compartidos con «alevin» entre sus categorías: si no la tienen,
+    _falta_para ya lo reabre entero). Lo que la federación no sirvió está en sus ficheros como recorrido
+    (_comps_cubiertas): no cuenta como falta. Sin ficheros, []."""
+    if plan is None or "alevin" not in (plan.get("categorias") or []):
+        return []
+    partes = clave.split(":")
+    if partes[0] == "actas":
+        if partes[2] != "alevin":
+            return []
+    elif partes[0] not in COMPARTIDOS or "alevin" not in (
+            ((estado.get("trabajos") or {}).get(clave) or {}).get("categorias") or []):
+        return []
+    islas = [str(c["id"]) for c in (_catalogo().get(partes[1]) or {}).get("all", [])
+             if categorias.es_alevin_de_islas(c.get("name")) and categorias.category_of(c.get("name")) == "ALEVIN"]
+    if not islas:
+        return []
+    cubiertas = _comps_cubiertas(clave)
+    return [] if cubiertas is None else [c for c in islas if c not in cubiertas]
+
+
 def _estado_de(estado, clave, plan=None):
     """El estado de un trabajo para el encargo `plan`: el apuntado, salvo un «completo» o un «promovido» de
-    fichero compartido al que le falta alguna categoría del encargo (_falta_para): para él, «pendiente» (lo de
-    las otras categorías no está bajado). Un «fallo» sigue siendo «fallo» con otras categorías: el fichero que
-    falló está en la cuarentena, y bajar encima sería probarlo otra vez sin saber por qué rompía (reintentar)."""
+    fichero compartido al que le falta alguna categoría del encargo (_falta_para), o de alevín sin las
+    competiciones de Lanzarote y Fuerteventura que el paso D6 metió en el alevín (_islas_sin_cubrir): para él,
+    «pendiente» (lo de las otras categorías, o de las islas, no está bajado; el descargador pide solo eso: lo hecho
+    está en sus ficheros). Un «fallo» sigue siendo «fallo» con otras categorías: el fichero que falló está en la
+    cuarentena, y bajar encima sería probarlo otra vez sin saber por qué rompía (reintentar)."""
     est = ((estado.get("trabajos") or {}).get(clave) or {}).get("estado") or "pendiente"
-    if est in ("completo", "promovido") and _falta_para(estado, clave, plan):
+    if est in ("completo", "promovido") and (_falta_para(estado, clave, plan)
+                                             or _islas_sin_cubrir(estado, clave, plan)):
         return "pendiente"
     return est
 
@@ -826,6 +933,11 @@ def _linea_trabajo(estado, clave, plan=None):
     if datos is None:
         return f"{_etiqueta(clave)}: pendiente."
     if est == "pendiente" and datos.get("estado") in ("completo", "promovido"):
+        if not _falta_para(estado, clave, plan):
+            # Hecho sin el alevín de las islas (antes del paso D6): le faltan sus competiciones.
+            n = len(_islas_sin_cubrir(estado, clave, plan))
+            return (f"{_etiqueta(clave)}: pendiente (hecho sin el alevín de Lanzarote y Fuerteventura: "
+                    f"{n} {'competición' if n == 1 else 'competiciones'} por bajar).")
         # Hecho para otras categorías (el fichero es de todas): le faltan las del encargo.
         return f"{_etiqueta(clave)}: pendiente (hecho solo para {_categorias_legibles(datos.get('categorias') or [])})."
     if est == "promovido":

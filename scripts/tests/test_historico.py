@@ -17,8 +17,11 @@ CATALOGO = json.loads((ROOT / "scripts" / "tests" / "fixtures" / "fiflp_comps_ca
 
 
 @pytest.fixture(autouse=True)
-def _catalogo_congelado(monkeypatch):
+def _catalogo_congelado(monkeypatch, tmp_path):
     monkeypatch.setattr(H, "CATALOGO", CATALOGO)
+    # La carpeta del carril, vacía (las que la necesitan ponen la suya): siguiente() mira los ficheros de los
+    # trabajos de alevín desde el paso D6 (_islas_sin_cubrir), y los de scripts/historico/ son estado vivo.
+    monkeypatch.setenv("HISTORICO_CARPETA", str(tmp_path / "carril" / "historico"))
 
 
 def T(s):
@@ -244,6 +247,146 @@ def test_cambiar_de_categorias_a_medias_no_da_por_hecho_lo_que_falta():
     # Un «fallo» no se reabre con otras categorías: el fichero que falló está en la cuarentena (reintentar).
     e["trabajos"]["goleadores:2025-2026"]["estado"] = "fallo"
     assert H.siguiente(alevin, e, MIERCOLES, env={})["motivo"] == "terminado"
+
+
+def _alevin_de_islas(monkeypatch):
+    """categorias.ALEVIN_ISLAS a True en las dos copias del módulo: lo que pone el director en su paso D6."""
+    import categorias
+    import scripts.categorias as otra
+    for modulo in (categorias, otra):
+        monkeypatch.setattr(modulo, "ALEVIN_ISLAS", True)
+
+
+# El alevín de 2025-26 del catálogo congelado: el de Gran Canaria y el de las islas (sin las dos copas de sala).
+ALEVIN_GC_2526 = ["54422939", "54422940", "54422941", "54422881", "54976639", "54965212"]
+ALEVIN_ISLAS_2526 = ["54422880", "54422882", "54422883", "54422909"]
+
+
+def _alevin_de_2526_hecho_sin_las_islas(tmp_path):
+    """Lo que dejó el carril con ALEVIN_ISLAS a False: las actas y los goleadores de alevín de 2025-26 promovidos
+    (sus ficheros en scripts/; la lista de grupos de los goleadores, en la cuarentena) y, de otras categorías,
+    infantil de 2026-27 y benjamín de 2025-26 promovidos sin ficheros."""
+    carpeta = Path(H.carpeta())
+    carpeta.mkdir(parents=True)
+    publicado = carpeta.parent
+    enumeracion = {c: {"grupos": [["1", "GRUPO 1"]], "pendientes": {}} for c in ALEVIN_GC_2526}
+    (publicado / "fiflp_actas_2025-2026_alevin_status.json").write_text(json.dumps(
+        {"formato": 2, "pending": 0, "enumeracion": enumeracion, "no_disponible": []}))
+    (publicado / "fiflp_goleadores_2025-2026_raw.json").write_text(json.dumps(
+        {f"{c}:1": {"comp": c, "grupo": "1", "ok": True, "standings": [], "scorers": []} for c in ALEVIN_GC_2526}))
+    (carpeta / "fiflp_goleadores_2025-2026_grupos.json").write_text(json.dumps(
+        {"grupos": {c: [["1", "GRUPO 1"]] for c in ALEVIN_GC_2526}, "intentos": {}}))
+    e = H.estado_vacio()
+    hecho = {"estado": "promovido", "pendientes": 0, "no_disponible": 0}
+    e["trabajos"] = {"actas:2025-2026:alevin": {**hecho, "huellas": {"fiflp_actas_2025-2026_alevin_status.json": "v"}},
+                     "goleadores:2025-2026": {**hecho, "categorias": ["alevin"],
+                                              "huellas": {"fiflp_goleadores_2025-2026_raw.json": "v"}},
+                     "actas:2026-2027:infantil": dict(hecho), "actas:2025-2026:siempre": dict(hecho)}
+    return e
+
+
+def test_hasta_el_paso_d6_nada_se_reabre(tmp_path, categorias_de_antes):
+    """Con ALEVIN_ISLAS a False (el código publicado antes del paso D6), lo hecho de alevín sin las islas sigue
+    hecho: el alevín de las islas no cuenta, y no se lee ningún fichero."""
+    e = _alevin_de_2526_hecho_sin_las_islas(tmp_path)
+    plan = H.encargar(None, "21", "alevin", "goleadores,actas", "", MIERCOLES)
+    for k in H.trabajos_del_plan(plan):
+        assert H._islas_sin_cubrir(e, k, plan) == [] and H._estado_de(e, k, plan) == "promovido", k
+    assert H.siguiente(plan, e, MIERCOLES, env={})["motivo"] == "terminado"
+
+
+def test_desde_el_paso_d6_lo_hecho_sin_las_islas_se_reabre(tmp_path, monkeypatch):
+    """Desde el paso D6 (ALEVIN_ISLAS a True), las actas y los goleadores de alevín que se bajaron sin las islas
+    vuelven a «pendiente» en un encargo con alevín: el catálogo trae competiciones de Lanzarote y Fuerteventura que
+    sus ficheros (la enumeración del estado de las actas, la lista de grupos de los goleadores) no recorrieron. El
+    descargador pide solo esas: lo de Gran Canaria está en los mismos ficheros. Lo de otras categorías no se
+    reabre, ni ahora ni nunca por esto."""
+    _alevin_de_islas(monkeypatch)
+    e = _alevin_de_2526_hecho_sin_las_islas(tmp_path)
+    plan = H.encargar(None, "21", "alevin", "goleadores,actas", "", MIERCOLES)
+    for k in ("goleadores:2025-2026", "actas:2025-2026:alevin"):
+        assert H._islas_sin_cubrir(e, k, plan) == ALEVIN_ISLAS_2526, k
+        assert H._estado_de(e, k, plan) == "pendiente", k
+    a = H.siguiente(plan, e, MIERCOLES, env={})
+    assert (a["trabajo"], a["temporadas"], a["categorias"], a["partes"]) == (
+        "goleadores", ["21"], ["alevin"], ["goleadores:2025-2026"])
+    texto = H.estado_legible(plan, e, MIERCOLES)
+    assert ("2025-26 · actas alevín: pendiente (hecho sin el alevín de Lanzarote y Fuerteventura: 4 competiciones "
+            "por bajar).") in texto
+    # Las actas, después: con las de Gran Canaria (ya enumeradas y leídas: el descargador no pide nada de ellas) y las
+    # cuatro de las islas.
+    e["trabajos"]["goleadores:2025-2026"]["estado"] = "fallo"
+    a = H.siguiente(plan, e, MIERCOLES, env={})
+    assert (a["trabajo"], a["lote"]) == ("actas", "alevin")
+    assert sorted(a["comps"]) == sorted(ALEVIN_GC_2526 + ALEVIN_ISLAS_2526)
+    # Ningún trabajo de otra categoría, aunque el encargo lo pida.
+    for otro in (H.encargar(None, "22", "infantil", "actas", "", MIERCOLES),
+                 H.encargar(None, "21", "benjamin", "actas", "", MIERCOLES)):
+        assert H.siguiente(otro, e, MIERCOLES, env={})["motivo"] == "terminado"
+    # Ni sin alevín en el encargo: el de infantil de 2025-26 no reabre los goleadores por las islas.
+    infantil = H.encargar(None, "21", "infantil", "goleadores", "", MIERCOLES)
+    assert H._islas_sin_cubrir(e, "goleadores:2025-2026", infantil) == []
+
+
+def test_tras_bajar_las_islas_no_se_reabre_otra_vez(tmp_path, monkeypatch):
+    """Lo que trae la vuelta: los ficheros de la cuarentena ya con las islas (también la que la federación no sirvió:
+    en la enumeración con «grupos» vacío, en la lista de grupos vacía). La descarga entera lo pasa a «completo»
+    (otro contenido que el probado), se prueba, se promueve y ya no se reabre."""
+    _alevin_de_islas(monkeypatch)
+    e = _alevin_de_2526_hecho_sin_las_islas(tmp_path)
+    carpeta = Path(H.carpeta())
+    plan = H.encargar(None, "21", "alevin", "goleadores,actas", "", MIERCOLES)
+    enumeracion = {c: {"grupos": [["1", "GRUPO 1"]], "pendientes": {}} for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526[:3]}
+    enumeracion[ALEVIN_ISLAS_2526[3]] = {"grupos": [], "pendientes": {}}          # no disponible
+    (carpeta / "fiflp_actas_2025-2026_alevin_status.json").write_text(json.dumps(
+        {"formato": 2, "pending": 0, "enumeracion": enumeracion, "no_disponible": [f"comp:{ALEVIN_ISLAS_2526[3]}"]}))
+    listas = {"grupos": {c: [["1", "GRUPO 1"]] for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526[:3]}, "intentos": {}}
+    listas["grupos"][ALEVIN_ISLAS_2526[3]] = []
+    (carpeta / "fiflp_goleadores_2025-2026_grupos.json").write_text(json.dumps(listas))
+    accion, resumen = _descarga("actas", ["21"], ["alevin"], {"actas:2025-2026:alevin": ENTERA})
+    e = H.registrar(e, accion, resumen, MIERCOLES, huellas=lambda k: {"fiflp_actas_2025-2026_alevin_status.json": "n"})
+    accion, resumen = _descarga("goleadores", ["21"], ["alevin"], {"goleadores:2025-2026": ENTERA})
+    e = H.registrar(e, accion, resumen, MIERCOLES, huellas=lambda k: {"fiflp_goleadores_2025-2026_raw.json": "n"})
+    assert H.siguiente(plan, e, MIERCOLES, env={}) == {
+        "accion": "probar", "trabajos": ["goleadores:2025-2026", "actas:2025-2026:alevin"]}
+    e = H.registrar_prueba(e, ["goleadores:2025-2026", "actas:2025-2026:alevin"], {"verde": True}, MIERCOLES)
+    # Promovido: el estado de las actas pasa a scripts/ (la lista de grupos se queda en la cuarentena).
+    (carpeta / "fiflp_actas_2025-2026_alevin_status.json").replace(
+        carpeta.parent / "fiflp_actas_2025-2026_alevin_status.json")
+    for k in ("goleadores:2025-2026", "actas:2025-2026:alevin"):
+        assert H._islas_sin_cubrir(e, k, plan) == [] and H._estado_de(e, k, plan) == "promovido", k
+    assert H.siguiente(plan, e, MIERCOLES, env={})["motivo"] == "terminado"
+
+
+def test_sin_sus_ficheros_no_se_reabre_a_ciegas(tmp_path, monkeypatch):
+    """Un trabajo promovido sin ningún fichero (no se sabe qué recorrió): se queda como está."""
+    _alevin_de_islas(monkeypatch)
+    e = H.estado_vacio()
+    e["trabajos"]["actas:2025-2026:alevin"] = {"estado": "promovido", "pendientes": 0, "no_disponible": 0}
+    plan = H.encargar(None, "21", "alevin", "actas", "", MIERCOLES)
+    assert H._comps_cubiertas("actas:2025-2026:alevin") is None
+    assert H.siguiente(plan, e, MIERCOLES, env={})["motivo"] == "terminado"
+
+
+def test_lo_recorrido_por_el_detalle_el_calendario_y_los_escudos(tmp_path):
+    """Las competiciones que dan por recorridas los otros trabajos de fichero compartido: el detalle, las de su
+    lista de grupos; el calendario, las que tienen el de todos sus grupos (o «no disponible»); los escudos, las que
+    no tienen ningún grupo leído sin escudos. Una actas con estado antiguo, las de su índice."""
+    carpeta = Path(H.carpeta())
+    carpeta.mkdir(parents=True)
+    (carpeta / "fiflp_detalle_2024-2025_raw.json").write_text(json.dumps({
+        "_grupos": {"1": [["a", "G1"], ["b", "G2"]], "2": [["c", "G1"]], "3": []},
+        "1:a": {"ok": True, "jornadas": {}}, "1:b": {"no_disponible": True}, "2:c": {"ok": True}}))
+    assert H._comps_cubiertas("detalle:2024-2025") == {"1", "2", "3"}
+    assert H._comps_cubiertas("calendario:2024-2025") == {"1", "3"}
+    (carpeta.parent / "fiflp_goleadores_2024-2025_raw.json").write_text(json.dumps({
+        "1:a": {"ok": True, "crests": {}}, "2:c": {"ok": True}, "4:d": {"ok": False, "no_disponible": True}}))
+    assert H._comps_cubiertas("goleadores:2024-2025") == {"1", "2", "4"}
+    assert H._comps_cubiertas("escudos:2024-2025") == {"1", "4"}
+    (carpeta.parent / "fiflp_actas_2024-2025_index.json").write_text(json.dumps(
+        {"9": {"comp_id": 7, "grupo": "1", "jornada": "1"}}))
+    assert H._comps_cubiertas("actas:2024-2025:siempre") == {"7"}
+    assert H._comps_cubiertas("detalle:2023-2024") is None and H._comps_cubiertas("campos") is None
 
 
 def test_los_trabajos_del_plan():
@@ -846,7 +989,8 @@ def test_encargar_valida():
     assert p["calendario"] == ["13"] and p["trabajos"] == ["detalle"]
 
 
-def test_argumentos_de_cada_trabajo():
+def test_argumentos_de_cada_trabajo(monkeypatch):
+    monkeypatch.delenv("HISTORICO_CARPETA")              # la de verdad: la orden la lleva relativa a la raíz
     base = {"accion": "descargar", "temporadas": ["21", "20"], "categorias": ["alevin"], "lote": None, "comps": [],
             "minutos": 299.7, "paginas": 1660}
     cola = ["--carpeta", "scripts/historico", "--max-minutes", "299", "--max-paginas", "1660", "--resumen", "R.json"]
@@ -874,6 +1018,7 @@ def test_argumentos_de_cada_trabajo():
 
 def test_la_orden_de_las_actas_la_aceptan_las_actas(monkeypatch):
     """Las actas de un lote que no es el de siempre necesitan sus categorías: sin ellas, la tanda para."""
+    monkeypatch.delenv("HISTORICO_CARPETA")
     import fetch_fiflp_actas as A
     a = {"accion": "descargar", "trabajo": "actas", "temporadas": ["21"], "lote": "alevin", "categorias": ["alevin"],
          "comps": ["54422939", "54422881"], "minutos": 100, "paginas": 10}
