@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2019-2020",
- "enumerated": 1133,
- "in_raw": 350,
- "fetched": 113,
- "pending": 790,
- "actas_por_leer": 783,
- "jornadas_por_leer": 4,
- "grupos_por_leer": 3,
+ "enumerated": 1501,
+ "in_raw": 561,
+ "fetched": 211,
+ "pending": 940,
+ "actas_por_leer": 940,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
@@ -69,17 +69,7 @@
      "GRUPO 4"
     ]
    ],
-   "pendientes": {
-    "84344": [
-     "23",
-     "24",
-     "25",
-     "26"
-    ],
-    "84708": null,
-    "84890": null,
-    "90757": null
-   }
+   "pendientes": {}
   }
  },
  "paginas": {
