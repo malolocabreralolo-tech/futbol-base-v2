@@ -90,6 +90,42 @@
       "island": "fuerteventura",
       "fullName": "ALEVIN FUERTEVENTURA FASE 1 - GRUPO 4",
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180204"
+    },
+    {
+      "id": "CADNGFO1",
+      "cat": "cadete",
+      "name": "Grupo 1",
+      "phase": "Insular GC Fase Oro",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE ORO - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004186&CodGrupo=55345409"
+    },
+    {
+      "id": "CADNGFO2",
+      "cat": "cadete",
+      "name": "Grupo 2",
+      "phase": "Insular GC Fase Oro",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE ORO - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004186&CodGrupo=55345419"
+    },
+    {
+      "id": "CADNGFP1",
+      "cat": "cadete",
+      "name": "Grupo 1",
+      "phase": "Insular GC Fase Plata",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE PLATA - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004201&CodGrupo=55345421"
+    },
+    {
+      "id": "CADNGFP2",
+      "cat": "cadete",
+      "name": "Grupo 2",
+      "phase": "Insular GC Fase Plata",
+      "island": "grancanaria",
+      "fullName": "CADETE INSULAR GC FASE PLATA - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55004201&CodGrupo=55345423"
     }
   ]
 }
