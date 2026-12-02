@@ -3089,6 +3089,17 @@
     "goleadores:2020-2021"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-02T17:16:19+00:00",
+   "mb_antes": 82.07,
+   "mb_despues": 84.184,
+   "motivo": "",
+   "segundos": 33.1,
+   "trabajos": [
+    "goleadores:2019-2020"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3225,16 +3236,16 @@
    "pendientes": 0
   },
   "goleadores:2019-2020": {
-   "actualizado": "2026-12-02T16:20:29+00:00",
+   "actualizado": "2026-12-02T17:16:19+00:00",
    "categorias": [
     "alevin",
     "infantil",
     "cadete",
     "juvenil"
    ],
-   "estado": "completo",
+   "estado": "promovido",
    "huellas": {
-    "fiflp_goleadores_2019-2020_raw.json": "c963ad9a907b372910ed04d1da65f15f5ec875f9"
+    "fiflp_goleadores_2019-2020_raw.json": "9a2f9027498168465c22e21fcf56cc5f5ae513ea"
    },
    "no_disponible": 2,
    "pendientes": 0
