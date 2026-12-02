@@ -5,7 +5,8 @@
   "fetched": "2026-12-02",
   "grupo": "91679",
   "grupo_name": "GRUPO 1",
-  "intentos": 2,
+  "intentos": 3,
+  "no_disponible": true,
   "ok": false,
   "scorers": [],
   "standings": [
@@ -66546,7 +66547,8 @@
   "fetched": "2026-12-02",
   "grupo": "110326",
   "grupo_name": "GRUPO 1",
-  "intentos": 2,
+  "intentos": 3,
+  "no_disponible": true,
   "ok": false,
   "scorers": [],
   "standings": [
@@ -66688,7 +66690,8 @@
   "fetched": "2026-12-02",
   "grupo": "110351",
   "grupo_name": "GRUPO 1",
-  "intentos": 2,
+  "intentos": 3,
+  "no_disponible": true,
   "ok": false,
   "scorers": [],
   "standings": [
