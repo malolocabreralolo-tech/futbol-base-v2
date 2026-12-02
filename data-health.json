@@ -919,8 +919,21 @@
     "name": "2027-2028",
     "status": "pending"
   },
+  "newCompetitions": [
+    {
+      "id": "54976933",
+      "name": "LIGA ALEVIN LANZAROTE FASE 1",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "54976977",
+      "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+      "firstSeen": "2026-12-02"
+    }
+  ],
   "runHealth": {
-    "ok": true
+    "ok": true,
+    "drySince": "2026-12-02T11:04:18+00:00"
   },
   "carriles": {
     "mayores": {
@@ -1012,55 +1025,45 @@
     "fecha": "2026-12-02",
     "bytes": 23711014
   },
-  "newCompetitions": [
-    {
-      "id": "54976933",
-      "name": "LIGA ALEVIN LANZAROTE FASE 1",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "54976977",
-      "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
-      "firstSeen": "2026-12-02"
-    }
-  ],
   "run": {
-    "pass": 373,
+    "pass": 374,
     "groups": 107,
-    "refreshed": 28,
+    "refreshed": 0,
     "priority": [
-      "C1",
-      "ALB2",
-      "ALEL1"
+      "AL18",
+      "AL9",
+      "EL2",
+      "ALB3",
+      "ALEL2"
     ],
     "fresh": [
       "PG2",
-      "EL2",
+      "C1",
       "ALB1",
-      "ALB3",
+      "ALB2",
       "ALC1",
-      "ALEL2"
+      "ALEL1"
     ],
     "resting": [
       "FF1",
+      "FF2",
       "FF3",
       "FF4",
       "FF5",
       "FF7",
       "FF8",
+      "FF9",
       "FF11",
       "FF12",
       "FF13",
       "FF14",
       "FF15",
-      "FF16",
       "FF17",
       "FF18",
       "FF19",
       "FF20",
       "FF21",
       "FF22",
-      "FF23",
       "FF24",
       "AL1",
       "AL2",
@@ -1070,14 +1073,12 @@
       "AL6",
       "AL7",
       "AL8",
-      "AL9",
       "AL10",
       "AL12",
-      "AL13",
+      "AL14",
       "AL15",
       "AL16",
       "AL17",
-      "AL18",
       "AL19",
       "AL20",
       "AL21",
@@ -1085,68 +1086,81 @@
       "AL23",
       "AL24",
       "AL25",
-      "AL26",
       "AL27",
       "AL28",
-      "AL29",
-      "AL30",
-      "AL32"
+      "AL29"
     ],
     "deferred": [
-      "FF6",
-      "FF10",
-      "LZ3",
-      "PLZ1",
-      "ALF1",
-      "LZ4",
-      "LZ5",
-      "ALF2",
-      "PLZ2",
-      "LZ1",
-      "ALE3",
-      "LZ2",
-      "A1",
-      "AL11",
-      "PFV1",
-      "A2",
-      "AL31",
-      "B1",
-      "B2",
-      "ALA1",
-      "PFV2",
-      "C2",
-      "ALA2",
-      "CGC1"
-    ],
-    "unserved": [],
-    "extrasDeferred": [
-      "ALD1",
+      "AL9",
+      "EL2",
+      "ALB3",
+      "ALEL2",
+      "FF16",
+      "FF23",
+      "AL13",
+      "AL26",
+      "AL30",
+      "AL32",
       "ALD3",
+      "FV11",
       "ALE1",
-      "D1",
+      "FV12",
       "ALE2",
+      "FV13",
+      "PG3",
       "ALD2",
-      "D2"
+      "ALF1",
+      "FV14",
+      "ALF2",
+      "FF6",
+      "ALE3",
+      "FF10",
+      "PG4",
+      "AL11",
+      "LZ3",
+      "LZ4",
+      "PLZ1",
+      "LZ5",
+      "LZ1",
+      "LZ2",
+      "PLZ2",
+      "A1",
+      "AL31",
+      "A2",
+      "ALA1",
+      "B1",
+      "PFV1",
+      "B2",
+      "ALA2",
+      "C2",
+      "CGC1",
+      "PFV2",
+      "ALA3",
+      "D1",
+      "ALC2",
+      "D2",
+      "E1",
+      "PFV3",
+      "ALC3",
+      "E2",
+      "EL1",
+      "ALD1",
+      "F1",
+      "PG1"
     ],
-    "seconds": 870,
-    "pages": 125,
-    "extras": [
-      "competiciones",
-      "directorio"
+    "unserved": [
+      "AL18"
     ],
-    "calendarShows": {
-      "other": 23
-    },
-    "groupSelects": {
-      "seen": 28,
-      "of": 28
-    },
-    "cloud": "azure",
-    "deadPages": 7
+    "extrasDeferred": [],
+    "seconds": 9,
+    "pages": 2,
+    "blocked": true,
+    "cloud": "aws",
+    "refusedRunner": true
   },
-  "checkedAt": "2026-12-02T10:44:29+00:00",
+  "checkedAt": "2026-12-02T11:05:14+00:00",
   "lastDataChange": "2026-12-02",
-  "dataVersion": "20261202i",
+  "dataVersion": "20261202j",
   "summary": {
     "ok": 151,
     "rejected": 0,
