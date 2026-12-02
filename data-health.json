@@ -919,18 +919,6 @@
     "name": "2027-2028",
     "status": "pending"
   },
-  "newCompetitions": [
-    {
-      "id": "54976933",
-      "name": "LIGA ALEVIN LANZAROTE FASE 1",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "54976977",
-      "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
-      "firstSeen": "2026-12-02"
-    }
-  ],
   "runHealth": {
     "ok": true,
     "drySince": "2026-12-02T14:38:11+00:00"
@@ -1007,22 +995,35 @@
     }
   },
   "activation": {
-    "at": "2026-11-26T23:32:29+00:00",
+    "at": "2026-12-02T16:59:45+00:00",
     "activated": [
       {
-        "competition": "54976889",
-        "name": "LIGA SEGUNDA JUVENIL GRAN CANARIA",
+        "competition": "54976933",
+        "name": "LIGA ALEVIN LANZAROTE FASE 1",
         "codes": [
-          "JUV2G1",
-          "JUV2G2",
-          "JUV2G3",
-          "JUV2G4"
+          "ALUL1",
+          "ALUL2",
+          "ALUL3",
+          "ALUL4",
+          "ALUL5",
+          "ALUL6"
+        ]
+      },
+      {
+        "competition": "54976977",
+        "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+        "codes": [
+          "ALUF1",
+          "ALUF2",
+          "ALUF3",
+          "ALUF4"
         ]
       }
     ],
     "failed": [],
     "tried": [
-      "54976889"
+      "54976933",
+      "54976977"
     ],
     "attempts": 1
   },
