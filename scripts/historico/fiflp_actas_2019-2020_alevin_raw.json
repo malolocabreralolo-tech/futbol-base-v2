@@ -430972,5 +430972,241 @@
       "grupo": "90757",
       "jornada": "18"
     }
+  },
+  "85022": {
+    "header": {
+      "season": "2019/2020",
+      "jornada": "19",
+      "date": "01-03-2020",
+      "time": "09:00",
+      "competition": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA (GRUPO 8)",
+      "home_score": 3,
+      "away_score": 3,
+      "home_team": "COLEGIO NORTE VIERA ATCO,CD",
+      "away_team": "ARUCAS C.F. \"B\" B",
+      "venue": "ALFONSO SILVA (F8-1)",
+      "city": "Las Palmas de Gran Canaria",
+      "venue_code": 441
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "SUAREZ GONZALEZ, VICTOR DANIEL",
+          "role": "starter",
+          "fiflp_id": 203320
+        },
+        {
+          "dorsal": 2,
+          "name": "ALAMO CABRERA, JOEL",
+          "role": "starter",
+          "fiflp_id": 203477
+        },
+        {
+          "dorsal": 3,
+          "name": "DIAZ NAVARRO, SAMUEL",
+          "role": "starter",
+          "fiflp_id": 203339
+        },
+        {
+          "dorsal": 4,
+          "name": "OLIVA ARENCIBIA, OSCAR",
+          "role": "starter",
+          "fiflp_id": 203348
+        },
+        {
+          "dorsal": 5,
+          "name": "ALSO MEDINA, OMAR",
+          "role": "starter",
+          "fiflp_id": 203473
+        },
+        {
+          "dorsal": 6,
+          "name": "BRITO GARCIA, JEDIAEL JESUS",
+          "role": "starter",
+          "fiflp_id": 203346
+        },
+        {
+          "dorsal": 7,
+          "name": "THIOR NDONG, ASSANE",
+          "role": "starter",
+          "fiflp_id": 203343
+        },
+        {
+          "dorsal": 8,
+          "name": "THIOR NDONG, OUSSEYNOU",
+          "role": "starter",
+          "fiflp_id": 203344
+        },
+        {
+          "dorsal": 9,
+          "name": "MIRABAL TALAVERA, IKER DANIEL",
+          "role": "sub",
+          "fiflp_id": 203333
+        },
+        {
+          "dorsal": 10,
+          "name": "ARIAS ARROYAVE, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 199161
+        },
+        {
+          "dorsal": 11,
+          "name": "ALMEIDA SOSA, NESTOR GABRIEL",
+          "role": "sub",
+          "fiflp_id": 208757
+        },
+        {
+          "dorsal": 12,
+          "name": "MARTIN BELMAS, ALEJANDRO",
+          "role": "sub",
+          "fiflp_id": 205724
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "SANTANA GRANADO, ACAYMO JOSE",
+          "role": "starter",
+          "fiflp_id": 209171
+        },
+        {
+          "dorsal": 2,
+          "name": "ESPINO FUENTES, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 208156
+        },
+        {
+          "dorsal": 3,
+          "name": "FALCON MARRERO, HECTOR",
+          "role": "starter",
+          "fiflp_id": 198741
+        },
+        {
+          "dorsal": 4,
+          "name": "MARTIN ASENCIO, ALEJANDRO JOSE",
+          "role": "starter",
+          "fiflp_id": 210188
+        },
+        {
+          "dorsal": 5,
+          "name": "BATISTA STRINGER, OLIVER",
+          "role": "starter",
+          "fiflp_id": 207080
+        },
+        {
+          "dorsal": 8,
+          "name": "RAMIREZ SANCHEZ, MIRKO ALEXANDER",
+          "role": "starter",
+          "fiflp_id": 211531
+        },
+        {
+          "dorsal": 9,
+          "name": "LOPEZ MENDOZA, AIRAM JOSE",
+          "role": "sub",
+          "fiflp_id": 211847
+        },
+        {
+          "dorsal": 10,
+          "name": "GONZÁLEZ MÉNDEZ, ARAY",
+          "role": "sub",
+          "fiflp_id": 203506
+        },
+        {
+          "dorsal": 11,
+          "name": "GUERRA SANTIAGO, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 203214
+        },
+        {
+          "dorsal": 12,
+          "name": "SANTANA SANTANA, GABRIEL",
+          "role": "sub",
+          "fiflp_id": 207014
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MIRABAL TALAVERA, IKER DANIEL",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DIAZ NAVARRO, SAMUEL",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ALSO MEDINA, OMAR",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "BATISTA STRINGER, OLIVER",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          1
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "RAMÍREZ HERNÁNDEZ, DAVID JOSÉ",
+      "referees": [
+        "Árbitro/a Principal RAMÍREZ HERNÁNDEZ, DAVID JOSÉ"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": null,
+        "equipo": "CARREÑO MEDINA, VICTORIANO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "SANTANA FLEITAS, ALEJANDRO"
+      },
+      "all_home": [
+        [
+          "DEL. Equipo",
+          "CARREÑO MEDINA, VICTORIANO"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "SANTANA FLEITAS, ALEJANDRO"
+        ]
+      ]
+    },
+    "consistent": false,
+    "staff_v": 2,
+    "cod_acta": 85022,
+    "enumeration": {
+      "comp_id": "454",
+      "grupo": "84890",
+      "jornada": "19"
+    }
   }
 }
