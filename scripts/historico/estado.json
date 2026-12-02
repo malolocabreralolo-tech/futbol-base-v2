@@ -2956,12 +2956,28 @@
     "actas:2020-2021:alevin"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-02T07:12:48+00:00",
+   "mb_antes": 77.168,
+   "mb_despues": 80.031,
+   "motivo": "",
+   "segundos": 24.0,
+   "trabajos": [
+    "actas:2019-2020:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
   "actas:2019-2020:alevin": {
-   "actualizado": "2026-12-02T07:05:26+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-02T07:12:48+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2019-2020_alevin_index.json": "0d660a6dbf54ea3933c7ac0eaa5fe2b996f0ac4d",
+    "fiflp_actas_2019-2020_alevin_raw.json": "765d8f0f0d5af2cb751583e26d188ceae04aae9a",
+    "fiflp_actas_2019-2020_alevin_status.json": "df2dca465b9fcdd2bf8867365c5c1add98eee99e"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
