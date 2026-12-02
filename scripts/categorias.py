@@ -46,7 +46,7 @@ ALEVIN_FUERA = ("LANZAROTE", "FUERTEVENTURA")
 # None y excluded True). Lo pone a True el director en su paso (D6), y no antes: hay un encargo alevín del
 # carril del histórico en marcha (scripts/historico/plan.json) que, con él dentro, bajaría también las
 # competiciones de las otras dos islas.
-ALEVIN_ISLAS = False
+ALEVIN_ISLAS = True
 # Lo que el bot apunta en newCompetitions y activar_auto activa solo. Las mayores entran en los pasos
 # D3-D5 del director, una cada vez.
 ACTIVABLES = ("BENJAMIN", "PREBENJAMIN", "ALEVIN", "INFANTIL", "CADETE", "JUVENIL")

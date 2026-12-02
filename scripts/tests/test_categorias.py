@@ -171,7 +171,7 @@ def test_lo_que_se_activa_y_lo_que_se_ve_no_cambia():
     tocan."""
     assert categorias.ACTIVABLES == ("BENJAMIN", "PREBENJAMIN", "ALEVIN", "INFANTIL", "CADETE", "JUVENIL")
     assert categorias.EN_WEB == ("BENJAMIN", "PREBENJAMIN", "ALEVIN", "INFANTIL", "CADETE", "JUVENIL")
-    assert categorias.ALEVIN_ISLAS is False
+    assert categorias.ALEVIN_ISLAS is True
     assert categorias.MAYORES == ("INFANTIL", "CADETE", "JUVENIL")
     assert categorias.DEFAULT_CATEGORIES == ("BENJAMIN", "PREBENJAMIN")
 
