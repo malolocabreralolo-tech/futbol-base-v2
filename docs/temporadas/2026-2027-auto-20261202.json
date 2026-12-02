@@ -1,0 +1,95 @@
+{
+  "season": "2026-2027",
+  "groups": [
+    {
+      "id": "ALUL1",
+      "cat": "alevin",
+      "name": "Grupo 1",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55141978"
+    },
+    {
+      "id": "ALUL2",
+      "cat": "alevin",
+      "name": "Grupo 2",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55142143"
+    },
+    {
+      "id": "ALUL3",
+      "cat": "alevin",
+      "name": "Grupo 3",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55142257"
+    },
+    {
+      "id": "ALUL4",
+      "cat": "alevin",
+      "name": "Grupo 4",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 4",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55142304"
+    },
+    {
+      "id": "ALUL5",
+      "cat": "alevin",
+      "name": "Grupo 5",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 5",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55162124"
+    },
+    {
+      "id": "ALUL6",
+      "cat": "alevin",
+      "name": "Grupo 6",
+      "phase": "Lanzarote Fase 1",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 1 - GRUPO 6",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55162359"
+    },
+    {
+      "id": "ALUF1",
+      "cat": "alevin",
+      "name": "Grupo 1",
+      "phase": "Fuerteventura Fase 1",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 1 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180193"
+    },
+    {
+      "id": "ALUF2",
+      "cat": "alevin",
+      "name": "Grupo 2",
+      "phase": "Fuerteventura Fase 1",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 1 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180196"
+    },
+    {
+      "id": "ALUF3",
+      "cat": "alevin",
+      "name": "Grupo 3",
+      "phase": "Fuerteventura Fase 1",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 1 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180201"
+    },
+    {
+      "id": "ALUF4",
+      "cat": "alevin",
+      "name": "Grupo 4",
+      "phase": "Fuerteventura Fase 1",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 1 - GRUPO 4",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180204"
+    }
+  ]
+}
