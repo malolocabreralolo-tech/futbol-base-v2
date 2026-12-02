@@ -3,12 +3,12 @@
  "season": "2025-2026",
  "enumerated": 3318,
  "in_raw": 3318,
- "fetched": 143,
- "pending": 2,
+ "fetched": 0,
+ "pending": 0,
  "actas_por_leer": 0,
  "jornadas_por_leer": 0,
- "grupos_por_leer": 1,
- "unenumerated_comps": 1,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -1126,9 +1126,7 @@
      "ELIMINATORIAS"
     ]
    ],
-   "pendientes": {
-    "54969314": null
-   },
+   "pendientes": {},
    "leidas": {
     "54969314": [
      "1",
@@ -1138,13 +1136,18 @@
    }
   },
   "54969359": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54969360",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 306,
-  "servidas": 300
+  "pedidas": 6,
+  "servidas": 6
  },
- "parada": "freno"
+ "parada": null
 }
