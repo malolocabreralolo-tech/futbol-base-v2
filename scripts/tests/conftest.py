@@ -159,8 +159,15 @@ from base_mayores import EN_WEB_DE_ANTES, EN_WEB_SEIS  # noqa: E402
 
 
 def _modulos_categorias():
-    """categorias y, si está cargada, su otra copia (scripts.categorias: algunos importadores cargan la segunda)."""
+    """categorias y su otra copia (scripts.categorias: algunos importadores cargan la segunda, como
+    fetch_fiflp_actas._categorias). La segunda se carga aquí si aún no lo está: si la cargara después la prueba,
+    tendría lo de scripts/categorias.py y no lo fijado (con el paso D6 dado, test_historico.py solo daba las
+    competiciones de alevín de las islas que su prueba de antes del paso no espera)."""
     import categorias
+    try:
+        import scripts.categorias  # noqa: F401
+    except ImportError:
+        pass
     return [categorias] + [m for m in (sys.modules.get("scripts.categorias"),) if m and m is not categorias]
 
 
