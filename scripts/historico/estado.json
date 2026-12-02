@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-02",
   "freno": "carril",
-  "paginas": 3090
+  "paginas": 3135
  },
  "dias_frenados": [
   "2026-11-26",
@@ -14,36 +14,6 @@
   "2026-12-02"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-11-27T15:56:10+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-11-27T15:15:52+00:00",
-   "lote": "juvenil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 1731,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "22"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2788,6 +2758,34 @@
     "15"
    ],
    "trabajo": "goleadores"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-02T14:59:50+00:00",
+   "frenos": 0,
+   "frenos_tras": [],
+   "inicio": "2026-12-02T14:54:40+00:00",
+   "lote": null,
+   "muertas": 15,
+   "nube": "azure",
+   "paginas": 1910,
+   "parada": null,
+   "pedidas": 45,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 30,
+   "temporadas": [
+    "20",
+    "19",
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "goleadores"
   }
  ],
  "formato": 1,
@@ -3169,7 +3167,7 @@
    "pendientes": 0
   },
   "goleadores:2019-2020": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3181,7 +3179,7 @@
    "pendientes": 2
   },
   "goleadores:2020-2021": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3193,7 +3191,7 @@
    "pendientes": 3
   },
   "goleadores:2021-2022": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3205,7 +3203,7 @@
    "pendientes": 2
   },
   "goleadores:2022-2023": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3217,7 +3215,7 @@
    "pendientes": 2
   },
   "goleadores:2023-2024": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3229,7 +3227,7 @@
    "pendientes": 2
   },
   "goleadores:2024-2025": {
-   "actualizado": "2026-12-02T14:49:25+00:00",
+   "actualizado": "2026-12-02T14:59:50+00:00",
    "categorias": [
     "alevin"
    ],
@@ -3237,8 +3235,8 @@
    "huellas": {
     "fiflp_goleadores_2024-2025_raw.json": "dac61e8c88aaf931f95ecadec7c3d39b362bc147"
    },
-   "no_disponible": 0,
-   "pendientes": 4
+   "no_disponible": 2,
+   "pendientes": 2
   },
   "goleadores:2025-2026": {
    "actualizado": "2026-12-02T12:43:57+00:00",
