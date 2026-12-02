@@ -384,10 +384,12 @@ def _falta_para(estado, clave, plan):
 _LEIDOS = {}
 
 
-def _leer_del_trabajo(nombre):
+def _leer_del_trabajo(nombre, publicado=False):
     """Un fichero de un trabajo como lo ve su descargador (cuarentena.leer): la copia de la cuarentena si está y si
-    no la publicada (scripts/, la carpeta de encima). None si no está en ninguna o no se entiende."""
-    ruta = cuarentena.leer(nombre, carpeta(), carpeta().parent)
+    no la publicada (scripts/, la carpeta de encima); con `publicado`, solo la publicada (lo que se probó y se
+    promovió). None si no está o no se entiende."""
+    ruta = (carpeta().parent / nombre if (carpeta().parent / nombre).exists() else None) if publicado else \
+        cuarentena.leer(nombre, carpeta(), carpeta().parent)
     if ruta is None:
         return None
     try:
@@ -401,50 +403,59 @@ def _leer_del_trabajo(nombre):
     return guardado[1]
 
 
-def _comps_de_claves(datos):
-    """Las competiciones de las entradas «comp:grupo» de un raw de goleadores o de detalle."""
-    return {k.split(":")[0] for k in (datos or {}) if ":" in k and not k.startswith("_")}
+def _grupos_de(raw, listas=None):
+    """{competición: [grupos]} de un raw de goleadores o de detalle (sus entradas «comp:grupo») y de su lista de
+    grupos (`listas`: {competición: [[grupo, nombre]]}), con lo de la lista primero."""
+    grupos = {str(c): [str(g) for g, _ in v or []] for c, v in (listas or {}).items()}
+    for k in raw or {}:
+        if ":" in k and not k.startswith("_"):
+            c, g = k.split(":", 1)
+            if g not in grupos.setdefault(c, []):
+                grupos[c].append(g)
+    return grupos
 
 
-def _comps_cubiertas(clave):
+def _comps_cubiertas(clave, publicado=False):
     """Las competiciones (ids, texto) que el trabajo ya recorrió, de sus ficheros: el estado.json del carril no lo
-    apunta. Las actas, las de la enumeración de su estado (formato 2: una competición que la federación no sirvió
-    está, con «grupos» vacío) o, con uno antiguo, las de su índice. Los goleadores, las de su lista de grupos
-    (fiflp_goleadores_<S>_grupos.json, que se queda en la cuarentena; una que nunca dio grupos está, vacía) y las
-    del raw; los escudos, de esas, las que no tienen ningún grupo leído sin escudos. El detalle, las de «_grupos»
-    del raw y las de sus entradas; el calendario, de esas, las que no tienen ningún grupo sin el calendario entero
-    («jornadas») ni «no disponible». None si no hay ningún fichero: no se sabe, y no se reabre nada a ciegas."""
+    apunta. Con `publicado`, en lo publicado (lo probado: lo que vale para un «promovido»); si no, como lo ve el
+    descargador (la cuarentena y, si no está, lo publicado: lo que vale para un «completo», que se probará). Las
+    actas, las de la enumeración de su estado (formato 2: una competición que la federación no sirvió está, con
+    «grupos» vacío) o, con uno antiguo, las de su índice. Los goleadores, las del raw y las de su lista de grupos
+    (fiflp_goleadores_<S>_grupos.json, del carril: se queda en la cuarentena y nunca se promueve; con `publicado`,
+    de ella solo las que nunca dieron grupos, que no tienen nada en el raw); los escudos, de esas, las que no
+    tienen ningún grupo leído sin escudos. El detalle, las de «_grupos» de su raw y las de sus entradas; el
+    calendario, de esas, las que tienen el calendario entero («jornadas») o «no disponible» en todos sus grupos.
+    None si no hay ningún fichero: no se sabe, y no se reabre nada a ciegas."""
     tipo = clave.split(":")[0]
     temporada = _temporada(clave)
     if tipo == "actas":
         lote = "" if clave.split(":")[2] == "siempre" else clave.split(":")[2]
-        status = _leer_del_trabajo(actas_lotes.file_name(temporada, "status", lote))
+        status = _leer_del_trabajo(actas_lotes.file_name(temporada, "status", lote), publicado)
         if isinstance(status, dict) and status.get("formato") == 2:
             return {str(c) for c in status.get("enumeracion") or {}}
-        index = _leer_del_trabajo(actas_lotes.file_name(temporada, "index", lote))
+        index = _leer_del_trabajo(actas_lotes.file_name(temporada, "index", lote), publicado)
         if not isinstance(index, dict):
             return None
         return {str(e.get("comp_id")) for e in index.values() if isinstance(e, dict)}
     if tipo in ("goleadores", "escudos"):
-        raw = _leer_del_trabajo(f"fiflp_goleadores_{temporada}_raw.json")
+        raw = _leer_del_trabajo(f"fiflp_goleadores_{temporada}_raw.json", publicado)
         listas = _leer_del_trabajo(f"fiflp_goleadores_{temporada}_grupos.json")
         if not isinstance(raw, dict) and not isinstance(listas, dict):
             return None
         raw = raw if isinstance(raw, dict) else {}
-        grupos = {str(c): [str(g) for g, _ in v or []] for c, v in ((listas or {}).get("grupos") or {}).items()}
-        for c in _comps_de_claves(raw):
-            grupos.setdefault(c, [k.split(":", 1)[1] for k in raw if k.split(":")[0] == c])
+        listas = (listas or {}).get("grupos") or {}
+        if publicado:
+            listas = {c: v for c, v in listas.items() if not v}
+        grupos = _grupos_de(raw, listas)
         if tipo == "goleadores":
             return set(grupos)
         return {c for c, gs in grupos.items()
                 if not any((raw.get(f"{c}:{g}") or {}).get("ok") and "crests" not in raw[f"{c}:{g}"] for g in gs)}
     if tipo in ("detalle", "calendario"):
-        raw = _leer_del_trabajo(f"fiflp_detalle_{temporada}_raw.json")
+        raw = _leer_del_trabajo(f"fiflp_detalle_{temporada}_raw.json", publicado)
         if not isinstance(raw, dict):
             return None
-        grupos = {str(c): [str(g) for g, _ in v or []] for c, v in (raw.get("_grupos") or {}).items()}
-        for c in _comps_de_claves(raw):
-            grupos.setdefault(c, [k.split(":", 1)[1] for k in raw if k.split(":")[0] == c])
+        grupos = _grupos_de(raw, raw.get("_grupos"))
         if tipo == "detalle":
             return set(grupos)
         return {c for c, gs in grupos.items()
@@ -478,7 +489,10 @@ def _islas_sin_cubrir(estado, clave, plan):
              if categorias.es_alevin_de_islas(c.get("name")) and categorias.category_of(c.get("name")) == "ALEVIN"]
     if not islas:
         return []
-    cubiertas = _comps_cubiertas(clave)
+    # Un «promovido», por lo publicado (lo probado): unas islas bajadas que están en la cuarentena sin probar aún
+    # son trabajo por hacer, no hecho; un «completo», por lo que se va a probar.
+    promovido = ((estado.get("trabajos") or {}).get(clave) or {}).get("estado") == "promovido"
+    cubiertas = _comps_cubiertas(clave, publicado=promovido)
     return [] if cubiertas is None else [c for c in islas if c not in cubiertas]
 
 

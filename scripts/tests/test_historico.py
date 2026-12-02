@@ -343,6 +343,8 @@ def test_tras_bajar_las_islas_no_se_reabre_otra_vez(tmp_path, monkeypatch):
     listas = {"grupos": {c: [["1", "GRUPO 1"]] for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526[:3]}, "intentos": {}}
     listas["grupos"][ALEVIN_ISLAS_2526[3]] = []
     (carpeta / "fiflp_goleadores_2025-2026_grupos.json").write_text(json.dumps(listas))
+    (carpeta / "fiflp_goleadores_2025-2026_raw.json").write_text(json.dumps(
+        {f"{c}:1": {"comp": c, "grupo": "1", "ok": True} for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526[:3]}))
     accion, resumen = _descarga("actas", ["21"], ["alevin"], {"actas:2025-2026:alevin": ENTERA})
     e = H.registrar(e, accion, resumen, MIERCOLES, huellas=lambda k: {"fiflp_actas_2025-2026_alevin_status.json": "n"})
     accion, resumen = _descarga("goleadores", ["21"], ["alevin"], {"goleadores:2025-2026": ENTERA})
@@ -350,12 +352,31 @@ def test_tras_bajar_las_islas_no_se_reabre_otra_vez(tmp_path, monkeypatch):
     assert H.siguiente(plan, e, MIERCOLES, env={}) == {
         "accion": "probar", "trabajos": ["goleadores:2025-2026", "actas:2025-2026:alevin"]}
     e = H.registrar_prueba(e, ["goleadores:2025-2026", "actas:2025-2026:alevin"], {"verde": True}, MIERCOLES)
-    # Promovido: el estado de las actas pasa a scripts/ (la lista de grupos se queda en la cuarentena).
-    (carpeta / "fiflp_actas_2025-2026_alevin_status.json").replace(
-        carpeta.parent / "fiflp_actas_2025-2026_alevin_status.json")
+    # Promovido: los ficheros pasan a scripts/ (la lista de grupos de los goleadores se queda en la cuarentena).
+    for nombre in ("fiflp_actas_2025-2026_alevin_status.json", "fiflp_goleadores_2025-2026_raw.json"):
+        (carpeta / nombre).replace(carpeta.parent / nombre)
     for k in ("goleadores:2025-2026", "actas:2025-2026:alevin"):
         assert H._islas_sin_cubrir(e, k, plan) == [] and H._estado_de(e, k, plan) == "promovido", k
     assert H.siguiente(plan, e, MIERCOLES, env={})["motivo"] == "terminado"
+
+
+def test_lo_promovido_se_mira_en_lo_publicado(tmp_path, monkeypatch):
+    """Un «promovido» se mira en lo publicado (lo probado): unas islas que ya están en la cuarentena sin haberse
+    probado (una descarga que no llegó a apuntarse) no lo dan por hecho. Vuelve a «pendiente»; la descarga siguiente
+    no pide nada (está todo en la cuarentena), lo pasa a «completo» (otro contenido que el probado) y se prueba."""
+    _alevin_de_islas(monkeypatch)
+    e = _alevin_de_2526_hecho_sin_las_islas(tmp_path)
+    carpeta = Path(H.carpeta())
+    plan = H.encargar(None, "21", "alevin", "actas", "", MIERCOLES)
+    enumeracion = {c: {"grupos": [["1", "GRUPO 1"]], "pendientes": {}} for c in ALEVIN_GC_2526 + ALEVIN_ISLAS_2526}
+    (carpeta / "fiflp_actas_2025-2026_alevin_status.json").write_text(json.dumps(
+        {"formato": 2, "pending": 0, "enumeracion": enumeracion}))
+    assert H._comps_cubiertas("actas:2025-2026:alevin") == set(enumeracion)
+    assert H._comps_cubiertas("actas:2025-2026:alevin", publicado=True) == set(ALEVIN_GC_2526)
+    assert H._estado_de(e, "actas:2025-2026:alevin", plan) == "pendiente"
+    accion, resumen = _descarga("actas", ["21"], ["alevin"], {"actas:2025-2026:alevin": ENTERA})
+    e = H.registrar(e, accion, resumen, MIERCOLES, huellas=lambda k: {"fiflp_actas_2025-2026_alevin_status.json": "n"})
+    assert H.siguiente(plan, e, MIERCOLES, env={}) == {"accion": "probar", "trabajos": ["actas:2025-2026:alevin"]}
 
 
 def test_sin_sus_ficheros_no_se_reabre_a_ciegas(tmp_path, monkeypatch):
@@ -383,6 +404,12 @@ def test_lo_recorrido_por_el_detalle_el_calendario_y_los_escudos(tmp_path):
         "1:a": {"ok": True, "crests": {}}, "2:c": {"ok": True}, "4:d": {"ok": False, "no_disponible": True}}))
     assert H._comps_cubiertas("goleadores:2024-2025") == {"1", "2", "4"}
     assert H._comps_cubiertas("escudos:2024-2025") == {"1", "4"}
+    # La lista de grupos de los goleadores es del carril (en la cuarentena): de ella cuenta lo que se recorrió y, para
+    # lo publicado, solo lo que nunca dio grupos (lo demás tiene que estar en el raw publicado).
+    (carpeta / "fiflp_goleadores_2024-2025_grupos.json").write_text(json.dumps(
+        {"grupos": {"5": [["e", "G1"]], "6": []}}))
+    assert H._comps_cubiertas("goleadores:2024-2025") == {"1", "2", "4", "5", "6"}
+    assert H._comps_cubiertas("goleadores:2024-2025", publicado=True) == {"1", "2", "4", "6"}
     (carpeta.parent / "fiflp_actas_2024-2025_index.json").write_text(json.dumps(
         {"9": {"comp_id": 7, "grupo": "1", "jornada": "1"}}))
     assert H._comps_cubiertas("actas:2024-2025:siempre") == {"7"}
