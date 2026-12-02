@@ -2,15 +2,17 @@
  "formato": 2,
  "season": "2019-2020",
  "enumerated": 1501,
- "in_raw": 1216,
- "fetched": 0,
- "pending": 285,
- "actas_por_leer": 285,
+ "in_raw": 1500,
+ "fetched": 284,
+ "pending": 1,
+ "actas_por_leer": 1,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 0,
  "no_disponible": [],
- "intentos": {},
+ "intentos": {
+  "acta:85022": 1
+ },
  "motivos": {},
  "enumeracion": {
   "453": {
@@ -73,8 +75,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 291,
+  "servidas": 286
  },
- "parada": "runner"
+ "parada": null
 }
