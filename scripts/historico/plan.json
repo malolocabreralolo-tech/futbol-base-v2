@@ -1,24 +1,18 @@
 {
  "calendario": [],
  "categorias": [
-  "alevin"
+  "benjamin",
+  "prebenjamin"
  ],
- "encargado": "2026-11-28T01:27:15+00:00",
+ "encargado": "2026-12-02T07:17:21+00:00",
  "formato": 1,
  "parado": false,
- "reintentar_desde": "2026-11-28T03:38:44+00:00",
+ "reintentar_desde": null,
  "temporadas": [
-  "20",
-  "19",
-  "18",
-  "17",
-  "16",
-  "15"
+  "21",
+  "20"
  ],
  "trabajos": [
-  "goleadores",
-  "actas",
-  "detalle",
-  "escudos"
+  "actas"
  ]
 }
