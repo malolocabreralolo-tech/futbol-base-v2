@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-02",
   "freno": "carril",
-  "paginas": 1735
+  "paginas": 2042
  },
  "dias_frenados": [
   "2026-11-26",
@@ -14,31 +14,6 @@
   "2026-12-02"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-11-27T13:31:03+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-11-27T13:30:52+00:00",
-   "lote": "cadete",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 2073,
-   "parada": "runner",
-   "pedidas": 2,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "22"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2767,6 +2742,42 @@
     "15"
    ],
    "trabajo": "goleadores"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-02T11:52:53+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    149
+   ],
+   "inicio": "2026-12-02T11:12:29+00:00",
+   "lote": null,
+   "muertas": 2,
+   "nube": "azure",
+   "paginas": 3265,
+   "parada": "freno",
+   "pedidas": 307,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 299,
+   "temporadas": [
+    "21",
+    "20",
+    "19",
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "goleadores"
   }
  ],
  "formato": 1,
@@ -3137,83 +3148,86 @@
    "pendientes": 0
   },
   "goleadores:2019-2020": {
-   "actualizado": "2026-11-28T02:40:55+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2019-2020_raw.json": "c963ad9a907b372910ed04d1da65f15f5ec875f9"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 22
   },
   "goleadores:2020-2021": {
-   "actualizado": "2026-11-28T03:47:06+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2020-2021_raw.json": "0b1cd9e969603b7e7ffaa6ae04345ad7da942dce"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 23
   },
   "goleadores:2021-2022": {
-   "actualizado": "2026-11-28T02:31:15+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2021-2022_raw.json": "a9a0976f163d638fe5089115e7317f2bab1dcc45"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 42
   },
   "goleadores:2022-2023": {
-   "actualizado": "2026-11-28T02:22:44+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2022-2023_raw.json": "1259a4ca001880742116d9efde48d446d259de31"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 53
   },
   "goleadores:2023-2024": {
-   "actualizado": "2026-11-28T02:14:06+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2023-2024_raw.json": "ed081f4c2ab0707e4c476e30635b949c8ce26feb"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 49
   },
   "goleadores:2024-2025": {
-   "actualizado": "2026-11-28T02:05:21+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
     "alevin"
    ],
-   "estado": "promovido",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_goleadores_2024-2025_raw.json": "dac61e8c88aaf931f95ecadec7c3d39b362bc147"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 38
   },
   "goleadores:2025-2026": {
-   "actualizado": "2026-11-25T19:24:27+00:00",
+   "actualizado": "2026-12-02T11:52:53+00:00",
    "categorias": [
-    "alevin"
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
    ],
-   "estado": "promovido",
+   "estado": "completo",
    "huellas": {
     "fiflp_goleadores_2025-2026_raw.json": "8a491a65c75cd2bce9148fa6597193a0a2e680c4"
    },
