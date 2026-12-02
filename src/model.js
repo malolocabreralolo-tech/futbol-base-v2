@@ -327,8 +327,8 @@ const LEVEL_NAMES = {
   territorial: 'Territorial', preferente: 'Preferente', primera: 'Primera', segunda: 'Segunda',
   'insular b': 'Insular B', insular: 'Insular',
 };
-const STAGE_NAMES = { 1: 'Fase 1', 2: 'Fase 2', oro: 'Fase Oro', plata: 'Fase Plata' };
-const STAGE_KEYS = { 1: 'fase-1', 2: 'fase-2', oro: 'oro', plata: 'plata' };
+const STAGE_NAMES = { 1: 'Fase 1', 2: 'Fase 2', oro: 'Fase Oro', plata: 'Fase Plata', bronce: 'Fase Bronce' };
+const STAGE_KEYS = { 1: 'fase-1', 2: 'fase-2', oro: 'oro', plata: 'plata', bronce: 'bronce' };
 const COPA_KINDS = { cabildo: 'Cabildo', delegacion: 'Delegación' };
 const upperFirst = s => s.charAt(0).toUpperCase() + s.slice(1);
 const foldText = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '')
@@ -406,14 +406,16 @@ const PHASE_TABLE = [
   [/^fase de ascenso a (.+)$/, (m, raw) => ({ cup: 'ascenso', cupKey: `ascenso-${slugOf(m[1])}`, name: String(raw.phase).trim() })],
   // Las ligas de infantil, cadete y juvenil por su nivel (scripts/convenio.py): «División de Honor»,
   // «Interinsular», «Insular B Lanzarote», «Insular GC Fase 1», «División de Honor Fase 2 C» (subgrupo C de
-  // la segunda fase)… La isla del nombre no entra: ya es la del grupo.
-  [/^(division de honor|autonomica|interinsular|territorial|segunda|insular b|insular)\b(?: (?:gc|lanzarote|fuerteventura|lanzarote-fuerteventura))?(?: fase (1|2|oro|plata))?(?: ([a-z]))?$/, m => ({
+  // la segunda fase), «Insular GC Fase Oro», «… Fase Plata» y «… Fase Bronce» (la segunda fase de la Insular de
+  // cadete de Gran Canaria, 2026-27)… La isla del nombre no entra: ya es la del grupo.
+  [/^(division de honor|autonomica|interinsular|territorial|segunda|insular b|insular)\b(?: (?:gc|lanzarote|fuerteventura|lanzarote-fuerteventura))?(?: fase (1|2|oro|plata|bronce))?(?: ([a-z]))?$/, m => ({
     division: slugOf(m[1]),
     phase: [m[2] ? STAGE_KEYS[m[2]] : null, m[3] || null].filter(Boolean).join('-') || null,
     name: [LEVEL_NAMES[m[1]], m[2] ? STAGE_NAMES[m[2]] : null, m[3] ? m[3].toUpperCase() : null].filter(Boolean).join(' '),
   })],
-  // «Preferente GC Fase Oro» y «… Fase Plata» (infantil de Gran Canaria): la Preferente, en dos.
-  [/^preferente\b.* fase (oro|plata)$/, m => ({ division: 'preferente', phase: m[1], name: `Preferente ${STAGE_NAMES[m[1]]}` })],
+  // «Preferente GC Fase Oro» y «… Fase Plata» (infantil de Gran Canaria): la Preferente, en dos (o en tres, con
+  // una «Fase Bronce»: el convenio también le da código).
+  [/^preferente\b.* fase (oro|plata|bronce)$/, m => ({ division: 'preferente', phase: m[1], name: `Preferente ${STAGE_NAMES[m[1]]}` })],
   // «Fase 1 Fuerteventura» (2023-24, 2024-25), «Fuerteventura Fase 1» (2025-26), «Fase 2 Fuerteventura»
   [/\bfase ([12])\b/, m => ({ phase: `fase-${m[1]}`, name: `Fase ${m[1]}` })],
   // «Preferente GC» (2021-22, 2022-23) y «Preferente Lanzarote»
@@ -1444,12 +1446,13 @@ const rankOf = (list, value) => (list.includes(value) ? list.indexOf(value) : li
 // En infantil, cadete y juvenil hay muchas divisiones y varias islas por división: el nivel de la liga manda
 // sobre la isla y sobre la fase (si no, la Insular de Gran Canaria saldría antes que la Interinsular, y la
 // Segunda antes que la División de Honor). El nivel es el de DIVISION_ORDER y, dentro de una división, la
-// Fase Oro antes y la Fase Plata después (los niveles de scripts/ranking.py: Oro 1,30, Preferente 1,25 y
-// Plata 1,15). Benjamín, prebenjamín y alevín siguen con su clave de siempre. Las copas de las nuevas (copas,
-// ascensos, eliminatorias y finales, detrás de las ligas), en cambio, por isla y después por división, como las
-// ligas de benjamín: cada isla tiene las suyas, y así las de Lanzarote no se cuelan entre las de Gran Canaria.
+// Fase Oro antes y la Fase Plata y la Fase Bronce después (los niveles de scripts/ranking.py: Oro 1,30,
+// Preferente 1,25 y Plata 1,15). Benjamín, prebenjamín y alevín siguen con su clave de siempre. Las copas de las
+// nuevas (copas, ascensos, eliminatorias y finales, detrás de las ligas), en cambio, por isla y después por
+// división, como las ligas de benjamín: cada isla tiene las suyas, y así las de Lanzarote no se cuelan entre las
+// de Gran Canaria.
 const LEVEL_FIRST_CATS = ['infantil', 'cadete', 'juvenil'];
-const leagueTier = ck => rankOf(DIVISION_ORDER, ck.division) * 3 + (ck.phase === 'oro' ? 0 : ck.phase === 'plata' ? 2 : 1);
+const leagueTier = ck => rankOf(DIVISION_ORDER, ck.division) * 4 + ({ oro: 0, plata: 2, bronce: 3 }[ck.phase] ?? 1);
 // Orden de nombres sin tildes ni mayúsculas, el mismo en todos los motores (sin datos de idioma).
 function byName(a, b) {
   const x = foldText(a), y = foldText(b);

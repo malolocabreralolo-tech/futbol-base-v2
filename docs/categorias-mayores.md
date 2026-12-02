@@ -6,7 +6,7 @@ La parte E1 de la ampliación (plan: [`superpowers/plans/2026-11-25-ampliacion-e
 
 - **Entran** (cuando el director dé su paso): las competiciones de **infantil, cadete y juvenil** de la temporada en curso, de fútbol, de cualquier isla y de varias (División de Honor, Autonómica, Interinsular, Territorial: isla `interinsular` en la base), y las de **alevín de Lanzarote y Fuerteventura** (desde D6).
 - **Fuera, siempre**: fútbol sala (`SALA`, `FS` o `F.S.` sueltos, la liga `LPFS`), fútbol femenino (`FEMENIN…`, `FUTUREFEM`), playa, veteranos y las categorías de mayores (senior). Un nombre con dos de las categorías alevín, infantil, cadete y juvenil, tampoco (no se sabe cuál es). `categorias.category_of` da `None` («no se publica») y `convenio.convenio` da `SinConvenio("no se publica")`.
-- **2026-27**: 24 competiciones de las categorías nuevas en el catálogo (juvenil 6, cadete 11, infantil 5, alevín de las islas 2); 23 con convenio de código y 1 sin él («ELIMINATORIA DESEMPATE CADETE INSULAR», que no dice la isla y es un tipo sin convenio: está en `update_fiflp.IGNORED_COMPETITIONS`, así que desde D4 no sale en `newCompetitions` ni se intenta activar). Los grupos no los dice el catálogo; la estimación es de **~45** (juvenil ~10, cadete ~17, infantil ~14, alevín de las islas ~4), entre 35 y 60. El número de verdad sale de `scripts/fiflp_islas_22<sufijo>_grupos.json` al descargar cada categoría.
+- **2026-27**: 27 competiciones de las categorías nuevas en el catálogo (juvenil 6, cadete 14 con las tres de la segunda fase de la Insular de Gran Canaria, que el bot vio el 2/12/2026: Fase Oro, Fase Plata y Fase Bronce; infantil 5, alevín de las islas 2); 26 con convenio de código y 1 sin él («ELIMINATORIA DESEMPATE CADETE INSULAR», que no dice la isla y es un tipo sin convenio: está en `update_fiflp.IGNORED_COMPETITIONS`, así que desde D4 no sale en `newCompetitions` ni se intenta activar). Los grupos no los dice el catálogo; la estimación es de **~45** (juvenil ~10, cadete ~17, infantil ~14, alevín de las islas ~4), entre 35 y 60. El número de verdad sale de `scripts/fiflp_islas_22<sufijo>_grupos.json` al descargar cada categoría.
 - **Lo que se ve antes de E2**: nada en la web, salvo «Datos y fuentes», que lista con su código (al final de «Comprobación por grupo») los grupos de las categorías nuevas que compruebe el carril: `data-health.json` trae su entrada como la de cualquier grupo. El rojo del carril no sale en la web (`runHealthNote` solo mira el del bot de siempre): está en `carriles.mayores` de `data-health.json` y en Actions.
 
 ## El contrato (`scripts/categorias.py`)
@@ -43,14 +43,14 @@ código = CATEGORÍA + NIVEL + ISLA + FASE + TIPO + número de grupo
 2. **Fuera** (`SinConvenio("no se publica")`): sala, femenino, playa y veteranos (arriba).
 3. **CATEGORÍA** (también `INFANTILL`, así en el catálogo de 2024-25): `INF`, `CAD`, `JUV`, `AL`.
 4. **TIPO**: `FINAL`/`SEMIFINAL(ES)` delante → el del resto más `F`/`S`; `FASE FINAL` detrás → la liga más `F`; `ELIMINATORIA(S) COPA …` o `COPA … ELIMINATORIAS` → la copa más `E`; `ELIMINATORIAS DE ASCENSO A …` → `E` sobre el nivel e isla del destino; `FASE (DE) ASCENSO (A) …` → `A`; otra `ELIMINATORIA`, `PLAY OFF`, `DESEMPATE`, `TORNEO` o `CLAUSURA` → sin convenio; `COPA …` → `CK` (campeones), `CD` (delegación) o `C`; lo demás, una liga.
-5. **FASE**: segunda fase → `SF` (« Fase 2»); primera fase → nada (« Fase 1»); `FASE ORO` → `FO`; `FASE PLATA` → `FP`; `SUBGRUPO X` → la letra; otra `FASE` → sin convenio.
+5. **FASE**: segunda fase → `SF` (« Fase 2»); primera fase → nada (« Fase 1»); `FASE ORO` → `FO`; `FASE PLATA` → `FP`; `FASE BRONCE` → `FB` (desde el 2/12/2026: hasta entonces era una fase desconocida, y la Fase Bronce de la Insular de cadete se quedó sin cargar); `SUBGRUPO X` → la letra; otra `FASE` → sin convenio.
 6. **NIVEL** (uno; con dos, sin convenio, salvo `INSULAR B`, que manda sobre `INSULAR`): `H` División de Honor, `A` Autonómica, `I` Interinsular, `T` Territorial, `S` Superliga, `P` Preferente, `1` Primera, `2` Segunda, `NB` Insular B, `N` Insular; ninguno, `U`.
 7. **ISLA**: Lanzarote y Fuerteventura → `X` (isla `interinsular`); Lanzarote → `L`; Fuerteventura → `F`; Gran Canaria → `G`; ninguna → nada si el nivel es `H`, `A`, `I` o `T` (`interinsular`) y `G` si no (la federación nombra sin isla muchas de Gran Canaria).
 8. **La fase legible**: con nivel, «<Nivel> <isla corta>» («Preferente GC», «Interinsular»); sin nivel, la isla larga («Gran Canaria», «Lanzarote»); más la fase y el tipo («Lanzarote Fase 1», «Copa Cabildo Preferente Lanzarote», «Final Liga Primera Lanzarote», «Copa de Campeones»): las mismas formas que ya usan benjamín y alevín donde existen.
 9. **Una eliminatoria dentro de una liga** («Eliminatoria de Primeros…» en el desplegable de una liga): el prefijo de la liga más `EL`, fase «Eliminatorias <fase de la liga>», numerados tras los que ya tenga la temporada (como `EL`, `PEL` y `ALEL`).
 10. **Por qué no chocan**: todo prefijo empieza por `INF`, `CAD`, `JUV` o `AL` más al menos un carácter (dos en alevín), acaba en letra y tiene 17 caracteres como mucho; el número va detrás, así que dos prefijos distintos nunca dan el mismo código. Los de alevín de las islas siempre llevan nivel e isla tras `AL` (`ALUL`, `ALPL`, `AL1L`…): nunca son `AL` + una letra (la Segunda Fase), `ALP`, `ALCC…`, `ALCL` ni `ALEL`. Ninguno empieza por `LZ`, `FV`, `CLZ`, `CFV`, `PLZ`, `PFV`, `PCC`, `BC`, `MCP` ni `MCB`, ni acaba en `KO`.
 
-**2026-27** (del catálogo del 25/11/2026):
+**2026-27** (del catálogo del 25/11/2026, más la segunda fase de la Insular de cadete de Gran Canaria, del 2/12/2026):
 
 | Competición (id) | Prefijo | Fase | Isla | Tipo |
 |---|---|---|---|---|
@@ -62,6 +62,9 @@ código = CATEGORÍA + NIVEL + ISLA + FASE + TIPO + número de grupo
 | LIGA CADETE INTERINSULAR (54976894) | `CADI` | Interinsular | interinsular | liga |
 | LIGA CADETE PREFERENTE GRAN CANARIA (54977183) | `CADPG` | Preferente GC | grancanaria | liga |
 | LIGA CADETE INSULAR GRAN CANARIA 1ª FASE (54976896) | `CADNG` | Insular GC Fase 1 | grancanaria | liga |
+| LIGA CADETE INSULAR GRAN CANARIA FASE ORO (55004186) | `CADNGFO` | Insular GC Fase Oro | grancanaria | liga |
+| LIGA CADETE INSULAR GRAN CANARIA FASE PLATA (55004201) | `CADNGFP` | Insular GC Fase Plata | grancanaria | liga |
+| LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE (55004209) | `CADNGFB` | Insular GC Fase Bronce | grancanaria | liga |
 | LIGA CADETE PREFERENTE LANZAROTE (54976904) | `CADPL` | Preferente Lanzarote | lanzarote | liga |
 | COPA CADETE PREFERENTE DE LANZAROTE (54977178) | `CADPLC` | Copa Preferente Lanzarote | lanzarote | copa |
 | ELIMINATORIAS COPA CADETE PREFERENTE DE LANZAROTE (54977202) | `CADPLCE` | Eliminatorias Copa Preferente Lanzarote | lanzarote | eliminatorias |
@@ -79,7 +82,7 @@ código = CATEGORÍA + NIVEL + ISLA + FASE + TIPO + número de grupo
 | LIGA ALEVIN LANZAROTE FASE 1 (54976933) | `ALUL` | Lanzarote Fase 1 | lanzarote | liga |
 | LIGA ALEVIN FUERTEVENTURA F7 1ª FASE (54976977) | `ALUF` | Fuerteventura Fase 1 | fuerteventura | liga |
 
-La tabla entera, de 2019-20 a 2026-27 (139 nombres; 138 con convenio), está en el plan («La tabla resultante») y, tal cual, en la fixture `scripts/tests/fixtures/convenio_mayores.json`, que comprueba `test_convenio.py` junto con que ninguna temporada de 2016-17 a 2026-27 tenga dos prefijos iguales (`test_el_catalogo_entero_sin_choques`). Para el alevín de Gran Canaria, benjamín y prebenjamín, `fiflp_manifest.comp_meta` e `import_fiflp_grupos.meta_by_name` dan lo mismo que antes (fixture `convenio_anterior.json`).
+La tabla entera, de 2019-20 a 2026-27 (142 nombres; 141 con convenio), está en el plan («La tabla resultante», con los 139 del 25/11/2026) y, tal cual, en la fixture `scripts/tests/fixtures/convenio_mayores.json`, que comprueba `test_convenio.py` junto con que ninguna temporada de 2016-17 a 2026-27 tenga dos prefijos iguales (`test_el_catalogo_entero_sin_choques`). Para el alevín de Gran Canaria, benjamín y prebenjamín, `fiflp_manifest.comp_meta` e `import_fiflp_grupos.meta_by_name` dan lo mismo que antes (fixture `convenio_anterior.json`).
 
 ## Las protecciones
 

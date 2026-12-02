@@ -4169,7 +4169,7 @@
   },
   "2026-2027": {
     "season_code": "22",
-    "total": 72,
+    "total": 75,
     "relevant": [
       {
         "id": "54977176",
@@ -4428,6 +4428,18 @@
       {
         "id": "54976896",
         "name": "LIGA CADETE INSULAR GRAN CANARIA 1ª FASE"
+      },
+      {
+        "id": "55004186",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE ORO"
+      },
+      {
+        "id": "55004201",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE PLATA"
+      },
+      {
+        "id": "55004209",
+        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE"
       },
       {
         "id": "54976906",

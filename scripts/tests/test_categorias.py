@@ -97,7 +97,7 @@ def test_category_of_whole_catalog(categorias_de_antes):
                         distintos[mayor].add(re.sub(r"\s+", " ", comp["name"]).strip())
     assert all(seen.values()), seen
     # Los nombres distintos de 2019-20 a 2026-27 (la tabla del convenio, scripts/convenio.py).
-    assert {k: len(v) for k, v in distintos.items()} == {"INFANTIL": 35, "CADETE": 47, "JUVENIL": 32}
+    assert {k: len(v) for k, v in distintos.items()} == {"INFANTIL": 35, "CADETE": 50, "JUVENIL": 32}
     # 2026-27: la Fase Previa alevín de Gran Canaria entra; las de Lanzarote y Fuerteventura, no.
     names = {c["id"]: category_of(c["name"]) for c in catalog["2026-2027"]["all"]}
     assert names["54976940"] == "ALEVIN" and names["54976933"] is None and names["54976977"] is None

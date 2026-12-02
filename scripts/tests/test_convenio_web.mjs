@@ -63,6 +63,8 @@ test('test_etiquetas: la División de Honor no es «de Interinsular»; fuera de 
     'Cadete, Insular B, Grupo 1 de Lanzarote');
   assert.equal(groupLabel({ season: SEASON, cat: 'cadete', phase: 'Insular GC Fase 1', island: 'grancanaria', name: 'Grupo 2' }),
     'Cadete, Insular Fase 1, Grupo 2');
+  assert.equal(groupLabel({ season: SEASON, cat: 'cadete', phase: 'Insular GC Fase Bronce', island: 'grancanaria', name: 'Grupo 2' }),
+    'Cadete, Insular Fase Bronce, Grupo 2');
   const ascenso = competitionKey({ cat: 'cadete', phase: 'Fase de Ascenso a Interinsular', island: 'interinsular' }, SEASON);
   assert.equal(ascenso.cup, 'ascenso');
   assert.equal(ascenso.label, 'Fase de Ascenso a Interinsular');
@@ -79,6 +81,7 @@ test('test_niveles: la fase de ascenso y la Segunda Fase con subgrupo, nivel 2; 
   assert.equal(level('cadete', 'Insular GC Fase 1', 'grancanaria'), 1);
   assert.equal(level('juvenil', 'División de Honor'), 1);
   assert.equal(level('infantil', 'Preferente GC Fase Oro', 'grancanaria'), 2, 'como el oro de Fuerteventura');
+  assert.equal(level('cadete', 'Insular GC Fase Bronce', 'grancanaria'), 2, 'como el bronce de Fuerteventura');
 });
 
 test('test_categorias: las seis, las de hoy en su orden y las nuevas detrás; las perezosas', () => {
@@ -111,7 +114,8 @@ test('buildSeason con las perezosas: cada grupo con su categoría', () => {
 //
 // Dentro de una categoría nueva, las ligas van del nivel más alto al más bajo, y el nivel manda sobre la isla y
 // sobre la fase: División de Honor, Autonómica, Interinsular, (Fase Oro), Preferente, (Fase Plata), Primera,
-// Segunda, Insular, Insular B y, al final, las de una sola división de su isla; a igual nivel, Gran Canaria,
+// Segunda, (Fase Oro), Insular, (Fase Plata, Fase Bronce: la segunda fase de la Insular de cadete de Gran Canaria
+// de 2026-27 son las tres), Insular B y, al final, las de una sola división de su isla; a igual nivel, Gran Canaria,
 // Lanzarote, Fuerteventura y las interinsulares. Después (como en benjamín, detrás de todas las ligas), las
 // copas, ascensos, eliminatorias y finales, al revés: primero la isla (Gran Canaria, Lanzarote, Fuerteventura y
 // las interinsulares) y después el nivel de su liga, como las ligas de benjamín. Con TODAS las fases del convenio,
@@ -121,8 +125,8 @@ const ORDEN_LIGAS = {
     'Primera de Lanzarote', 'Gran Canaria', 'Fase 2 de Lanzarote', 'Fase 1 de Lanzarote', 'Fase 2 de Fuerteventura',
     'Fase 1 de Fuerteventura', 'Fuerteventura'],
   cadete: ['Autonómica', 'Interinsular', 'Preferente', 'Preferente de Lanzarote', 'Primera', 'Primera de Lanzarote',
-    'Insular Fase 1', 'Insular', 'Insular de Lanzarote', 'Insular de Fuerteventura', 'Insular B de Lanzarote',
-    'Fuerteventura'],
+    'Insular Fase Oro', 'Insular Fase 1', 'Insular', 'Insular de Lanzarote', 'Insular de Fuerteventura',
+    'Insular Fase Plata', 'Insular Fase Bronce', 'Insular B de Lanzarote', 'Fuerteventura'],
   juvenil: ['División de Honor Fase 2 C', 'División de Honor Fase 2 D', 'División de Honor', 'Interinsular',
     'Preferente', 'Preferente de Lanzarote', 'Preferente de Fuerteventura', 'Primera', 'Segunda'],
 };
@@ -162,9 +166,9 @@ function convenioPorCategoria() {
 const DIVISIONES = ['division-de-honor', 'autonomica', 'interinsular', 'territorial', 'preferente', 'primera', 'segunda',
   'insular', 'insular-b', 'unica'];
 const ISLAS = ['grancanaria', 'lanzarote', 'fuerteventura', 'interinsular'];
-// El nivel de la liga de una competición, para comprobar las copas: su división y, en ella, oro antes y plata
-// después.
-const nivelDe = ck => DIVISIONES.indexOf(ck.division) * 3 + (ck.phase === 'oro' ? 0 : ck.phase === 'plata' ? 2 : 1);
+// El nivel de la liga de una competición, para comprobar las copas: su división y, en ella, oro antes y plata y
+// bronce después.
+const nivelDe = ck => DIVISIONES.indexOf(ck.division) * 4 + ({ oro: 0, plata: 2, bronce: 3 }[ck.phase] ?? 1);
 
 test('test_orden_de_las_ligas: en las nuevas, el nivel de la liga manda sobre la isla y la fase; las copas, detrás y por isla', () => {
   const por = convenioPorCategoria();

@@ -37,7 +37,7 @@ def _simple(nombre):
 
 
 def test_la_tabla_entera():
-    assert len(TABLA) == 138
+    assert len(TABLA) == 141
     for nombre, fila in TABLA.items():
         assert tuple(convenio(nombre)) == tuple(fila), nombre
 
@@ -96,8 +96,8 @@ def test_el_catalogo_entero_sin_choques():
 
 
 def test_cuantos_cubre():
-    """De 2019-20 a 2026-27, 139 nombres distintos (con los espacios simplificados) de las categorías
-    nuevas que se publicarían: 138 con convenio (la tabla) y el desempate sin él."""
+    """De 2019-20 a 2026-27, 142 nombres distintos (con los espacios simplificados) de las categorías
+    nuevas que se publicarían: 141 con convenio (la tabla) y el desempate sin él."""
     nombres = set()
     for temporada, datos in CATALOG.items():
         if temporada < "2019-2020":
@@ -106,7 +106,7 @@ def test_cuantos_cubre():
             plegado = categorias._fold(comp["name"])
             if aplica(comp["name"]) and not re.search(r"SALA|\bFS\b|FEMENIN", plegado):
                 nombres.add(_simple(comp["name"]))
-    assert len(nombres) == 139
+    assert len(nombres) == 142
     assert nombres - set(TABLA) == {DESEMPATE}
 
 

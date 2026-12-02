@@ -13,7 +13,7 @@ federación de 2016-17 a 2026-27.
                P Preferente, 1 Primera, 2 Segunda, NB Insular B, N Insular; U si no dice ninguno
     ISLA       X Lanzarote-Fuerteventura, L Lanzarote, F Fuerteventura, G Gran Canaria; sin
                isla, nada si el nivel es de varias islas (H, A, I, T) y G si no
-    FASE       SF la segunda, FO oro, FP plata, la letra de un subgrupo; la primera, nada
+    FASE       SF la segunda, FO oro, FP plata, FB bronce, la letra de un subgrupo; la primera, nada
     TIPO       nada (liga), C copa (CK de campeones, CD delegación), A fase de ascenso,
                E eliminatorias, F final, S semifinal
 
@@ -155,6 +155,9 @@ def _base(n):
     elif re.search(r"\bFASE PLATA\b", n):
         fase_token, fase_texto = "FP", " Fase Plata"
         n = _quita(n, r"\bFASE PLATA\b")
+    elif re.search(r"\bFASE BRONCE\b", n):
+        fase_token, fase_texto = "FB", " Fase Bronce"
+        n = _quita(n, r"\bFASE BRONCE\b")
     m = re.search(r"\bSUBGRUPO ([A-Z])\b", n)
     if m:
         fase_token, fase_texto = fase_token + m.group(1), fase_texto + " " + m.group(1)

@@ -323,6 +323,24 @@
   "grancanaria",
   "liga"
  ],
+ "LIGA CADETE INSULAR GRAN CANARIA FASE ORO": [
+  "CADNGFO",
+  "Insular GC Fase Oro",
+  "grancanaria",
+  "liga"
+ ],
+ "LIGA CADETE INSULAR GRAN CANARIA FASE PLATA": [
+  "CADNGFP",
+  "Insular GC Fase Plata",
+  "grancanaria",
+  "liga"
+ ],
+ "LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE": [
+  "CADNGFB",
+  "Insular GC Fase Bronce",
+  "grancanaria",
+  "liga"
+ ],
  "COPA CADETE INSULAR GRAN CANARIA": [
   "CADNGC",
   "Copa Insular GC",
