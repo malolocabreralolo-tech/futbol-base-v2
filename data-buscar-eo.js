@@ -1,1 +1,1 @@
-const BUSCAR_EO = [["226598","CASANUEVA FRENTZEL, EOWYN","Internacional D","2025-2026",[2015]]];
+const BUSCAR_EO = [["226598","CASANUEVA FRENTZEL, EOWYN","Internacional D","2026-2027",[2015]]];
