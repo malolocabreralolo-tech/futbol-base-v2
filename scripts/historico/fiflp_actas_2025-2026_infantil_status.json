@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 2452,
- "in_raw": 2330,
- "fetched": 0,
- "pending": 124,
- "actas_por_leer": 122,
+ "enumerated": 2487,
+ "in_raw": 2487,
+ "fetched": 157,
+ "pending": 0,
+ "actas_por_leer": 0,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 2,
+ "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -158,17 +158,35 @@
    "pendientes": {}
   },
   "54965006": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54965030",
+     "ELIMINATORIAS POR EL TÍTULO - FASE ORO"
+    ],
+    [
+     "54965046",
+     "ELIMINATORIA POR EL TÍTULO - FASE PLATA"
+    ],
+    [
+     "54965054",
+     "PERMANENCIA - FASE PLATA"
+    ]
+   ],
    "pendientes": {}
   },
   "54965253": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54965254",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 180,
+  "servidas": 176
  },
- "parada": "runner"
+ "parada": null
 }
