@@ -1,0 +1,1 @@
+const BUSCAR_NC = [["208025","DIAZ NCHAMA, JUAN JOSE","UD Sotavento","2026-2027",[2008,2009,2010]]];
