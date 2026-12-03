@@ -981436,5 +981436,5240 @@
       "grupo": "54845313",
       "jornada": "19"
     }
+  },
+  "253210": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "19",
+      "date": "09-05-2026",
+      "time": "10:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 5,
+      "away_score": 1,
+      "home_team": "TEGUINTE, C.D. B",
+      "away_team": "PEÑA DE LA AMISTAD, C.D. B",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+      "city": "Puerto Del Rosario",
+      "venue_code": 266
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "CABRERA FIGUEROA, ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 54765696
+        },
+        {
+          "dorsal": 2,
+          "name": "ELLATIFI GARZAMI, ACHRAF",
+          "role": "starter",
+          "fiflp_id": 232858
+        },
+        {
+          "dorsal": 3,
+          "name": "ELLATIFI GARZAMI, AYOUB",
+          "role": "starter",
+          "fiflp_id": 232857
+        },
+        {
+          "dorsal": 6,
+          "name": "CAMPAÑA CHAMORRO, ALBA",
+          "role": "starter",
+          "fiflp_id": 54734540
+        },
+        {
+          "dorsal": 7,
+          "name": "FLORES SANTANA, CANDELA",
+          "role": "starter",
+          "fiflp_id": 54698284
+        },
+        {
+          "dorsal": 8,
+          "name": "PETRO MARTINEZ, JERONIMO",
+          "role": "starter",
+          "fiflp_id": 54803618
+        },
+        {
+          "dorsal": 10,
+          "name": "PONGUILLO MENENDEZ, JEUDY ELOY",
+          "role": "starter",
+          "fiflp_id": 54895387
+        },
+        {
+          "dorsal": 4,
+          "name": "RIVERA VALLEJO, VALERY",
+          "role": "sub",
+          "fiflp_id": 54799018
+        },
+        {
+          "dorsal": 9,
+          "name": "MOSQUERA ARIAS, JARVI SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54834137
+        },
+        {
+          "dorsal": 11,
+          "name": "GUACHO MOROCHO, KEYLA ANAHI",
+          "role": "sub",
+          "fiflp_id": 54716875
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "GONZALEZ GARCIA, DANIEL ANAEL",
+          "role": "starter",
+          "fiflp_id": 227697
+        },
+        {
+          "dorsal": 3,
+          "name": "GARCIA DE DIEGO, IZAN",
+          "role": "starter",
+          "fiflp_id": 54822407
+        },
+        {
+          "dorsal": 7,
+          "name": "CASTELLANO CASTELLANO, NESTOR",
+          "role": "starter",
+          "fiflp_id": 231026
+        },
+        {
+          "dorsal": 9,
+          "name": "VERGARA GUIRIGAY, ROMAN JESUS",
+          "role": "starter",
+          "fiflp_id": 54575177
+        },
+        {
+          "dorsal": 10,
+          "name": "FUENTES PAZ, HADIRAN",
+          "role": "starter",
+          "fiflp_id": 230345
+        },
+        {
+          "dorsal": 11,
+          "name": "IDRISSI LAARIF, RIMA",
+          "role": "starter",
+          "fiflp_id": 230508
+        },
+        {
+          "dorsal": 12,
+          "name": "MORALES BARBUDO, MANUEL PEDRO",
+          "role": "starter",
+          "fiflp_id": 54767530
+        },
+        {
+          "dorsal": 13,
+          "name": "GUTIERREZ TRUJILLO, ASAHEL DAVID",
+          "role": "sub",
+          "fiflp_id": 54773125
+        },
+        {
+          "dorsal": 2,
+          "name": "AMAYA, YEIKO CONSTANTIN",
+          "role": "sub",
+          "fiflp_id": 54759695
+        },
+        {
+          "dorsal": 4,
+          "name": "RODRIGUEZ JIMENEZ, DIEGO",
+          "role": "sub",
+          "fiflp_id": 228593
+        },
+        {
+          "dorsal": 8,
+          "name": "GUERRA ROGER, PAULA",
+          "role": "sub",
+          "fiflp_id": 54776555
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PETRO MARTINEZ, JERONIMO",
+        "minute": 22,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PONGUILLO MENENDEZ, JEUDY ELOY",
+        "minute": 25,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "GUACHO MOROCHO, KEYLA ANAHI",
+        "minute": 30,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ELLATIFI GARZAMI, AYOUB",
+        "minute": 42,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GUTIERREZ TRUJILLO, ASAHEL DAVID",
+        "minute": 53,
+        "goal_type": "normal",
+        "score": [
+          4,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PONGUILLO MENENDEZ, JEUDY ELOY",
+        "minute": 70,
+        "goal_type": "normal",
+        "score": [
+          5,
+          1
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "TORRES GARCÍA, GEOVANNI",
+      "referees": [
+        "Árbitro/a Principal TORRES GARCÍA, GEOVANNI"
+      ],
+      "coach_home": "GARCIA PERDOMO, ANDRES",
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "GONZALEZ BETANCOR, JOSE ANTONIO",
+        "equipo": "GONZALEZ BETANCOR, JOSE ANTONIO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CASTELLANO GARCIA, LUCIA"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "GONZALEZ BETANCOR, JOSE ANTONIO"
+        ],
+        [
+          "DEL. Equipo",
+          "GONZALEZ BETANCOR, JOSE ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "GARCIA PERDOMO, ANDRES"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CASTELLANO GARCIA, LUCIA"
+        ],
+        [
+          "ENTRENADOR EN PRACTICAS",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253210,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "19"
+    }
+  },
+  "253206": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "19",
+      "date": "11-05-2026",
+      "time": "17:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 0,
+      "away_score": 8,
+      "home_team": "PAJARA, CLUB ATLETICO B",
+      "away_team": "TETIR C.F., UNION",
+      "venue": "MUNICIPAL DE PÁJARA",
+      "city": "Pájara",
+      "venue_code": 300
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "HERNANDEZ CEDRES, DAYARIS",
+          "role": "starter",
+          "fiflp_id": 223767
+        },
+        {
+          "dorsal": 4,
+          "name": "DEL ROSARIO CABRERA, CARLOS URIEL",
+          "role": "starter",
+          "fiflp_id": 228485
+        },
+        {
+          "dorsal": 7,
+          "name": "MENDIZABAL GONZALEZ, MARTIN LANDER",
+          "role": "starter",
+          "fiflp_id": 233407
+        },
+        {
+          "dorsal": 8,
+          "name": "CABRERA HERNANDEZ, LUCAS",
+          "role": "starter",
+          "fiflp_id": 54758448
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA HERNANDEZ, ANGEL",
+          "role": "starter",
+          "fiflp_id": 54758476
+        },
+        {
+          "dorsal": 10,
+          "name": "HERNANDEZ RAMOS, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 54758280
+        },
+        {
+          "dorsal": 11,
+          "name": "ARENCIBIA CABRERA, MATEO",
+          "role": "starter",
+          "fiflp_id": 227597
+        },
+        {
+          "dorsal": 2,
+          "name": "RODRIGUEZ MARTIN, JOSE DANIEL",
+          "role": "sub",
+          "fiflp_id": 54762243
+        },
+        {
+          "dorsal": 3,
+          "name": "CERDEÑA BETANCOR, ODONNELL",
+          "role": "sub",
+          "fiflp_id": 54929608
+        },
+        {
+          "dorsal": 5,
+          "name": "GUTIERREZ CABRERA, GARA",
+          "role": "sub",
+          "fiflp_id": 54762178
+        },
+        {
+          "dorsal": 6,
+          "name": "RODRIGUEZ MARTIN, GABRIEL",
+          "role": "sub",
+          "fiflp_id": 54762218
+        },
+        {
+          "dorsal": 12,
+          "name": "GIL BUENO, ALONSO",
+          "role": "sub",
+          "fiflp_id": 54765872
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ORTELLI, MIRKO",
+          "role": "starter",
+          "fiflp_id": 233331
+        },
+        {
+          "dorsal": 3,
+          "name": "MOURE LOUREIRO, LEO",
+          "role": "starter",
+          "fiflp_id": 227495
+        },
+        {
+          "dorsal": 5,
+          "name": "GRAJALES JORGE, DYLAN JOSUE",
+          "role": "starter",
+          "fiflp_id": 228239
+        },
+        {
+          "dorsal": 6,
+          "name": "PERDOMO LUPI, JOSEI",
+          "role": "starter",
+          "fiflp_id": 227494
+        },
+        {
+          "dorsal": 9,
+          "name": "RAMOS REINA, LAIA",
+          "role": "starter",
+          "fiflp_id": 221366
+        },
+        {
+          "dorsal": 10,
+          "name": "HIERRO RIVERO, AITOR",
+          "role": "starter",
+          "fiflp_id": 227490
+        },
+        {
+          "dorsal": 11,
+          "name": "RICA TABARES, PEDRO",
+          "role": "starter",
+          "fiflp_id": 230005
+        },
+        {
+          "dorsal": 2,
+          "name": "MORALES RODRIGUEZ, ADAY",
+          "role": "sub",
+          "fiflp_id": 227273
+        },
+        {
+          "dorsal": 4,
+          "name": "SOTO SANCHEZ, PABLO",
+          "role": "sub",
+          "fiflp_id": 228412
+        },
+        {
+          "dorsal": 7,
+          "name": "MORERA VERA, YEREDEY",
+          "role": "sub",
+          "fiflp_id": 227327
+        },
+        {
+          "dorsal": 8,
+          "name": "PERDOMO APARICIO, HUGO",
+          "role": "sub",
+          "fiflp_id": 219655
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GRAJALES JORGE, DYLAN JOSUE",
+        "minute": 5,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "HIERRO RIVERO, AITOR",
+        "minute": 7,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PERDOMO LUPI, JOSEI",
+        "minute": 18,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "RICA TABARES, PEDRO",
+        "minute": 20,
+        "goal_type": "normal",
+        "score": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PERDOMO APARICIO, HUGO",
+        "minute": 32,
+        "goal_type": "normal",
+        "score": [
+          0,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "SOTO SANCHEZ, PABLO",
+        "minute": 45,
+        "goal_type": "normal",
+        "score": [
+          0,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "RAMOS REINA, LAIA",
+        "minute": 57,
+        "goal_type": "normal",
+        "score": [
+          0,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MORALES RODRIGUEZ, ADAY",
+        "minute": 58,
+        "goal_type": "normal",
+        "score": [
+          0,
+          8
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "ANDÚJAR DÍAZ, IVÁN SATURIO",
+      "referees": [
+        "Árbitro/a Principal ANDÚJAR DÍAZ, IVÁN SATURIO"
+      ],
+      "coach_home": "PEREZ AVILA, JOSE MIGUEL",
+      "coach_away": "DE LEON DURANTE, EULOGIO M",
+      "delegates_home": {
+        "campo": "CABRERA PEREZ, JULIAN JOSE",
+        "equipo": "CABRERA SOTO, JORDANI ANTONIO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "DE LEON DURANTE, EULOGIO M"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CABRERA PEREZ, JULIAN JOSE"
+        ],
+        [
+          "DEL. Equipo",
+          "CABRERA SOTO, JORDANI ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "PEREZ AVILA, JOSE MIGUEL"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "DE LEON DURANTE, EULOGIO M"
+        ],
+        [
+          "Entrenador",
+          "DE LEON DURANTE, EULOGIO M"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253206,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "19"
+    }
+  },
+  "253213": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "20",
+      "date": "15-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 3,
+      "away_score": 4,
+      "home_team": "COTILLO, C.D. EL",
+      "away_team": "HERBANIA, C.D. B",
+      "venue": "MUNICIPAL COTILLO",
+      "city": "Oliva (La)",
+      "venue_code": 269
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "LUZARDO RODRIGUEZ, DANIEL",
+          "role": "starter",
+          "fiflp_id": 224065
+        },
+        {
+          "dorsal": 4,
+          "name": "MARTINEZ SOLER, DIDAC",
+          "role": "starter",
+          "fiflp_id": 224062
+        },
+        {
+          "dorsal": 5,
+          "name": "VIERA RIGHETTO, YERAY",
+          "role": "starter",
+          "fiflp_id": 54789079
+        },
+        {
+          "dorsal": 6,
+          "name": "MICCOLIS, NICOLA",
+          "role": "starter",
+          "fiflp_id": 54791533
+        },
+        {
+          "dorsal": 7,
+          "name": "GARATTONI KOSTIC, KALIM VUK",
+          "role": "starter",
+          "fiflp_id": 236247
+        },
+        {
+          "dorsal": 8,
+          "name": "LEWIS LOPEZ CHICHERI, OLIVER",
+          "role": "starter",
+          "fiflp_id": 224064
+        },
+        {
+          "dorsal": 53,
+          "name": "MUSSCHOOT, MARLON",
+          "role": "starter",
+          "fiflp_id": 235933
+        },
+        {
+          "dorsal": 3,
+          "name": "SCALABRIN, EDOARDO",
+          "role": "sub",
+          "fiflp_id": 236131
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA GUTIERREZ, MARTIN",
+          "role": "sub",
+          "fiflp_id": 236226
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 13,
+          "name": "TRUJILLO NIELFA, DAVID",
+          "role": "starter",
+          "fiflp_id": 54733790
+        },
+        {
+          "dorsal": 3,
+          "name": "ALVAREZ DOMINGUEZ, DIEGO YERAY",
+          "role": "starter",
+          "fiflp_id": 234038
+        },
+        {
+          "dorsal": 6,
+          "name": "FUENTES SANCHEZ, UNAI",
+          "role": "starter",
+          "fiflp_id": 222664
+        },
+        {
+          "dorsal": 9,
+          "name": "MBAYE LO, MUHAMAD RASUL",
+          "role": "starter",
+          "fiflp_id": 230035
+        },
+        {
+          "dorsal": 10,
+          "name": "CASAÑAS GARCIA, EZEQUIEL",
+          "role": "starter",
+          "fiflp_id": 224409
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ CHACON, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223139
+        },
+        {
+          "dorsal": 12,
+          "name": "BLASI, JONATHAN",
+          "role": "starter",
+          "fiflp_id": 234835
+        },
+        {
+          "dorsal": 1,
+          "name": "OSORIO DIAZ, DAREK",
+          "role": "sub",
+          "fiflp_id": 223982
+        },
+        {
+          "dorsal": 7,
+          "name": "SUAREZ SANTIESTEBAN, ARAN YERAY",
+          "role": "sub",
+          "fiflp_id": 227512
+        },
+        {
+          "dorsal": 8,
+          "name": "NDOMI CHA, MARK",
+          "role": "sub",
+          "fiflp_id": 234036
+        },
+        {
+          "dorsal": 15,
+          "name": "MESA SUAREZ, VICTOR ANDRES",
+          "role": "sub",
+          "fiflp_id": 235271
+        },
+        {
+          "dorsal": 17,
+          "name": "DOUMA FERHANI, FATIMA EZAHRA",
+          "role": "sub",
+          "fiflp_id": 229796
+        },
+        {
+          "dorsal": 23,
+          "name": "CAICEDO MORENO, THIAGO",
+          "role": "sub",
+          "fiflp_id": 229661
+        },
+        {
+          "dorsal": 24,
+          "name": "CRUZ DO NASCIMENTO, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54651898
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MBAYE LO, MUHAMAD RASUL",
+        "minute": 5,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 18,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MBAYE LO, MUHAMAD RASUL",
+        "minute": 28,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 38,
+        "goal_type": "normal",
+        "score": [
+          2,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DOUMA FERHANI, FATIMA EZAHRA",
+        "minute": 53,
+        "goal_type": "normal",
+        "score": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MBAYE LO, MUHAMAD RASUL",
+        "minute": 65,
+        "goal_type": "normal",
+        "score": [
+          2,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "LEWIS LOPEZ CHICHERI, OLIVER",
+        "minute": 68,
+        "goal_type": "normal",
+        "score": [
+          3,
+          4
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "GUERRA MIRANDA, HUGO",
+      "referees": [
+        "Árbitro/a Principal GUERRA MIRANDA, HUGO"
+      ],
+      "coach_home": null,
+      "coach_away": "CAMACHO RUIZ, CARLOS EDUARDO",
+      "delegates_home": {
+        "campo": "LUZARDO OLIVERO, ALEXI MANUEL",
+        "equipo": "LUZARDO OLIVERO, ALEXI MANUEL"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MARI RODRIGUEZ, MARCOS"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "LUZARDO OLIVERO, ALEXI MANUEL"
+        ],
+        [
+          "DEL. Equipo",
+          "LUZARDO OLIVERO, ALEXI MANUEL"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MARI RODRIGUEZ, MARCOS"
+        ],
+        [
+          "Entrenador",
+          "CAMACHO RUIZ, CARLOS EDUARDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253213,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "20"
+    }
+  },
+  "253214": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "20",
+      "date": "16-05-2026",
+      "time": "10:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 1,
+      "away_score": 5,
+      "home_team": "JANDIA, U.D.",
+      "away_team": "BREÑAMEN, C.D. A",
+      "venue": "MUNICIPAL DE MORROJABLE",
+      "city": "Pájara",
+      "venue_code": 297
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "DOMINGUEZ RAMOS, ERICK",
+          "role": "starter",
+          "fiflp_id": 227632
+        },
+        {
+          "dorsal": 2,
+          "name": "CAMOEIRAS PIÑEIRO, IZAN",
+          "role": "starter",
+          "fiflp_id": 230568
+        },
+        {
+          "dorsal": 3,
+          "name": "AGNI EL KARMOUS, MOURAD",
+          "role": "starter",
+          "fiflp_id": 234357
+        },
+        {
+          "dorsal": 4,
+          "name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+          "role": "starter",
+          "fiflp_id": 227435
+        },
+        {
+          "dorsal": 5,
+          "name": "JUSTO PEREZ, ERICK",
+          "role": "starter",
+          "fiflp_id": 54760367
+        },
+        {
+          "dorsal": 6,
+          "name": "ORTEGA EVORA, EIZAN",
+          "role": "starter",
+          "fiflp_id": 227431
+        },
+        {
+          "dorsal": 7,
+          "name": "CHERIF KHADMAR, HARON",
+          "role": "starter",
+          "fiflp_id": 224630
+        },
+        {
+          "dorsal": 13,
+          "name": "TORIBIO PEREZ, YAREY",
+          "role": "sub",
+          "fiflp_id": 223080
+        },
+        {
+          "dorsal": 8,
+          "name": "EL FOUA EL FOUA, AYOUB",
+          "role": "sub",
+          "fiflp_id": 234355
+        },
+        {
+          "dorsal": 9,
+          "name": "EL BAIKEM BOUJARRA, ABDELKADER",
+          "role": "sub",
+          "fiflp_id": 229554
+        },
+        {
+          "dorsal": 10,
+          "name": "BASSIROU LOUM, SERIGNE",
+          "role": "sub",
+          "fiflp_id": 54767432
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "AMAYA VILLEGAS, LUCIANA",
+          "role": "starter",
+          "fiflp_id": 233149
+        },
+        {
+          "dorsal": 4,
+          "name": "CABRERA CABRERA, ADRIAN",
+          "role": "starter",
+          "fiflp_id": 223237
+        },
+        {
+          "dorsal": 6,
+          "name": "ALEMAN JORGE, PABLO LUIS",
+          "role": "starter",
+          "fiflp_id": 229473
+        },
+        {
+          "dorsal": 7,
+          "name": "HERNANDEZ FALCON, JUAN",
+          "role": "starter",
+          "fiflp_id": 229708
+        },
+        {
+          "dorsal": 8,
+          "name": "VERA ESLAVA, SANTIAGO",
+          "role": "starter",
+          "fiflp_id": 225067
+        },
+        {
+          "dorsal": 10,
+          "name": "AMHARRAR, ILYAS",
+          "role": "starter",
+          "fiflp_id": 225385
+        },
+        {
+          "dorsal": 11,
+          "name": "MENACHO RODRIGUEZ, SERGIO",
+          "role": "starter",
+          "fiflp_id": 224174
+        },
+        {
+          "dorsal": 2,
+          "name": "QUINTANA GALLEGO, JOSEPH",
+          "role": "sub",
+          "fiflp_id": 225164
+        },
+        {
+          "dorsal": 3,
+          "name": "MARTÍN RODRIGUEZ, MAXIMO",
+          "role": "sub",
+          "fiflp_id": 54730528
+        },
+        {
+          "dorsal": 5,
+          "name": "SAAVEDRA SOLIÑO, NESTOR",
+          "role": "sub",
+          "fiflp_id": 220106
+        },
+        {
+          "dorsal": 9,
+          "name": "TORRES RODRIGUEZ, EDER",
+          "role": "sub",
+          "fiflp_id": 226836
+        },
+        {
+          "dorsal": 12,
+          "name": "RODRIGUEZ TORRES, JORGE",
+          "role": "sub",
+          "fiflp_id": 224928
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "AMHARRAR, ILYAS",
+        "minute": 20,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "AMHARRAR, ILYAS",
+        "minute": 30,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "JUSTO PEREZ, ERICK",
+        "minute": 30,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARTÍN RODRIGUEZ, MAXIMO",
+        "minute": 40,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "RODRIGUEZ TORRES, JORGE",
+        "minute": 52,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "AMHARRAR, ILYAS",
+        "minute": 53,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "GONZÁLEZ SAAVEDRA, MIGUEL",
+      "referees": [
+        "Árbitro/a Principal GONZÁLEZ SAAVEDRA, MIGUEL"
+      ],
+      "coach_home": "MENDOZA LEON, JESUS",
+      "coach_away": "SOSA MARTIN, ORLANDO",
+      "delegates_home": {
+        "campo": "GOTERA GONZALEZ, JAIME ALBERTO",
+        "equipo": "MENDOZA LEON, JESUS"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "GONZALEZ ROGER, DAVID"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "GOTERA GONZALEZ, JAIME ALBERTO"
+        ],
+        [
+          "DEL. Equipo",
+          "MENDOZA LEON, JESUS"
+        ],
+        [
+          "Entrenador",
+          "MENDOZA LEON, JESUS"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "GONZALEZ ROGER, DAVID"
+        ],
+        [
+          "Entrenador",
+          "SOSA MARTIN, ORLANDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253214,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "20"
+    }
+  },
+  "253212": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "20",
+      "date": "16-05-2026",
+      "time": "10:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 5,
+      "away_score": 2,
+      "home_team": "35600, C.D. C",
+      "away_team": "PAJARA, CLUB ATLETICO B",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+      "city": "Puerto Del Rosario",
+      "venue_code": 263
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "LARRARTE DA SILVA, HENRY ALBERT",
+          "role": "starter",
+          "fiflp_id": 234614
+        },
+        {
+          "dorsal": 4,
+          "name": "ORIHUELA SANCHEZ, NAIM",
+          "role": "starter",
+          "fiflp_id": 227582
+        },
+        {
+          "dorsal": 5,
+          "name": "HERNANDEZ CARRASCO, PABLO",
+          "role": "starter",
+          "fiflp_id": 227594
+        },
+        {
+          "dorsal": 6,
+          "name": "VIÑA MELENDREZ, AYTHAMI",
+          "role": "starter",
+          "fiflp_id": 227513
+        },
+        {
+          "dorsal": 7,
+          "name": "HERNÁNDEZ VILAS, JAVIER",
+          "role": "starter",
+          "fiflp_id": 54733776
+        },
+        {
+          "dorsal": 11,
+          "name": "CELI GIOVINALE, MIRANDA",
+          "role": "starter",
+          "fiflp_id": 234902
+        },
+        {
+          "dorsal": 12,
+          "name": "HIDALGO BALANTA, SAMUEL",
+          "role": "starter",
+          "fiflp_id": 54735111
+        },
+        {
+          "dorsal": 2,
+          "name": "RODRIGUEZ SAAVEDRA, HUGO",
+          "role": "sub",
+          "fiflp_id": 228410
+        },
+        {
+          "dorsal": 3,
+          "name": "CHACON SOUTO, UNAI",
+          "role": "sub",
+          "fiflp_id": 227590
+        },
+        {
+          "dorsal": 9,
+          "name": "REYES MELIAN, YEDIEL DAVID",
+          "role": "sub",
+          "fiflp_id": 223024
+        },
+        {
+          "dorsal": 10,
+          "name": "TORRES VALDIVIA, GABRIEL",
+          "role": "sub",
+          "fiflp_id": 227592
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ARENCIBIA CABRERA, MATEO",
+          "role": "starter",
+          "fiflp_id": 227597
+        },
+        {
+          "dorsal": 4,
+          "name": "DEL ROSARIO CABRERA, CARLOS URIEL",
+          "role": "starter",
+          "fiflp_id": 228485
+        },
+        {
+          "dorsal": 6,
+          "name": "RODRIGUEZ MARTIN, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 54762218
+        },
+        {
+          "dorsal": 7,
+          "name": "MENDIZABAL GONZALEZ, MARTIN LANDER",
+          "role": "starter",
+          "fiflp_id": 233407
+        },
+        {
+          "dorsal": 8,
+          "name": "CABRERA HERNANDEZ, LUCAS",
+          "role": "starter",
+          "fiflp_id": 54758448
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA HERNANDEZ, ANGEL",
+          "role": "starter",
+          "fiflp_id": 54758476
+        },
+        {
+          "dorsal": 10,
+          "name": "HERNANDEZ RAMOS, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 54758280
+        },
+        {
+          "dorsal": 3,
+          "name": "CERDEÑA BETANCOR, ODONNELL",
+          "role": "sub",
+          "fiflp_id": 54929608
+        },
+        {
+          "dorsal": 5,
+          "name": "GUTIERREZ CABRERA, GARA",
+          "role": "sub",
+          "fiflp_id": 54762178
+        },
+        {
+          "dorsal": 12,
+          "name": "GIL BUENO, ALONSO",
+          "role": "sub",
+          "fiflp_id": 54765872
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "HERNANDEZ RAMOS, ADRIEL",
+        "minute": 32,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 35,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 36,
+        "goal_type": "normal",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 37,
+        "goal_type": "normal",
+        "score": [
+          3,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 49,
+        "goal_type": "normal",
+        "score": [
+          4,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 53,
+        "goal_type": "normal",
+        "score": [
+          5,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CABRERA HERNANDEZ, LUCAS",
+        "minute": 70,
+        "goal_type": "normal",
+        "score": [
+          5,
+          2
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "ESTÉVEZ RODRÍGUEZ, ADÁN",
+      "referees": [
+        "Árbitro/a Principal ESTÉVEZ RODRÍGUEZ, ADÁN"
+      ],
+      "coach_home": "MORALES GONZALEZ, ECHEDEY",
+      "coach_away": "PEREZ AVILA, JOSE MIGUEL",
+      "delegates_home": {
+        "campo": "SAAVEDRA ARMAS, CHEDEY",
+        "equipo": "MORALES GONZALEZ, ECHEDEY"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CABRERA SOTO, JORDANI ANTONIO"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "SAAVEDRA ARMAS, CHEDEY"
+        ],
+        [
+          "DEL. Equipo",
+          "MORALES GONZALEZ, ECHEDEY"
+        ],
+        [
+          "Entrenador",
+          "MORALES GONZALEZ, ECHEDEY"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CABRERA SOTO, JORDANI ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "PEREZ AVILA, JOSE MIGUEL"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253212,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "20"
+    }
+  },
+  "253211": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "20",
+      "date": "18-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 2,
+      "away_score": 3,
+      "home_team": "TETIR C.F., UNION",
+      "away_team": "CORRALEJO, C.D. B",
+      "venue": "MUNICIPAL DE TETIR",
+      "city": "Puerto Del Rosario",
+      "venue_code": 309
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "ORTELLI, MIRKO",
+          "role": "starter",
+          "fiflp_id": 233331
+        },
+        {
+          "dorsal": 2,
+          "name": "LASSO FRAGIEL, SARA",
+          "role": "starter",
+          "fiflp_id": 229433
+        },
+        {
+          "dorsal": 3,
+          "name": "PERDOMO LUPI, JOSEI",
+          "role": "starter",
+          "fiflp_id": 227494
+        },
+        {
+          "dorsal": 5,
+          "name": "MOURE LOUREIRO, LEO",
+          "role": "starter",
+          "fiflp_id": 227495
+        },
+        {
+          "dorsal": 6,
+          "name": "MARICHAL ESPINEL, HECTOR",
+          "role": "starter",
+          "fiflp_id": 227493
+        },
+        {
+          "dorsal": 9,
+          "name": "HIERRO RIVERO, AITOR",
+          "role": "starter",
+          "fiflp_id": 227490
+        },
+        {
+          "dorsal": 11,
+          "name": "RICA TABARES, PEDRO",
+          "role": "starter",
+          "fiflp_id": 230005
+        },
+        {
+          "dorsal": 7,
+          "name": "GRAJALES JORGE, DYLAN JOSUE",
+          "role": "sub",
+          "fiflp_id": 228239
+        },
+        {
+          "dorsal": 8,
+          "name": "PERDOMO APARICIO, HUGO",
+          "role": "sub",
+          "fiflp_id": 219655
+        },
+        {
+          "dorsal": 10,
+          "name": "LASSO FRAGIEL, THEO",
+          "role": "sub",
+          "fiflp_id": 229764
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "NARANJO HOLZAPFEL, AYTHAMI",
+          "role": "starter",
+          "fiflp_id": 224247
+        },
+        {
+          "dorsal": 4,
+          "name": "ORLANDI, ROMEO",
+          "role": "starter",
+          "fiflp_id": 231217
+        },
+        {
+          "dorsal": 6,
+          "name": "FERNANDEZ BLANCO, BREIXO",
+          "role": "starter",
+          "fiflp_id": 233569
+        },
+        {
+          "dorsal": 7,
+          "name": "YACHOU TAHRIOUI, AMIR",
+          "role": "starter",
+          "fiflp_id": 223935
+        },
+        {
+          "dorsal": 9,
+          "name": "PESCE, ALESSANDRO",
+          "role": "starter",
+          "fiflp_id": 54821360
+        },
+        {
+          "dorsal": 10,
+          "name": "MARCHETTI DIAZ, NICOLÁS",
+          "role": "starter",
+          "fiflp_id": 224083
+        },
+        {
+          "dorsal": 19,
+          "name": "ZUGARI KAMANJI MOHAMED, YUSSEF",
+          "role": "starter",
+          "fiflp_id": 229065
+        },
+        {
+          "dorsal": 2,
+          "name": "YACHOU EL HAMRAOUI, MOHAMED",
+          "role": "sub",
+          "fiflp_id": 223965
+        },
+        {
+          "dorsal": 5,
+          "name": "MEJIAS MONCADA, ELIAS MIGUEL",
+          "role": "sub",
+          "fiflp_id": 224986
+        },
+        {
+          "dorsal": 8,
+          "name": "BOTTERO, DAVID",
+          "role": "sub",
+          "fiflp_id": 230804
+        },
+        {
+          "dorsal": 12,
+          "name": "ALMIÑANA CHUMILLA, PABLO",
+          "role": "sub",
+          "fiflp_id": 234910
+        },
+        {
+          "dorsal": 17,
+          "name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+          "role": "sub",
+          "fiflp_id": 234251
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "YACHOU TAHRIOUI, AMIR",
+        "minute": 1,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "HIERRO RIVERO, AITOR",
+        "minute": 7,
+        "goal_type": "own",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "HIERRO RIVERO, AITOR",
+        "minute": 16,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 17,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "RICA TABARES, PEDRO",
+        "minute": 55,
+        "goal_type": "normal",
+        "score": [
+          2,
+          3
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "GONZÁLEZ RAMÍREZ, JOSÉ CRISTIAN",
+      "referees": [
+        "Árbitro/a Principal GONZÁLEZ RAMÍREZ, JOSÉ CRISTIAN"
+      ],
+      "coach_home": "DE LEON DURANTE, EULOGIO M",
+      "coach_away": "MUÑOZ RAMOS, JOSE LUIS",
+      "delegates_home": {
+        "campo": "HERRERA ESPINEL, RAUL",
+        "equipo": "CABRERA MARTIN, AGUSTIN"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MUÑOZ RAMOS, JOSE LUIS"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "HERRERA ESPINEL, RAUL"
+        ],
+        [
+          "DEL. Equipo",
+          "CABRERA MARTIN, AGUSTIN"
+        ],
+        [
+          "Entrenador",
+          "DE LEON DURANTE, EULOGIO M"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ],
+        [
+          "Entrenador",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253211,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "20"
+    }
+  },
+  "253215": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "20",
+      "date": "20-05-2026",
+      "time": "17:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 4,
+      "away_score": 16,
+      "home_team": "PEÑA DE LA AMISTAD, C.D. B",
+      "away_team": "35600, C.D. B",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+      "city": "Puerto Del Rosario",
+      "venue_code": 266
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 13,
+          "name": "GUTIERREZ TRUJILLO, ASAHEL DAVID",
+          "role": "starter",
+          "fiflp_id": 54773125
+        },
+        {
+          "dorsal": 3,
+          "name": "GARCIA DE DIEGO, IZAN",
+          "role": "starter",
+          "fiflp_id": 54822407
+        },
+        {
+          "dorsal": 7,
+          "name": "CASTELLANO CASTELLANO, NESTOR",
+          "role": "starter",
+          "fiflp_id": 231026
+        },
+        {
+          "dorsal": 9,
+          "name": "MARTIN CABRERA, NOAH",
+          "role": "starter",
+          "fiflp_id": 234550
+        },
+        {
+          "dorsal": 10,
+          "name": "FUENTES PAZ, HADIRAN",
+          "role": "starter",
+          "fiflp_id": 230345
+        },
+        {
+          "dorsal": 11,
+          "name": "IDRISSI LAARIF, RIMA",
+          "role": "starter",
+          "fiflp_id": 230508
+        },
+        {
+          "dorsal": 12,
+          "name": "MORALES BARBUDO, MANUEL PEDRO",
+          "role": "starter",
+          "fiflp_id": 54767530
+        },
+        {
+          "dorsal": 2,
+          "name": "CALERO RUIZ, AIMAR RAFAEL",
+          "role": "sub",
+          "fiflp_id": 227698
+        },
+        {
+          "dorsal": 4,
+          "name": "RODRIGUEZ JIMENEZ, DIEGO",
+          "role": "sub",
+          "fiflp_id": 228593
+        },
+        {
+          "dorsal": 6,
+          "name": "DIAZ CRESCITELLI, DIEGO PABLO",
+          "role": "sub",
+          "fiflp_id": 54700576
+        },
+        {
+          "dorsal": 8,
+          "name": "IDRISSI LAARIF, AMIN",
+          "role": "sub",
+          "fiflp_id": 228599
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "MARTIN FARIÑA, HUGO",
+          "role": "starter",
+          "fiflp_id": 227591
+        },
+        {
+          "dorsal": 2,
+          "name": "FUSELLI DE LEON, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 228394
+        },
+        {
+          "dorsal": 3,
+          "name": "PADILLA SAAVEDRA, SAULO",
+          "role": "starter",
+          "fiflp_id": 228409
+        },
+        {
+          "dorsal": 5,
+          "name": "CABRERA RAMOS, THIAGO",
+          "role": "starter",
+          "fiflp_id": 228395
+        },
+        {
+          "dorsal": 6,
+          "name": "MENDEZ ARAYA, DIEGO",
+          "role": "starter",
+          "fiflp_id": 223022
+        },
+        {
+          "dorsal": 9,
+          "name": "TABUYO MAYOR, LUCIA",
+          "role": "starter",
+          "fiflp_id": 233934
+        },
+        {
+          "dorsal": 11,
+          "name": "MACIAS TORRES, YESEY",
+          "role": "starter",
+          "fiflp_id": 223023
+        },
+        {
+          "dorsal": 4,
+          "name": "PUIG TRIF, LUCA",
+          "role": "sub",
+          "fiflp_id": 233933
+        },
+        {
+          "dorsal": 7,
+          "name": "PALOMINO CULEBRAS, ANIBAL",
+          "role": "sub",
+          "fiflp_id": 228393
+        },
+        {
+          "dorsal": 8,
+          "name": "SERNA VIAFARA, ISAAC",
+          "role": "sub",
+          "fiflp_id": 234794
+        },
+        {
+          "dorsal": 10,
+          "name": "GUAILLAS PRADOS, SOFIA",
+          "role": "sub",
+          "fiflp_id": 223020
+        },
+        {
+          "dorsal": 12,
+          "name": "BARRIOS DOMINGUEZ, ACORAN",
+          "role": "sub",
+          "fiflp_id": 224422
+        },
+        {
+          "dorsal": 13,
+          "name": "SANCHEZ VIAFARA, JHON ANDRI",
+          "role": "sub",
+          "fiflp_id": 54772896
+        },
+        {
+          "dorsal": 14,
+          "name": "MIGUEL COBREROS, MATEO",
+          "role": "sub",
+          "fiflp_id": 229336
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CASTELLANO CASTELLANO, NESTOR",
+        "minute": 1,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "FUSELLI DE LEON, ADRIEL",
+        "minute": 2,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 3,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "FUSELLI DE LEON, ADRIEL",
+        "minute": 4,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 9,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "SANCHEZ VIAFARA, JHON ANDRI",
+        "minute": 12,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PALOMINO CULEBRAS, ANIBAL",
+        "minute": 17,
+        "goal_type": "normal",
+        "score": [
+          1,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GUAILLAS PRADOS, SOFIA",
+        "minute": 18,
+        "goal_type": "normal",
+        "score": [
+          1,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DIAZ CRESCITELLI, DIEGO PABLO",
+        "minute": 21,
+        "goal_type": "normal",
+        "score": [
+          2,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PALOMINO CULEBRAS, ANIBAL",
+        "minute": 33,
+        "goal_type": "normal",
+        "score": [
+          2,
+          8
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CABRERA RAMOS, THIAGO",
+        "minute": 36,
+        "goal_type": "normal",
+        "score": [
+          2,
+          9
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "FUSELLI DE LEON, ADRIEL",
+        "minute": 38,
+        "goal_type": "own",
+        "score": [
+          3,
+          9
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CABRERA RAMOS, THIAGO",
+        "minute": 45,
+        "goal_type": "normal",
+        "score": [
+          3,
+          10
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GUAILLAS PRADOS, SOFIA",
+        "minute": 48,
+        "goal_type": "normal",
+        "score": [
+          3,
+          11
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "TABUYO MAYOR, LUCIA",
+        "minute": 49,
+        "goal_type": "normal",
+        "score": [
+          3,
+          12
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 55,
+        "goal_type": "normal",
+        "score": [
+          3,
+          13
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "IDRISSI LAARIF, AMIN",
+        "minute": 56,
+        "goal_type": "normal",
+        "score": [
+          4,
+          13
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 58,
+        "goal_type": "normal",
+        "score": [
+          4,
+          14
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 60,
+        "goal_type": "normal",
+        "score": [
+          4,
+          15
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MACIAS TORRES, YESEY",
+        "minute": 64,
+        "goal_type": "normal",
+        "score": [
+          4,
+          16
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "PÓRTELA GARCÉS, CRISTHIAN ALEXANDER",
+      "referees": [
+        "Árbitro/a Principal PÓRTELA GARCÉS, CRISTHIAN ALEXANDER"
+      ],
+      "coach_home": null,
+      "coach_away": "MACHÍN DURANTE, JUAN JESÚS",
+      "delegates_home": {
+        "campo": null,
+        "equipo": "CASTELLANO GARCIA, LUCIA"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "DAVILA PEÑA, JOSE"
+      },
+      "all_home": [
+        [
+          "DEL. Equipo",
+          "CASTELLANO GARCIA, LUCIA"
+        ],
+        [
+          "ENTRENADOR EN PRACTICAS",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "DAVILA PEÑA, JOSE"
+        ],
+        [
+          "Entrenador",
+          "MACHÍN DURANTE, JUAN JESÚS"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253215,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "20"
+    }
+  },
+  "253220": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "21",
+      "date": "21-05-2026",
+      "time": "17:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 1,
+      "away_score": 3,
+      "home_team": "HERBANIA, C.D. B",
+      "away_team": "JANDIA, U.D.",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+      "city": "Puerto Del Rosario",
+      "venue_code": 263
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 13,
+          "name": "TRUJILLO NIELFA, DAVID",
+          "role": "starter",
+          "fiflp_id": 54733790
+        },
+        {
+          "dorsal": 6,
+          "name": "FUENTES SANCHEZ, UNAI",
+          "role": "starter",
+          "fiflp_id": 222664
+        },
+        {
+          "dorsal": 8,
+          "name": "NDOMI CHA, MARK",
+          "role": "starter",
+          "fiflp_id": 234036
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ CHACON, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223139
+        },
+        {
+          "dorsal": 12,
+          "name": "BLASI, JONATHAN",
+          "role": "starter",
+          "fiflp_id": 234835
+        },
+        {
+          "dorsal": 17,
+          "name": "DOUMA FERHANI, FATIMA EZAHRA",
+          "role": "starter",
+          "fiflp_id": 229796
+        },
+        {
+          "dorsal": 23,
+          "name": "CAICEDO MORENO, THIAGO",
+          "role": "starter",
+          "fiflp_id": 229661
+        },
+        {
+          "dorsal": 1,
+          "name": "OSORIO DIAZ, DAREK",
+          "role": "sub",
+          "fiflp_id": 223982
+        },
+        {
+          "dorsal": 5,
+          "name": "VAZQUEZ CORPAS, YAGO",
+          "role": "sub",
+          "fiflp_id": 234037
+        },
+        {
+          "dorsal": 15,
+          "name": "MESA SUAREZ, VICTOR ANDRES",
+          "role": "sub",
+          "fiflp_id": 235271
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "DOMINGUEZ RAMOS, ERICK",
+          "role": "starter",
+          "fiflp_id": 227632
+        },
+        {
+          "dorsal": 2,
+          "name": "CAMOEIRAS PIÑEIRO, IZAN",
+          "role": "starter",
+          "fiflp_id": 230568
+        },
+        {
+          "dorsal": 3,
+          "name": "FALL, CHEIKH SADIBOU",
+          "role": "starter",
+          "fiflp_id": 54764864
+        },
+        {
+          "dorsal": 5,
+          "name": "ORTEGA EVORA, EIZAN",
+          "role": "starter",
+          "fiflp_id": 227431
+        },
+        {
+          "dorsal": 6,
+          "name": "CHERIF KHADMAR, HARON",
+          "role": "starter",
+          "fiflp_id": 224630
+        },
+        {
+          "dorsal": 7,
+          "name": "AGNI EL KARMOUS, MOURAD",
+          "role": "starter",
+          "fiflp_id": 234357
+        },
+        {
+          "dorsal": 15,
+          "name": "SEPULVEDA RAMIREZ, DIEGO JAVIER",
+          "role": "starter",
+          "fiflp_id": 232930
+        },
+        {
+          "dorsal": 13,
+          "name": "TORIBIO PEREZ, YAREY",
+          "role": "sub",
+          "fiflp_id": 223080
+        },
+        {
+          "dorsal": 8,
+          "name": "EL FOUA EL FOUA, AYOUB",
+          "role": "sub",
+          "fiflp_id": 234355
+        },
+        {
+          "dorsal": 9,
+          "name": "EL BAIKEM BOUJARRA, ABDELKADER",
+          "role": "sub",
+          "fiflp_id": 229554
+        },
+        {
+          "dorsal": 10,
+          "name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+          "role": "sub",
+          "fiflp_id": 227435
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "AGNI EL KARMOUS, MOURAD",
+        "minute": 14,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "EL BAIKEM BOUJARRA, ABDELKADER",
+        "minute": 24,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "FUENTES SANCHEZ, UNAI",
+        "minute": 48,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "SEPULVEDA RAMIREZ, DIEGO JAVIER",
+        "minute": 51,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "PÉREZ ARANGO, JEROME JAVIER",
+      "referees": [
+        "Árbitro/a Principal PÉREZ ARANGO, JEROME JAVIER"
+      ],
+      "coach_home": "CAMACHO RUIZ, CARLOS EDUARDO",
+      "coach_away": "MENDOZA LEON, JESUS",
+      "delegates_home": {
+        "campo": "MARI RODRIGUEZ, MARCOS",
+        "equipo": "MARI RODRIGUEZ, MARCOS"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MENDOZA LEON, JESUS"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "MARI RODRIGUEZ, MARCOS"
+        ],
+        [
+          "DEL. Equipo",
+          "MARI RODRIGUEZ, MARCOS"
+        ],
+        [
+          "Entrenador",
+          "CAMACHO RUIZ, CARLOS EDUARDO"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MENDOZA LEON, JESUS"
+        ],
+        [
+          "Entrenador",
+          "MENDOZA LEON, JESUS"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253220,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "21"
+    }
+  },
+  "253222": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "21",
+      "date": "23-05-2026",
+      "time": "09:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 6,
+      "away_score": 0,
+      "home_team": "35600, C.D. B",
+      "away_team": "TEGUINTE, C.D. B",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+      "city": "Puerto Del Rosario",
+      "venue_code": 263
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "MARTIN FARIÑA, HUGO",
+          "role": "starter",
+          "fiflp_id": 227591
+        },
+        {
+          "dorsal": 2,
+          "name": "FUSELLI DE LEON, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 228394
+        },
+        {
+          "dorsal": 4,
+          "name": "PUIG TRIF, LUCA",
+          "role": "starter",
+          "fiflp_id": 233933
+        },
+        {
+          "dorsal": 5,
+          "name": "CABRERA RAMOS, THIAGO",
+          "role": "starter",
+          "fiflp_id": 228395
+        },
+        {
+          "dorsal": 7,
+          "name": "PALOMINO CULEBRAS, ANIBAL",
+          "role": "starter",
+          "fiflp_id": 228393
+        },
+        {
+          "dorsal": 8,
+          "name": "MIGUEL COBREROS, MATEO",
+          "role": "starter",
+          "fiflp_id": 229336
+        },
+        {
+          "dorsal": 10,
+          "name": "GUAILLAS PRADOS, SOFIA",
+          "role": "starter",
+          "fiflp_id": 223020
+        },
+        {
+          "dorsal": 3,
+          "name": "PADILLA SAAVEDRA, SAULO",
+          "role": "sub",
+          "fiflp_id": 228409
+        },
+        {
+          "dorsal": 6,
+          "name": "MENDEZ ARAYA, DIEGO",
+          "role": "sub",
+          "fiflp_id": 223022
+        },
+        {
+          "dorsal": 9,
+          "name": "TABUYO MAYOR, LUCIA",
+          "role": "sub",
+          "fiflp_id": 233934
+        },
+        {
+          "dorsal": 11,
+          "name": "BARRIOS DOMINGUEZ, ACORAN",
+          "role": "sub",
+          "fiflp_id": 224422
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ELLATIFI GARZAMI, ACHRAF",
+          "role": "starter",
+          "fiflp_id": 232858
+        },
+        {
+          "dorsal": 3,
+          "name": "ELLATIFI GARZAMI, AYOUB",
+          "role": "starter",
+          "fiflp_id": 232857
+        },
+        {
+          "dorsal": 6,
+          "name": "CAMPAÑA CHAMORRO, ALBA",
+          "role": "starter",
+          "fiflp_id": 54734540
+        },
+        {
+          "dorsal": 7,
+          "name": "FLORES SANTANA, CANDELA",
+          "role": "starter",
+          "fiflp_id": 54698284
+        },
+        {
+          "dorsal": 8,
+          "name": "PETRO MARTINEZ, JERONIMO",
+          "role": "starter",
+          "fiflp_id": 54803618
+        },
+        {
+          "dorsal": 9,
+          "name": "MOSQUERA ARIAS, JARVI SAMUEL",
+          "role": "starter",
+          "fiflp_id": 54834137
+        },
+        {
+          "dorsal": 10,
+          "name": "PONGUILLO MENENDEZ, JEUDY ELOY",
+          "role": "starter",
+          "fiflp_id": 54895387
+        },
+        {
+          "dorsal": 2,
+          "name": "FLORES SANTANA, LOLA",
+          "role": "sub",
+          "fiflp_id": 234491
+        },
+        {
+          "dorsal": 4,
+          "name": "RIVERA VALLEJO, VALERY",
+          "role": "sub",
+          "fiflp_id": 54799018
+        },
+        {
+          "dorsal": 11,
+          "name": "GUACHO MOROCHO, KEYLA ANAHI",
+          "role": "sub",
+          "fiflp_id": 54716875
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "BARRIOS DOMINGUEZ, ACORAN",
+        "minute": 20,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MIGUEL COBREROS, MATEO",
+        "minute": 25,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TABUYO MAYOR, LUCIA",
+        "minute": 37,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CABRERA RAMOS, THIAGO",
+        "minute": 47,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PALOMINO CULEBRAS, ANIBAL",
+        "minute": 50,
+        "goal_type": "normal",
+        "score": [
+          5,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TABUYO MAYOR, LUCIA",
+        "minute": 68,
+        "goal_type": "normal",
+        "score": [
+          6,
+          0
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MORALES DUARTE, YOEL",
+      "referees": [
+        "Árbitro/a Principal MORALES DUARTE, YOEL"
+      ],
+      "coach_home": "MACHÍN DURANTE, JUAN JESÚS",
+      "coach_away": "GARCIA PERDOMO, ANDRES",
+      "delegates_home": {
+        "campo": "DAVILA PEÑA, JOSE",
+        "equipo": "DAVILA PEÑA, JOSE"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "GONZALEZ BETANCOR, JOSE ANTONIO"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "DAVILA PEÑA, JOSE"
+        ],
+        [
+          "DEL. Equipo",
+          "DAVILA PEÑA, JOSE"
+        ],
+        [
+          "Entrenador",
+          "MACHÍN DURANTE, JUAN JESÚS"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "GONZALEZ BETANCOR, JOSE ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "GARCIA PERDOMO, ANDRES"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253222,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "21"
+    }
+  },
+  "253218": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "21",
+      "date": "23-05-2026",
+      "time": "12:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 10,
+      "away_score": 0,
+      "home_team": "CORRALEJO, C.D. B",
+      "away_team": "35600, C.D. C",
+      "venue": "JONATHAN SESMA F8",
+      "city": "Oliva (La)",
+      "venue_code": 275
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "NARANJO HOLZAPFEL, AYTHAMI",
+          "role": "starter",
+          "fiflp_id": 224247
+        },
+        {
+          "dorsal": 3,
+          "name": "GALLUCCIO, AARON",
+          "role": "starter",
+          "fiflp_id": 220270
+        },
+        {
+          "dorsal": 4,
+          "name": "ORLANDI, ROMEO",
+          "role": "starter",
+          "fiflp_id": 231217
+        },
+        {
+          "dorsal": 5,
+          "name": "MEJIAS MONCADA, ELIAS MIGUEL",
+          "role": "starter",
+          "fiflp_id": 224986
+        },
+        {
+          "dorsal": 6,
+          "name": "FERNANDEZ BLANCO, BREIXO",
+          "role": "starter",
+          "fiflp_id": 233569
+        },
+        {
+          "dorsal": 8,
+          "name": "BOTTERO, DAVID",
+          "role": "starter",
+          "fiflp_id": 230804
+        },
+        {
+          "dorsal": 10,
+          "name": "MARCHETTI DIAZ, NICOLÁS",
+          "role": "starter",
+          "fiflp_id": 224083
+        },
+        {
+          "dorsal": 2,
+          "name": "YACHOU EL HAMRAOUI, MOHAMED",
+          "role": "sub",
+          "fiflp_id": 223965
+        },
+        {
+          "dorsal": 7,
+          "name": "YACHOU TAHRIOUI, AMIR",
+          "role": "sub",
+          "fiflp_id": 223935
+        },
+        {
+          "dorsal": 9,
+          "name": "PESCE, ALESSANDRO",
+          "role": "sub",
+          "fiflp_id": 54821360
+        },
+        {
+          "dorsal": 12,
+          "name": "ALMIÑANA CHUMILLA, PABLO",
+          "role": "sub",
+          "fiflp_id": 234910
+        },
+        {
+          "dorsal": 17,
+          "name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+          "role": "sub",
+          "fiflp_id": 234251
+        },
+        {
+          "dorsal": 19,
+          "name": "ZUGARI KAMANJI MOHAMED, YUSSEF",
+          "role": "sub",
+          "fiflp_id": 229065
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "CHACON SOUTO, UNAI",
+          "role": "starter",
+          "fiflp_id": 227590
+        },
+        {
+          "dorsal": 4,
+          "name": "UZQUIANO DORTA, IKER",
+          "role": "starter",
+          "fiflp_id": 229320
+        },
+        {
+          "dorsal": 5,
+          "name": "HERNANDEZ CARRASCO, PABLO",
+          "role": "starter",
+          "fiflp_id": 227594
+        },
+        {
+          "dorsal": 7,
+          "name": "TORRES VALDIVIA, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 227592
+        },
+        {
+          "dorsal": 8,
+          "name": "DOMINGUEZ RODRIGUEZ, NEIZAN",
+          "role": "starter",
+          "fiflp_id": 228681
+        },
+        {
+          "dorsal": 9,
+          "name": "REYES MELIAN, YEDIEL DAVID",
+          "role": "starter",
+          "fiflp_id": 223024
+        },
+        {
+          "dorsal": 10,
+          "name": "BETANCOR PADRON, NESTOR",
+          "role": "starter",
+          "fiflp_id": 228588
+        },
+        {
+          "dorsal": 3,
+          "name": "ORIHUELA SANCHEZ, NAIM",
+          "role": "sub",
+          "fiflp_id": 227582
+        },
+        {
+          "dorsal": 6,
+          "name": "VIÑA MELENDREZ, AYTHAMI",
+          "role": "sub",
+          "fiflp_id": 227513
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNÁNDEZ VILAS, JAVIER",
+          "role": "sub",
+          "fiflp_id": 54733776
+        },
+        {
+          "dorsal": 12,
+          "name": "HIDALGO BALANTA, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54735111
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 6,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "FERNANDEZ BLANCO, BREIXO",
+        "minute": 8,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PESCE, ALESSANDRO",
+        "minute": 14,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ZUGARI KAMANJI MOHAMED, YUSSEF",
+        "minute": 18,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PESCE, ALESSANDRO",
+        "minute": 22,
+        "goal_type": "normal",
+        "score": [
+          5,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+        "minute": 25,
+        "goal_type": "normal",
+        "score": [
+          6,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MEJIAS MONCADA, ELIAS MIGUEL",
+        "minute": 31,
+        "goal_type": "normal",
+        "score": [
+          7,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 33,
+        "goal_type": "normal",
+        "score": [
+          8,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "YACHOU TAHRIOUI, AMIR",
+        "minute": 43,
+        "goal_type": "normal",
+        "score": [
+          9,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "PESCE, ALESSANDRO",
+        "minute": 48,
+        "goal_type": "normal",
+        "score": [
+          10,
+          0
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "CASAÑAS RODRÍGUEZ, ALEJANDRO",
+      "referees": [
+        "Árbitro/a Principal CASAÑAS RODRÍGUEZ, ALEJANDRO"
+      ],
+      "coach_home": "MUÑOZ RAMOS, JOSE LUIS",
+      "coach_away": "MORALES GONZALEZ, ECHEDEY",
+      "delegates_home": {
+        "campo": "NARANJO RODRIGUEZ, DAVID",
+        "equipo": "MUÑOZ RAMOS, JOSE LUIS"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MORALES GONZALEZ, ECHEDEY"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "NARANJO RODRIGUEZ, DAVID"
+        ],
+        [
+          "DEL. Equipo",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ],
+        [
+          "Entrenador",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MORALES GONZALEZ, ECHEDEY"
+        ],
+        [
+          "Entrenador",
+          "MORALES GONZALEZ, ECHEDEY"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253218,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "21"
+    }
+  },
+  "253219": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "21",
+      "date": "25-05-2026",
+      "time": "19:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 5,
+      "away_score": 10,
+      "home_team": "PAJARA, CLUB ATLETICO B",
+      "away_team": "COTILLO, C.D. EL",
+      "venue": "MUNICIPAL DE PÁJARA",
+      "city": "Pájara",
+      "venue_code": 300
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 13,
+          "name": "ARENCIBIA CABRERA, MATEO",
+          "role": "starter",
+          "fiflp_id": 227597
+        },
+        {
+          "dorsal": 4,
+          "name": "DEL ROSARIO CABRERA, CARLOS URIEL",
+          "role": "starter",
+          "fiflp_id": 228485
+        },
+        {
+          "dorsal": 6,
+          "name": "RODRIGUEZ MARTIN, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 54762218
+        },
+        {
+          "dorsal": 7,
+          "name": "MENDIZABAL GONZALEZ, MARTIN LANDER",
+          "role": "starter",
+          "fiflp_id": 233407
+        },
+        {
+          "dorsal": 8,
+          "name": "CABRERA HERNANDEZ, LUCAS",
+          "role": "starter",
+          "fiflp_id": 54758448
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA HERNANDEZ, ANGEL",
+          "role": "starter",
+          "fiflp_id": 54758476
+        },
+        {
+          "dorsal": 10,
+          "name": "HERNANDEZ RAMOS, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 54758280
+        },
+        {
+          "dorsal": 2,
+          "name": "GIL BUENO, ALONSO",
+          "role": "sub",
+          "fiflp_id": 54765872
+        },
+        {
+          "dorsal": 3,
+          "name": "CERDEÑA BETANCOR, ODONNELL",
+          "role": "sub",
+          "fiflp_id": 54929608
+        },
+        {
+          "dorsal": 5,
+          "name": "GUTIERREZ CABRERA, GARA",
+          "role": "sub",
+          "fiflp_id": 54762178
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ CEDRES, DAYARIS",
+          "role": "sub",
+          "fiflp_id": 223767
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "LUZARDO RODRIGUEZ, DANIEL",
+          "role": "starter",
+          "fiflp_id": 224065
+        },
+        {
+          "dorsal": 2,
+          "name": "VIERA RIGHETTO, YERAY",
+          "role": "starter",
+          "fiflp_id": 54789079
+        },
+        {
+          "dorsal": 3,
+          "name": "SCALABRIN, EDOARDO",
+          "role": "starter",
+          "fiflp_id": 236131
+        },
+        {
+          "dorsal": 4,
+          "name": "MARTINEZ SOLER, DIDAC",
+          "role": "starter",
+          "fiflp_id": 224062
+        },
+        {
+          "dorsal": 5,
+          "name": "LEWIS LOPEZ CHICHERI, OLIVER",
+          "role": "starter",
+          "fiflp_id": 224064
+        },
+        {
+          "dorsal": 6,
+          "name": "CABRERA GUTIERREZ, MARTIN",
+          "role": "starter",
+          "fiflp_id": 236226
+        },
+        {
+          "dorsal": 8,
+          "name": "MUSSCHOOT, MARLON",
+          "role": "starter",
+          "fiflp_id": 235933
+        },
+        {
+          "dorsal": 7,
+          "name": "GARATTONI KOSTIC, KALIM VUK",
+          "role": "sub",
+          "fiflp_id": 236247
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARTINEZ SOLER, DIDAC",
+        "minute": 4,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARTINEZ SOLER, DIDAC",
+        "minute": 10,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 17,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "HERNANDEZ RAMOS, ADRIEL",
+        "minute": 21,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CABRERA HERNANDEZ, LUCAS",
+        "minute": 22,
+        "goal_type": "normal",
+        "score": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CABRERA HERNANDEZ, LUCAS",
+        "minute": 23,
+        "goal_type": "normal",
+        "score": [
+          3,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CABRERA GUTIERREZ, MARTIN",
+        "minute": 24,
+        "goal_type": "normal",
+        "score": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARTINEZ SOLER, DIDAC",
+        "minute": 34,
+        "goal_type": "normal",
+        "score": [
+          3,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "HERNANDEZ RAMOS, ADRIEL",
+        "minute": 43,
+        "goal_type": "normal",
+        "score": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 56,
+        "goal_type": "normal",
+        "score": [
+          4,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 59,
+        "goal_type": "normal",
+        "score": [
+          4,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "HERNANDEZ RAMOS, ADRIEL",
+        "minute": 61,
+        "goal_type": "normal",
+        "score": [
+          5,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARTINEZ SOLER, DIDAC",
+        "minute": 62,
+        "goal_type": "normal",
+        "score": [
+          5,
+          8
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GARATTONI KOSTIC, KALIM VUK",
+        "minute": 67,
+        "goal_type": "normal",
+        "score": [
+          5,
+          9
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "LEWIS LOPEZ CHICHERI, OLIVER",
+        "minute": 69,
+        "goal_type": "normal",
+        "score": [
+          5,
+          10
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "CASTILLO QUINTERO, CRISTHIAN MAURICIO",
+      "referees": [
+        "Árbitro/a Principal CASTILLO QUINTERO, CRISTHIAN MAURICIO"
+      ],
+      "coach_home": "PEREZ AVILA, JOSE MIGUEL",
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "CABRERA PEREZ, JULIAN JOSE",
+        "equipo": "CABRERA SOTO, JORDANI ANTONIO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "DE LEON RICO, BESAY ANDRES"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CABRERA PEREZ, JULIAN JOSE"
+        ],
+        [
+          "DEL. Equipo",
+          "CABRERA SOTO, JORDANI ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "PEREZ AVILA, JOSE MIGUEL"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "DE LEON RICO, BESAY ANDRES"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253219,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "21"
+    }
+  },
+  "253221": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "21",
+      "date": "26-05-2026",
+      "time": "18:30",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 9,
+      "away_score": 0,
+      "home_team": "BREÑAMEN, C.D. A",
+      "away_team": "PEÑA DE LA AMISTAD, C.D. B",
+      "venue": "MUNICIPAL DE LAS PLAYITAS",
+      "city": "Tuineje",
+      "venue_code": 291
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "AMAYA VILLEGAS, LUCIANA",
+          "role": "starter",
+          "fiflp_id": 233149
+        },
+        {
+          "dorsal": 2,
+          "name": "QUINTANA GALLEGO, JOSEPH",
+          "role": "starter",
+          "fiflp_id": 225164
+        },
+        {
+          "dorsal": 5,
+          "name": "SAAVEDRA SOLIÑO, NESTOR",
+          "role": "starter",
+          "fiflp_id": 220106
+        },
+        {
+          "dorsal": 6,
+          "name": "ALEMAN JORGE, PABLO LUIS",
+          "role": "starter",
+          "fiflp_id": 229473
+        },
+        {
+          "dorsal": 7,
+          "name": "HERNANDEZ FALCON, JUAN",
+          "role": "starter",
+          "fiflp_id": 229708
+        },
+        {
+          "dorsal": 9,
+          "name": "TORRES RODRIGUEZ, EDER",
+          "role": "starter",
+          "fiflp_id": 226836
+        },
+        {
+          "dorsal": 10,
+          "name": "AMHARRAR, ILYAS",
+          "role": "starter",
+          "fiflp_id": 225385
+        },
+        {
+          "dorsal": 13,
+          "name": "SANTANA TEZE, EMMA MIYASE",
+          "role": "sub",
+          "fiflp_id": 232970
+        },
+        {
+          "dorsal": 3,
+          "name": "MARTÍN RODRIGUEZ, MAXIMO",
+          "role": "sub",
+          "fiflp_id": 54730528
+        },
+        {
+          "dorsal": 4,
+          "name": "CABRERA CABRERA, ADRIAN",
+          "role": "sub",
+          "fiflp_id": 223237
+        },
+        {
+          "dorsal": 8,
+          "name": "VERA ESLAVA, SANTIAGO",
+          "role": "sub",
+          "fiflp_id": 225067
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 13,
+          "name": "GUTIERREZ TRUJILLO, ASAHEL DAVID",
+          "role": "starter",
+          "fiflp_id": 54773125
+        },
+        {
+          "dorsal": 2,
+          "name": "CALERO RUIZ, AIMAR RAFAEL",
+          "role": "starter",
+          "fiflp_id": 227698
+        },
+        {
+          "dorsal": 3,
+          "name": "GARCIA DE DIEGO, IZAN",
+          "role": "starter",
+          "fiflp_id": 54822407
+        },
+        {
+          "dorsal": 6,
+          "name": "AMAYA, YEIKO CONSTANTIN",
+          "role": "starter",
+          "fiflp_id": 54759695
+        },
+        {
+          "dorsal": 9,
+          "name": "VERGARA GUIRIGAY, ROMAN JESUS",
+          "role": "starter",
+          "fiflp_id": 54575177
+        },
+        {
+          "dorsal": 11,
+          "name": "IDRISSI LAARIF, RIMA",
+          "role": "starter",
+          "fiflp_id": 230508
+        },
+        {
+          "dorsal": 12,
+          "name": "MORALES BARBUDO, MANUEL PEDRO",
+          "role": "starter",
+          "fiflp_id": 54767530
+        },
+        {
+          "dorsal": 4,
+          "name": "IDRISSI LAARIF, AMIN",
+          "role": "sub",
+          "fiflp_id": 228599
+        },
+        {
+          "dorsal": 5,
+          "name": "DIAZ CRESCITELLI, DIEGO PABLO",
+          "role": "sub",
+          "fiflp_id": 54700576
+        },
+        {
+          "dorsal": 7,
+          "name": "CASTELLANO CASTELLANO, NESTOR",
+          "role": "sub",
+          "fiflp_id": 231026
+        },
+        {
+          "dorsal": 10,
+          "name": "FUENTES PAZ, HADIRAN",
+          "role": "sub",
+          "fiflp_id": 230345
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 18,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "VERA ESLAVA, SANTIAGO",
+        "minute": 27,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CABRERA CABRERA, ADRIAN",
+        "minute": 37,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MARTÍN RODRIGUEZ, MAXIMO",
+        "minute": 44,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 48,
+        "goal_type": "normal",
+        "score": [
+          5,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "AMHARRAR, ILYAS",
+        "minute": 56,
+        "goal_type": "normal",
+        "score": [
+          6,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 58,
+        "goal_type": "normal",
+        "score": [
+          7,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 75,
+        "goal_type": "normal",
+        "score": [
+          8,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "VERA ESLAVA, SANTIAGO",
+        "minute": 76,
+        "goal_type": "normal",
+        "score": [
+          9,
+          0
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "GONZÁLEZ SAAVEDRA, MIGUEL",
+      "referees": [
+        "Árbitro/a Principal GONZÁLEZ SAAVEDRA, MIGUEL"
+      ],
+      "coach_home": "SOSA MARTIN, ORLANDO",
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "GONZALEZ ROGER, DAVID",
+        "equipo": "SOSA MARTIN, ORLANDO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CASTELLANO GARCIA, LUCIA"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "GONZALEZ ROGER, DAVID"
+        ],
+        [
+          "DEL. Equipo",
+          "SOSA MARTIN, ORLANDO"
+        ],
+        [
+          "Entrenador",
+          "SOSA MARTIN, ORLANDO"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CASTELLANO GARCIA, LUCIA"
+        ],
+        [
+          "ENTRENADOR EN PRACTICAS",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253221,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "21"
+    }
+  },
+  "253223": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "22",
+      "date": "29-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 6,
+      "away_score": 2,
+      "home_team": "35600, C.D. C",
+      "away_team": "TETIR C.F., UNION",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+      "city": "Puerto Del Rosario",
+      "venue_code": 263
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 13,
+          "name": "LARRARTE DA SILVA, HENRY ALBERT",
+          "role": "starter",
+          "fiflp_id": 234614
+        },
+        {
+          "dorsal": 3,
+          "name": "OVIEDO RELAÑO, JOSE MANUEL",
+          "role": "starter",
+          "fiflp_id": 230266
+        },
+        {
+          "dorsal": 5,
+          "name": "HERNANDEZ CARRASCO, PABLO",
+          "role": "starter",
+          "fiflp_id": 227594
+        },
+        {
+          "dorsal": 6,
+          "name": "VIÑA MELENDREZ, AYTHAMI",
+          "role": "starter",
+          "fiflp_id": 227513
+        },
+        {
+          "dorsal": 7,
+          "name": "MUCH VERA, BILAL",
+          "role": "starter",
+          "fiflp_id": 227595
+        },
+        {
+          "dorsal": 9,
+          "name": "REYES MELIAN, YEDIEL DAVID",
+          "role": "starter",
+          "fiflp_id": 223024
+        },
+        {
+          "dorsal": 10,
+          "name": "DOMINGUEZ RODRIGUEZ, NEIZAN",
+          "role": "starter",
+          "fiflp_id": 228681
+        },
+        {
+          "dorsal": 2,
+          "name": "ORIHUELA SANCHEZ, NAIM",
+          "role": "sub",
+          "fiflp_id": 227582
+        },
+        {
+          "dorsal": 8,
+          "name": "CHACON SOUTO, UNAI",
+          "role": "sub",
+          "fiflp_id": 227590
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNÁNDEZ VILAS, JAVIER",
+          "role": "sub",
+          "fiflp_id": 54733776
+        },
+        {
+          "dorsal": 12,
+          "name": "HIDALGO BALANTA, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54735111
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ORTELLI, MIRKO",
+          "role": "starter",
+          "fiflp_id": 233331
+        },
+        {
+          "dorsal": 4,
+          "name": "MOURE LOUREIRO, LEO",
+          "role": "starter",
+          "fiflp_id": 227495
+        },
+        {
+          "dorsal": 5,
+          "name": "MARICHAL ESPINEL, HECTOR",
+          "role": "starter",
+          "fiflp_id": 227493
+        },
+        {
+          "dorsal": 7,
+          "name": "GRAJALES JORGE, DYLAN JOSUE",
+          "role": "starter",
+          "fiflp_id": 228239
+        },
+        {
+          "dorsal": 8,
+          "name": "PERDOMO APARICIO, HUGO",
+          "role": "starter",
+          "fiflp_id": 219655
+        },
+        {
+          "dorsal": 9,
+          "name": "RAMOS REINA, LAIA",
+          "role": "starter",
+          "fiflp_id": 221366
+        },
+        {
+          "dorsal": 10,
+          "name": "MORALES RODRIGUEZ, ADAY",
+          "role": "starter",
+          "fiflp_id": 227273
+        },
+        {
+          "dorsal": 2,
+          "name": "LASSO FRAGIEL, SARA",
+          "role": "sub",
+          "fiflp_id": 229433
+        },
+        {
+          "dorsal": 3,
+          "name": "PERDOMO LUPI, JOSEI",
+          "role": "sub",
+          "fiflp_id": 227494
+        },
+        {
+          "dorsal": 6,
+          "name": "LASSO FRAGIEL, THEO",
+          "role": "sub",
+          "fiflp_id": 229764
+        },
+        {
+          "dorsal": 11,
+          "name": "RICA TABARES, PEDRO",
+          "role": "sub",
+          "fiflp_id": 230005
+        },
+        {
+          "dorsal": 12,
+          "name": "MORERA VERA, YEREDEY",
+          "role": "sub",
+          "fiflp_id": 227327
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MUCH VERA, BILAL",
+        "minute": 15,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 17,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DOMINGUEZ RODRIGUEZ, NEIZAN",
+        "minute": 28,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 49,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARICHAL ESPINEL, HECTOR",
+        "minute": 53,
+        "goal_type": "normal",
+        "score": [
+          4,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 55,
+        "goal_type": "normal",
+        "score": [
+          5,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "REYES MELIAN, YEDIEL DAVID",
+        "minute": 60,
+        "goal_type": "normal",
+        "score": [
+          6,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARICHAL ESPINEL, HECTOR",
+        "minute": 68,
+        "goal_type": "normal",
+        "score": [
+          6,
+          2
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "PÓRTELA GARCÉS, CRISTHIAN ALEXANDER",
+      "referees": [
+        "Árbitro/a Principal PÓRTELA GARCÉS, CRISTHIAN ALEXANDER"
+      ],
+      "coach_home": "MORALES GONZALEZ, ECHEDEY",
+      "coach_away": "DE LEON DURANTE, EULOGIO M",
+      "delegates_home": {
+        "campo": "SAAVEDRA ARMAS, CHEDEY",
+        "equipo": "MORALES GONZALEZ, ECHEDEY"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "DE LEON DURANTE, EULOGIO M"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "SAAVEDRA ARMAS, CHEDEY"
+        ],
+        [
+          "DEL. Equipo",
+          "MORALES GONZALEZ, ECHEDEY"
+        ],
+        [
+          "Entrenador",
+          "MORALES GONZALEZ, ECHEDEY"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "DE LEON DURANTE, EULOGIO M"
+        ],
+        [
+          "Entrenador",
+          "DE LEON DURANTE, EULOGIO M"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253223,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "22"
+    }
+  },
+  "253224": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "22",
+      "date": "29-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 3,
+      "away_score": 15,
+      "home_team": "COTILLO, C.D. EL",
+      "away_team": "CORRALEJO, C.D. B",
+      "venue": "MUNICIPAL COTILLO",
+      "city": "Oliva (La)",
+      "venue_code": 269
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "LUZARDO RODRIGUEZ, DANIEL",
+          "role": "starter",
+          "fiflp_id": 224065
+        },
+        {
+          "dorsal": 2,
+          "name": "VIERA RIGHETTO, YERAY",
+          "role": "starter",
+          "fiflp_id": 54789079
+        },
+        {
+          "dorsal": 3,
+          "name": "SCALABRIN, EDOARDO",
+          "role": "starter",
+          "fiflp_id": 236131
+        },
+        {
+          "dorsal": 4,
+          "name": "MARTINEZ SOLER, DIDAC",
+          "role": "starter",
+          "fiflp_id": 224062
+        },
+        {
+          "dorsal": 5,
+          "name": "LEWIS LOPEZ CHICHERI, OLIVER",
+          "role": "starter",
+          "fiflp_id": 224064
+        },
+        {
+          "dorsal": 8,
+          "name": "MUSSCHOOT, MARLON",
+          "role": "starter",
+          "fiflp_id": 235933
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA GUTIERREZ, MARTIN",
+          "role": "starter",
+          "fiflp_id": 236226
+        },
+        {
+          "dorsal": 6,
+          "name": "MICCOLIS, NICOLA",
+          "role": "sub",
+          "fiflp_id": 54791533
+        },
+        {
+          "dorsal": 7,
+          "name": "GARATTONI KOSTIC, KALIM VUK",
+          "role": "sub",
+          "fiflp_id": 236247
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "NARANJO HOLZAPFEL, AYTHAMI",
+          "role": "starter",
+          "fiflp_id": 224247
+        },
+        {
+          "dorsal": 3,
+          "name": "GALLUCCIO, AARON",
+          "role": "starter",
+          "fiflp_id": 220270
+        },
+        {
+          "dorsal": 4,
+          "name": "ORLANDI, ROMEO",
+          "role": "starter",
+          "fiflp_id": 231217
+        },
+        {
+          "dorsal": 5,
+          "name": "MEJIAS MONCADA, ELIAS MIGUEL",
+          "role": "starter",
+          "fiflp_id": 224986
+        },
+        {
+          "dorsal": 6,
+          "name": "FERNANDEZ BLANCO, BREIXO",
+          "role": "starter",
+          "fiflp_id": 233569
+        },
+        {
+          "dorsal": 8,
+          "name": "BOTTERO, DAVID",
+          "role": "starter",
+          "fiflp_id": 230804
+        },
+        {
+          "dorsal": 10,
+          "name": "MARCHETTI DIAZ, NICOLÁS",
+          "role": "starter",
+          "fiflp_id": 224083
+        },
+        {
+          "dorsal": 2,
+          "name": "YACHOU EL HAMRAOUI, MOHAMED",
+          "role": "sub",
+          "fiflp_id": 223965
+        },
+        {
+          "dorsal": 7,
+          "name": "YACHOU TAHRIOUI, AMIR",
+          "role": "sub",
+          "fiflp_id": 223935
+        },
+        {
+          "dorsal": 9,
+          "name": "PESCE, ALESSANDRO",
+          "role": "sub",
+          "fiflp_id": 54821360
+        },
+        {
+          "dorsal": 12,
+          "name": "ALMIÑANA CHUMILLA, PABLO",
+          "role": "sub",
+          "fiflp_id": 234910
+        },
+        {
+          "dorsal": 17,
+          "name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+          "role": "sub",
+          "fiflp_id": 234251
+        },
+        {
+          "dorsal": 19,
+          "name": "ZUGARI KAMANJI MOHAMED, YUSSEF",
+          "role": "sub",
+          "fiflp_id": 229065
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MEJIAS MONCADA, ELIAS MIGUEL",
+        "minute": 2,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 11,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MEJIAS MONCADA, ELIAS MIGUEL",
+        "minute": 15,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MICCOLIS, NICOLA",
+        "minute": 20,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+        "minute": 23,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ZUGARI KAMANJI MOHAMED, YUSSEF",
+        "minute": 27,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 32,
+        "goal_type": "normal",
+        "score": [
+          1,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PESCE, ALESSANDRO",
+        "minute": 36,
+        "goal_type": "normal",
+        "score": [
+          1,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GALLUCCIO, AARON",
+        "minute": 39,
+        "goal_type": "normal",
+        "score": [
+          1,
+          8
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "LEWIS LOPEZ CHICHERI, OLIVER",
+        "minute": 41,
+        "goal_type": "normal",
+        "score": [
+          2,
+          8
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "YACHOU TAHRIOUI, AMIR",
+        "minute": 45,
+        "goal_type": "normal",
+        "score": [
+          2,
+          9
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "YACHOU TAHRIOUI, AMIR",
+        "minute": 48,
+        "goal_type": "normal",
+        "score": [
+          2,
+          10
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "PESCE, ALESSANDRO",
+        "minute": 49,
+        "goal_type": "normal",
+        "score": [
+          2,
+          11
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "VELAZQUEZ HOLLINGSWORTH, DYLAN MARK",
+        "minute": 55,
+        "goal_type": "normal",
+        "score": [
+          2,
+          12
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 57,
+        "goal_type": "normal",
+        "score": [
+          2,
+          13
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ORLANDI, ROMEO",
+        "minute": 65,
+        "goal_type": "normal",
+        "score": [
+          2,
+          14
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MARCHETTI DIAZ, NICOLÁS",
+        "minute": 67,
+        "goal_type": "normal",
+        "score": [
+          2,
+          15
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "SCALABRIN, EDOARDO",
+        "minute": 69,
+        "goal_type": "normal",
+        "score": [
+          3,
+          15
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "DÍAZ POTENTE, JOSE",
+      "referees": [
+        "Árbitro/a Principal DÍAZ POTENTE, JOSE"
+      ],
+      "coach_home": null,
+      "coach_away": "MUÑOZ RAMOS, JOSE LUIS",
+      "delegates_home": {
+        "campo": "LUZARDO OLIVERO, ALEXI MANUEL",
+        "equipo": "DE LEON RICO, BESAY ANDRES"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MUÑOZ RAMOS, JOSE LUIS"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "LUZARDO OLIVERO, ALEXI MANUEL"
+        ],
+        [
+          "DEL. Equipo",
+          "DE LEON RICO, BESAY ANDRES"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ],
+        [
+          "Entrenador",
+          "MUÑOZ RAMOS, JOSE LUIS"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253224,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "22"
+    }
+  },
+  "253226": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "22",
+      "date": "29-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 6,
+      "away_score": 6,
+      "home_team": "PEÑA DE LA AMISTAD, C.D. B",
+      "away_team": "HERBANIA, C.D. B",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+      "city": "Puerto Del Rosario",
+      "venue_code": 266
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 13,
+          "name": "GUTIERREZ TRUJILLO, ASAHEL DAVID",
+          "role": "starter",
+          "fiflp_id": 54773125
+        },
+        {
+          "dorsal": 2,
+          "name": "BENJAMIN DENIZ, ANDREA DEL VALLE",
+          "role": "starter",
+          "fiflp_id": 230651
+        },
+        {
+          "dorsal": 3,
+          "name": "GARCIA DE DIEGO, IZAN",
+          "role": "starter",
+          "fiflp_id": 54822407
+        },
+        {
+          "dorsal": 6,
+          "name": "CALERO RUIZ, AIMAR RAFAEL",
+          "role": "starter",
+          "fiflp_id": 227698
+        },
+        {
+          "dorsal": 9,
+          "name": "VERGARA GUIRIGAY, ROMAN JESUS",
+          "role": "starter",
+          "fiflp_id": 54575177
+        },
+        {
+          "dorsal": 11,
+          "name": "IDRISSI LAARIF, RIMA",
+          "role": "starter",
+          "fiflp_id": 230508
+        },
+        {
+          "dorsal": 12,
+          "name": "MORALES BARBUDO, MANUEL PEDRO",
+          "role": "starter",
+          "fiflp_id": 54767530
+        },
+        {
+          "dorsal": 4,
+          "name": "IDRISSI LAARIF, AMIN",
+          "role": "sub",
+          "fiflp_id": 228599
+        },
+        {
+          "dorsal": 5,
+          "name": "MARTIN CABRERA, NOAH",
+          "role": "sub",
+          "fiflp_id": 234550
+        },
+        {
+          "dorsal": 7,
+          "name": "CASTELLANO CASTELLANO, NESTOR",
+          "role": "sub",
+          "fiflp_id": 231026
+        },
+        {
+          "dorsal": 10,
+          "name": "FUENTES PAZ, HADIRAN",
+          "role": "sub",
+          "fiflp_id": 230345
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "OSORIO DIAZ, DAREK",
+          "role": "starter",
+          "fiflp_id": 223982
+        },
+        {
+          "dorsal": 3,
+          "name": "ALVAREZ DOMINGUEZ, DIEGO YERAY",
+          "role": "starter",
+          "fiflp_id": 234038
+        },
+        {
+          "dorsal": 6,
+          "name": "FUENTES SANCHEZ, UNAI",
+          "role": "starter",
+          "fiflp_id": 222664
+        },
+        {
+          "dorsal": 8,
+          "name": "NDOMI CHA, MARK",
+          "role": "starter",
+          "fiflp_id": 234036
+        },
+        {
+          "dorsal": 9,
+          "name": "MBAYE LO, MUHAMAD RASUL",
+          "role": "starter",
+          "fiflp_id": 230035
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ CHACON, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223139
+        },
+        {
+          "dorsal": 12,
+          "name": "BLASI, JONATHAN",
+          "role": "starter",
+          "fiflp_id": 234835
+        },
+        {
+          "dorsal": 13,
+          "name": "TRUJILLO NIELFA, DAVID",
+          "role": "sub",
+          "fiflp_id": 54733790
+        },
+        {
+          "dorsal": 5,
+          "name": "VAZQUEZ CORPAS, YAGO",
+          "role": "sub",
+          "fiflp_id": 234037
+        },
+        {
+          "dorsal": 14,
+          "name": "CAICEDO MORENO, THIAGO",
+          "role": "sub",
+          "fiflp_id": 229661
+        },
+        {
+          "dorsal": 16,
+          "name": "BOULGREG HERNANDEZ, GELBRANDO JALID",
+          "role": "sub",
+          "fiflp_id": 229488
+        },
+        {
+          "dorsal": 17,
+          "name": "DOUMA FERHANI, FATIMA EZAHRA",
+          "role": "sub",
+          "fiflp_id": 229796
+        },
+        {
+          "dorsal": 23,
+          "name": "CASINI, ILDEBRANDO",
+          "role": "sub",
+          "fiflp_id": 54750653
+        },
+        {
+          "dorsal": 24,
+          "name": "CRUZ DO NASCIMENTO, SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54651898
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DOUMA FERHANI, FATIMA EZAHRA",
+        "minute": 21,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "GARCIA DE DIEGO, IZAN",
+        "minute": 29,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "GARCIA DE DIEGO, IZAN",
+        "minute": 30,
+        "goal_type": "normal",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CRUZ DO NASCIMENTO, SAMUEL",
+        "minute": 31,
+        "goal_type": "normal",
+        "score": [
+          2,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "BOULGREG HERNANDEZ, GELBRANDO JALID",
+        "minute": 35,
+        "goal_type": "normal",
+        "score": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "NDOMI CHA, MARK",
+        "minute": 42,
+        "goal_type": "normal",
+        "score": [
+          2,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CASTELLANO CASTELLANO, NESTOR",
+        "minute": 45,
+        "goal_type": "normal",
+        "score": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CASTELLANO CASTELLANO, NESTOR",
+        "minute": 56,
+        "goal_type": "normal",
+        "score": [
+          4,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CASTELLANO CASTELLANO, NESTOR",
+        "minute": 58,
+        "goal_type": "normal",
+        "score": [
+          5,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CRUZ DO NASCIMENTO, SAMUEL",
+        "minute": 60,
+        "goal_type": "normal",
+        "score": [
+          5,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MBAYE LO, MUHAMAD RASUL",
+        "minute": 67,
+        "goal_type": "normal",
+        "score": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CASTELLANO CASTELLANO, NESTOR",
+        "minute": 69,
+        "goal_type": "normal",
+        "score": [
+          6,
+          6
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "RAMOS DE LEÓN, PEDRO ÁNGEL",
+      "referees": [
+        "Árbitro/a Principal RAMOS DE LEÓN, PEDRO ÁNGEL"
+      ],
+      "coach_home": null,
+      "coach_away": "CAMACHO RUIZ, CARLOS EDUARDO",
+      "delegates_home": {
+        "campo": "CASTELLANO MARTIN, RAIMUNDO",
+        "equipo": "CASTELLANO MARTIN, RAIMUNDO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MARI RODRIGUEZ, MARCOS"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ],
+        [
+          "DEL. Equipo",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ],
+        [
+          "ENTRENADOR EN PRACTICAS",
+          "CASTELLANO MARTIN, RAIMUNDO"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MARI RODRIGUEZ, MARCOS"
+        ],
+        [
+          "Entrenador",
+          "CAMACHO RUIZ, CARLOS EDUARDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253226,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "22"
+    }
+  },
+  "253227": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "22",
+      "date": "29-05-2026",
+      "time": "17:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 2,
+      "away_score": 8,
+      "home_team": "TEGUINTE, C.D. B",
+      "away_team": "BREÑAMEN, C.D. A",
+      "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+      "city": "Puerto Del Rosario",
+      "venue_code": 266
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "CABRERA FIGUEROA, ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 54765696
+        },
+        {
+          "dorsal": 2,
+          "name": "ELLATIFI GARZAMI, ACHRAF",
+          "role": "starter",
+          "fiflp_id": 232858
+        },
+        {
+          "dorsal": 3,
+          "name": "ELLATIFI GARZAMI, AYOUB",
+          "role": "starter",
+          "fiflp_id": 232857
+        },
+        {
+          "dorsal": 5,
+          "name": "CAMPAÑA CHAMORRO, NOA",
+          "role": "starter",
+          "fiflp_id": 54734642
+        },
+        {
+          "dorsal": 6,
+          "name": "CAMPAÑA CHAMORRO, ALBA",
+          "role": "starter",
+          "fiflp_id": 54734540
+        },
+        {
+          "dorsal": 8,
+          "name": "PETRO MARTINEZ, JERONIMO",
+          "role": "starter",
+          "fiflp_id": 54803618
+        },
+        {
+          "dorsal": 10,
+          "name": "PONGUILLO MENENDEZ, JEUDY ELOY",
+          "role": "starter",
+          "fiflp_id": 54895387
+        },
+        {
+          "dorsal": 4,
+          "name": "RIVERA VALLEJO, VALERY",
+          "role": "sub",
+          "fiflp_id": 54799018
+        },
+        {
+          "dorsal": 7,
+          "name": "FLORES SANTANA, CANDELA",
+          "role": "sub",
+          "fiflp_id": 54698284
+        },
+        {
+          "dorsal": 9,
+          "name": "MOSQUERA ARIAS, JARVI SAMUEL",
+          "role": "sub",
+          "fiflp_id": 54834137
+        },
+        {
+          "dorsal": 11,
+          "name": "GUACHO MOROCHO, KEYLA ANAHI",
+          "role": "sub",
+          "fiflp_id": 54716875
+        },
+        {
+          "dorsal": 12,
+          "name": "FLORES SANTANA, LOLA",
+          "role": "sub",
+          "fiflp_id": 234491
+        },
+        {
+          "dorsal": 13,
+          "name": "ABDERRAHAMAN BAIJAA, MOHAMED",
+          "role": "sub",
+          "fiflp_id": 54697908
+        },
+        {
+          "dorsal": 14,
+          "name": "BORRALLO POSADA, ALAM",
+          "role": "sub",
+          "fiflp_id": 233737
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "SANTANA TEZE, EMMA MIYASE",
+          "role": "starter",
+          "fiflp_id": 232970
+        },
+        {
+          "dorsal": 4,
+          "name": "CABRERA CABRERA, ADRIAN",
+          "role": "starter",
+          "fiflp_id": 223237
+        },
+        {
+          "dorsal": 5,
+          "name": "SAAVEDRA SOLIÑO, NESTOR",
+          "role": "starter",
+          "fiflp_id": 220106
+        },
+        {
+          "dorsal": 6,
+          "name": "ALEMAN JORGE, PABLO LUIS",
+          "role": "starter",
+          "fiflp_id": 229473
+        },
+        {
+          "dorsal": 9,
+          "name": "TORRES RODRIGUEZ, EDER",
+          "role": "starter",
+          "fiflp_id": 226836
+        },
+        {
+          "dorsal": 11,
+          "name": "VERA ESLAVA, SANTIAGO",
+          "role": "starter",
+          "fiflp_id": 225067
+        },
+        {
+          "dorsal": 13,
+          "name": "MARTÍN RODRIGUEZ, MAXIMO",
+          "role": "starter",
+          "fiflp_id": 54730528
+        },
+        {
+          "dorsal": 7,
+          "name": "HERNANDEZ FALCON, JUAN",
+          "role": "sub",
+          "fiflp_id": 229708
+        },
+        {
+          "dorsal": 10,
+          "name": "AMHARRAR, ILYAS",
+          "role": "sub",
+          "fiflp_id": 225385
+        },
+        {
+          "dorsal": 12,
+          "name": "QUINTANA GALLEGO, JOSEPH",
+          "role": "sub",
+          "fiflp_id": 225164
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ELLATIFI GARZAMI, AYOUB",
+        "minute": 7,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 30,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 34,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 47,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "SAAVEDRA SOLIÑO, NESTOR",
+        "minute": 49,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "TORRES RODRIGUEZ, EDER",
+        "minute": 51,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ALEMAN JORGE, PABLO LUIS",
+        "minute": 54,
+        "goal_type": "normal",
+        "score": [
+          1,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "AMHARRAR, ILYAS",
+        "minute": 59,
+        "goal_type": "normal",
+        "score": [
+          1,
+          7
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "SAAVEDRA SOLIÑO, NESTOR",
+        "minute": 65,
+        "goal_type": "normal",
+        "score": [
+          1,
+          8
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CAMPAÑA CHAMORRO, ALBA",
+        "minute": 68,
+        "goal_type": "normal",
+        "score": [
+          2,
+          8
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MORALES DUARTE, YOEL",
+      "referees": [
+        "Árbitro/a Principal MORALES DUARTE, YOEL"
+      ],
+      "coach_home": "GARCIA PERDOMO, ANDRES",
+      "coach_away": "SOSA MARTIN, ORLANDO",
+      "delegates_home": {
+        "campo": "GONZALEZ BETANCOR, JOSE ANTONIO",
+        "equipo": "GONZALEZ BETANCOR, JOSE ANTONIO"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "SOSA MARTIN, ORLANDO"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "GONZALEZ BETANCOR, JOSE ANTONIO"
+        ],
+        [
+          "DEL. Equipo",
+          "GONZALEZ BETANCOR, JOSE ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "GARCIA PERDOMO, ANDRES"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "SOSA MARTIN, ORLANDO"
+        ],
+        [
+          "Entrenador",
+          "SOSA MARTIN, ORLANDO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253227,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "22"
+    }
+  },
+  "253225": {
+    "header": {
+      "season": "2025/2026",
+      "jornada": "22",
+      "date": "30-05-2026",
+      "time": "10:00",
+      "competition": "LIGA ALEVIN FUERTEVENTURA 2ª FASE (GRUPO 3)",
+      "home_score": 10,
+      "away_score": 0,
+      "home_team": "JANDIA, U.D.",
+      "away_team": "PAJARA, CLUB ATLETICO B",
+      "venue": "MUNICIPAL DE MORROJABLE",
+      "city": "Pájara",
+      "venue_code": 297
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "BASSIROU LOUM, SERIGNE",
+          "role": "starter",
+          "fiflp_id": 54767432
+        },
+        {
+          "dorsal": 2,
+          "name": "CAMOEIRAS PIÑEIRO, IZAN",
+          "role": "starter",
+          "fiflp_id": 230568
+        },
+        {
+          "dorsal": 3,
+          "name": "AGNI EL KARMOUS, MOURAD",
+          "role": "starter",
+          "fiflp_id": 234357
+        },
+        {
+          "dorsal": 4,
+          "name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+          "role": "starter",
+          "fiflp_id": 227435
+        },
+        {
+          "dorsal": 6,
+          "name": "CHERIF KHADMAR, HARON",
+          "role": "starter",
+          "fiflp_id": 224630
+        },
+        {
+          "dorsal": 7,
+          "name": "EL BAIKEM BOUJARRA, ABDELKADER",
+          "role": "starter",
+          "fiflp_id": 229554
+        },
+        {
+          "dorsal": 15,
+          "name": "SEPULVEDA RAMIREZ, DIEGO JAVIER",
+          "role": "starter",
+          "fiflp_id": 232930
+        },
+        {
+          "dorsal": 8,
+          "name": "ORTEGA EVORA, EIZAN",
+          "role": "sub",
+          "fiflp_id": 227431
+        },
+        {
+          "dorsal": 9,
+          "name": "FALL, CHEIKH SADIBOU",
+          "role": "sub",
+          "fiflp_id": 54764864
+        },
+        {
+          "dorsal": 10,
+          "name": "BOUDRAA SABBA, ANAS",
+          "role": "sub",
+          "fiflp_id": 234782
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "HERNANDEZ CEDRES, DAYARIS",
+          "role": "starter",
+          "fiflp_id": 223767
+        },
+        {
+          "dorsal": 3,
+          "name": "CERDEÑA BETANCOR, ODONNELL",
+          "role": "starter",
+          "fiflp_id": 54929608
+        },
+        {
+          "dorsal": 5,
+          "name": "GUTIERREZ CABRERA, GARA",
+          "role": "starter",
+          "fiflp_id": 54762178
+        },
+        {
+          "dorsal": 7,
+          "name": "MENDIZABAL GONZALEZ, MARTIN LANDER",
+          "role": "starter",
+          "fiflp_id": 233407
+        },
+        {
+          "dorsal": 8,
+          "name": "CABRERA HERNANDEZ, LUCAS",
+          "role": "starter",
+          "fiflp_id": 54758448
+        },
+        {
+          "dorsal": 9,
+          "name": "CABRERA HERNANDEZ, ANGEL",
+          "role": "starter",
+          "fiflp_id": 54758476
+        },
+        {
+          "dorsal": 10,
+          "name": "HERNANDEZ RAMOS, ADRIEL",
+          "role": "starter",
+          "fiflp_id": 54758280
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "EL BAIKEM BOUJARRA, ABDELKADER",
+        "minute": 5,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+        "minute": 9,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CAMOEIRAS PIÑEIRO, IZAN",
+        "minute": 13,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+        "minute": 16,
+        "goal_type": "normal",
+        "score": [
+          4,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ORTEGA EVORA, EIZAN",
+        "minute": 24,
+        "goal_type": "normal",
+        "score": [
+          5,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ORTEGA EVORA, EIZAN",
+        "minute": 25,
+        "goal_type": "normal",
+        "score": [
+          6,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "MAHMOUD EL ABD, MOHAMED LAMINE",
+        "minute": 29,
+        "goal_type": "normal",
+        "score": [
+          7,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ORTEGA EVORA, EIZAN",
+        "minute": 32,
+        "goal_type": "normal",
+        "score": [
+          8,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CHERIF KHADMAR, HARON",
+        "minute": 50,
+        "goal_type": "normal",
+        "score": [
+          9,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "BOUDRAA SABBA, ANAS",
+        "minute": 58,
+        "goal_type": "normal",
+        "score": [
+          10,
+          0
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "BETANCOR HERRERA, EINÁN",
+      "referees": [
+        "Árbitro/a Principal BETANCOR HERRERA, EINÁN"
+      ],
+      "coach_home": "MENDOZA LEON, JESUS",
+      "coach_away": "PEREZ AVILA, JOSE MIGUEL",
+      "delegates_home": {
+        "campo": "CARDENES SUAREZ, CARMELO JESUS",
+        "equipo": "SUAREZ TORRES, PEDRO MANUEL"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CABRERA SOTO, JORDANI ANTONIO"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CARDENES SUAREZ, CARMELO JESUS"
+        ],
+        [
+          "DEL. Equipo",
+          "SUAREZ TORRES, PEDRO MANUEL"
+        ],
+        [
+          "Entrenador",
+          "MENDOZA LEON, JESUS"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CABRERA SOTO, JORDANI ANTONIO"
+        ],
+        [
+          "Entrenador",
+          "PEREZ AVILA, JOSE MIGUEL"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 253225,
+    "enumeration": {
+      "comp_id": "54422909",
+      "grupo": "54845313",
+      "jornada": "22"
+    }
   }
 }
