@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 1452,
- "in_raw": 452,
- "fetched": 212,
- "pending": 1032,
- "actas_por_leer": 1000,
- "jornadas_por_leer": 25,
- "grupos_por_leer": 1,
+ "enumerated": 1765,
+ "in_raw": 700,
+ "fetched": 248,
+ "pending": 1071,
+ "actas_por_leer": 1065,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 6,
  "no_disponible": [],
  "intentos": {},
@@ -87,36 +87,7 @@
      "GRUPO 8"
     ]
    ],
-   "pendientes": {
-    "54651267": [
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12",
-     "13",
-     "14",
-     "15",
-     "16",
-     "17",
-     "18",
-     "19",
-     "20",
-     "21",
-     "22",
-     "23",
-     "24",
-     "25",
-     "26"
-    ],
-    "54651277": null
-   }
+   "pendientes": {}
   },
   "54422876": {
    "grupos": null,
@@ -144,8 +115,8 @@
   }
  },
  "paginas": {
-  "pedidas": 426,
-  "servidas": 420
+  "pedidas": 306,
+  "servidas": 300
  },
  "parada": "freno"
 }
