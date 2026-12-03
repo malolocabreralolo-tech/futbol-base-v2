@@ -51,9 +51,9 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-03T20:05:37",
-  "2026-11-29": "2026-12-03T20:05:37",
-  "2026-12-03": "2026-12-03T20:05:37"
+  "2026-11-28": "2026-12-03T20:46:51",
+  "2026-11-29": "2026-12-03T20:46:51",
+  "2026-12-03": "2026-12-03T20:46:51"
  },
  "ligas": {
   "121": {
@@ -51716,10 +51716,10 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -51821,11 +51821,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -51843,7 +51843,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.67946090,-13.93454290",
+   "campo_gps": "https://goo.gl/maps/ugR4h2PZgBEaV1SA9",
    "campo_latitud": "28.67946090",
    "campo_longitud": "-13.93454290",
    "club_padre_local": "Euro Lajares",
@@ -51851,15 +51851,15 @@
    "escudo_local": "200x200eurolajares.png",
    "escudo_visitante": "corralejoEscudo.png",
    "estadio": "Mun. Lajares",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-03 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 22140,
    "id_local": 1817,
@@ -51876,18 +51876,18 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -53124,15 +53124,15 @@
    "escudo_local": "200x200uniontetir.png",
    "escudo_visitante": "charcoEscudo.png",
    "estadio": "Tetir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-03 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 7,
    "hora_inicio": null,
    "id": 22172,
    "id_local": 1825,
@@ -53160,7 +53160,8 @@
     "D",
     "E",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
