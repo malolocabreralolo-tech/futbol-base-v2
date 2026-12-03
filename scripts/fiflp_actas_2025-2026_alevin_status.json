@@ -1,9 +1,9 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 2183,
- "in_raw": 2183,
- "fetched": 190,
+ "enumerated": 3162,
+ "in_raw": 3162,
+ "fetched": 17,
  "pending": 0,
  "actas_por_leer": 0,
  "jornadas_por_leer": 0,
@@ -254,11 +254,99 @@
     ]
    ],
    "pendientes": {}
+  },
+  "54422880": {
+   "grupos": [
+    [
+     "54587875",
+     "GRUPO 2"
+    ],
+    [
+     "54588346",
+     "GRUPO 3"
+    ],
+    [
+     "54593908",
+     "GRUPO 4"
+    ],
+    [
+     "54594060",
+     "GRUPO 5"
+    ],
+    [
+     "54594779",
+     "GRUPO 6"
+    ],
+    [
+     "54641539",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "54422882": {
+   "grupos": [
+    [
+     "54883373",
+     "GRUPO 1"
+    ],
+    [
+     "54883377",
+     "GRUPO 2"
+    ],
+    [
+     "54883390",
+     "GRUPO 3"
+    ],
+    [
+     "54883540",
+     "GRUPO 4"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "54422883": {
+   "grupos": [
+    [
+     "54571618",
+     "GRUPO 1"
+    ],
+    [
+     "54571647",
+     "GRUPO 2"
+    ],
+    [
+     "54571667",
+     "GRUPO 3"
+    ],
+    [
+     "54571687",
+     "GRUPO 4"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "54422909": {
+   "grupos": [
+    [
+     "54845297",
+     "GRUPO 1"
+    ],
+    [
+     "54845312",
+     "GRUPO 2"
+    ],
+    [
+     "54845313",
+     "GRUPO 3"
+    ]
+   ],
+   "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 217,
-  "servidas": 213
+  "pedidas": 18,
+  "servidas": 18
  },
  "parada": null
 }
