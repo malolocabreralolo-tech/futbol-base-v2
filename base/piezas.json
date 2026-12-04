@@ -58,11 +58,11 @@
       }
     },
     "actas-2026-2027.db": {
-      "bytes": 6172672,
+      "bytes": 6180864,
       "filas": {
-        "appearances": 115157,
-        "match_events": 31435,
-        "match_staff_all": 24688
+        "appearances": 115253,
+        "match_events": 31468,
+        "match_staff_all": 24709
       }
     },
     "comun.db": {
@@ -90,10 +90,10 @@
         "players": 29708,
         "portal_groups": 102,
         "raw_imports": 65,
-        "scorers": 95334,
+        "scorers": 95338,
         "seasons": 15,
         "standings": 11315,
-        "standings_detail": 4312,
+        "standings_detail": 4339,
         "team_seasons": 2276,
         "teams": 589,
         "tournament_matches": 464,
