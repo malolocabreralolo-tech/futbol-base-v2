@@ -1027,23 +1027,6 @@
     "name": "2027-2028",
     "status": "pending"
   },
-  "newCompetitions": [
-    {
-      "id": "54976925",
-      "name": "LIGA INFANTIL DE LANZAROTE FASE 2",
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "54976972",
-      "name": "LIGA ALEVIN LANZAROTE FASE 2",
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "54977012",
-      "name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
-      "firstSeen": "2026-12-04"
-    }
-  ],
   "runHealth": {
     "ok": true,
     "drySince": "2026-12-04T19:31:53+00:00"
@@ -1124,21 +1107,41 @@
     }
   },
   "activation": {
-    "at": "2026-12-04T12:35:47+00:00",
-    "activated": [],
-    "failed": [
+    "at": "2026-12-04T19:59:47+00:00",
+    "activated": [
       {
         "competition": "54977012",
         "name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
-        "reason": "la descarga no está completa: falta la lista de grupos de la federación"
+        "codes": [
+          "LZS1",
+          "LZS2",
+          "LZS3",
+          "LZS4"
+        ]
       },
       {
         "competition": "54976972",
         "name": "LIGA ALEVIN LANZAROTE FASE 2",
-        "reason": "la descarga no está completa: falta la lista de grupos de la federación"
+        "codes": [
+          "ALULSF1",
+          "ALULSF2",
+          "ALULSF3",
+          "ALULSF4"
+        ]
+      },
+      {
+        "competition": "54976925",
+        "name": "LIGA INFANTIL DE LANZAROTE FASE 2",
+        "codes": [
+          "INFULSF1",
+          "INFULSF2",
+          "INFULSF3"
+        ]
       }
     ],
+    "failed": [],
     "tried": [
+      "54976925",
       "54976972",
       "54977012"
     ],

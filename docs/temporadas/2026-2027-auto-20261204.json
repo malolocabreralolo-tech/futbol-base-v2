@@ -1,0 +1,104 @@
+{
+  "season": "2026-2027",
+  "groups": [
+    {
+      "id": "LZS1",
+      "cat": "benjamin",
+      "name": "Grupo 1",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "BENJAMIN LANZAROTE FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977012&CodGrupo=55346430"
+    },
+    {
+      "id": "LZS2",
+      "cat": "benjamin",
+      "name": "Grupo 2",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "BENJAMIN LANZAROTE FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977012&CodGrupo=55346755"
+    },
+    {
+      "id": "LZS3",
+      "cat": "benjamin",
+      "name": "Grupo 3",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "BENJAMIN LANZAROTE FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977012&CodGrupo=55346778"
+    },
+    {
+      "id": "LZS4",
+      "cat": "benjamin",
+      "name": "Grupo 4",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "BENJAMIN LANZAROTE FASE 2 - GRUPO 4",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977012&CodGrupo=55346944"
+    },
+    {
+      "id": "ALULSF1",
+      "cat": "alevin",
+      "name": "Grupo 1",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976972&CodGrupo=55345397"
+    },
+    {
+      "id": "ALULSF2",
+      "cat": "alevin",
+      "name": "Grupo 2",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976972&CodGrupo=55346301"
+    },
+    {
+      "id": "ALULSF3",
+      "cat": "alevin",
+      "name": "Grupo 3",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976972&CodGrupo=55346356"
+    },
+    {
+      "id": "ALULSF4",
+      "cat": "alevin",
+      "name": "Grupo 4",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "ALEVIN LANZAROTE FASE 2 - GRUPO 4",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976972&CodGrupo=55346372"
+    },
+    {
+      "id": "INFULSF1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "INFANTIL LANZAROTE FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976925&CodGrupo=55344641"
+    },
+    {
+      "id": "INFULSF2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "INFANTIL LANZAROTE FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976925&CodGrupo=55344770"
+    },
+    {
+      "id": "INFULSF3",
+      "cat": "infantil",
+      "name": "Grupo 3",
+      "phase": "Lanzarote Fase 2",
+      "island": "lanzarote",
+      "fullName": "INFANTIL LANZAROTE FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976925&CodGrupo=55345271"
+    }
+  ]
+}
