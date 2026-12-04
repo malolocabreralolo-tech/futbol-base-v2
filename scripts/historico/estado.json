@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-04",
   "freno": "carril",
-  "paginas": 918
+  "paginas": 1224
  },
  "dias_frenados": [
   "2026-11-26",
@@ -16,36 +16,6 @@
   "2026-12-04"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-01T06:11:13+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-01T05:30:56+00:00",
-   "lote": "alevin",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 2939,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "17"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2736,6 +2706,36 @@
     "21"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-04T10:08:21+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-04T09:28:01+00:00",
+   "lote": "cadete",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 4082,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "21"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3161,10 +3161,10 @@
    "pendientes": 0
   },
   "actas:2025-2026:cadete": {
-   "actualizado": "2026-12-04T06:06:12+00:00",
+   "actualizado": "2026-12-04T10:08:21+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
-   "pendientes": 537
+   "pendientes": 238
   },
   "actas:2025-2026:infantil": {
    "actualizado": "2026-12-03T21:37:52+00:00",
