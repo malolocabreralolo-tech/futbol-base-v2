@@ -1,0 +1,70 @@
+{
+ "formato": 2,
+ "season": "2025-2026",
+ "enumerated": 0,
+ "in_raw": 0,
+ "fetched": 0,
+ "pending": 12,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 12,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "54422863": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422864": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422865": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422866": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422867": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422870": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422923": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422844": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422924": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422937": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422839": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "54422824": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 2,
+  "servidas": 0
+ },
+ "parada": "runner"
+}
