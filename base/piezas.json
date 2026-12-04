@@ -66,14 +66,14 @@
       }
     },
     "comun.db": {
-      "bytes": 26140672,
+      "bytes": 26144768,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
-        "fiflp_full_pending": 11,
+        "fiflp_full_pending": 3,
         "fiflp_groups": 694,
         "fiflp_scorer_groups": 793,
-        "fp_goals": 318,
+        "fp_goals": 332,
         "fp_ligas": 53,
         "fp_matches": 2870,
         "fp_teams": 512,
@@ -93,7 +93,7 @@
         "scorers": 95948,
         "seasons": 15,
         "standings": 11425,
-        "standings_detail": 4351,
+        "standings_detail": 4157,
         "team_seasons": 2276,
         "teams": 589,
         "tournament_matches": 464,

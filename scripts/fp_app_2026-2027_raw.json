@@ -51,10 +51,10 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-04T16:03:07",
-  "2026-11-29": "2026-12-04T16:03:07",
+  "2026-11-28": "2026-12-04T20:40:35",
+  "2026-11-29": "2026-12-04T20:40:35",
   "2026-12-03": "2026-12-04T00:36:08",
-  "2026-12-04": "2026-12-04T16:03:07"
+  "2026-12-04": "2026-12-04T20:40:35"
  },
  "ligas": {
   "121": {
@@ -53341,7 +53341,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.43777710,-13.87566090",
+   "campo_gps": "https://maps.app.goo.gl/sXiR31MRL9zoXiue6",
    "campo_latitud": "28.43777710",
    "campo_longitud": "-13.87566090",
    "club_padre_local": "CD Herbania",
@@ -53349,15 +53349,15 @@
    "escudo_local": "charcoEscudo.png",
    "escudo_visitante": "f-cd-35600.png",
    "estadio": "El Matorral",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-04 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "25` - Ayman \r\n26` - Ayman \r\n32` - Nizar \r\n39` - Ayman \r\n48` - Ayman \r\n51` - Ayman",
+   "goleadores_visitante": "8` - Ares \r\n55` - Leo",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 22176,
    "id_local": 1828,
@@ -53374,10 +53374,10 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "E",
     "D",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -53387,8 +53387,8 @@
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD 35600 C"
   },
@@ -53433,14 +53433,27 @@
    "visitante": "Balompédica B"
   },
   "22179": {
+   "arbitro_principal_nombre": null,
+   "asistente1_nombre": null,
+   "asistente2_nombre": null,
    "campo_gps": "https://goo.gl/maps/Zao2Bz2H5sWuTtAPA",
+   "campo_latitud": null,
+   "campo_longitud": null,
+   "club_padre_local": "CD 35600",
+   "club_padre_visitante": "CD FuerteKlub",
    "escudo_local": "f-cd-35600.png",
    "escudo_visitante": "fuerteklubEscudo.png",
    "estadio": "Fco. Melián 1",
-   "estado": "no_iniciado",
-   "fecha_programada": "2026-12-05 10:30:00",
+   "estado": "finalizado",
+   "fase_eliminatoria": "",
+   "fecha_programada": "2026-12-04 17:00:00",
+   "goleadores_local": "",
+   "goleadores_visitante": "44` - Iker \r\n55` - Samir",
+   "goles_ida_local": 0,
+   "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 2,
+   "hora_inicio": null,
    "id": 22179,
    "id_local": 1823,
    "id_visitante": 1822,
@@ -53449,7 +53462,29 @@
    "local": "CD 35600 B",
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 2",
+   "pen_local": "",
+   "pen_visit": "",
+   "penaltis_local": "",
+   "penaltis_visitante": "",
+   "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
+   "racha_local": [
+    "D",
+    "V",
+    "V",
+    "D",
+    "D"
+   ],
+   "racha_visitante": [
+    "V",
+    "V",
+    "D",
+    "D",
+    "V"
+   ],
+   "tecnico_local": "",
+   "tecnico_visitante": "",
+   "total_comentarios": 0,
    "visitante": "CD FuerteKlub"
   },
   "22180": {
@@ -54706,9 +54741,9 @@
    "racha_local": [
     "V",
     "V",
-    "V",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -54825,9 +54860,9 @@
    "racha_visitante": [
     "D",
     "D",
-    "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -54838,7 +54873,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.38528390,-14.01258710",
+   "campo_gps": "https://maps.app.goo.gl/YMZH5K4YNpNfcR3E6",
    "campo_latitud": "28.38528390",
    "campo_longitud": "-14.01258710",
    "club_padre_local": "Balompédica",
@@ -54846,15 +54881,15 @@
    "escudo_local": "100x100balompedicafuev.png",
    "escudo_visitante": "f-brenamen.png",
    "estadio": "Valles Ortega",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-04 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "19` - Mateo",
+   "goleadores_visitante": "16` - Julio \r\n29` - Adonay \r\n51` - Adonay",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22212,
    "id_local": 1831,
@@ -54873,19 +54908,19 @@
    "racha_local": [
     "D",
     "D",
-    "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
     "V",
-    "V",
     "D",
-    "D"
+    "D",
+    "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Breñamen B"
   },
@@ -56416,9 +56451,9 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "D",
+    "D",
     "V",
-    "D",
-    "D",
     "V"
    ],
    "racha_visitante": [
@@ -56584,8 +56619,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D",
     "V",
+    "D",
     "D",
     "D"
    ],
@@ -56605,7 +56640,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.05576360,-14.35530860",
+   "campo_gps": "https://goo.gl/maps/SqHsxMpvUtcx8prE7",
    "campo_latitud": "28.05576360",
    "campo_longitud": "-14.35530860",
    "club_padre_local": "UD Sotavento",
@@ -56613,14 +56648,14 @@
    "escudo_local": "100x100playasdesotavento.png",
    "escudo_visitante": "f-200x200tarajalejo.png",
    "estadio": "Morro Jable",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-04 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 1,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 22254,
@@ -56639,15 +56674,15 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "D",
+    "D",
     "V",
-    "D",
-    "D",
     "V"
    ],
    "racha_visitante": [
     "D",
-    "D",
     "V",
+    "D",
     "D",
     "D"
    ],
@@ -70017,7 +70052,7 @@
    "club_padre_visitante": "UD Balos",
    "escudo_local": "100x100sanjuan.png",
    "escudo_visitante": "100x100balos.png",
-   "estadio": "Hoya La Plata",
+   "estadio": "Cipriano Medina",
    "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-11-28 09:00:00",
