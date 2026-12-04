@@ -1117,22 +1117,23 @@
     }
   },
   "activation": {
-    "at": "2026-12-02T22:11:02+00:00",
-    "activated": [
+    "at": "2026-12-04T12:35:47+00:00",
+    "activated": [],
+    "failed": [
       {
-        "competition": "55004209",
-        "name": "LIGA CADETE INSULAR GRAN CANARIA FASE BRONCE",
-        "codes": [
-          "CADNGFB1",
-          "CADNGFB2",
-          "CADNGFB3",
-          "CADNGFB4"
-        ]
+        "competition": "54977012",
+        "name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+        "reason": "la descarga no está completa: falta la lista de grupos de la federación"
+      },
+      {
+        "competition": "54976972",
+        "name": "LIGA ALEVIN LANZAROTE FASE 2",
+        "reason": "la descarga no está completa: falta la lista de grupos de la federación"
       }
     ],
-    "failed": [],
     "tried": [
-      "55004209"
+      "54976972",
+      "54977012"
     ],
     "attempts": 1
   },
