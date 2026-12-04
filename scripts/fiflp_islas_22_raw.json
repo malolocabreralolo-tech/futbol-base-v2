@@ -37300,5 +37300,4445 @@
         ]
       }
     ]
+  },
+  {
+    "competition_id": "54977012",
+    "competition_name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "cat": "benjamin",
+    "island": "lanzarote",
+    "phase": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "group_id": "55346430",
+    "group_name": "GRUPO 1",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "13-12-2026",
+        "matches": [
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-12-2026",
+            "time": "10:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "20-12-2026",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "10-01-2027",
+        "matches": [
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-01-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-02-2027",
+            "time": "17:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-02-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-05-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "away": "TITE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"B\"",
+            "away": "TINAJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"A\"",
+            "away": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-05-2027",
+            "time": "09:30",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "06-06-2027",
+        "matches": [
+          {
+            "home": "SPORTING TIAS, C.F. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"A\"",
+            "away": "ARRECIFE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTO DEL CARMEN, F.C. \"A\"",
+            "away": "TAHICHE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL MANUEL ARROCHA GARCIA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "11:00",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"A\"",
+            "away": "JUVENTUD MARITIMA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-06-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977012",
+    "competition_name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "cat": "benjamin",
+    "island": "lanzarote",
+    "phase": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "group_id": "55346755",
+    "group_name": "GRUPO 2",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "13-12-2026",
+        "matches": [
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "20-12-2026",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-12-2026",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "10-01-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-02-2027",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-02-2027",
+            "time": "10:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-03-2027",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "09:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "10:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "11:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-05-2027",
+            "time": "09:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "MACIOT SPORT, C.D.",
+            "away": "SAN BARTOLOME, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-05-2027",
+            "time": "17:00",
+            "venue": "MCPAL.S.F. JAVIER",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F. \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"C\"",
+            "away": "TEGUISE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"B\"",
+            "away": "LANZAROTE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "06-06-2027",
+        "matches": [
+          {
+            "home": "SAN BARTOLOME, C.F. \"C\"",
+            "away": "TAHICHE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"A\"",
+            "away": "MACIOT SPORT, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "INTERNACIONAL PH \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LANZAROTE, U.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-06-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977012",
+    "competition_name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "cat": "benjamin",
+    "island": "lanzarote",
+    "phase": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "group_id": "55346778",
+    "group_name": "GRUPO 3",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "13-12-2026",
+        "matches": [
+          {
+            "home": "HARIA C.F.",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-12-2026",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "20-12-2026",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "10-01-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-01-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-01-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "HARIA C.F.",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:45",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-01-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "HARIA C.F.",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-02-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "16:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "HARIA C.F.",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-03-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-03-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "HARIA C.F.",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "16:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "HARIA C.F.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-04-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "17:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "HARIA C.F.",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-05-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "HARIA C.F.",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:30",
+            "venue": "LOS VOLCANES",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "ADASSA, C.D.",
+            "away": "SAN BARTOLOME, C.F \"D\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-05-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"B\"",
+            "away": "LOMO, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "TINAJO, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "away": "HARIA C.F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "10:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"A\"",
+            "away": "TEGUISE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-05-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "06-06-2027",
+        "matches": [
+          {
+            "home": "LOMO, C.D. \"C\"",
+            "away": "TINAJO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "04-06-2027",
+            "time": "17:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "HARIA C.F.",
+            "away": "SPORTING TIAS, C.F. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "04-06-2027",
+            "time": "17:00",
+            "venue": "LADISLAO RODRIGUEZ BONILLA",
+            "referee": ""
+          },
+          {
+            "home": "SAN BARTOLOME, C.F \"D\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "09:00",
+            "venue": "PEDRO ESPINOSA DE LEON \"COLON\"",
+            "referee": ""
+          },
+          {
+            "home": "TEGUISE, C.D. \"B\"",
+            "away": "ADASSA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "LOMO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977012",
+    "competition_name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "cat": "benjamin",
+    "island": "lanzarote",
+    "phase": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+    "group_id": "55346944",
+    "group_name": "GRUPO 4",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "13-12-2026",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-12-2026",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-12-2026",
+            "time": "09:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-12-2026",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "20-12-2026",
+        "matches": [
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-12-2026",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-12-2026",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "03-01-2027",
+        "matches": [
+          {
+            "home": "Descansa",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-01-2027",
+            "time": "12:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-01-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-01-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-02-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-02-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-02-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-02-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "10:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "09:30",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "04-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "11:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-05-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-05-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL DE YAIZA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-05-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "TAHICHE, C.D. \"C\"",
+            "away": "INTERNACIONAL PH \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE TAHICHE",
+            "referee": ""
+          },
+          {
+            "home": "UNION SUR YAIZA, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "away": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:30",
+            "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE",
+            "referee": ""
+          },
+          {
+            "home": "LOMO, C.D. \"B\"",
+            "away": "TITE, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "09:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ARRECIFE, C.D. \"A\"",
+            "away": "SPORTING TIAS, C.F. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-05-2027",
+            "time": "11:00",
+            "venue": "AGAPITO REYES VIERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "06-06-2027",
+        "matches": [
+          {
+            "home": "TITE, C.D. \"B\"",
+            "away": "ARRECIFE, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "10:30",
+            "venue": "MUNICIPAL ARGANA",
+            "referee": ""
+          },
+          {
+            "home": "ORIENTACION MARITIMA, C.D. \"C\"",
+            "away": "TAHICHE, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-06-2027",
+            "time": "12:00",
+            "venue": "JOSE DIAZ CONTRERAS F8",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "LOMO, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "INTERNACIONAL PH \"B\"",
+            "away": "UNION SUR YAIZA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-06-2027",
+            "time": "09:00",
+            "venue": "MUNICIPAL DE PLAYA HONDA",
+            "referee": ""
+          },
+          {
+            "home": "SPORTING TIAS, C.F. \"C\"",
+            "away": "PALMEIROS DE COSTA T., U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-06-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO",
+            "referee": ""
+          }
+        ]
+      }
+    ]
   }
 ]

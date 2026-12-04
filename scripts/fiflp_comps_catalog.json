@@ -4169,7 +4169,7 @@
   },
   "2026-2027": {
     "season_code": "22",
-    "total": 77,
+    "total": 80,
     "relevant": [
       {
         "id": "54977176",
@@ -4262,6 +4262,10 @@
       {
         "id": "54976982",
         "name": "LIGA BENJAMIN DE LANZAROTE FASE 1"
+      },
+      {
+        "id": "54977012",
+        "name": "LIGA BENJAMIN DE LANZAROTE FASE 2"
       },
       {
         "id": "54977017",
@@ -4494,6 +4498,10 @@
         "name": "LIGA INFANTIL LANZAROTE FASE 1"
       },
       {
+        "id": "54976925",
+        "name": "LIGA INFANTIL DE LANZAROTE FASE 2"
+      },
+      {
         "id": "54976929",
         "name": "LIGA INFANTIL DE FUERTEVENTURA 1ª FASE"
       },
@@ -4534,6 +4542,10 @@
         "name": "LIGA ALEVIN LANZAROTE FASE 1"
       },
       {
+        "id": "54976972",
+        "name": "LIGA ALEVIN LANZAROTE FASE 2"
+      },
+      {
         "id": "54976977",
         "name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE"
       },
@@ -4572,6 +4584,10 @@
       {
         "id": "54976982",
         "name": "LIGA BENJAMIN DE LANZAROTE FASE 1"
+      },
+      {
+        "id": "54977012",
+        "name": "LIGA BENJAMIN DE LANZAROTE FASE 2"
       },
       {
         "id": "54977017",
