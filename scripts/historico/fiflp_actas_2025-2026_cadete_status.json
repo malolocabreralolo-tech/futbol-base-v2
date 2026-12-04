@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 1756,
- "in_raw": 1748,
- "fetched": 0,
- "pending": 16,
- "actas_por_leer": 8,
+ "enumerated": 2011,
+ "in_raw": 1984,
+ "fetched": 236,
+ "pending": 29,
+ "actas_por_leer": 27,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 8,
+ "unenumerated_comps": 2,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -118,27 +118,77 @@
    "pendientes": {}
   },
   "54523543": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54524115",
+     "GRUPO 1"
+    ],
+    [
+     "54524403",
+     "GRUPO 2"
+    ]
+   ],
    "pendientes": {}
   },
   "54774501": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54778470",
+     "Final"
+    ]
+   ],
    "pendientes": {}
   },
   "54422925": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54964965",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54957478": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54957501",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54948182": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54950509",
+     "FASE ORO"
+    ],
+    [
+     "54950544",
+     "FASE PLATA"
+    ],
+    [
+     "54950651",
+     "FASE BRONCE"
+    ]
+   ],
    "pendientes": {}
   },
   "54967807": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54968428",
+     "FASE ORO"
+    ],
+    [
+     "54967808",
+     "FASE PLATA"
+    ],
+    [
+     "54967824",
+     "FASE BRONCE"
+    ]
+   ],
    "pendientes": {}
   },
   "54422919": {
@@ -151,8 +201,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
