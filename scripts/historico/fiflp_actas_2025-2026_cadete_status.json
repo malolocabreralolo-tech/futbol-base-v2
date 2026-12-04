@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 1580,
- "in_raw": 1497,
- "fetched": 0,
- "pending": 94,
- "actas_por_leer": 83,
+ "enumerated": 1756,
+ "in_raw": 1748,
+ "fetched": 251,
+ "pending": 16,
+ "actas_por_leer": 8,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 11,
+ "unenumerated_comps": 8,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -83,15 +83,38 @@
    "pendientes": {}
   },
   "54422874": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54517814",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "54422838": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54964958",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54422935": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54958598",
+     "ELIMINATORIAS LANZAROTE"
+    ],
+    [
+     "54958607",
+     "ELIMINATORIAS FUERTEVENTURA"
+    ],
+    [
+     "54968749",
+     "ELIMINATORIA FINAL"
+    ]
+   ],
    "pendientes": {}
   },
   "54523543": {
@@ -128,8 +151,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
