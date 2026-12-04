@@ -4169,7 +4169,7 @@
   },
   "2026-2027": {
     "season_code": "22",
-    "total": 76,
+    "total": 77,
     "relevant": [
       {
         "id": "54977176",
@@ -4206,6 +4206,10 @@
       {
         "id": "54977097",
         "name": "COPA SENIOR FUTBOL SALA LANZAROTE-FUERTEVENTURA"
+      },
+      {
+        "id": "55346875",
+        "name": "COPA FUTUREFEM"
       },
       {
         "id": "54977062",
@@ -4392,6 +4396,10 @@
       {
         "id": "54976889",
         "name": "LIGA SEGUNDA JUVENIL GRAN CANARIA"
+      },
+      {
+        "id": "55346875",
+        "name": "COPA FUTUREFEM"
       },
       {
         "id": "55004143",
