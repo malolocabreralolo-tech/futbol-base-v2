@@ -60,9 +60,9 @@
     "actas-2026-2027.db": {
       "bytes": 6184960,
       "filas": {
-        "appearances": 115351,
-        "match_events": 31477,
-        "match_staff_all": 24730
+        "appearances": 115379,
+        "match_events": 31487,
+        "match_staff_all": 24736
       }
     },
     "comun.db": {
@@ -78,7 +78,7 @@
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
-        "grafias_con_id": 989,
+        "grafias_con_id": 991,
         "groups": 1104,
         "matches": 63388,
         "mygol_enlaces": 1651,
