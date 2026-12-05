@@ -51,11 +51,11 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-05T12:20:18",
-  "2026-11-29": "2026-12-05T12:20:18",
+  "2026-11-28": "2026-12-05T18:45:07",
+  "2026-11-29": "2026-12-05T18:45:07",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-05T12:20:18"
+  "2026-12-05": "2026-12-05T18:45:07"
  },
  "ligas": {
   "121": {
@@ -54944,7 +54944,7 @@
    ],
    "racha_visitante": [
     "D",
-    "D",
+    "V",
     "V",
     "V",
     "V"
@@ -54992,8 +54992,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
+    "D",
     "D",
     "D",
     "D"
@@ -55132,15 +55132,15 @@
    "escudo_local": "HerbaniaEscudo.png",
    "escudo_visitante": "atisachiEscudo.png",
    "estadio": "Fco. Melián 2",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 10:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "2` - Jacobo \r\n8` - Erik \r\n26` - Yahdih \r\n28` - Yahdih \r\n37` - Dannom \r\n54` - Darío",
+   "goleadores_visitante": "17` - Samuel \r\n42` - Darek \r\n52` - Miguel",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22214,
    "id_local": 1835,
@@ -55158,20 +55158,20 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D",
+    "V",
     "V",
     "V",
     "V"
    ],
    "racha_visitante": [
-    "D",
     "V",
+    "D",
     "D",
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Atisachi CF B"
   },
@@ -56773,7 +56773,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
+    "V",
     "V",
     "V",
     "V",
@@ -57073,15 +57073,15 @@
    "escudo_local": "laLajitaEscudo.png",
    "escudo_visitante": "200x200jandia.png",
    "estadio": "Costa Calma",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 16:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "9` - Martin \r\n44` - Mohamed \r\n52` - Amir",
+   "goleadores_visitante": "10` - Luka \r\n12` - Luka \r\n14` - Luka \r\n25` - Radwan \r\n27` - Luka \r\n35` - Imran \r\n46` - Yaman",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 7,
    "hora_inicio": null,
    "id": 22258,
    "id_local": 1845,
@@ -57101,18 +57101,18 @@
     "D",
     "D",
     "D",
-    "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
-    "D",
+    "V",
     "V",
     "V",
     "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "UD Jandía"
   },
