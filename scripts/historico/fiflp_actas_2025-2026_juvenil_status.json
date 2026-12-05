@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 497,
- "in_raw": 381,
- "fetched": 117,
- "pending": 126,
- "actas_por_leer": 116,
+ "enumerated": 737,
+ "in_raw": 648,
+ "fetched": 267,
+ "pending": 98,
+ "actas_por_leer": 89,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 10,
+ "unenumerated_comps": 9,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -32,7 +32,12 @@
    "pendientes": {}
   },
   "54422865": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54494107",
+     "GRUPO: 1"
+    ]
+   ],
    "pendientes": {}
   },
   "54422866": {
@@ -73,8 +78,8 @@
   }
  },
  "paginas": {
-  "pedidas": 152,
-  "servidas": 150
+  "pedidas": 306,
+  "servidas": 300
  },
  "parada": "freno"
 }
