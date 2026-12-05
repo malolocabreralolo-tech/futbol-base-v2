@@ -51,11 +51,11 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-05T10:55:15",
-  "2026-11-29": "2026-12-05T10:55:15",
+  "2026-11-28": "2026-12-05T11:36:26",
+  "2026-11-29": "2026-12-05T11:36:26",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-05T10:55:15"
+  "2026-12-05": "2026-12-05T11:36:26"
  },
  "ligas": {
   "121": {
@@ -51711,11 +51711,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "E",
     "V",
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -51900,7 +51900,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.60811120,-13.93320940",
+   "campo_gps": "https://goo.gl/maps/QGNYj328MrWKj1th7",
    "campo_latitud": "28.60811120",
    "campo_longitud": "-13.93320940",
    "club_padre_local": "La Oliva",
@@ -51908,15 +51908,15 @@
    "escudo_local": "f-laoliva2019.png",
    "escudo_visitante": "150x150villaverdenorte.png",
    "estadio": "La Oliva",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 09:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "12` - Aray \r\n18` - Aray (P)",
+   "goleadores_visitante": "3` - Leonardo \r\n16` - Rodrigo \r\n31` - Gabriel",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22141,
    "id_local": 1818,
@@ -51934,20 +51934,20 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D",
     "V",
-    "V",
-    "V"
-   ],
-   "racha_visitante": [
-    "D",
-    "E",
     "V",
     "V",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "racha_visitante": [
+    "E",
+    "V",
+    "V",
+    "D",
+    "V"
+   ],
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Villaverde B"
   },
@@ -53475,15 +53475,15 @@
    "escudo_local": "HerbaniaEscudo.png",
    "escudo_visitante": "200x200uniontetir.png",
    "estadio": "Fco. Melián 1",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 09:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "1` - Ismael \r\n5` - Lucas \r\n19` - Lucas \r\n28` - Mateo \r\n31` - Ismael \r\n35` - Iker \r\n39` - Ismael \r\n41` - Adrian \r\n43` - Ismael \r\n44` - Iker",
+   "goleadores_visitante": "17` - Karl \r\n53` - Unai",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 10,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 22177,
    "id_local": 1826,
@@ -53501,9 +53501,9 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D",
     "V",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -53513,8 +53513,8 @@
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Unión Tetir B"
   },
@@ -54135,11 +54135,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -55077,14 +55077,14 @@
    "escudo_local": "TamasiteEscudo.png",
    "escudo_visitante": "100x100teguinte.png",
    "estadio": "Gran Tarajal",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 09:45:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "5` - Carlos \r\n7` - Walid \r\n15` - Carlos \r\n18` - Neizan \r\n24` - Neizan \r\n27` - Raul \r\n29` - Raul \r\n30` - Ibrahim \r\n35` - Ibrahim \r\n43` - Carlos \r\n45` - Raul \r\n46` - Nidas",
+   "goleadores_visitante": "",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 12,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 22213,
@@ -55102,11 +55102,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -55115,8 +55115,8 @@
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD Teguinte"
   },
@@ -56668,7 +56668,7 @@
     "V"
    ],
    "racha_visitante": [
-    "V",
+    "D",
     "D",
     "D",
     "D",
@@ -56781,10 +56781,10 @@
    ],
    "racha_visitante": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "D"
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56914,7 +56914,7 @@
    "escudo_local": "f-brenamen.png",
    "escudo_visitante": "costaCalmaEscudo.png",
    "estadio": "Las Playitas",
-   "estado": "no_iniciado",
+   "estado": "retirado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 09:30:00",
    "goleadores_local": null,
@@ -56930,7 +56930,7 @@
    "jornada": 7,
    "liga_id": 191,
    "local": "CD Breñamen",
-   "motivo_aplazado": null,
+   "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
    "pen_visit": "",
@@ -57018,15 +57018,15 @@
    "escudo_local": "f-200x200tarajalejo.png",
    "escudo_visitante": "100x100playasdesotavento.png",
    "estadio": "Tuineje",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-05 10:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "",
+   "goleadores_visitante": "9` - Aday \r\n11` - Rodrigo \r\n20` - Iago \r\n22` - Iago \r\n42` - Aday \r\n45` - Carlos",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 22257,
    "id_local": 1843,
@@ -57043,7 +57043,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
+    "D",
     "D",
     "D",
     "D",
@@ -57051,13 +57051,13 @@
    ],
    "racha_visitante": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "D"
+    "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Sotavento B"
   },
