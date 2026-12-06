@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2025-2026",
- "enumerated": 2082,
- "in_raw": 1929,
- "fetched": 0,
- "pending": 159,
- "actas_por_leer": 153,
+ "enumerated": 2154,
+ "in_raw": 2154,
+ "fetched": 225,
+ "pending": 0,
+ "actas_por_leer": 0,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 6,
+ "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -84,33 +84,75 @@
    "pendientes": {}
   },
   "54422923": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54967877",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54422844": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54959640",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54422924": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54960076",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "54422937": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54958358",
+     "ELIMINATORIAS FUERTEVENTURA"
+    ],
+    [
+     "54961682",
+     "ELIMINATORIAS LANZAROTE"
+    ],
+    [
+     "54968751",
+     "ELIMINATORIA FINAL"
+    ]
+   ],
    "pendientes": {}
   },
   "54422839": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54959624",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   },
   "54422824": {
-   "grupos": null,
+   "grupos": [
+    [
+     "54557608",
+     "PREVIA ELIMINATORIA ASCENSO"
+    ],
+    [
+     "54960182",
+     "ELIMINATORIAS"
+    ]
+   ],
    "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 279,
+  "servidas": 275
  },
- "parada": "runner"
+ "parada": null
 }
