@@ -1,0 +1,285 @@
+{
+ "formato": 2,
+ "season": "2024-2025",
+ "enumerated": 2136,
+ "in_raw": 2136,
+ "fetched": 0,
+ "pending": 10,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 10,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "1698": {
+   "grupos": [
+    [
+     "191825",
+     "GRUPO 1"
+    ],
+    [
+     "192005",
+     "GRUPO 3"
+    ],
+    [
+     "192365",
+     "GRUPO 4"
+    ],
+    [
+     "195490",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1699": {
+   "grupos": [
+    [
+     "193060",
+     "GRUPO 3"
+    ],
+    [
+     "193355",
+     "GRUPO 4"
+    ],
+    [
+     "195580",
+     "GRUPO 1"
+    ],
+    [
+     "195670",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1700": {
+   "grupos": [
+    [
+     "192995",
+     "GRUPO 1"
+    ],
+    [
+     "193164",
+     "GRUPO 2"
+    ],
+    [
+     "193265",
+     "GRUPO 3"
+    ],
+    [
+     "193445",
+     "GRUPO 4"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1701": {
+   "grupos": [
+    [
+     "192545",
+     "GRUPO 1"
+    ],
+    [
+     "192725",
+     "GRUPO 2"
+    ],
+    [
+     "192815",
+     "GRUPO 3"
+    ],
+    [
+     "192905",
+     "GRUPO 4"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1702": {
+   "grupos": [
+    [
+     "192095",
+     "GRUPO 1"
+    ],
+    [
+     "192185",
+     "GRUPO 2"
+    ],
+    [
+     "192275",
+     "GRUPO 3"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1570": {
+   "grupos": [
+    [
+     "186887",
+     "GRUPO 18"
+    ],
+    [
+     "186931",
+     "GRUPO 17"
+    ],
+    [
+     "186977",
+     "GRUPO 16"
+    ],
+    [
+     "187007",
+     "GRUPO 15"
+    ],
+    [
+     "187067",
+     "GRUPO 14"
+    ],
+    [
+     "187157",
+     "GRUPO 12"
+    ],
+    [
+     "187202",
+     "GRUPO 11"
+    ],
+    [
+     "187247",
+     "GRUPO 10"
+    ],
+    [
+     "187292",
+     "GRUPO 9"
+    ],
+    [
+     "187337",
+     "GRUPO 8"
+    ],
+    [
+     "187382",
+     "GRUPO 7"
+    ],
+    [
+     "187427",
+     "GRUPO 6"
+    ],
+    [
+     "187472",
+     "GRUPO 5"
+    ],
+    [
+     "187517",
+     "GRUPO 4"
+    ],
+    [
+     "187562",
+     "GRUPO 3"
+    ],
+    [
+     "187607",
+     "GRUPO 2"
+    ],
+    [
+     "187652",
+     "GRUPO 1"
+    ],
+    [
+     "187697",
+     "GRUPO 13"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1722": {
+   "grupos": [
+    [
+     "196916",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1720": {
+   "grupos": [
+    [
+     "196908",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1721": {
+   "grupos": [
+    [
+     "196912",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1723": {
+   "grupos": [
+    [
+     "196920",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1724": {
+   "grupos": [
+    [
+     "196924",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "1569": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1571": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1572": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1611": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1654": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1656": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1694": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1639": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1681": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1655": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 2,
+  "servidas": 0
+ },
+ "parada": "runner"
+}
