@@ -23,31 +23,6 @@
    "esperas": 0,
    "esperas_s": [],
    "esperas_sirvio": [],
-   "fin": "2026-12-02T06:19:16+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-02T06:19:12+00:00",
-   "lote": "alevin",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 4025,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "15"
-   ],
-   "trabajo": "actas"
-  },
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
    "fin": "2026-12-02T06:21:29+00:00",
    "frenos": 1,
    "frenos_tras": [
@@ -2724,6 +2699,31 @@
    "relanzada": false,
    "runner_rechazado": false,
    "servidas": 300,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-06T05:56:15+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-06T05:56:12+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 4109,
+   "parada": "runner",
+   "pedidas": 1,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
    "temporadas": [
     "20"
    ],
