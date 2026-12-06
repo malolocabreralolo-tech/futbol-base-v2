@@ -1,12 +1,12 @@
 {
  "formato": 2,
  "season": "2024-2025",
- "enumerated": 3165,
- "in_raw": 2853,
- "fetched": 219,
- "pending": 336,
- "actas_por_leer": 312,
- "jornadas_por_leer": 18,
+ "enumerated": 3273,
+ "in_raw": 3135,
+ "fetched": 282,
+ "pending": 144,
+ "actas_por_leer": 138,
+ "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 6,
  "no_disponible": [],
@@ -290,28 +290,7 @@
      "GRUPO 3"
     ]
    ],
-   "pendientes": {
-    "196369": [
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12",
-     "13",
-     "14",
-     "15",
-     "16",
-     "17",
-     "18",
-     "19",
-     "20",
-     "21",
-     "22"
-    ]
-   }
+   "pendientes": {}
   },
   "1654": {
    "grupos": null,
