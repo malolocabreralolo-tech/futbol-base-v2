@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-07",
   "freno": "carril",
-  "paginas": 2245
+  "paginas": 2551
  },
  "dias_frenados": [
   "2026-11-26",
@@ -19,36 +19,6 @@
   "2026-12-07"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-02T14:53:11+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-02T14:52:58+00:00",
-   "lote": null,
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 1910,
-   "parada": "runner",
-   "pedidas": 2,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "20",
-    "19",
-    "18",
-    "17",
-    "16",
-    "15"
-   ],
-   "trabajo": "goleadores"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2726,6 +2696,36 @@
     "20"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-07T14:38:50+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-07T13:58:30+00:00",
+   "lote": "infantil",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 2755,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3162,10 +3162,10 @@
    "pendientes": 0
   },
   "actas:2024-2025:infantil": {
-   "actualizado": "2026-12-07T11:45:07+00:00",
+   "actualizado": "2026-12-07T14:38:50+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
-   "pendientes": 405
+   "pendientes": 106
   },
   "actas:2024-2025:siempre": {
    "actualizado": "2026-12-02T10:59:42+00:00",
