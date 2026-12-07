@@ -1,8 +1,8 @@
 {
  "dia": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "freno": "carril",
-  "paginas": 1809
+  "paginas": 306
  },
  "dias_frenados": [
   "2026-11-26",
@@ -15,39 +15,10 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-02T07:18:43+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-02T07:18:31+00:00",
-   "lote": null,
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 3732,
-   "parada": "runner",
-   "pedidas": 2,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "20",
-    "19",
-    "18",
-    "17",
-    "16",
-    "15"
-   ],
-   "trabajo": "detalle"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2741,6 +2712,36 @@
     "20"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-07T01:26:06+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-07T00:45:46+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 5000,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3155,7 +3156,7 @@
    "pendientes": 0
   },
   "actas:2024-2025:alevin": {
-   "actualizado": "2026-12-06T09:26:24+00:00",
+   "actualizado": "2026-12-07T01:26:06+00:00",
    "estado": "pendiente",
    "huellas": {
     "fiflp_actas_2024-2025_alevin_index.json": "045664f60d48aeada06c5909abc72a1e39bc793a",
@@ -3163,7 +3164,7 @@
     "fiflp_actas_2024-2025_alevin_status.json": "0b495d61d7187eac7d48854a903327a63ab4483f"
    },
    "no_disponible": 0,
-   "pendientes": 144
+   "pendientes": 11
   },
   "actas:2024-2025:siempre": {
    "actualizado": "2026-12-02T10:59:42+00:00",
