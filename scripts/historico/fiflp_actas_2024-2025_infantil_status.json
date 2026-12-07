@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2024-2025",
- "enumerated": 646,
- "in_raw": 590,
- "fetched": 353,
- "pending": 95,
- "actas_por_leer": 56,
- "jornadas_por_leer": 22,
- "grupos_por_leer": 7,
+ "enumerated": 1963,
+ "in_raw": 671,
+ "fetched": 81,
+ "pending": 1302,
+ "actas_por_leer": 1292,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 10,
  "no_disponible": [],
  "intentos": {},
@@ -70,39 +70,7 @@
      "GRUPO 7"
     ]
    ],
-   "pendientes": {
-    "184767": [
-     "9",
-     "10",
-     "11",
-     "12",
-     "13",
-     "14",
-     "15",
-     "16",
-     "17",
-     "18",
-     "19",
-     "20",
-     "21",
-     "22",
-     "23",
-     "24",
-     "25",
-     "26",
-     "27",
-     "28",
-     "29",
-     "30"
-    ],
-    "185007": null,
-    "185189": null,
-    "185429": null,
-    "185669": null,
-    "185851": null,
-    "186033": null,
-    "186215": null
-   }
+   "pendientes": {}
   },
   "1565": {
    "grupos": null,
@@ -146,8 +114,8 @@
   }
  },
  "paginas": {
-  "pedidas": 394,
-  "servidas": 388
+  "pedidas": 306,
+  "servidas": 300
  },
  "parada": "freno"
 }
