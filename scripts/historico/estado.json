@@ -21,31 +21,6 @@
  "ejecuciones": [
   {
    "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-02T22:26:52+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-02T22:26:46+00:00",
-   "lote": "alevin",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 908,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "21"
-   ],
-   "trabajo": "actas"
-  },
-  {
-   "accion": "descargar",
    "esperas": 1,
    "esperas_s": [
     300
@@ -2715,6 +2690,31 @@
    "relanzada": true,
    "runner_rechazado": false,
    "servidas": 199,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-07T20:36:34+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-07T20:36:23+00:00",
+   "lote": "cadete",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 1634,
+   "parada": "runner",
+   "pedidas": 2,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
    "temporadas": [
     "20"
    ],
