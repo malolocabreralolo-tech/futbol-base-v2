@@ -1,1 +1,1 @@
-const BUSCAR_SF = [["220584","BOUCHMID SFART, IMAD","CD Cerruda C","2021-2022",[2010,2011]]];
+const BUSCAR_SF = [["220584","BOUCHMID SFART, IMAD","Casa Pastores","2024-2025",[2011]]];

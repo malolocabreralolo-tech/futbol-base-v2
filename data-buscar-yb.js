@@ -1,0 +1,1 @@
+const BUSCAR_YB = [["232382","RODRIGUEZ FARRAY, YBALLA","Arguineguín B","2024-2025",[2011,2012]]];
