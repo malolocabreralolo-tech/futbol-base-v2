@@ -21,34 +21,6 @@
  "ejecuciones": [
   {
    "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-02T16:20:29+00:00",
-   "frenos": 0,
-   "frenos_tras": [],
-   "inicio": "2026-12-02T16:16:01+00:00",
-   "lote": null,
-   "muertas": 13,
-   "nube": "azure",
-   "paginas": 1865,
-   "parada": null,
-   "pedidas": 39,
-   "relanzada": true,
-   "runner_rechazado": false,
-   "servidas": 26,
-   "temporadas": [
-    "20",
-    "19",
-    "18",
-    "17",
-    "16",
-    "15"
-   ],
-   "trabajo": "goleadores"
-  },
-  {
-   "accion": "descargar",
    "esperas": 1,
    "esperas_s": [
     300
@@ -2724,6 +2696,31 @@
    "relanzada": false,
    "runner_rechazado": false,
    "servidas": 300,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-07T17:58:11+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-07T17:58:00+00:00",
+   "lote": "infantil",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 2143,
+   "parada": "runner",
+   "pedidas": 2,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
    "temporadas": [
     "20"
    ],
