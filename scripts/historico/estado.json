@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-07",
   "freno": "carril",
-  "paginas": 306
+  "paginas": 321
  },
  "dias_frenados": [
   "2026-11-26",
@@ -19,31 +19,6 @@
   "2026-12-07"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-02T07:20:27+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-02T07:20:16+00:00",
-   "lote": "siempre",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 3732,
-   "parada": "runner",
-   "pedidas": 2,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "21"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2742,6 +2717,29 @@
     "20"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-07T02:12:37+00:00",
+   "frenos": 0,
+   "frenos_tras": [],
+   "inicio": "2026-12-07T02:10:49+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 4694,
+   "parada": null,
+   "pedidas": 15,
+   "relanzada": true,
+   "runner_rechazado": false,
+   "servidas": 15,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3156,15 +3154,15 @@
    "pendientes": 0
   },
   "actas:2024-2025:alevin": {
-   "actualizado": "2026-12-07T01:26:06+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-07T02:12:37+00:00",
+   "estado": "completo",
    "huellas": {
     "fiflp_actas_2024-2025_alevin_index.json": "045664f60d48aeada06c5909abc72a1e39bc793a",
     "fiflp_actas_2024-2025_alevin_raw.json": "cd9ca8c75ba0d8323c9824b9e644ed36b39ca927",
     "fiflp_actas_2024-2025_alevin_status.json": "0b495d61d7187eac7d48854a903327a63ab4483f"
    },
    "no_disponible": 0,
-   "pendientes": 11
+   "pendientes": 0
   },
   "actas:2024-2025:siempre": {
    "actualizado": "2026-12-02T10:59:42+00:00",

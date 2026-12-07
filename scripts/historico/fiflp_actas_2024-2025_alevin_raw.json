@@ -997607,5 +997607,2895 @@
       "grupo": "182534",
       "jornada": "3"
     }
+  },
+  "182548": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "4",
+      "date": "18-10-2024",
+      "time": "17:00",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 3,
+      "away_score": 2,
+      "home_team": "SPORTING TIAS, C.F. B",
+      "away_team": "FUTBOL P.D.C. 2016, C.D.",
+      "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO F8(2)",
+      "city": "TIAS (CAPITAL MUNICIPAL)",
+      "venue_code": 253
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "GARCIA LOPEZ, JAVIER",
+          "role": "starter",
+          "fiflp_id": 223870
+        },
+        {
+          "dorsal": 2,
+          "name": "GONZALEZ CABRERA, VALENTIN",
+          "role": "starter",
+          "fiflp_id": 224589
+        },
+        {
+          "dorsal": 3,
+          "name": "LIBUTTI BONILLA, GABRIELE",
+          "role": "starter",
+          "fiflp_id": 219425
+        },
+        {
+          "dorsal": 4,
+          "name": "VESSECCHIA, THIAGO",
+          "role": "starter",
+          "fiflp_id": 221323
+        },
+        {
+          "dorsal": 5,
+          "name": "ZORA, FLAVIO",
+          "role": "starter",
+          "fiflp_id": 220747
+        },
+        {
+          "dorsal": 6,
+          "name": "VIÑA MORALES, RAUL",
+          "role": "starter",
+          "fiflp_id": 223150
+        },
+        {
+          "dorsal": 7,
+          "name": "KIRKPATRICK, AIDAN SEAN",
+          "role": "starter",
+          "fiflp_id": 220840
+        },
+        {
+          "dorsal": 8,
+          "name": "STONIER, THEO JAMES",
+          "role": "starter",
+          "fiflp_id": 220935
+        },
+        {
+          "dorsal": 9,
+          "name": "BITTAOURI BAKALI KACIMI, OMAR",
+          "role": "sub",
+          "fiflp_id": 219428
+        },
+        {
+          "dorsal": 10,
+          "name": "DE GANZO RODRIGUEZ, NAIMA",
+          "role": "sub",
+          "fiflp_id": 232120
+        },
+        {
+          "dorsal": 11,
+          "name": "FIGUEROA TOJEIRO, ULISES",
+          "role": "sub",
+          "fiflp_id": 229965
+        },
+        {
+          "dorsal": 12,
+          "name": "MULANI RAJPAL, KABIR HITESH",
+          "role": "sub",
+          "fiflp_id": 224845
+        },
+        {
+          "dorsal": 13,
+          "name": "DE VITA RODRIGUEZ, GABRIELE ROCCO",
+          "role": "sub",
+          "fiflp_id": 220170
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "DE STEFANO, DIEGO",
+          "role": "starter",
+          "fiflp_id": 223268
+        },
+        {
+          "dorsal": 2,
+          "name": "ALCARAZ NOGALES, ESTEBAN NAHUEL",
+          "role": "starter",
+          "fiflp_id": 226709
+        },
+        {
+          "dorsal": 3,
+          "name": "BALLAOUI AZALAF, NASRALAE",
+          "role": "starter",
+          "fiflp_id": 222749
+        },
+        {
+          "dorsal": 4,
+          "name": "BAITAS EL KABOUS, RAYAN",
+          "role": "starter",
+          "fiflp_id": 226481
+        },
+        {
+          "dorsal": 5,
+          "name": "ABREU VEGA, ANGEL CESAR",
+          "role": "starter",
+          "fiflp_id": 219961
+        },
+        {
+          "dorsal": 6,
+          "name": "ACHOUR SOUAB, OMAR",
+          "role": "starter",
+          "fiflp_id": 220317
+        },
+        {
+          "dorsal": 7,
+          "name": "ROA DAZA, STEBAN ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 225406
+        },
+        {
+          "dorsal": 8,
+          "name": "MOHAMED AHMED AHMED ROUEIJEL, AHMED",
+          "role": "starter",
+          "fiflp_id": 222752
+        },
+        {
+          "dorsal": 9,
+          "name": "PAEZ SANTANA, ALEXANDER",
+          "role": "sub",
+          "fiflp_id": 231830
+        },
+        {
+          "dorsal": 10,
+          "name": "OUAAZIZ AMAHMOUL, HAMZA",
+          "role": "sub",
+          "fiflp_id": 231831
+        },
+        {
+          "dorsal": 11,
+          "name": "GONZALEZ VASQUEZ, VALENTINA",
+          "role": "sub",
+          "fiflp_id": 225258
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "LIBUTTI BONILLA, GABRIELE",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ABREU VEGA, ANGEL CESAR",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ACHOUR SOUAB, OMAR",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "VESSECCHIA, THIAGO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          2
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "DÍAZ MARTÍN, SOLEICA DESIRE",
+      "referees": [
+        "Árbitro/a Principal DÍAZ MARTÍN, SOLEICA DESIRE"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "ROTETA GARCIA, IGNACIO RAMON",
+        "equipo": "ROTETA GARCIA, IGNACIO RAMON"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": null
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "ROTETA GARCIA, IGNACIO RAMON"
+        ],
+        [
+          "DEL. Equipo",
+          "ROTETA GARCIA, IGNACIO RAMON"
+        ]
+      ],
+      "all_away": []
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182548,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "4"
+    }
+  },
+  "182549": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "4",
+      "date": "19-10-2024",
+      "time": "09:30",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 6,
+      "away_score": 5,
+      "home_team": "PALMEIROS DE COSTA T., U.D. B",
+      "away_team": "TINAJO, C.D. B",
+      "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE F-8 (1)",
+      "city": "TEGUISE (CAPITAL MUNICIPAL)",
+      "venue_code": 524
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "WENG, ZHENXUAN",
+          "role": "starter",
+          "fiflp_id": 229815
+        },
+        {
+          "dorsal": 2,
+          "name": "DUQUE VELASCO, RAFAEL",
+          "role": "starter",
+          "fiflp_id": 231752
+        },
+        {
+          "dorsal": 3,
+          "name": "DELGADO ESPINO, DANIEL",
+          "role": "starter",
+          "fiflp_id": 226614
+        },
+        {
+          "dorsal": 4,
+          "name": "SUAREZ NEVES, MARCOS",
+          "role": "starter",
+          "fiflp_id": 221980
+        },
+        {
+          "dorsal": 5,
+          "name": "ALFONSO GONZALEZ, LEO",
+          "role": "starter",
+          "fiflp_id": 218369
+        },
+        {
+          "dorsal": 6,
+          "name": "DUQUE VELASCO, LUCAS",
+          "role": "starter",
+          "fiflp_id": 231751
+        },
+        {
+          "dorsal": 7,
+          "name": "MERA MILLA, LORENZO",
+          "role": "starter",
+          "fiflp_id": 221972
+        },
+        {
+          "dorsal": 8,
+          "name": "ESTUPIÑAN GONZALEZ, CANDIDO DARIO",
+          "role": "starter",
+          "fiflp_id": 221969
+        },
+        {
+          "dorsal": 9,
+          "name": "LAZARO, VINCENZO",
+          "role": "sub",
+          "fiflp_id": 226854
+        },
+        {
+          "dorsal": 10,
+          "name": "MERINO FERNANDEZ, PABLO",
+          "role": "sub",
+          "fiflp_id": 221975
+        },
+        {
+          "dorsal": 11,
+          "name": "CONTRERAS DELGADO, ABIAN JESUS",
+          "role": "sub",
+          "fiflp_id": 229046
+        },
+        {
+          "dorsal": 12,
+          "name": "ROZALEN NODA, ERIK",
+          "role": "sub",
+          "fiflp_id": 221970
+        },
+        {
+          "dorsal": 13,
+          "name": "BLANCO RAMIREZ, AYDAN",
+          "role": "sub",
+          "fiflp_id": 226364
+        },
+        {
+          "dorsal": 14,
+          "name": "MERINO FERNANDEZ, LUIS",
+          "role": "sub",
+          "fiflp_id": 221973
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "SANTANA UMPIERREZ, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223012
+        },
+        {
+          "dorsal": 2,
+          "name": "RODRIGUEZ RIVERA, AITOR",
+          "role": "starter",
+          "fiflp_id": 222585
+        },
+        {
+          "dorsal": 3,
+          "name": "LOSA MARTIN, ARITZ",
+          "role": "starter",
+          "fiflp_id": 225362
+        },
+        {
+          "dorsal": 4,
+          "name": "DE LEON CACERES, LUCAS",
+          "role": "starter",
+          "fiflp_id": 223537
+        },
+        {
+          "dorsal": 5,
+          "name": "OLIVERO DIAZ, ARAY",
+          "role": "starter",
+          "fiflp_id": 224228
+        },
+        {
+          "dorsal": 6,
+          "name": "GAZZOLA VALENAS, SERENA",
+          "role": "starter",
+          "fiflp_id": 232263
+        },
+        {
+          "dorsal": 7,
+          "name": "ASCENSION SAAVEDRA, ADEI",
+          "role": "starter",
+          "fiflp_id": 222584
+        },
+        {
+          "dorsal": 8,
+          "name": "GONZALEZ ALVAREZ, EIDHER",
+          "role": "starter",
+          "fiflp_id": 226851
+        },
+        {
+          "dorsal": 9,
+          "name": "GARCIA LEMES, PABLO",
+          "role": "sub",
+          "fiflp_id": 226647
+        },
+        {
+          "dorsal": 10,
+          "name": "FLORES AKCHOUCH, JOEL",
+          "role": "sub",
+          "fiflp_id": 232555
+        },
+        {
+          "dorsal": 11,
+          "name": "LOPEZ ROMERO, MIGUEL",
+          "role": "sub",
+          "fiflp_id": 222583
+        },
+        {
+          "dorsal": 12,
+          "name": "MORALES BERMUDEZ, PABLO",
+          "role": "sub",
+          "fiflp_id": 232351
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ESTUPIÑAN GONZALEZ, CANDIDO DARIO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ESTUPIÑAN GONZALEZ, CANDIDO DARIO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ESTUPIÑAN GONZALEZ, CANDIDO DARIO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DE LEON CACERES, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "OLIVERO DIAZ, ARAY",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "LOSA MARTIN, ARITZ",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GARCIA LEMES, PABLO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CONTRERAS DELGADO, ABIAN JESUS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          4,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DUQUE VELASCO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          5,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DUQUE VELASCO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          6,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GAZZOLA VALENAS, SERENA",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          6,
+          5
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "OLIVIER SÁNCHEZ, LUIS ANTONIO",
+      "referees": [
+        "Árbitro/a Principal OLIVIER SÁNCHEZ, LUIS ANTONIO"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": null,
+        "equipo": "TOLEDO CAMACHO, BESAY"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "PEREZ ROJAS, SERGIO"
+      },
+      "all_home": [
+        [
+          "DEL. Equipo",
+          "TOLEDO CAMACHO, BESAY"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "PEREZ ROJAS, SERGIO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182549,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "4"
+    }
+  },
+  "182547": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "4",
+      "date": "20-10-2024",
+      "home_team": "ESTEFUT, C.D.",
+      "away_team": "SAN BARTOLOME, C.F. D",
+      "home_score": 0,
+      "away_score": 3,
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)"
+    },
+    "lineups": {
+      "home": [],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ABADIA DIAZ, IVAN LUIS",
+          "role": "starter"
+        },
+        {
+          "dorsal": 2,
+          "name": "DIZ FERNANDEZ, MIGUEL",
+          "role": "starter"
+        },
+        {
+          "dorsal": 3,
+          "name": "GONZALEZ SOSA, MENCEY JOEL",
+          "role": "starter"
+        },
+        {
+          "dorsal": 4,
+          "name": "HERNANDEZ ASCENSION, NAYELI",
+          "role": "starter"
+        },
+        {
+          "dorsal": 5,
+          "name": "MATEOS VERA, ALEJANDRO",
+          "role": "starter"
+        },
+        {
+          "dorsal": 6,
+          "name": "PAEZ GUIRADO, ENZO JOSE",
+          "role": "starter"
+        },
+        {
+          "dorsal": 7,
+          "name": "RASING RAMIREZ, ALEX",
+          "role": "starter"
+        },
+        {
+          "dorsal": 8,
+          "name": "ROCIO FERNANDEZ, RUBEN",
+          "role": "starter"
+        },
+        {
+          "dorsal": 9,
+          "name": "ROMERO ARMAS, EZEQUIEL",
+          "role": "sub"
+        }
+      ]
+    },
+    "events": [],
+    "staff": {
+      "referee": "CABRERA CARRERA, ISMAEL",
+      "coach_home": null,
+      "coach_away": null
+    },
+    "cod_acta": 182547,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "4"
+    },
+    "rescrape_failed": true
+  },
+  "182552": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "5",
+      "date": "26-10-2024",
+      "time": "11:00",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 1,
+      "away_score": 3,
+      "home_team": "FUTBOL P.D.C. 2016, C.D.",
+      "away_team": "PALMEIROS DE COSTA T., U.D. B",
+      "venue": "MUNICIPAL MANUEL ARROCHA GARCIA F8(2)",
+      "city": "PUERTO DEL CARMEN",
+      "venue_code": 244
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "DE STEFANO, DIEGO",
+          "role": "starter",
+          "fiflp_id": 223268
+        },
+        {
+          "dorsal": 2,
+          "name": "ALCARAZ NOGALES, ESTEBAN NAHUEL",
+          "role": "starter",
+          "fiflp_id": 226709
+        },
+        {
+          "dorsal": 3,
+          "name": "BALLAOUI AZALAF, NASRALAE",
+          "role": "starter",
+          "fiflp_id": 222749
+        },
+        {
+          "dorsal": 4,
+          "name": "BAITAS EL KABOUS, RAYAN",
+          "role": "starter",
+          "fiflp_id": 226481
+        },
+        {
+          "dorsal": 5,
+          "name": "ACHOUR SOUAB, OMAR",
+          "role": "starter",
+          "fiflp_id": 220317
+        },
+        {
+          "dorsal": 6,
+          "name": "MOHAMED AHMED AHMED ROUEIJEL, AHMED",
+          "role": "starter",
+          "fiflp_id": 222752
+        },
+        {
+          "dorsal": 7,
+          "name": "ROA DAZA, STEBAN ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 225406
+        },
+        {
+          "dorsal": 8,
+          "name": "OUAAZIZ AMAHMOUL, HAMZA",
+          "role": "starter",
+          "fiflp_id": 231831
+        },
+        {
+          "dorsal": 9,
+          "name": "PAEZ SANTANA, ALEXANDER",
+          "role": "sub",
+          "fiflp_id": 231830
+        },
+        {
+          "dorsal": 10,
+          "name": "ABREU VEGA, ANGEL CESAR",
+          "role": "sub",
+          "fiflp_id": 219961
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "LAZARO, VINCENZO",
+          "role": "starter",
+          "fiflp_id": 226854
+        },
+        {
+          "dorsal": 2,
+          "name": "VICENTE IGLESIAS, MARTIN",
+          "role": "starter",
+          "fiflp_id": 221974
+        },
+        {
+          "dorsal": 3,
+          "name": "DELGADO ESPINO, DANIEL",
+          "role": "starter",
+          "fiflp_id": 226614
+        },
+        {
+          "dorsal": 4,
+          "name": "SUAREZ NEVES, MARCOS",
+          "role": "starter",
+          "fiflp_id": 221980
+        },
+        {
+          "dorsal": 5,
+          "name": "ALFONSO GONZALEZ, LEO",
+          "role": "starter",
+          "fiflp_id": 218369
+        },
+        {
+          "dorsal": 6,
+          "name": "DUQUE VELASCO, RAFAEL",
+          "role": "starter",
+          "fiflp_id": 231752
+        },
+        {
+          "dorsal": 7,
+          "name": "BLANCO RAMIREZ, AYDAN",
+          "role": "starter",
+          "fiflp_id": 226364
+        },
+        {
+          "dorsal": 8,
+          "name": "ESTUPIÑAN GONZALEZ, CANDIDO DARIO",
+          "role": "starter",
+          "fiflp_id": 221969
+        },
+        {
+          "dorsal": 9,
+          "name": "STEINERT TORIBIO, OLIVER",
+          "role": "sub",
+          "fiflp_id": 222949
+        },
+        {
+          "dorsal": 10,
+          "name": "MERA MILLA, LORENZO",
+          "role": "sub",
+          "fiflp_id": 221972
+        },
+        {
+          "dorsal": 11,
+          "name": "DUQUE VELASCO, LUCAS",
+          "role": "sub",
+          "fiflp_id": 231751
+        },
+        {
+          "dorsal": 12,
+          "name": "BETANCOR MURGA, ALVARO",
+          "role": "sub",
+          "fiflp_id": 225700
+        },
+        {
+          "dorsal": 13,
+          "name": "PATEL PATEL, YASH",
+          "role": "sub",
+          "fiflp_id": 221978
+        },
+        {
+          "dorsal": 14,
+          "name": "BETANCOR MURGA, JOSE ADRIAN",
+          "role": "sub",
+          "fiflp_id": 225699
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ALFONSO GONZALEZ, LEO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MERA MILLA, LORENZO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "BAITAS EL KABOUS, RAYAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DUQUE VELASCO, RAFAEL",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          3
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "OLIVIER SÁNCHEZ, LUIS ANTONIO",
+      "referees": [
+        "Árbitro/a Principal OLIVIER SÁNCHEZ, LUIS ANTONIO"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": null,
+        "equipo": "MARTIN RODRIGUEZ, AIRAM"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CONCEPCION GUADALUPE, OLGA LUCIA"
+      },
+      "all_home": [
+        [
+          "DEL. Equipo",
+          "MARTIN RODRIGUEZ, AIRAM"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CONCEPCION GUADALUPE, OLGA LUCIA"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182552,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "5"
+    }
+  },
+  "182551": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "5",
+      "date": "27-10-2024",
+      "time": "09:30",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 1,
+      "away_score": 6,
+      "home_team": "SAN BARTOLOME, C.F. D",
+      "away_team": "SPORTING TIAS, C.F. B",
+      "venue": "PEDRO ESPINOSA DE LEON \"COLON\" F8(1)",
+      "city": "San Bartolomé",
+      "venue_code": 258
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "ABADIA DIAZ, IVAN LUIS",
+          "role": "starter",
+          "fiflp_id": 226167
+        },
+        {
+          "dorsal": 3,
+          "name": "DIAZ AROCHA, YOHAN RAFAEL",
+          "role": "starter",
+          "fiflp_id": 224716
+        },
+        {
+          "dorsal": 4,
+          "name": "ILIC HERNANDEZ, NIKOLA",
+          "role": "starter",
+          "fiflp_id": 229919
+        },
+        {
+          "dorsal": 5,
+          "name": "ANDRADES RAMIREZ, JUAN",
+          "role": "starter",
+          "fiflp_id": 226274
+        },
+        {
+          "dorsal": 6,
+          "name": "GONZALEZ SOSA, MENCEY JOEL",
+          "role": "starter",
+          "fiflp_id": 222632
+        },
+        {
+          "dorsal": 7,
+          "name": "ROCIO FERNANDEZ, RUBEN",
+          "role": "starter",
+          "fiflp_id": 226273
+        },
+        {
+          "dorsal": 8,
+          "name": "HERNANDEZ ASCENSION, NAYELI",
+          "role": "starter",
+          "fiflp_id": 226379
+        },
+        {
+          "dorsal": 9,
+          "name": "CENA LOPEZ, FRANCISCO MARTIN",
+          "role": "starter",
+          "fiflp_id": 226485
+        },
+        {
+          "dorsal": 2,
+          "name": "ARBELO SWAIN, ROMEO",
+          "role": "sub",
+          "fiflp_id": 226487
+        },
+        {
+          "dorsal": 10,
+          "name": "MATEOS VERA, ALEJANDRO",
+          "role": "sub",
+          "fiflp_id": 232541
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ BARBERA, CARLOS",
+          "role": "sub",
+          "fiflp_id": 226483
+        },
+        {
+          "dorsal": 12,
+          "name": "PEREZ SUAREZ, ADONAY",
+          "role": "sub",
+          "fiflp_id": 225289
+        },
+        {
+          "dorsal": 13,
+          "name": "VIÑOLY PEREZ, LEO",
+          "role": "sub",
+          "fiflp_id": 232102
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "GARCIA LOPEZ, JAVIER",
+          "role": "starter",
+          "fiflp_id": 223870
+        },
+        {
+          "dorsal": 2,
+          "name": "VESSECCHIA, THIAGO",
+          "role": "starter",
+          "fiflp_id": 221323
+        },
+        {
+          "dorsal": 3,
+          "name": "LIBUTTI BONILLA, GABRIELE",
+          "role": "starter",
+          "fiflp_id": 219425
+        },
+        {
+          "dorsal": 4,
+          "name": "BHATIA CHABRA, BHAVYA",
+          "role": "starter",
+          "fiflp_id": 220231
+        },
+        {
+          "dorsal": 5,
+          "name": "ZORA, FLAVIO",
+          "role": "starter",
+          "fiflp_id": 220747
+        },
+        {
+          "dorsal": 6,
+          "name": "KIRKPATRICK, AIDAN SEAN",
+          "role": "starter",
+          "fiflp_id": 220840
+        },
+        {
+          "dorsal": 7,
+          "name": "STONIER, THEO JAMES",
+          "role": "starter",
+          "fiflp_id": 220935
+        },
+        {
+          "dorsal": 8,
+          "name": "DE GANZO RODRIGUEZ, NAIMA",
+          "role": "starter",
+          "fiflp_id": 232120
+        },
+        {
+          "dorsal": 9,
+          "name": "RIVAS GRAU, BIEL",
+          "role": "sub",
+          "fiflp_id": 219427
+        },
+        {
+          "dorsal": 10,
+          "name": "MULANI RAJPAL, KABIR HITESH",
+          "role": "sub",
+          "fiflp_id": 224845
+        },
+        {
+          "dorsal": 11,
+          "name": "FIGUEROA TOJEIRO, ULISES",
+          "role": "sub",
+          "fiflp_id": 229965
+        },
+        {
+          "dorsal": 12,
+          "name": "COLICCHIO NODA, ENZO",
+          "role": "sub",
+          "fiflp_id": 223145
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "KIRKPATRICK, AIDAN SEAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "COLICCHIO NODA, ENZO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ANDRADES RAMIREZ, JUAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          6
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MARRERO GARCÍA, SAMUEL",
+      "referees": [
+        "Árbitro/a Principal MARRERO GARCÍA, SAMUEL"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "CEDRES CABRERA, MANUEL ALEXANDRE",
+        "equipo": "CEDRES CABRERA, MANUEL ALEXANDRE"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "ROTETA HERNANDEZ, AITOR"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CEDRES CABRERA, MANUEL ALEXANDRE"
+        ],
+        [
+          "DEL. Equipo",
+          "CEDRES CABRERA, MANUEL ALEXANDRE"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "ROTETA HERNANDEZ, AITOR"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182551,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "5"
+    }
+  },
+  "182555": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "6",
+      "date": "02-11-2024",
+      "time": "09:00",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 4,
+      "away_score": 7,
+      "home_team": "SPORTING TIAS, C.F. B",
+      "away_team": "ARRECIFE, C.D. A",
+      "venue": "MUNICIPAL FCO BERMUDEZ HERNANDEZ PANCHO F8(1)",
+      "city": "TIAS (CAPITAL MUNICIPAL)",
+      "venue_code": 252
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "GARCIA LOPEZ, JAVIER",
+          "role": "starter",
+          "fiflp_id": 223870
+        },
+        {
+          "dorsal": 2,
+          "name": "VESSECCHIA, THIAGO",
+          "role": "starter",
+          "fiflp_id": 221323
+        },
+        {
+          "dorsal": 3,
+          "name": "VIÑA MORALES, RAUL",
+          "role": "starter",
+          "fiflp_id": 223150
+        },
+        {
+          "dorsal": 4,
+          "name": "DE VITA RODRIGUEZ, GABRIELE ROCCO",
+          "role": "starter",
+          "fiflp_id": 220170
+        },
+        {
+          "dorsal": 5,
+          "name": "BHATIA CHABRA, BHAVYA",
+          "role": "starter",
+          "fiflp_id": 220231
+        },
+        {
+          "dorsal": 6,
+          "name": "KIRKPATRICK, AIDAN SEAN",
+          "role": "starter",
+          "fiflp_id": 220840
+        },
+        {
+          "dorsal": 7,
+          "name": "STONIER, THEO JAMES",
+          "role": "starter",
+          "fiflp_id": 220935
+        },
+        {
+          "dorsal": 8,
+          "name": "BITTAOURI BAKALI KACIMI, OMAR",
+          "role": "starter",
+          "fiflp_id": 219428
+        },
+        {
+          "dorsal": 9,
+          "name": "RIVAS GRAU, BIEL",
+          "role": "sub",
+          "fiflp_id": 219427
+        },
+        {
+          "dorsal": 10,
+          "name": "ZORA, FLAVIO",
+          "role": "sub",
+          "fiflp_id": 220747
+        },
+        {
+          "dorsal": 11,
+          "name": "COLICCHIO NODA, ENZO",
+          "role": "sub",
+          "fiflp_id": 223145
+        },
+        {
+          "dorsal": 12,
+          "name": "GONZALEZ CABRERA, VALENTIN",
+          "role": "sub",
+          "fiflp_id": 224589
+        },
+        {
+          "dorsal": 13,
+          "name": "DE GANZO RODRIGUEZ, NAIMA",
+          "role": "sub",
+          "fiflp_id": 232120
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "WILCHES LOPEZ, DILAN JHOEL",
+          "role": "starter",
+          "fiflp_id": 232899
+        },
+        {
+          "dorsal": 3,
+          "name": "GOMEZ MARRERO, ALFREDO",
+          "role": "starter",
+          "fiflp_id": 217830
+        },
+        {
+          "dorsal": 4,
+          "name": "CHAOUH EL MOUDNI, MBARK",
+          "role": "starter",
+          "fiflp_id": 219919
+        },
+        {
+          "dorsal": 5,
+          "name": "BOUAOUD OURASLOUAD, ADAM",
+          "role": "starter",
+          "fiflp_id": 231870
+        },
+        {
+          "dorsal": 9,
+          "name": "CACERES TORIBIO, LUCAS",
+          "role": "starter",
+          "fiflp_id": 219918
+        },
+        {
+          "dorsal": 11,
+          "name": "HABBAZ TRASSIM, AHMED",
+          "role": "starter",
+          "fiflp_id": 217902
+        },
+        {
+          "dorsal": 12,
+          "name": "MENDOZA MACHIN, NAHUEL",
+          "role": "starter",
+          "fiflp_id": 225789
+        },
+        {
+          "dorsal": 13,
+          "name": "RINCON ORTEGA, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 219991
+        },
+        {
+          "dorsal": 2,
+          "name": "MACHIN PEREZ, RICARDO",
+          "role": "sub",
+          "fiflp_id": 226770
+        },
+        {
+          "dorsal": 7,
+          "name": "HOYO TEJERA, JULIA",
+          "role": "sub",
+          "fiflp_id": 230030
+        },
+        {
+          "dorsal": 8,
+          "name": "EL BRINI AGUEROUAZ, ABDERRAHMAN",
+          "role": "sub",
+          "fiflp_id": 221109
+        },
+        {
+          "dorsal": 10,
+          "name": "KAROUI KAROUI, AISAM",
+          "role": "sub",
+          "fiflp_id": 227160
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GOMEZ MARRERO, ALFREDO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GOMEZ MARRERO, ALFREDO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GOMEZ MARRERO, ALFREDO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CACERES TORIBIO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CACERES TORIBIO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ZORA, FLAVIO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ZORA, FLAVIO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "KIRKPATRICK, AIDAN SEAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "STONIER, THEO JAMES",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "EL BRINI AGUEROUAZ, ABDERRAHMAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          4,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "EL BRINI AGUEROUAZ, ABDERRAHMAN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          4,
+          7
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "CABRERA MARTÍN, LORETO",
+      "referees": [
+        "Árbitro/a Principal CABRERA MARTÍN, LORETO"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "ROTETA GARCIA, IGNACIO RAMON",
+        "equipo": "ROTETA GARCIA, IGNACIO RAMON"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CACERES DIAZ, JOSE JORGE"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "ROTETA GARCIA, IGNACIO RAMON"
+        ],
+        [
+          "DEL. Equipo",
+          "ROTETA GARCIA, IGNACIO RAMON"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CACERES DIAZ, JOSE JORGE"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182555,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "6"
+    }
+  },
+  "182557": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "6",
+      "date": "02-11-2024",
+      "time": "11:00",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 2,
+      "away_score": 0,
+      "home_team": "TINAJO, C.D. B",
+      "away_team": "FUTBOL P.D.C. 2016, C.D.",
+      "venue": "LOS VOLCANES F8(1)",
+      "city": "Tinajo",
+      "venue_code": 231
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "SANTANA UMPIERREZ, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223012
+        },
+        {
+          "dorsal": 2,
+          "name": "RODRIGUEZ RIVERA, AITOR",
+          "role": "starter",
+          "fiflp_id": 222585
+        },
+        {
+          "dorsal": 3,
+          "name": "CABRERA PEREZ, MATIAS",
+          "role": "starter",
+          "fiflp_id": 232531
+        },
+        {
+          "dorsal": 4,
+          "name": "DE LEON CACERES, LUCAS",
+          "role": "starter",
+          "fiflp_id": 223537
+        },
+        {
+          "dorsal": 5,
+          "name": "OLIVERO DIAZ, ARAY",
+          "role": "starter",
+          "fiflp_id": 224228
+        },
+        {
+          "dorsal": 6,
+          "name": "GONZALEZ ALVAREZ, EIDHER",
+          "role": "starter",
+          "fiflp_id": 226851
+        },
+        {
+          "dorsal": 7,
+          "name": "ASCENSION SAAVEDRA, ADEI",
+          "role": "starter",
+          "fiflp_id": 222584
+        },
+        {
+          "dorsal": 8,
+          "name": "FLORES AKCHOUCH, JOEL",
+          "role": "starter",
+          "fiflp_id": 232555
+        },
+        {
+          "dorsal": 9,
+          "name": "GARCIA LEMES, PABLO",
+          "role": "sub",
+          "fiflp_id": 226647
+        },
+        {
+          "dorsal": 10,
+          "name": "SOSA SANTANA, ALVARO",
+          "role": "sub",
+          "fiflp_id": 222590
+        },
+        {
+          "dorsal": 11,
+          "name": "MORALES BERMUDEZ, PABLO",
+          "role": "sub",
+          "fiflp_id": 232351
+        },
+        {
+          "dorsal": 12,
+          "name": "QUINTERO SANCHEZ, MARTIN",
+          "role": "sub",
+          "fiflp_id": 222591
+        },
+        {
+          "dorsal": 13,
+          "name": "LOPEZ ROMERO, MIGUEL",
+          "role": "sub",
+          "fiflp_id": 222583
+        },
+        {
+          "dorsal": 14,
+          "name": "OLIVERO HERNANDEZ, YOUNES",
+          "role": "sub",
+          "fiflp_id": 224590
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "DE STEFANO, DIEGO",
+          "role": "starter",
+          "fiflp_id": 223268
+        },
+        {
+          "dorsal": 2,
+          "name": "BALLAOUI AZALAF, NASRALAE",
+          "role": "starter",
+          "fiflp_id": 222749
+        },
+        {
+          "dorsal": 3,
+          "name": "CABRERA CURBELO, SERGIO",
+          "role": "starter",
+          "fiflp_id": 234285
+        },
+        {
+          "dorsal": 4,
+          "name": "ALCARAZ NOGALES, ESTEBAN NAHUEL",
+          "role": "starter",
+          "fiflp_id": 226709
+        },
+        {
+          "dorsal": 5,
+          "name": "ABREU VEGA, ANGEL CESAR",
+          "role": "starter",
+          "fiflp_id": 219961
+        },
+        {
+          "dorsal": 6,
+          "name": "ACHOUR SOUAB, OMAR",
+          "role": "starter",
+          "fiflp_id": 220317
+        },
+        {
+          "dorsal": 7,
+          "name": "ROA DAZA, STEBAN ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 225406
+        },
+        {
+          "dorsal": 8,
+          "name": "MOHAMED AHMED AHMED ROUEIJEL, AHMED",
+          "role": "starter",
+          "fiflp_id": 222752
+        },
+        {
+          "dorsal": 9,
+          "name": "BAITAS EL KABOUS, RAYAN",
+          "role": "sub",
+          "fiflp_id": 226481
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "SOSA SANTANA, ALVARO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "OLIVERO DIAZ, ARAY",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MEDINA GONZÁLEZ, IRAIMA",
+      "referees": [
+        "Árbitro/a Principal MEDINA GONZÁLEZ, IRAIMA"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": null,
+        "equipo": null
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "MARTIN RODRIGUEZ, AIRAM"
+      },
+      "all_home": [],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "MARTIN RODRIGUEZ, AIRAM"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182557,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "6"
+    }
+  },
+  "182556": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "6",
+      "date": "02-11-2024",
+      "time": "12:30",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 3,
+      "away_score": 5,
+      "home_team": "PALMEIROS DE COSTA T., U.D. B",
+      "away_team": "SAN BARTOLOME, C.F. D",
+      "venue": "CAMPO MUNICIPAL DE COSTA TEGUISE F-8 (1)",
+      "city": "TEGUISE (CAPITAL MUNICIPAL)",
+      "venue_code": 524
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "GONZALEZ VACAS, MIGUEL ANGEL",
+          "role": "starter",
+          "fiflp_id": 218367
+        },
+        {
+          "dorsal": 2,
+          "name": "PATEL PATEL, YASH",
+          "role": "starter",
+          "fiflp_id": 221978
+        },
+        {
+          "dorsal": 3,
+          "name": "ROZALEN NODA, ERIK",
+          "role": "starter",
+          "fiflp_id": 221970
+        },
+        {
+          "dorsal": 4,
+          "name": "DELGADO ESPINO, DANIEL",
+          "role": "starter",
+          "fiflp_id": 226614
+        },
+        {
+          "dorsal": 5,
+          "name": "LAZARO, VINCENZO",
+          "role": "starter",
+          "fiflp_id": 226854
+        },
+        {
+          "dorsal": 6,
+          "name": "BETANCOR MURGA, ALVARO",
+          "role": "starter",
+          "fiflp_id": 225700
+        },
+        {
+          "dorsal": 7,
+          "name": "VICENTE IGLESIAS, MARTIN",
+          "role": "starter",
+          "fiflp_id": 221974
+        },
+        {
+          "dorsal": 8,
+          "name": "CONTRERAS DELGADO, ABIAN JESUS",
+          "role": "starter",
+          "fiflp_id": 229046
+        },
+        {
+          "dorsal": 9,
+          "name": "BETANCOR MURGA, JOSE ADRIAN",
+          "role": "sub",
+          "fiflp_id": 225699
+        },
+        {
+          "dorsal": 10,
+          "name": "ALFONSO GONZALEZ, LEO",
+          "role": "sub",
+          "fiflp_id": 218369
+        },
+        {
+          "dorsal": 11,
+          "name": "BLANCO RAMIREZ, AYDAN",
+          "role": "sub",
+          "fiflp_id": 226364
+        },
+        {
+          "dorsal": 12,
+          "name": "DUQUE VELASCO, LUCAS",
+          "role": "sub",
+          "fiflp_id": 231751
+        },
+        {
+          "dorsal": 13,
+          "name": "WENG, ZHENXUAN",
+          "role": "sub",
+          "fiflp_id": 229815
+        },
+        {
+          "dorsal": 14,
+          "name": "SUAREZ NEVES, MARCOS",
+          "role": "sub",
+          "fiflp_id": 221980
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "ABADIA DIAZ, IVAN LUIS",
+          "role": "starter",
+          "fiflp_id": 226167
+        },
+        {
+          "dorsal": 2,
+          "name": "ROCIO FERNANDEZ, RUBEN",
+          "role": "starter",
+          "fiflp_id": 226273
+        },
+        {
+          "dorsal": 5,
+          "name": "GONZALEZ SOSA, MENCEY JOEL",
+          "role": "starter",
+          "fiflp_id": 222632
+        },
+        {
+          "dorsal": 6,
+          "name": "PAEZ GUIRADO, ENZO JOSE",
+          "role": "starter",
+          "fiflp_id": 226492
+        },
+        {
+          "dorsal": 8,
+          "name": "MATEOS VERA, ALEJANDRO",
+          "role": "starter",
+          "fiflp_id": 232541
+        },
+        {
+          "dorsal": 11,
+          "name": "DE LA FE BARBOSA, DANIEL",
+          "role": "sub",
+          "fiflp_id": 222631
+        },
+        {
+          "dorsal": 12,
+          "name": "DIZ FERNANDEZ, MIGUEL",
+          "role": "sub",
+          "fiflp_id": 231829
+        },
+        {
+          "dorsal": 13,
+          "name": "SANCHEZ ALEMAN, DARIO",
+          "role": "sub",
+          "fiflp_id": 227297
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ALFONSO GONZALEZ, LEO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "VICENTE IGLESIAS, MARTIN",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "SUAREZ NEVES, MARCOS",
+        "minute": null,
+        "goal_type": "own",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "DUQUE VELASCO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          3,
+          1
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MEDINA RODRÍGUEZ, JOSÉ MANUEL",
+      "referees": [
+        "Árbitro/a Principal MEDINA RODRÍGUEZ, JOSÉ MANUEL"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": null,
+        "equipo": null
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CEDRES CABRERA, MANUEL ALEXANDRE"
+      },
+      "all_home": [],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CEDRES CABRERA, MANUEL ALEXANDRE"
+        ]
+      ]
+    },
+    "consistent": false,
+    "staff_v": 2,
+    "cod_acta": 182556,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "6"
+    }
+  },
+  "182559": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "7",
+      "date": "06-11-2024",
+      "time": "18:30",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 2,
+      "away_score": 3,
+      "home_team": "ARRECIFE, C.D. A",
+      "away_team": "PALMEIROS DE COSTA T., U.D. B",
+      "venue": "AGAPITO REYES VIERA F8(2)",
+      "city": "Arrecife",
+      "venue_code": 224
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "WILCHES LOPEZ, DILAN JHOEL",
+          "role": "starter",
+          "fiflp_id": 232899
+        },
+        {
+          "dorsal": 4,
+          "name": "CHAOUH EL MOUDNI, MBARK",
+          "role": "starter",
+          "fiflp_id": 219919
+        },
+        {
+          "dorsal": 7,
+          "name": "CRESPO MARTIN, JORGE",
+          "role": "starter",
+          "fiflp_id": 220413
+        },
+        {
+          "dorsal": 8,
+          "name": "EL BRINI AGUEROUAZ, ABDERRAHMAN",
+          "role": "starter",
+          "fiflp_id": 221109
+        },
+        {
+          "dorsal": 9,
+          "name": "CACERES TORIBIO, LUCAS",
+          "role": "starter",
+          "fiflp_id": 219918
+        },
+        {
+          "dorsal": 11,
+          "name": "HABBAZ TRASSIM, AHMED",
+          "role": "starter",
+          "fiflp_id": 217902
+        },
+        {
+          "dorsal": 12,
+          "name": "MENDOZA MACHIN, NAHUEL",
+          "role": "starter",
+          "fiflp_id": 225789
+        },
+        {
+          "dorsal": 14,
+          "name": "RINCON ORTEGA, GABRIEL",
+          "role": "starter",
+          "fiflp_id": 219991
+        },
+        {
+          "dorsal": 2,
+          "name": "MACHIN PEREZ, RICARDO",
+          "role": "sub",
+          "fiflp_id": 226770
+        },
+        {
+          "dorsal": 3,
+          "name": "NIZ DUARTE, MARCO",
+          "role": "sub",
+          "fiflp_id": 226773
+        },
+        {
+          "dorsal": 5,
+          "name": "NIZ DUARTE, MARTINA",
+          "role": "sub",
+          "fiflp_id": 226774
+        },
+        {
+          "dorsal": 10,
+          "name": "KAROUI KAROUI, AISAM",
+          "role": "sub",
+          "fiflp_id": 227160
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "WENG, ZHENXUAN",
+          "role": "starter",
+          "fiflp_id": 229815
+        },
+        {
+          "dorsal": 2,
+          "name": "SUAREZ NEVES, MARCOS",
+          "role": "starter",
+          "fiflp_id": 221980
+        },
+        {
+          "dorsal": 3,
+          "name": "DELGADO ESPINO, DANIEL",
+          "role": "starter",
+          "fiflp_id": 226614
+        },
+        {
+          "dorsal": 4,
+          "name": "ALFONSO GONZALEZ, LEO",
+          "role": "starter",
+          "fiflp_id": 218369
+        },
+        {
+          "dorsal": 5,
+          "name": "MERINO FERNANDEZ, PABLO",
+          "role": "starter",
+          "fiflp_id": 221975
+        },
+        {
+          "dorsal": 6,
+          "name": "PATEL PATEL, YASH",
+          "role": "starter",
+          "fiflp_id": 221978
+        },
+        {
+          "dorsal": 7,
+          "name": "MERA MILLA, LORENZO",
+          "role": "starter",
+          "fiflp_id": 221972
+        },
+        {
+          "dorsal": 8,
+          "name": "DUQUE VELASCO, RAFAEL",
+          "role": "starter",
+          "fiflp_id": 231752
+        },
+        {
+          "dorsal": 9,
+          "name": "DUQUE VELASCO, LUCAS",
+          "role": "sub",
+          "fiflp_id": 231751
+        },
+        {
+          "dorsal": 10,
+          "name": "LAZARO, VINCENZO",
+          "role": "sub",
+          "fiflp_id": 226854
+        },
+        {
+          "dorsal": 11,
+          "name": "BLANCO RAMIREZ, AYDAN",
+          "role": "sub",
+          "fiflp_id": 226364
+        },
+        {
+          "dorsal": 12,
+          "name": "VICENTE IGLESIAS, MARTIN",
+          "role": "sub",
+          "fiflp_id": 221974
+        },
+        {
+          "dorsal": 13,
+          "name": "GONZALEZ VACAS, MIGUEL ANGEL",
+          "role": "sub",
+          "fiflp_id": 218367
+        },
+        {
+          "dorsal": 14,
+          "name": "ROZALEN NODA, ERIK",
+          "role": "sub",
+          "fiflp_id": 221970
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ALFONSO GONZALEZ, LEO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CACERES TORIBIO, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CRESPO MARTIN, JORGE",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "CRESPO MARTIN, JORGE",
+        "minute": null,
+        "goal_type": "own",
+        "score": [
+          2,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DUQUE VELASCO, RAFAEL",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          2,
+          3
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "MARTÍN REYES, ARIDANI",
+      "referees": [
+        "Árbitro/a Principal MARTÍN REYES, ARIDANI"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "CRESPO EXPOSITO, ANTONIO JAVIER",
+        "equipo": "CRESPO EXPOSITO, ANTONIO JAVIER"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "CONCEPCION GUADALUPE, OLGA LUCIA"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CRESPO EXPOSITO, ANTONIO JAVIER"
+        ],
+        [
+          "DEL. Equipo",
+          "CRESPO EXPOSITO, ANTONIO JAVIER"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "CONCEPCION GUADALUPE, OLGA LUCIA"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182559,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "7"
+    }
+  },
+  "182560": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "7",
+      "date": "06-11-2024",
+      "time": "18:30",
+      "competition": "COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 4)",
+      "home_score": 1,
+      "away_score": 7,
+      "home_team": "SAN BARTOLOME, C.F. D",
+      "away_team": "TINAJO, C.D. B",
+      "venue": "PEDRO ESPINOSA DE LEON \"COLON\" F8(1)",
+      "city": "San Bartolomé",
+      "venue_code": 258
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "ABADIA DIAZ, IVAN LUIS",
+          "role": "starter",
+          "fiflp_id": 226167
+        },
+        {
+          "dorsal": 2,
+          "name": "ROCIO FERNANDEZ, RUBEN",
+          "role": "starter",
+          "fiflp_id": 226273
+        },
+        {
+          "dorsal": 3,
+          "name": "PEREZ SUAREZ, ADONAY",
+          "role": "starter",
+          "fiflp_id": 225289
+        },
+        {
+          "dorsal": 4,
+          "name": "ILIC HERNANDEZ, NIKOLA",
+          "role": "starter",
+          "fiflp_id": 229919
+        },
+        {
+          "dorsal": 5,
+          "name": "PAEZ GUIRADO, ENZO JOSE",
+          "role": "starter",
+          "fiflp_id": 226492
+        },
+        {
+          "dorsal": 6,
+          "name": "HERNANDEZ ASCENSION, NAYELI",
+          "role": "starter",
+          "fiflp_id": 226379
+        },
+        {
+          "dorsal": 7,
+          "name": "GONZALEZ SOSA, MENCEY JOEL",
+          "role": "starter",
+          "fiflp_id": 222632
+        },
+        {
+          "dorsal": 8,
+          "name": "DIZ FERNANDEZ, MIGUEL",
+          "role": "starter",
+          "fiflp_id": 231829
+        },
+        {
+          "dorsal": 9,
+          "name": "MATEOS VERA, ALEJANDRO",
+          "role": "sub",
+          "fiflp_id": 232541
+        },
+        {
+          "dorsal": 10,
+          "name": "DE LA FE BARBOSA, DANIEL",
+          "role": "sub",
+          "fiflp_id": 222631
+        },
+        {
+          "dorsal": 11,
+          "name": "ROMERO ARMAS, EZEQUIEL",
+          "role": "sub",
+          "fiflp_id": 231405
+        },
+        {
+          "dorsal": 12,
+          "name": "CENA LOPEZ, FRANCISCO MARTIN",
+          "role": "sub",
+          "fiflp_id": 226485
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "SANTANA UMPIERREZ, SERGIO",
+          "role": "starter",
+          "fiflp_id": 223012
+        },
+        {
+          "dorsal": 2,
+          "name": "CABRERA PEREZ, MATIAS",
+          "role": "starter",
+          "fiflp_id": 232531
+        },
+        {
+          "dorsal": 3,
+          "name": "SOSA SANTANA, ALVARO",
+          "role": "starter",
+          "fiflp_id": 222590
+        },
+        {
+          "dorsal": 4,
+          "name": "DE LEON CACERES, LUCAS",
+          "role": "starter",
+          "fiflp_id": 223537
+        },
+        {
+          "dorsal": 5,
+          "name": "OLIVERO DIAZ, ARAY",
+          "role": "starter",
+          "fiflp_id": 224228
+        },
+        {
+          "dorsal": 6,
+          "name": "GONZALEZ ALVAREZ, EIDHER",
+          "role": "starter",
+          "fiflp_id": 226851
+        },
+        {
+          "dorsal": 7,
+          "name": "FLORES AKCHOUCH, JOEL",
+          "role": "starter",
+          "fiflp_id": 232555
+        },
+        {
+          "dorsal": 8,
+          "name": "MORALES BERMUDEZ, PABLO",
+          "role": "starter",
+          "fiflp_id": 232351
+        },
+        {
+          "dorsal": 9,
+          "name": "GARCIA LEMES, PABLO",
+          "role": "sub",
+          "fiflp_id": 226647
+        },
+        {
+          "dorsal": 10,
+          "name": "ASCENSION SAAVEDRA, ADEI",
+          "role": "sub",
+          "fiflp_id": 222584
+        },
+        {
+          "dorsal": 11,
+          "name": "GAZZOLA VALENAS, SERENA",
+          "role": "sub",
+          "fiflp_id": 232263
+        },
+        {
+          "dorsal": 12,
+          "name": "LOSA MARTIN, ARITZ",
+          "role": "sub",
+          "fiflp_id": 225362
+        },
+        {
+          "dorsal": 13,
+          "name": "OLIVERO HERNANDEZ, YOUNES",
+          "role": "sub",
+          "fiflp_id": 224590
+        },
+        {
+          "dorsal": 14,
+          "name": "RODRIGUEZ RIVERA, AITOR",
+          "role": "sub",
+          "fiflp_id": 222585
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "ASCENSION SAAVEDRA, ADEI",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "DE LEON CACERES, LUCAS",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ABADIA DIAZ, IVAN LUIS",
+        "minute": null,
+        "goal_type": "own",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GONZALEZ ALVAREZ, EIDHER",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "ILIC HERNANDEZ, NIKOLA",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GAZZOLA VALENAS, SERENA",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "GAZZOLA VALENAS, SERENA",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          6
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "MORALES BERMUDEZ, PABLO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          7
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "DÍAZ MARTÍN, SOLEICA DESIRE",
+      "referees": [
+        "Árbitro/a Principal DÍAZ MARTÍN, SOLEICA DESIRE"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "CEDRES CABRERA, MANUEL ALEXANDRE",
+        "equipo": "CEDRES CABRERA, MANUEL ALEXANDRE"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "PEREZ ROJAS, SERGIO"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "CEDRES CABRERA, MANUEL ALEXANDRE"
+        ],
+        [
+          "DEL. Equipo",
+          "CEDRES CABRERA, MANUEL ALEXANDRE"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "PEREZ ROJAS, SERGIO"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 182560,
+    "enumeration": {
+      "comp_id": "1681",
+      "grupo": "182534",
+      "jornada": "7"
+    }
+  },
+  "191743": {
+    "header": {
+      "season": "2024/2025",
+      "jornada": "1",
+      "date": "17-11-2024",
+      "time": "10:00",
+      "competition": "FINAL COPA CABILDO DE LANZAROTE PRIMERA ALEVIN FUTBOL-8 (GRUPO 1)",
+      "home_score": 1,
+      "away_score": 4,
+      "home_team": "TAHICHE, C.D. C",
+      "away_team": "LOMO, C.D. A",
+      "venue": "MUNICIPAL DE TEGUISE F8(1)",
+      "city": "TEGUISE (CAPITAL MUNICIPAL)",
+      "venue_code": 249
+    },
+    "lineups": {
+      "home": [
+        {
+          "dorsal": 1,
+          "name": "CASTRO GARCIA, TEGADAY",
+          "role": "starter",
+          "fiflp_id": 222460
+        },
+        {
+          "dorsal": 2,
+          "name": "PADIN DEBARNOT, TOMAS",
+          "role": "starter",
+          "fiflp_id": 220073
+        },
+        {
+          "dorsal": 3,
+          "name": "PARRONDO MARTIN, YAGO",
+          "role": "starter",
+          "fiflp_id": 223368
+        },
+        {
+          "dorsal": 4,
+          "name": "BARROSO ANTUÑA, IAN MIGUEL",
+          "role": "starter",
+          "fiflp_id": 219406
+        },
+        {
+          "dorsal": 5,
+          "name": "GRESSENT RIVERA, ELUAN",
+          "role": "starter",
+          "fiflp_id": 219031
+        },
+        {
+          "dorsal": 6,
+          "name": "PERAZA CRESPO, SAUL",
+          "role": "starter",
+          "fiflp_id": 219027
+        },
+        {
+          "dorsal": 7,
+          "name": "ARROCHA BATISTA, NAREME",
+          "role": "starter",
+          "fiflp_id": 219029
+        },
+        {
+          "dorsal": 8,
+          "name": "RAMOS IBARGUEN, EMMANUEL JOSE",
+          "role": "starter",
+          "fiflp_id": 233316
+        },
+        {
+          "dorsal": 9,
+          "name": "RODRIGUEZ CEDRES, FABIO",
+          "role": "sub",
+          "fiflp_id": 218513
+        },
+        {
+          "dorsal": 10,
+          "name": "CASSANO, GIOVANNI",
+          "role": "sub",
+          "fiflp_id": 223395
+        },
+        {
+          "dorsal": 11,
+          "name": "HERNANDEZ ROSA, AARON JOSE",
+          "role": "sub",
+          "fiflp_id": 223627
+        },
+        {
+          "dorsal": 12,
+          "name": "GONZALEZ CRUZ, KALEB",
+          "role": "sub",
+          "fiflp_id": 222606
+        },
+        {
+          "dorsal": 13,
+          "name": "BONILLA NIZ, MARCOS",
+          "role": "sub",
+          "fiflp_id": 222461
+        },
+        {
+          "dorsal": 14,
+          "name": "PAEZ MOLINA, IZAN",
+          "role": "sub",
+          "fiflp_id": 219030
+        }
+      ],
+      "away": [
+        {
+          "dorsal": 1,
+          "name": "SILVELA GARCIA, YEDEY",
+          "role": "starter",
+          "fiflp_id": 214216
+        },
+        {
+          "dorsal": 5,
+          "name": "VINASCO VARA, JORDAN",
+          "role": "starter",
+          "fiflp_id": 218465
+        },
+        {
+          "dorsal": 6,
+          "name": "R ROUROU, MOHAMED",
+          "role": "starter",
+          "fiflp_id": 225218
+        },
+        {
+          "dorsal": 7,
+          "name": "MAIWALD CABRERA, JOHANN EDUARDO",
+          "role": "starter",
+          "fiflp_id": 221228
+        },
+        {
+          "dorsal": 8,
+          "name": "MOSCOSO GONZALEZ, PABLO",
+          "role": "starter",
+          "fiflp_id": 221181
+        },
+        {
+          "dorsal": 10,
+          "name": "VEGA VIERA, LIONEL",
+          "role": "starter",
+          "fiflp_id": 219014
+        },
+        {
+          "dorsal": 12,
+          "name": "CIPRES BETANCORT, XABIER",
+          "role": "starter",
+          "fiflp_id": 231912
+        },
+        {
+          "dorsal": 17,
+          "name": "LINARES CUESTA, JORGE",
+          "role": "starter",
+          "fiflp_id": 220089
+        },
+        {
+          "dorsal": 2,
+          "name": "BORDON GUERRA, EDINEY AYOZE",
+          "role": "sub",
+          "fiflp_id": 219320
+        },
+        {
+          "dorsal": 3,
+          "name": "HERNANDEZ LEON, LUCAS",
+          "role": "sub",
+          "fiflp_id": 226573
+        },
+        {
+          "dorsal": 4,
+          "name": "DIAZ PERDOMO, ARIDANE",
+          "role": "sub",
+          "fiflp_id": 222861
+        },
+        {
+          "dorsal": 9,
+          "name": "TOLEDO HERNANDEZ, PABLO",
+          "role": "sub",
+          "fiflp_id": 220085
+        },
+        {
+          "dorsal": 11,
+          "name": "FUENTES CABRERA, TARO",
+          "role": "sub",
+          "fiflp_id": 231911
+        },
+        {
+          "dorsal": 13,
+          "name": "BLANALT GUIMARAES, TIAGO",
+          "role": "sub",
+          "fiflp_id": 221170
+        },
+        {
+          "dorsal": 14,
+          "name": "LUCAS",
+          "role": "sub",
+          "fiflp_id": 232196
+        },
+        {
+          "dorsal": 15,
+          "name": "LINARES CUESTA, JAVIER",
+          "role": "sub",
+          "fiflp_id": 220313
+        },
+        {
+          "dorsal": 16,
+          "name": "HERNANDEZ BATISTA, ALVARO",
+          "role": "sub",
+          "fiflp_id": 225039
+        },
+        {
+          "dorsal": 18,
+          "name": "VALENZUELA CLEVEL, GILEN",
+          "role": "sub",
+          "fiflp_id": 217829
+        },
+        {
+          "dorsal": 19,
+          "name": "MARTIN PEREZ, FABIO",
+          "role": "sub",
+          "fiflp_id": 220086
+        }
+      ]
+    },
+    "events": [
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "VEGA VIERA, LIONEL",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "HERNANDEZ BATISTA, ALVARO",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "R ROUROU, MOHAMED",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "away",
+        "player_name": "CIPRES BETANCORT, XABIER",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "goal",
+        "side": "home",
+        "player_name": "RAMOS IBARGUEN, EMMANUEL JOSE",
+        "minute": null,
+        "goal_type": "normal",
+        "score": [
+          1,
+          4
+        ]
+      }
+    ],
+    "staff": {
+      "referee": "OLIVIER SÁNCHEZ, LUIS ANTONIO",
+      "referees": [
+        "Árbitro/a Principal OLIVIER SÁNCHEZ, LUIS ANTONIO"
+      ],
+      "coach_home": null,
+      "coach_away": null,
+      "delegates_home": {
+        "campo": "PÁEZ MORALES, MARCOS",
+        "equipo": "PERAZA PEREZ, JOSE LUIS"
+      },
+      "delegates_away": {
+        "campo": null,
+        "equipo": "SANTANA DIAZ, AYTHAMI ISRAEL"
+      },
+      "all_home": [
+        [
+          "DEL. Campo",
+          "PÁEZ MORALES, MARCOS"
+        ],
+        [
+          "DEL. Equipo",
+          "PERAZA PEREZ, JOSE LUIS"
+        ]
+      ],
+      "all_away": [
+        [
+          "DEL. Equipo",
+          "SANTANA DIAZ, AYTHAMI ISRAEL"
+        ]
+      ]
+    },
+    "consistent": true,
+    "staff_v": 2,
+    "cod_acta": 191743,
+    "enumeration": {
+      "comp_id": "1655",
+      "grupo": "191743",
+      "jornada": "1"
+    }
   }
 }
