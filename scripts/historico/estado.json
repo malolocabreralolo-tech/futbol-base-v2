@@ -3085,6 +3085,17 @@
     "actas:2024-2025:alevin"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-07T20:34:30+00:00",
+   "mb_antes": 105.391,
+   "mb_despues": 110.613,
+   "motivo": "",
+   "segundos": 33.6,
+   "trabajos": [
+    "actas:2024-2025:infantil"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3155,8 +3166,13 @@
    "pendientes": 0
   },
   "actas:2024-2025:infantil": {
-   "actualizado": "2026-12-07T20:24:54+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-07T20:34:30+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2024-2025_infantil_index.json": "f76902395690fbfacae2576b95a860f0626d3be6",
+    "fiflp_actas_2024-2025_infantil_raw.json": "795969da8d41a8fd38af905180a02c0c1094c69c",
+    "fiflp_actas_2024-2025_infantil_status.json": "83591dd9281db14a45fc1e4e29d86e7a9f690062"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
