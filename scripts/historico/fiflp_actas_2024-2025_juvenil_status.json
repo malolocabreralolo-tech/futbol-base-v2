@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2024-2025",
- "enumerated": 240,
- "in_raw": 236,
- "fetched": 236,
- "pending": 17,
- "actas_por_leer": 4,
- "jornadas_por_leer": 0,
+ "enumerated": 624,
+ "in_raw": 480,
+ "fetched": 244,
+ "pending": 164,
+ "actas_por_leer": 144,
+ "jornadas_por_leer": 9,
  "grupos_por_leer": 0,
- "unenumerated_comps": 13,
+ "unenumerated_comps": 11,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -32,12 +32,34 @@
    "pendientes": {}
   },
   "1552": {
-   "grupos": null,
+   "grupos": [
+    [
+     "177290",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "1553": {
-   "grupos": null,
-   "pendientes": {}
+   "grupos": [
+    [
+     "177050",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {
+    "177050": [
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ]
+   }
   },
   "1554": {
    "grupos": null,
