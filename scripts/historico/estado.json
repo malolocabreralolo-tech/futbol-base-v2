@@ -3093,6 +3093,17 @@
     "actas:2024-2025:infantil"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-08T12:36:11+00:00",
+   "mb_antes": 110.516,
+   "mb_despues": 114.562,
+   "motivo": "",
+   "segundos": 45.9,
+   "trabajos": [
+    "actas:2024-2025:cadete"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3163,8 +3174,13 @@
    "pendientes": 0
   },
   "actas:2024-2025:cadete": {
-   "actualizado": "2026-12-08T12:24:01+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-08T12:36:11+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2024-2025_cadete_index.json": "94efa9b9a93ec87a8ac48fe7b873138cdcb8ed2f",
+    "fiflp_actas_2024-2025_cadete_raw.json": "e56116a8cdb911c9e62a48780758db5d15a38f20",
+    "fiflp_actas_2024-2025_cadete_status.json": "67db5de9cef661a3d2fc7c6fc51b9fabd3bd5c02"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
