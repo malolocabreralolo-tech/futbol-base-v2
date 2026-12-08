@@ -1094,7 +1094,8 @@
     "status": "pending"
   },
   "runHealth": {
-    "ok": true
+    "ok": true,
+    "drySince": "2026-12-08T00:46:55+00:00"
   },
   "carriles": {
     "mayores": {
@@ -1214,22 +1215,22 @@
   },
   "descarga": {
     "url": "https://github.com/malolocabreralolo-tech/futbol-base-v2/releases/download/base-completa/futbolbase.zip",
-    "fecha": "2026-12-07",
-    "bytes": 31955002
+    "fecha": "2026-12-08",
+    "bytes": 34275985
   },
   "run": {
-    "pass": 528,
+    "pass": 529,
     "groups": 125,
-    "refreshed": 27,
+    "refreshed": 0,
     "priority": [
+      "ALC1",
+      "ALB1",
       "C1",
-      "ALB3",
-      "PG2",
-      "ALB2"
+      "ALB3"
     ],
     "fresh": [
-      "ALB1",
-      "ALC1"
+      "PG2",
+      "ALB2"
     ],
     "resting": [
       "CGC1",
@@ -1237,14 +1238,13 @@
       "EL2",
       "FF1",
       "FF2",
-      "FF3",
       "FF4",
       "FF5",
-      "FF8",
+      "FF7",
       "FF9",
       "FF11",
-      "FF12",
       "FF13",
+      "FF14",
       "FF15",
       "FF16",
       "FF17",
@@ -1275,7 +1275,6 @@
       "AL19",
       "AL20",
       "AL21",
-      "AL22",
       "AL23",
       "AL24",
       "AL25",
@@ -1289,72 +1288,87 @@
       "ALEL2"
     ],
     "deferred": [
+      "ALB1",
+      "C1",
+      "ALB3",
+      "FF3",
+      "FF8",
+      "FF12",
+      "AL22",
+      "FF10",
+      "ALE3",
       "FV11",
-      "ALF2",
+      "PG1",
+      "ALF1",
       "FV12",
-      "ALUF1",
+      "ALF2",
       "E1",
-      "PFV3",
-      "ALD2",
+      "ALUF1",
       "E2",
-      "ALD3",
+      "ALD2",
       "F1",
+      "PFV3",
+      "ALD3",
+      "FF6",
       "ALE1",
       "ALE2",
-      "FF6",
-      "PG4",
-      "ALUL2",
       "LZ3",
-      "ALUL3",
+      "ALUL2",
       "LZ4",
-      "ALUL4",
+      "PG4",
+      "ALUL3",
       "LZ5",
-      "ALUL5",
-      "PG3",
+      "ALUL4",
       "FV13",
-      "ALUF2",
+      "ALUL5",
       "FV14",
-      "ALUF3",
-      "ALUF4",
+      "ALUF2",
       "LZ1",
-      "PLZ2",
-      "ALUL1",
+      "PG3",
+      "ALUF3",
       "LZ2",
-      "ALULSF2",
+      "ALUF4",
+      "ALUL1",
       "LZS3",
-      "ALULSF3",
-      "PLZ1",
+      "ALULSF2",
       "LZS4",
-      "ALULSF4",
+      "PLZ2",
+      "ALULSF3",
       "LZS1",
-      "ALUL6",
+      "ALULSF4",
       "LZS2",
-      "ALULSF1"
-    ],
-    "unserved": [],
-    "extrasDeferred": [
+      "ALUL6",
+      "A2",
+      "PLZ1",
+      "ALULSF1",
+      "B1",
+      "AL31",
+      "ALA1",
+      "B2",
+      "ALA2",
+      "PFV1",
+      "C2",
+      "ALA3",
       "D1",
+      "ALC2",
       "D2",
+      "ALC3",
+      "PFV2",
+      "A1",
       "ALD1",
-      "ALE3"
+      "AL11"
     ],
-    "seconds": 856,
-    "pages": 123,
-    "extras": [
-      "competiciones",
-      "directorio"
+    "unserved": [
+      "ALC1"
     ],
-    "calendarShows": {
-      "other": 25
-    },
-    "groupSelects": {
-      "seen": 27,
-      "of": 27
-    },
-    "cloud": "azure",
-    "deadPages": 4
+    "extrasDeferred": [],
+    "seconds": 9,
+    "pages": 2,
+    "blocked": true,
+    "cloud": "aws",
+    "refusedRunner": true
   },
-  "checkedAt": "2026-12-07T23:09:00+00:00",
+  "checkedAt": "2026-12-08T00:47:35+00:00",
   "lastDataChange": "2026-12-07",
   "dataVersion": "20261207l",
   "summary": {
