@@ -28,36 +28,6 @@
    "esperas_sirvio": [
     true
    ],
-   "fin": "2026-12-03T03:03:42+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-03T02:23:25+00:00",
-   "lote": "infantil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 4982,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "21"
-   ],
-   "trabajo": "actas"
-  },
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
    "fin": "2026-12-03T04:40:29+00:00",
    "frenos": 2,
    "frenos_tras": [
@@ -2713,6 +2683,31 @@
     0
    ],
    "inicio": "2026-12-08T01:31:51+00:00",
+   "lote": "cadete",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 5000,
+   "parada": "runner",
+   "pedidas": 1,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-08T01:34:19+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-08T01:34:14+00:00",
    "lote": "cadete",
    "muertas": 0,
    "nube": "aws",
