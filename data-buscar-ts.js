@@ -1,0 +1,1 @@
+const BUSCAR_TS = [["193687","GARCÍA NARANJO, TSEDKE","Valsequillo","2024-2025",[2006,2007,2008]]];
