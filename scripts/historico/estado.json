@@ -23,36 +23,6 @@
  "ejecuciones": [
   {
    "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-04T06:06:12+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-04T05:25:52+00:00",
-   "lote": "cadete",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 4388,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "21"
-   ],
-   "trabajo": "actas"
-  },
-  {
-   "accion": "descargar",
    "esperas": 0,
    "esperas_s": [],
    "esperas_sirvio": [],
@@ -2720,6 +2690,31 @@
     0
    ],
    "inicio": "2026-12-09T03:56:41+00:00",
+   "lote": "juvenil",
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 4388,
+   "parada": "runner",
+   "pedidas": 1,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
+   "temporadas": [
+    "20"
+   ],
+   "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-09T03:59:04+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-09T03:58:58+00:00",
    "lote": "juvenil",
    "muertas": 0,
    "nube": "aws",
