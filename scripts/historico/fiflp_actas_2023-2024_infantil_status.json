@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2023-2024",
- "enumerated": 560,
- "in_raw": 512,
- "fetched": 275,
- "pending": 58,
- "actas_por_leer": 48,
+ "enumerated": 1838,
+ "in_raw": 605,
+ "fetched": 93,
+ "pending": 1242,
+ "actas_por_leer": 1233,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 10,
+ "unenumerated_comps": 9,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -36,7 +36,36 @@
    "pendientes": {}
   },
   "1317": {
-   "grupos": null,
+   "grupos": [
+    [
+     "161668",
+     "GRUPO 1"
+    ],
+    [
+     "161908",
+     "GRUPO 2"
+    ],
+    [
+     "162148",
+     "GRUPO 7"
+    ],
+    [
+     "162512",
+     "GRUPO 5"
+    ],
+    [
+     "162694",
+     "GRUPO 3"
+    ],
+    [
+     "162934",
+     "GRUPO 4"
+    ],
+    [
+     "163306",
+     "GRUPO 6"
+    ]
+   ],
    "pendientes": {}
   },
   "1318": {
