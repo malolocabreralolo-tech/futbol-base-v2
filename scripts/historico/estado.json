@@ -3122,6 +3122,17 @@
     "actas:2024-2025:juvenil"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-10T09:12:54+00:00",
+   "mb_antes": 118.984,
+   "mb_despues": 121.285,
+   "motivo": "",
+   "segundos": 56.2,
+   "trabajos": [
+    "actas:2023-2024:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3170,12 +3181,12 @@
    "pendientes": 0
   },
   "actas:2023-2024:alevin": {
-   "actualizado": "2026-12-10T08:59:13+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-10T09:12:54+00:00",
+   "estado": "promovido",
    "huellas": {
-    "fiflp_actas_2023-2024_alevin_index.json": "4b791c172b9461dd5d6e699b01dd1a0ea1755fdd",
-    "fiflp_actas_2023-2024_alevin_raw.json": "7a91b99766228e731a599659e3c159fea42b00e3",
-    "fiflp_actas_2023-2024_alevin_status.json": "fad6f6c0cedcbff632aedc07936465a5c7c2df25"
+    "fiflp_actas_2023-2024_alevin_index.json": "164b0278a9f0f6716da1792fc4b89d1343111d81",
+    "fiflp_actas_2023-2024_alevin_raw.json": "7659f1b8bd6e6c02221d7b9824595f3db324771e",
+    "fiflp_actas_2023-2024_alevin_status.json": "05dc80e56f6ce6fb960dc50fa62bcf1db9eda0ff"
    },
    "no_disponible": 0,
    "pendientes": 0
