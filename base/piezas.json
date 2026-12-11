@@ -34,11 +34,11 @@
       }
     },
     "actas-2023-2024.db": {
-      "bytes": 7938048,
+      "bytes": 11120640,
       "filas": {
-        "appearances": 163067,
-        "match_events": 50610,
-        "match_staff_all": 23145
+        "appearances": 236558,
+        "match_events": 64093,
+        "match_staff_all": 31136
       }
     },
     "actas-2024-2025.db": {
@@ -66,31 +66,31 @@
       }
     },
     "comun.db": {
-      "bytes": 28200960,
+      "bytes": 28524544,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
         "fiflp_full_pending": 0,
-        "fiflp_groups": 730,
-        "fiflp_scorer_groups": 829,
+        "fiflp_groups": 735,
+        "fiflp_scorer_groups": 834,
         "fp_goals": 421,
         "fp_ligas": 53,
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
-        "grafias_con_id": 1425,
-        "groups": 1162,
-        "matches": 77405,
+        "grafias_con_id": 1491,
+        "groups": 1167,
+        "matches": 79737,
         "mygol_enlaces": 1650,
         "mygol_equipos": 329,
         "mygol_jugadores": 5203,
         "mygol_participaciones": 134286,
         "mygol_partidos": 4206,
         "mygol_torneos": 17,
-        "players": 34086,
+        "players": 34427,
         "portal_groups": 102,
-        "raw_imports": 70,
-        "scorers": 98128,
+        "raw_imports": 71,
+        "scorers": 98164,
         "seasons": 15,
         "standings": 11425,
         "standings_detail": 4404,
