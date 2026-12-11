@@ -51,14 +51,14 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-11T21:47:17",
-  "2026-11-29": "2026-12-11T21:47:17",
+  "2026-11-28": "2026-12-11T22:18:32",
+  "2026-11-29": "2026-12-11T22:18:32",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-11T21:47:17",
-  "2026-12-06": "2026-12-11T21:47:17",
+  "2026-12-05": "2026-12-11T22:18:32",
+  "2026-12-06": "2026-12-11T22:18:32",
   "2026-12-10": "2026-12-11T01:17:34",
-  "2026-12-11": "2026-12-11T21:47:17"
+  "2026-12-11": "2026-12-11T22:18:32"
  },
  "ligas": {
   "121": {
@@ -78280,6 +78280,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -78379,7 +78380,8 @@
     "V"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -78437,7 +78439,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.06326680,-15.55307470",
+   "campo_gps": "https://maps.app.goo.gl/JbxetytbNzbzEqCK7",
    "campo_latitud": "28.06326680",
    "campo_longitud": "-15.55307470",
    "club_padre_local": "UD Teror",
@@ -78445,15 +78447,15 @@
    "escudo_local": "100x100teror.png",
    "escudo_visitante": "isletaEscudo.png",
    "estadio": "El Pino",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26800,
    "id_local": 2569,
@@ -78470,9 +78472,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
