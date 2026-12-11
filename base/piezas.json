@@ -66,14 +66,14 @@
       }
     },
     "comun.db": {
-      "bytes": 28528640,
+      "bytes": 28532736,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
         "fiflp_full_pending": 0,
         "fiflp_groups": 735,
         "fiflp_scorer_groups": 834,
-        "fp_goals": 462,
+        "fp_goals": 499,
         "fp_ligas": 53,
         "fp_matches": 2870,
         "fp_teams": 512,
