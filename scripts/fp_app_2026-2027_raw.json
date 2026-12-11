@@ -51,14 +51,14 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-11T16:22:38",
-  "2026-11-29": "2026-12-11T16:22:38",
+  "2026-11-28": "2026-12-11T18:45:50",
+  "2026-11-29": "2026-12-11T18:45:50",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-11T16:22:38",
-  "2026-12-06": "2026-12-11T16:22:38",
+  "2026-12-05": "2026-12-11T18:45:50",
+  "2026-12-06": "2026-12-11T18:45:50",
   "2026-12-10": "2026-12-11T01:17:34",
-  "2026-12-11": "2026-12-11T16:22:38"
+  "2026-12-11": "2026-12-11T18:45:50"
  },
  "ligas": {
   "121": {
@@ -30615,7 +30615,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.12705270,-15.66573570",
+   "campo_gps": "https://maps.app.goo.gl/3NMDXX95i6btRNLR9",
    "campo_latitud": "28.12705270",
    "campo_longitud": "-15.66573570",
    "club_padre_local": "Gáldar CF",
@@ -30623,15 +30623,15 @@
    "escudo_local": "galdarEscudoColor.png",
    "escudo_visitante": "100x100santidad.png",
    "estadio": "Venancio Monzón",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 19072,
    "id_local": 1329,
@@ -30648,18 +30648,18 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "D",
     "V",
     "V",
-    "V",
-    "D"
-   ],
-   "racha_visitante": [
-    "V",
-    "D",
     "V",
     "D",
     "V"
+   ],
+   "racha_visitante": [
+    "D",
+    "V",
+    "D",
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -53773,9 +53773,9 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -53905,7 +53905,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.51291420,-13.88293370",
+   "campo_gps": "https://maps.app.goo.gl/6K1u9KHkbdkfxXQH8",
    "campo_latitud": "28.51291420",
    "campo_longitud": "-13.88293370",
    "club_padre_local": "Peña Amistad",
@@ -53913,15 +53913,15 @@
    "escudo_local": "penaAmistadEscudo.png",
    "escudo_visitante": "f-cd-35600.png",
    "estadio": "Fabelo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "4` - Nicolas \r\n8` - Abo Bakr \r\n12` - Abo Bakr \r\n13` - Nestor \r\n15` - Abo Bakr \r\n21` - Odinakachukwu \r\n40` - Abo Bakr \r\n6` - Abo Bakr \r\n48` - Abo Bakr \r\n50` - Nestor \r\n52` - Nestor \r\n56` - Santiago",
+   "goleadores_visitante": "16` - Aray \r\n33` - Neyzan",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 12,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 22180,
    "id_local": 1824,
@@ -53939,19 +53939,19 @@
    "racha_local": [
     "V",
     "V",
-    "V",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD 35600 B"
   },
@@ -54013,7 +54013,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.50589480,-13.86081080",
+   "campo_gps": "https://goo.gl/maps/Zao2Bz2H5sWuTtAPA",
    "campo_latitud": "28.50589480",
    "campo_longitud": "-13.86081080",
    "club_padre_local": "CD 35600",
@@ -54021,15 +54021,15 @@
    "escudo_local": "f-cd-35600.png",
    "escudo_visitante": "HerbaniaEscudo.png",
    "estadio": "Fco. Melián 1",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "18` - Ares",
+   "goleadores_visitante": "1` - Ismael \r\n9` - Ismael \r\n11` - Mateo \r\n26` - Rodrigo \r\n32` - Adrian \r\n34` - Mateo \r\n37` - Nahiel \r\n43` - Nahiel \r\n44` - Mateo \r\n47` - Juan",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 10,
    "hora_inicio": null,
    "id": 22182,
    "id_local": 1827,
@@ -54052,14 +54052,14 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD Herbania"
   },
@@ -54533,7 +54533,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -55222,7 +55222,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -55626,15 +55626,15 @@
    "escudo_local": "200x200uniontetir.png",
    "escudo_visitante": "f-cd-35600.png",
    "estadio": "Tetir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "23` - Pedro \r\n33` - Ubay \r\n55` - Aitor",
+   "goleadores_visitante": "15` - Pablo \r\n35` - Eiden \r\n48` - Pablo \r\n55` - Pablo",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 22218,
    "id_local": 1834,
@@ -55654,7 +55654,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -55663,8 +55663,8 @@
     "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD 35600"
   },
@@ -66245,6 +66245,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -66386,7 +66387,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D"
@@ -66496,7 +66498,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.91464500,-15.41372780",
+   "campo_gps": "https://goo.gl/maps/RAp1dDBKeyu",
    "campo_latitud": "27.91464500",
    "campo_longitud": "-15.41372780",
    "club_padre_local": "Unión Carrizal",
@@ -66504,15 +66506,15 @@
    "escudo_local": "100x100carrizal.png",
    "escudo_visitante": "udTeldeEscudo.png",
    "estadio": "El Toril",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 9,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26007,
    "id_local": 2489,
@@ -66529,10 +66531,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -68772,7 +68776,8 @@
     "D"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -68865,6 +68870,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -68880,7 +68886,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.15528540,-15.69479470",
+   "campo_gps": "https://goo.gl/maps/Fo4MXUjfvWguQDXM9",
    "campo_latitud": "28.15528540",
    "campo_longitud": "-15.69479470",
    "club_padre_local": "UD Barrial",
@@ -68888,15 +68894,15 @@
    "escudo_local": "200x200udbarrial.png",
    "escudo_visitante": "100x100villa.png",
    "estadio": "Sardina",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "16` - Airam",
+   "goleadores_visitante": "2` - Juan \r\n5` - Alvaro \r\n8` - Juan \r\n22` - Fernando \r\n42` - Ryan (PP)\r\n43` - Sergio \r\n57` - Alvaro \r\n58` - Fernando",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 8,
    "hora_inicio": null,
    "id": 26139,
    "id_local": 2507,
@@ -68913,13 +68919,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Villa SB"
   },
@@ -75792,6 +75800,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -75947,7 +75956,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.94715550,-15.39482780",
+   "campo_gps": "https://maps.app.goo.gl/zSLNQZS56Px1NgVz9",
    "campo_latitud": "27.94715550",
    "campo_longitud": "-15.39482780",
    "club_padre_local": "Ojos de Garza",
@@ -75955,15 +75964,15 @@
    "escudo_local": "100x100ojosdegarza.png",
    "escudo_visitante": "vallinamarEscudo.png",
    "estadio": "Ojos de Garza",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 26535,
    "id_local": 2541,
@@ -75980,10 +75989,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
