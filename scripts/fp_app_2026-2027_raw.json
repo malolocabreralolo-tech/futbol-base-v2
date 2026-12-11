@@ -51,14 +51,14 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-11T21:06:10",
-  "2026-11-29": "2026-12-11T21:06:10",
+  "2026-11-28": "2026-12-11T21:47:17",
+  "2026-11-29": "2026-12-11T21:47:17",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-11T21:06:10",
-  "2026-12-06": "2026-12-11T21:06:10",
+  "2026-12-05": "2026-12-11T21:47:17",
+  "2026-12-06": "2026-12-11T21:47:17",
   "2026-12-10": "2026-12-11T01:17:34",
-  "2026-12-11": "2026-12-11T21:06:10"
+  "2026-12-11": "2026-12-11T21:47:17"
  },
  "ligas": {
   "121": {
@@ -30600,8 +30600,8 @@
     "D"
    ],
    "racha_visitante": [
-    "V",
     "D",
+    "V",
     "V",
     "V",
     "V"
@@ -30780,7 +30780,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.12662660,-15.66627420",
+   "campo_gps": "https://maps.app.goo.gl/3NMDXX95i6btRNLR9",
    "campo_latitud": "28.12662660",
    "campo_longitud": "-15.66627420",
    "club_padre_local": "San Isidro",
@@ -30788,15 +30788,15 @@
    "escudo_local": "sanIsidroEscudo.png",
    "escudo_visitante": "escudoGuayarmina.png",
    "estadio": "Venancio Monzón",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 9,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 19075,
    "id_local": 1335,
@@ -30813,18 +30813,18 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "V",
     "D",
+    "V",
     "V",
     "V",
     "V"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -53840,8 +53840,8 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": "",
    "tecnico_visitante": "",
@@ -53961,7 +53961,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.38528390,-14.01258710",
+   "campo_gps": "https://maps.app.goo.gl/YMZH5K4YNpNfcR3E6",
    "campo_latitud": "28.38528390",
    "campo_longitud": "-14.01258710",
    "club_padre_local": "Balompédica",
@@ -53969,14 +53969,14 @@
    "escudo_local": "100x100balompedicafuev.png",
    "escudo_visitante": "charcoEscudo.png",
    "estadio": "Valles Ortega",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 14,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 22181,
@@ -53996,15 +53996,15 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
-    "E",
     "D",
     "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -66344,7 +66344,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D"
@@ -66396,7 +66397,8 @@
     "D"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -66552,7 +66554,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.03184180,-15.41379320",
+   "campo_gps": "https://maps.app.goo.gl/d9Ws2X3t7JV6H3Mn6",
    "campo_latitud": "28.03184180",
    "campo_longitud": "-15.41379320",
    "club_padre_local": "AT. Gran Canaria",
@@ -66560,15 +66562,15 @@
    "escudo_local": "200x200atleticograncanaria19-20.png",
    "escudo_visitante": "doramasEscudo.png",
    "estadio": "Mundial 82",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 19:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26008,
    "id_local": 2495,
@@ -66585,10 +66587,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -73498,7 +73502,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "E"
    ],
    "racha_visitante": [
     "V"
@@ -73608,7 +73613,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.12680540,-15.66542390",
+   "campo_gps": "https://maps.app.goo.gl/3NMDXX95i6btRNLR9",
    "campo_latitud": "28.12680540",
    "campo_longitud": "-15.66542390",
    "club_padre_local": "Gáldar CF",
@@ -73616,15 +73621,15 @@
    "escudo_local": "galdarEscudoColor.png",
    "escudo_visitante": "esccudoBachicanLasMesas.png",
    "estadio": "Venancio Monzón",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:15:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 26403,
    "id_local": 2527,
@@ -73641,10 +73646,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "E"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
