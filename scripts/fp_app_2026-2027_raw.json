@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-12T10:00:53",
-  "2026-11-29": "2026-12-12T10:00:53",
+  "2026-11-28": "2026-12-12T10:42:02",
+  "2026-11-29": "2026-12-12T10:42:02",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-12T10:00:53",
-  "2026-12-06": "2026-12-12T10:00:53",
+  "2026-12-05": "2026-12-12T10:42:02",
+  "2026-12-06": "2026-12-12T10:42:02",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-12T10:00:53"
+  "2026-12-12": "2026-12-12T10:42:02"
  },
  "ligas": {
   "121": {
@@ -38973,11 +38973,11 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -39092,8 +39092,8 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "E",
+    "V",
     "V",
     "V",
     "V"
@@ -39217,7 +39217,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.03184180,-15.41379320",
+   "campo_gps": "https://maps.app.goo.gl/d9Ws2X3t7JV6H3Mn6",
    "campo_latitud": "28.03184180",
    "campo_longitud": "-15.41379320",
    "club_padre_local": "AT. Gran Canaria",
@@ -39225,15 +39225,15 @@
    "escudo_local": "200x200atleticograncanaria19-20.png",
    "escudo_visitante": "maspaTrainingEscudo.png",
    "estadio": "Mundial 82",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 7,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 19386,
    "id_local": 1355,
@@ -39250,18 +39250,18 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "D",
     "E",
+    "V",
     "V",
     "V",
     "V"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -58366,16 +58366,16 @@
    "escudo_local": "200x200jandia.png",
    "escudo_visitante": "f-brenamen.png",
    "estadio": "Morro Jable",
-   "estado": "en_juego",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 1,
-   "goles_visitante": 4,
-   "hora_inicio": "2026-12-11 17:21:19",
+   "goles_local": 2,
+   "goles_visitante": 8,
+   "hora_inicio": "2026-12-11 17:55:28",
    "id": 22261,
    "id_local": 1841,
    "id_visitante": 1846,
@@ -65026,7 +65026,7 @@
    "escudo_local": "200x200huracan.png",
    "escudo_visitante": "200x200acodetti.png",
    "estadio": "Pepe Gonçalvez",
-   "estado": "en_juego",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
@@ -65034,8 +65034,8 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 7,
-   "goles_visitante": 4,
-   "hora_inicio": "2026-12-11 17:20:57",
+   "goles_visitante": 6,
+   "hora_inicio": "2026-12-11 17:25:12",
    "id": 25876,
    "id_local": 2485,
    "id_visitante": 2480,
@@ -67378,7 +67378,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V"
@@ -67429,6 +67430,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -67585,7 +67587,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.84739640,-15.44896970",
+   "campo_gps": "https://maps.app.goo.gl/BH7oKLzexQDsjSPL7",
    "campo_latitud": "27.84739640",
    "campo_longitud": "-15.44896970",
    "club_padre_local": "Vecindario",
@@ -67593,7 +67595,7 @@
    "escudo_local": "UDvecindario.png",
    "escudo_visitante": "laGaritaEscudoColor.png",
    "estadio": "Axo. Vecindario",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 10:30:00",
    "goleadores_local": null,
@@ -67601,8 +67603,8 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_visitante": 1,
+   "hora_inicio": "2026-12-11 17:56:29",
    "id": 26010,
    "id_local": 2499,
    "id_visitante": 2496,
@@ -67618,10 +67620,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -72170,7 +72174,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "E"
    ],
    "racha_visitante": [
     "D"
@@ -72222,7 +72227,8 @@
     "E"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -72428,7 +72434,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99282590,-15.40841020",
+   "campo_gps": "https://maps.app.goo.gl/7sQgRh3nYeDh5UMb6",
    "campo_latitud": "27.99282590",
    "campo_longitud": "-15.40841020",
    "club_padre_local": "CD Calero",
@@ -72436,15 +72442,15 @@
    "escudo_local": "100x100calero2018.png",
    "escudo_visitante": "100x100sanjuan.png",
    "estadio": "El Calero",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 26272,
    "id_local": 2517,
@@ -72461,10 +72467,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "E"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82420,9 +82428,9 @@
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 4,
-   "goles_visitante": 3,
-   "hora_inicio": "2026-12-11 17:19:12",
+   "goles_local": 6,
+   "goles_visitante": 4,
+   "hora_inicio": "2026-12-11 17:38:39",
    "id": 26933,
    "id_local": 2573,
    "id_visitante": 2576,
