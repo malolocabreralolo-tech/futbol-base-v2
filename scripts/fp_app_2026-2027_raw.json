@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-12T08:54:07",
-  "2026-11-29": "2026-12-12T08:54:07",
+  "2026-11-28": "2026-12-12T10:00:53",
+  "2026-11-29": "2026-12-12T10:00:53",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-12T08:54:07",
-  "2026-12-06": "2026-12-12T08:54:07",
+  "2026-12-05": "2026-12-12T10:00:53",
+  "2026-12-06": "2026-12-12T10:00:53",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-12T08:54:07"
+  "2026-12-12": "2026-12-12T10:00:53"
  },
  "ligas": {
   "121": {
@@ -57951,7 +57951,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -58283,7 +58283,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "tecnico_local": "",
    "tecnico_visitante": "",
@@ -58358,7 +58358,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.05576360,-14.35530860",
+   "campo_gps": "https://goo.gl/maps/SqHsxMpvUtcx8prE7",
    "campo_latitud": "28.05576360",
    "campo_longitud": "-14.35530860",
    "club_padre_local": "UD Jandía",
@@ -58366,16 +58366,16 @@
    "escudo_local": "200x200jandia.png",
    "escudo_visitante": "f-brenamen.png",
    "estadio": "Morro Jable",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 1,
+   "goles_visitante": 4,
+   "hora_inicio": "2026-12-11 17:21:19",
    "id": 22261,
    "id_local": 1841,
    "id_visitante": 1846,
@@ -58394,7 +58394,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -64808,7 +64808,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D"
@@ -64908,6 +64909,7 @@
     "V"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -65016,7 +65018,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11837280,-15.43928840",
+   "campo_gps": "https://goo.gl/maps/Y3FqGgucwufXVT1FA",
    "campo_latitud": "28.11837280",
    "campo_longitud": "-15.43928840",
    "club_padre_local": "AD Huracán",
@@ -65024,16 +65026,16 @@
    "escudo_local": "200x200huracan.png",
    "escudo_visitante": "200x200acodetti.png",
    "estadio": "Pepe Gonçalvez",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 7,
+   "goles_visitante": 4,
+   "hora_inicio": "2026-12-11 17:20:57",
    "id": 25876,
    "id_local": 2485,
    "id_visitante": 2480,
@@ -65049,10 +65051,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82098,7 +82102,8 @@
     "V"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82191,6 +82196,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -82399,7 +82405,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.09143390,-15.41562730",
+   "campo_gps": "https://maps.app.goo.gl/FCAebopVSF54UsZD8",
    "campo_latitud": "28.09143390",
    "campo_longitud": "-15.41562730",
    "club_padre_local": "Miguel León",
@@ -82407,16 +82413,16 @@
    "escudo_local": "miguelLeonEscudo.png",
    "escudo_visitante": "200x200atleticograncanaria19-20.png",
    "estadio": "Vega San José",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 4,
+   "goles_visitante": 3,
+   "hora_inicio": "2026-12-11 17:19:12",
    "id": 26933,
    "id_local": 2573,
    "id_visitante": 2576,
@@ -82432,9 +82438,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
