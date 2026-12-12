@@ -1,1 +1,1 @@
-const BUSCAR_YF = [["215418","YFANTIS, DIMITRIOS","UD Jandía","2026-2027",[2011]]];
+const BUSCAR_YF = [["215418","YFANTIS, DIMITRIOS","UD Sotavento","2026-2027",[2011]]];
