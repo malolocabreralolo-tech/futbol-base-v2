@@ -366,7 +366,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977153&CodGrupo=55337769",
       "status": "ok",
       "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T13:56:13+00:00"
+      "checkedAt": "2026-12-12T14:51:08+00:00"
     },
     "C2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977153&CodGrupo=55337790",
@@ -395,14 +395,14 @@
     "E1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337394&CodGrupo=55337824",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 46 goleadores, 2/2 actas",
-      "checkedAt": "2026-12-12T12:09:25+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2026-12-12T14:55:01+00:00"
     },
     "E2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337394&CodGrupo=55337832",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T09:54:13+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 48 goleadores, 1/1 actas",
+      "checkedAt": "2026-12-12T14:56:39+00:00"
     },
     "EL1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55331279",
@@ -419,8 +419,8 @@
     "F1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337395&CodGrupo=55337845",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 47 goleadores, 2/2 actas",
-      "checkedAt": "2026-12-12T12:00:13+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2026-12-12T14:58:24+00:00"
     },
     "FF1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55233602",
@@ -432,7 +432,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234236",
       "status": "ok",
       "message": "5 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T12:04:25+00:00"
+      "checkedAt": "2026-12-12T15:01:54+00:00"
     },
     "FF11": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234238",
@@ -444,7 +444,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234320",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-11T17:39:12+00:00"
+      "checkedAt": "2026-12-12T14:53:36+00:00"
     },
     "FF13": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234324",
@@ -528,7 +528,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55233955",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-11T17:38:45+00:00"
+      "checkedAt": "2026-12-12T14:53:09+00:00"
     },
     "FF4": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234209",
@@ -546,7 +546,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234221",
       "status": "ok",
       "message": "4 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T12:02:39+00:00"
+      "checkedAt": "2026-12-12T15:00:23+00:00"
     },
     "FF7": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234226",
@@ -558,7 +558,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234230",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-11T17:38:58+00:00"
+      "checkedAt": "2026-12-12T14:53:22+00:00"
     },
     "FF9": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234233",
@@ -569,14 +569,14 @@
     "FV11": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977017&CodGrupo=55194132",
       "status": "ok",
-      "message": "3 jornadas leídas: 0 partidos nuevos, 2 actualizados, 2 resultados; 75 goleadores, 2/2 actas",
-      "checkedAt": "2026-12-12T12:06:02+00:00"
+      "message": "3 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2026-12-12T15:03:25+00:00"
     },
     "FV12": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977017&CodGrupo=55194142",
       "status": "ok",
-      "message": "3 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 64 goleadores, 1/1 actas",
-      "checkedAt": "2026-12-12T12:07:40+00:00"
+      "message": "3 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2026-12-12T15:04:42+00:00"
     },
     "FV13": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977017&CodGrupo=55194151",
@@ -660,7 +660,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977026&CodGrupo=55200975",
       "status": "ok",
       "message": "4 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T12:01:01+00:00"
+      "checkedAt": "2026-12-12T14:59:41+00:00"
     },
     "PG1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977022&CodGrupo=55247183",
@@ -786,7 +786,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203569",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-11T17:39:26+00:00"
+      "checkedAt": "2026-12-12T14:53:50+00:00"
     },
     "AL23": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203579",
@@ -912,7 +912,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977117&CodGrupo=55335278",
       "status": "ok",
       "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T13:03:40+00:00"
+      "checkedAt": "2026-12-12T14:52:20+00:00"
     },
     "ALB2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977117&CodGrupo=55335288",
@@ -929,8 +929,8 @@
     "ALC1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977125&CodGrupo=55335290",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 53 goleadores, 1/1 actas",
-      "checkedAt": "2026-12-12T13:02:57+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 2 actualizados, 2 resultados; 58 goleadores, 2/2 actas",
+      "checkedAt": "2026-12-12T14:51:31+00:00"
     },
     "ALC2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977125&CodGrupo=55335291",
@@ -954,31 +954,31 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335268&CodGrupo=55335302",
       "status": "ok",
       "message": "2 jornadas leídas: 0 partidos nuevos, 2 actualizados, 2 resultados; 2/2 actas",
-      "checkedAt": "2026-12-12T12:08:29+00:00"
+      "checkedAt": "2026-12-12T14:54:04+00:00"
     },
     "ALD3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335268&CodGrupo=55335304",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T09:53:33+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 4 actualizados, 4 resultados; 4/4 actas",
+      "checkedAt": "2026-12-12T14:55:29+00:00"
     },
     "ALE1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335306",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-12T09:54:42+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 3 actualizados, 3 resultados; 3/3 actas",
+      "checkedAt": "2026-12-12T14:57:21+00:00"
     },
     "ALE2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335307",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 1/1 actas",
-      "checkedAt": "2026-12-12T11:59:22+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 1/1 actas",
+      "checkedAt": "2026-12-12T14:58:52+00:00"
     },
     "ALE3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335308",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 2 actualizados, 2 resultados; 2/2 actas",
-      "checkedAt": "2026-12-12T12:01:43+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 1/1 actas",
+      "checkedAt": "2026-12-12T15:01:05+00:00"
     },
     "ALEL1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55317325",
@@ -995,14 +995,14 @@
     "ALF1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335272&CodGrupo=55335309",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 4 actualizados, 4 resultados; 56 goleadores, 4/4 actas",
-      "checkedAt": "2026-12-12T12:03:21+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 60 goleadores, 1/1 actas",
+      "checkedAt": "2026-12-12T15:02:43+00:00"
     },
     "ALF2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335272&CodGrupo=55335310",
       "status": "ok",
-      "message": "2 jornadas leídas: 0 partidos nuevos, 2 actualizados, 2 resultados; 37 goleadores, 2/2 actas",
-      "checkedAt": "2026-12-12T12:05:13+00:00"
+      "message": "2 jornadas leídas: 0 partidos nuevos, 1 actualizados, 1 resultados; 41 goleadores, 1/1 actas",
+      "checkedAt": "2026-12-12T15:04:00+00:00"
     },
     "ALUF1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180193",
@@ -1220,18 +1220,21 @@
     "bytes": 38990377
   },
   "run": {
-    "pass": 628,
+    "pass": 629,
     "groups": 125,
-    "refreshed": 21,
+    "refreshed": 22,
     "priority": [
       "C1",
-      "ALB3"
+      "ALC1",
+      "ALB1"
     ],
+    "hot": {
+      "C1": "resultado"
+    },
     "fresh": [
       "PG2",
-      "ALB1",
       "ALB2",
-      "ALC1"
+      "ALB3"
     ],
     "resting": [
       "CGC1",
@@ -1239,14 +1242,13 @@
       "EL2",
       "FF1",
       "FF2",
-      "FF3",
       "FF4",
       "FF5",
-      "FF8",
+      "FF7",
       "FF9",
       "FF11",
-      "FF12",
       "FF13",
+      "FF14",
       "FF15",
       "FF16",
       "FF17",
@@ -1277,7 +1279,6 @@
       "AL19",
       "AL20",
       "AL21",
-      "AL22",
       "AL23",
       "AL24",
       "AL25",
@@ -1291,77 +1292,81 @@
       "ALEL2"
     ],
     "deferred": [
-      "ALD2",
-      "E1",
-      "ALD3",
-      "E2",
-      "ALE1",
-      "PFV3",
-      "F1",
-      "ALE2",
-      "FF6",
-      "ALE3",
-      "FF10",
-      "ALF1",
-      "FV11",
-      "ALF2",
-      "PG1",
-      "FV12",
       "ALUF1",
+      "PG1",
       "ALUF2",
       "FV13",
       "ALUF3",
       "FV14",
-      "PG3",
       "ALUF4",
       "LZ1",
       "ALUL1",
+      "PG3",
       "LZ2",
       "ALUL2",
       "LZ3",
       "ALUL3",
-      "PG4",
       "LZ4",
       "ALUL4",
-      "ALUL5",
       "LZ5",
+      "ALUL5",
+      "PG4",
       "ALUL6",
-      "PLZ1",
       "LZS1",
       "ALULSF1",
       "LZS2",
       "ALULSF2",
       "LZS3",
+      "PLZ1",
       "ALULSF3",
-      "PLZ2",
       "LZS4",
-      "ALULSF4"
+      "ALULSF4",
+      "C2",
+      "ALC2",
+      "PLZ2",
+      "ALC3",
+      "D1",
+      "ALD1",
+      "D2",
+      "AL11",
+      "A1",
+      "AL31",
+      "PFV2",
+      "A2",
+      "ALA1",
+      "B1",
+      "ALA2",
+      "B2",
+      "ALA3",
+      "PFV1"
     ],
     "unserved": [],
     "extrasDeferred": [
-      "D1",
-      "D2",
-      "ALD1"
+      "ALD2",
+      "ALD3",
+      "ALE1",
+      "ALE2",
+      "ALE3"
     ],
-    "seconds": 891,
-    "pages": 128,
+    "seconds": 856,
+    "pages": 123,
     "extras": [
       "competiciones",
       "directorio"
     ],
     "calendarShows": {
-      "other": 19
+      "other": 18
     },
     "groupSelects": {
-      "seen": 21,
-      "of": 21
+      "seen": 22,
+      "of": 22
     },
     "cloud": "azure",
-    "deadPages": 3
+    "deadPages": 5
   },
-  "checkedAt": "2026-12-12T14:11:54+00:00",
+  "checkedAt": "2026-12-12T15:06:22+00:00",
   "lastDataChange": "2026-12-12",
-  "dataVersion": "20261212o",
+  "dataVersion": "20261212p",
   "summary": {
     "ok": 181,
     "rejected": 0,

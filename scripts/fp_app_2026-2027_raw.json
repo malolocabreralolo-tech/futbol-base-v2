@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-12T14:11:04",
-  "2026-11-29": "2026-12-12T14:11:04",
+  "2026-11-28": "2026-12-12T15:05:24",
+  "2026-11-29": "2026-12-12T15:05:24",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-12T14:11:04",
-  "2026-12-06": "2026-12-12T14:11:04",
+  "2026-12-05": "2026-12-12T15:05:24",
+  "2026-12-06": "2026-12-12T15:05:24",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-12T14:11:04"
+  "2026-12-12": "2026-12-12T15:05:24"
  },
  "ligas": {
   "121": {
@@ -30891,7 +30891,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.14848010,-15.52869610",
+   "campo_gps": "https://maps.app.goo.gl/d1t8SH5uTWhkSMuo6",
    "campo_latitud": "28.14848010",
    "campo_longitud": "-15.52869610",
    "club_padre_local": "Arucas CF",
@@ -30899,15 +30899,15 @@
    "escudo_local": "100x100arucas.png",
    "escudo_visitante": "100x100cardones.png",
    "estadio": "Manuel Pablo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 9,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 19077,
    "id_local": 1339,
@@ -67194,6 +67194,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -67247,6 +67248,7 @@
     "V"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -67396,6 +67398,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -67441,7 +67444,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -67611,7 +67615,7 @@
    "escudo_local": "UDvecindario.png",
    "escudo_visitante": "laGaritaEscudoColor.png",
    "estadio": "Axo. Vecindario",
-   "estado": "en_juego",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 10:30:00",
    "goleadores_local": null,
@@ -67652,7 +67656,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.76320750,-15.59538140",
+   "campo_gps": "https://maps.app.goo.gl/MyZSN4X3hCWTR9j8A",
    "campo_latitud": "27.76320750",
    "campo_longitud": "-15.59538140",
    "club_padre_local": "CD Maspalomas",
@@ -67660,15 +67664,15 @@
    "escudo_local": "200x200maspalomas20-21.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "Maspalomas 4",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 12:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 10,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 26011,
    "id_local": 2497,
@@ -67685,9 +67689,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -67699,7 +67705,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.10236580,-15.45602160",
+   "campo_gps": "https://goo.gl/maps/NiKDfUMc7DG2",
    "campo_latitud": "28.10236580",
    "campo_longitud": "-15.45602160",
    "club_padre_local": "UD Las Palmas",
@@ -67707,15 +67713,15 @@
    "escudo_local": "lasPalmasEscudo2024.png",
    "escudo_visitante": "200x200huracan.png",
    "estadio": "Anexo GC",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 13:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 26012,
    "id_local": 2491,
@@ -67732,10 +67738,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -74836,6 +74844,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -75091,7 +75100,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.76320750,-15.59538140",
+   "campo_gps": "https://maps.app.goo.gl/MyZSN4X3hCWTR9j8A",
    "campo_latitud": "27.76320750",
    "campo_longitud": "-15.59538140",
    "club_padre_local": "CD Maspalomas",
@@ -75099,15 +75108,15 @@
    "escudo_local": "200x200maspalomas20-21.png",
    "escudo_visitante": "100x100costayala.png",
    "estadio": "Maspalomas 4",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 13:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 10,
    "hora_inicio": null,
    "id": 26407,
    "id_local": 2533,
@@ -75124,10 +75133,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82176,7 +82187,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -82229,7 +82241,8 @@
     "V"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82537,7 +82550,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.09906720,-15.48437460",
+   "campo_gps": "https://maps.app.goo.gl/ZP8qtd4DuuT1Ybzd8",
    "campo_latitud": "28.09906720",
    "campo_longitud": "-15.48437460",
    "club_padre_local": "Corazón Mª",
@@ -82545,15 +82558,15 @@
    "escudo_local": "200x200claret.png",
    "escudo_visitante": "100x100lashuesas2017.png",
    "estadio": "Colegio Claret",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26934,
    "id_local": 2575,
@@ -82570,10 +82583,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84688,7 +84703,8 @@
     "V"
    ],
    "racha_visitante": [
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84992,7 +85008,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.98793480,-15.78238390",
+   "campo_gps": "https://goo.gl/maps/duUPQJmNRCHX3WrKA",
    "campo_latitud": "27.98793480",
    "campo_longitud": "-15.78238390",
    "club_padre_local": "San Nicolás",
@@ -85000,15 +85016,15 @@
    "escudo_local": "100x100sannicolas.png",
    "escudo_visitante": "100x100sardina.png",
    "estadio": "Los Cascajos",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 13:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 13,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 27065,
    "id_local": 2585,
@@ -85025,9 +85041,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "E"
+    "E",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
