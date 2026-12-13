@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-13",
   "freno": "carril",
-  "paginas": 1481
+  "paginas": 1787
  },
  "dias_frenados": [
   "2026-11-26",
@@ -25,36 +25,6 @@
   "2026-12-13"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-08T00:11:06+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-07T23:30:48+00:00",
-   "lote": "cadete",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 1328,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "20"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2745,6 +2715,36 @@
     "19"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-13T09:07:25+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-13T08:27:07+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 3519,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "18"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3225,15 +3225,15 @@
    "pendientes": 0
   },
   "actas:2022-2023:alevin": {
-   "actualizado": "2026-12-01T04:04:12+00:00",
-   "estado": "promovido",
+   "actualizado": "2026-12-13T09:07:25+00:00",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_actas_2022-2023_alevin_index.json": "44b498b134373dde2046dc1a8b3b8c3dbdcd68e0",
     "fiflp_actas_2022-2023_alevin_raw.json": "aca6078132bb78fa94ef2507d6501ef6b2dc86f1",
     "fiflp_actas_2022-2023_alevin_status.json": "113cb8e7d6bf23a54e95f6c98f66ad7620bdf23e"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 143
   },
   "actas:2023-2024:alevin": {
    "actualizado": "2026-12-10T09:12:54+00:00",
