@@ -58,15 +58,15 @@
       }
     },
     "actas-2026-2027.db": {
-      "bytes": 6840320,
+      "bytes": 6852608,
       "filas": {
-        "appearances": 128078,
-        "match_events": 34711,
-        "match_staff_all": 27455
+        "appearances": 128384,
+        "match_events": 34815,
+        "match_staff_all": 27526
       }
     },
     "comun.db": {
-      "bytes": 29466624,
+      "bytes": 29487104,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -87,13 +87,13 @@
         "mygol_participaciones": 134286,
         "mygol_partidos": 4206,
         "mygol_torneos": 17,
-        "players": 36587,
+        "players": 36604,
         "portal_groups": 102,
         "raw_imports": 73,
-        "scorers": 100471,
+        "scorers": 100524,
         "seasons": 15,
         "standings": 11425,
-        "standings_detail": 4503,
+        "standings_detail": 4512,
         "team_seasons": 2276,
         "teams": 593,
         "tournament_matches": 464,

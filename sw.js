@@ -1,4 +1,4 @@
-const CACHE_NAME = 'futbolbase2-v20261213h';
+const CACHE_NAME = 'futbolbase2-v20261213i';
 const CRESTS_CACHE = 'futbolbase2-escudos-21f9b5f8';
 
 // El service worker de Fútbol Base v2. La línea 1 la sube el bot con cada versión de datos
@@ -15,7 +15,7 @@ const PRECACHE_CACHE = 'futbolbase2-precache';
 
 // >>> precache: lo escribe scripts/precache.py
 const PRECACHE = {
-  "index.html": "a52aa3d1",
+  "index.html": "835f353a",
   "dist/acta-b1a411c8.css": "b1a411c8",
   "dist/app-0a7f7570.js": "0a7f7570",
   "src/config.js": "34193a4f",
@@ -25,14 +25,14 @@ const PRECACHE = {
   "icons/icon-192.png": "efe8a25e",
   "icons/icon-512.png": "498ff532",
   "icons/icon-maskable-512.png": "a3e02b61",
-  "data-benjamin.js": "7ed4afee",
-  "data-prebenjamin.js": "4776eb37",
-  "data-history.js": "6588ae0c",
-  "data-goleadores.js": "a29949d4",
+  "data-benjamin.js": "35b7f639",
+  "data-prebenjamin.js": "35f5624f",
+  "data-history.js": "63aa84dd",
+  "data-goleadores.js": "f42636bb",
   "data-shields.js": "88245f6e",
   "data-seasons.js": "ac739d0c",
   "data-maspalomas-cup-2026.js": "4a43b19c",
-  "data-alevin.js": "8863a56e",
+  "data-alevin.js": "94264b18",
   "data-season-2025-2026.js": "f5ed2fa6",
   "data-season-2024-2025.js": "3880023c",
   "data-season-2023-2024.js": "ab706092",

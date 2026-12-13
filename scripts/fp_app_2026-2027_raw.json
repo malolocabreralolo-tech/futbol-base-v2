@@ -51,16 +51,16 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-13T11:39:08",
-  "2026-11-29": "2026-12-13T11:39:08",
+  "2026-11-28": "2026-12-13T12:30:46",
+  "2026-11-29": "2026-12-13T12:30:46",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-13T11:39:08",
+  "2026-12-05": "2026-12-13T12:30:46",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-13T11:39:08",
-  "2026-12-13": "2026-12-13T11:39:08"
+  "2026-12-12": "2026-12-13T12:30:46",
+  "2026-12-13": "2026-12-13T12:30:46"
  },
  "ligas": {
   "121": {
@@ -52742,10 +52742,10 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "D"
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -52853,10 +52853,10 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "V",
     "D"
    ],
    "racha_visitante": [
@@ -53117,7 +53117,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.73814870,-13.87587760",
+   "campo_gps": "https://maps.app.goo.gl/5Lycnn2PtoSxMbEv8",
    "campo_latitud": "28.73814870",
    "campo_longitud": "-13.87587760",
    "club_padre_local": "CD Corralejo",
@@ -53125,15 +53125,15 @@
    "escudo_local": "corralejoEscudo.png",
    "escudo_visitante": "f-laoliva2019.png",
    "estadio": "Jonathan Sesma",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 22147,
    "id_local": 1820,
@@ -53151,16 +53151,16 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "D"
+    "V"
    ],
    "racha_visitante": [
+    "V",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
-    "V",
     "D"
    ],
    "tecnico_local": null,
@@ -59348,15 +59348,15 @@
    "escudo_local": "100x100playasdesotavento.png",
    "escudo_visitante": "costaCalmaEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 23216,
    "id_local": 1908,
@@ -59375,9 +59375,11 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -59398,15 +59400,15 @@
    "escudo_local": "f-brenamen.png",
    "escudo_visitante": "TamasiteEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 23217,
    "id_local": 1904,
@@ -59425,11 +59427,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -59449,14 +59453,14 @@
    "escudo_local": "f-200x200tarajalejo.png",
    "escudo_visitante": "TamasiteEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 7,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 23218,
@@ -59476,9 +59480,11 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -60958,14 +60964,14 @@
    "escudo_local": "f-cd-35600.png",
    "escudo_visitante": "100x100teguinte.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 8,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 23345,
@@ -60985,9 +60991,11 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -61009,15 +61017,15 @@
    "escudo_local": "200x200uniontetir.png",
    "escudo_visitante": "fuerteklubEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 8,
    "hora_inicio": null,
    "id": 23346,
    "id_local": 1921,
@@ -61036,9 +61044,11 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -62251,15 +62261,15 @@
    "escudo_local": "charcoEscudo.png",
    "escudo_visitante": "100x100cotillo2016.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 23457,
    "id_local": 1933,
@@ -62278,11 +62288,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D"
+    "D",
+    "E"
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -62302,7 +62314,7 @@
    "escudo_local": "atisachiEscudo.png",
    "escudo_visitante": "f-laoliva2019.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "retirado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-13 10:30:00",
    "goleadores_local": null,
