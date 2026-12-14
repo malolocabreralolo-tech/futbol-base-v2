@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2022-2023",
- "enumerated": 1746,
- "in_raw": 1593,
- "fetched": 298,
- "pending": 163,
- "actas_por_leer": 153,
- "jornadas_por_leer": 0,
+ "enumerated": 1944,
+ "in_raw": 1830,
+ "fetched": 237,
+ "pending": 134,
+ "actas_por_leer": 114,
+ "jornadas_por_leer": 12,
  "grupos_por_leer": 0,
- "unenumerated_comps": 10,
+ "unenumerated_comps": 8,
  "no_disponible": [],
  "intentos": {
   "acta:141960": 1
@@ -67,12 +67,45 @@
    "pendientes": {}
   },
   "1083": {
-   "grupos": null,
+   "grupos": [
+    [
+     "147671",
+     "GRUPO 1"
+    ],
+    [
+     "147727",
+     "GRUPO 2"
+    ]
+   ],
    "pendientes": {}
   },
   "1084": {
-   "grupos": null,
-   "pendientes": {}
+   "grupos": [
+    [
+     "141202",
+     "GRUPO 1"
+    ],
+    [
+     "141292",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {
+    "141292": [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22"
+    ]
+   }
   },
   "1167": {
    "grupos": null,
