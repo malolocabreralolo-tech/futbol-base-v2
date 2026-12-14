@@ -1,8 +1,8 @@
 {
  "dia": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "freno": "carril",
-  "paginas": 1787
+  "paginas": 306
  },
  "dias_frenados": [
   "2026-11-26",
@@ -22,34 +22,10 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-08T01:31:56+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-08T01:31:51+00:00",
-   "lote": "cadete",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 5000,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "20"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2745,6 +2721,36 @@
     "18"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-14T01:31:56+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-14T00:51:35+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 5000,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "18"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3225,7 +3231,7 @@
    "pendientes": 0
   },
   "actas:2022-2023:alevin": {
-   "actualizado": "2026-12-13T09:07:25+00:00",
+   "actualizado": "2026-12-14T01:31:56+00:00",
    "estado": "pendiente",
    "huellas": {
     "fiflp_actas_2022-2023_alevin_index.json": "44b498b134373dde2046dc1a8b3b8c3dbdcd68e0",
@@ -3233,7 +3239,7 @@
     "fiflp_actas_2022-2023_alevin_status.json": "113cb8e7d6bf23a54e95f6c98f66ad7620bdf23e"
    },
    "no_disponible": 0,
-   "pendientes": 143
+   "pendientes": 179
   },
   "actas:2023-2024:alevin": {
    "actualizado": "2026-12-10T09:12:54+00:00",
