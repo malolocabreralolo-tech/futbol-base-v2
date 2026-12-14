@@ -2,15 +2,17 @@
  "formato": 2,
  "season": "2022-2023",
  "enumerated": 1746,
- "in_raw": 993,
- "fetched": 0,
- "pending": 763,
- "actas_por_leer": 753,
+ "in_raw": 1294,
+ "fetched": 301,
+ "pending": 462,
+ "actas_por_leer": 452,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 10,
  "no_disponible": [],
- "intentos": {},
+ "intentos": {
+  "acta:141960": 1
+ },
  "motivos": {},
  "enumeracion": {
   "1080": {
@@ -106,8 +108,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 309,
+  "servidas": 302
  },
- "parada": null
+ "parada": "freno"
 }
