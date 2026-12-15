@@ -1180,43 +1180,31 @@
     }
   },
   "activation": {
-    "at": "2026-12-04T19:59:47+00:00",
+    "at": "2026-12-15T16:48:37+00:00",
     "activated": [
       {
-        "competition": "54977012",
-        "name": "LIGA BENJAMIN DE LANZAROTE FASE 2",
+        "competition": "54977058",
+        "name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
         "codes": [
-          "LZS1",
-          "LZS2",
-          "LZS3",
-          "LZS4"
+          "ALUFSF1",
+          "ALUFSF2",
+          "ALUFSF3"
         ]
       },
       {
-        "competition": "54976972",
-        "name": "LIGA ALEVIN LANZAROTE FASE 2",
+        "competition": "54977158",
+        "name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
         "codes": [
-          "ALULSF1",
-          "ALULSF2",
-          "ALULSF3",
-          "ALULSF4"
-        ]
-      },
-      {
-        "competition": "54976925",
-        "name": "LIGA INFANTIL DE LANZAROTE FASE 2",
-        "codes": [
-          "INFULSF1",
-          "INFULSF2",
-          "INFULSF3"
+          "INFUFSF1",
+          "INFUFSF2",
+          "INFUFSF3"
         ]
       }
     ],
     "failed": [],
     "tried": [
-      "54976925",
-      "54976972",
-      "54977012"
+      "54977058",
+      "54977158"
     ],
     "attempts": 1
   },
@@ -1225,18 +1213,6 @@
     "fecha": "2026-12-15",
     "bytes": 43554059
   },
-  "newCompetitions": [
-    {
-      "id": "54977158",
-      "name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "54977058",
-      "name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
-      "firstSeen": "2026-12-15"
-    }
-  ],
   "run": {
     "pass": 707,
     "groups": 125,
