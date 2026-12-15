@@ -1,0 +1,86 @@
+{
+ "formato": 2,
+ "season": "2022-2023",
+ "enumerated": 0,
+ "in_raw": 0,
+ "fetched": 0,
+ "pending": 16,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 16,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "993": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1069": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1070": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1071": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1072": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1073": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1074": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1151": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1207": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1203": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1038": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1158": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1177": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1206": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "1196": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "997": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 2,
+  "servidas": 0
+ },
+ "parada": "runner"
+}
