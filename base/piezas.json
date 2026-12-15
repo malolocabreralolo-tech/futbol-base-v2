@@ -58,7 +58,7 @@
       }
     },
     "actas-2026-2027.db": {
-      "bytes": 7020544,
+      "bytes": 7028736,
       "filas": {
         "appearances": 131560,
         "match_events": 35480,
@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 29933568,
+      "bytes": 29958144,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
