@@ -1,0 +1,59 @@
+{
+  "season": "2026-2027",
+  "groups": [
+    {
+      "id": "ALUFSF1",
+      "cat": "alevin",
+      "name": "Grupo 1",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977058&CodGrupo=55352455"
+    },
+    {
+      "id": "ALUFSF2",
+      "cat": "alevin",
+      "name": "Grupo 2",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977058&CodGrupo=55352456"
+    },
+    {
+      "id": "ALUFSF3",
+      "cat": "alevin",
+      "name": "Grupo 3",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "ALEVIN FUERTEVENTURA FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977058&CodGrupo=55352457"
+    },
+    {
+      "id": "INFUFSF1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "INFANTIL FUERTEVENTURA FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977158&CodGrupo=55345751"
+    },
+    {
+      "id": "INFUFSF2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "INFANTIL FUERTEVENTURA FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977158&CodGrupo=55352449"
+    },
+    {
+      "id": "INFUFSF3",
+      "cat": "infantil",
+      "name": "Grupo 3",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "INFANTIL FUERTEVENTURA FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977158&CodGrupo=55352451"
+    }
+  ]
+}
