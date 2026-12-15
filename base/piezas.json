@@ -70,7 +70,7 @@
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
-        "fiflp_full_pending": 6,
+        "fiflp_full_pending": 3,
         "fiflp_groups": 766,
         "fiflp_scorer_groups": 865,
         "fp_goals": 618,
@@ -93,7 +93,7 @@
         "scorers": 100905,
         "seasons": 15,
         "standings": 11483,
-        "standings_detail": 4346,
+        "standings_detail": 4410,
         "team_seasons": 2276,
         "teams": 597,
         "tournament_matches": 464,
