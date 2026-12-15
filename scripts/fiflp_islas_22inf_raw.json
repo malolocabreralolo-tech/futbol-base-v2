@@ -23479,5 +23479,3335 @@
         ]
       }
     ]
+  },
+  {
+    "competition_id": "54977158",
+    "competition_name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "cat": "infantil",
+    "island": "fuerteventura",
+    "phase": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "group_id": "55345751",
+    "group_name": "GRUPO 1",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "17:30",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "19:30",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-01-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "HUBARA, C.D.",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-03-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "10:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "02-05-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "01-05-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "01-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "01-05-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "18:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "away": "HERBANIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO, U.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "HUBARA, C.D.",
+            "away": "BREÑAMEN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "FUERTEKLUB, C.D.",
+            "away": "EURO DE LAJARES, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "30-05-2027",
+        "matches": [
+          {
+            "home": "EURO DE LAJARES, C.D.",
+            "away": "HUBARA, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL LAJARES",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"A\"",
+            "away": "FUERTEKLUB, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE RISCO PRIETO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"A\"",
+            "away": "PLAYAS DE SOTAVENTO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-05-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D.",
+            "away": "CHARCO ATLETICO, C.D. EL \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-05-2027",
+            "time": "18:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "35600, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977158",
+    "competition_name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "cat": "infantil",
+    "island": "fuerteventura",
+    "phase": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "group_id": "55352449",
+    "group_name": "GRUPO 2",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "11:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "17:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "18:30",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "19:30",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "11:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "10:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-03-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "10:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "11:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "11:30",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "02-05-2027",
+        "matches": [
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "01-05-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "10:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE TETIR",
+            "referee": ""
+          },
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "TETIR C.F., UNION",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "away": "35600, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "away": "TAMASITE, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "10:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          },
+          {
+            "home": "BREÑAMEN, C.D. \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "11:15",
+            "venue": "MUNICIPAL DE LAS PLAYITAS",
+            "referee": ""
+          },
+          {
+            "home": "CORRALEJO, C.D. \"A\"",
+            "away": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "12:00",
+            "venue": "VICENTE CARREÑO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "30-05-2027",
+        "matches": [
+          {
+            "home": "CHARCO ATLETICO , C.D. EL \"B\"",
+            "away": "PLAYAS DE SOTAVENTO,U.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"B\"",
+            "away": "TETIR C.F., UNION",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-05-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TAMASITE, C.D.",
+            "away": "BREÑAMEN, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-05-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL DE GRAN TARAJAL",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"A\"",
+            "away": "CORRALEJO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "INTER FUERTEVENTURA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977158",
+    "competition_name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "cat": "infantil",
+    "island": "fuerteventura",
+    "phase": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+    "group_id": "55352451",
+    "group_name": "GRUPO 3",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-01-2027",
+            "time": "18:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "JANDIA, U.D.",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-01-2027",
+            "time": "18:30",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-01-2027",
+            "time": "19:30",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-01-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-01-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "12:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "JANDIA, U.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-02-2027",
+            "time": "19:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "JANDIA, U.D.",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-02-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "JANDIA, U.D.",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "05-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "JANDIA, U.D.",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-03-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "JANDIA, U.D.",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "JANDIA, U.D.",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-04-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "02-05-2027",
+        "matches": [
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-04-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "01-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "15",
+        "date": "09-05-2027",
+        "matches": [
+          {
+            "home": "JANDIA, U.D.",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-05-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "08-05-2027",
+            "time": "12:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "16",
+        "date": "16-05-2027",
+        "matches": [
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "MUNICIPAL VILLAVERDE",
+            "referee": ""
+          },
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-05-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "17",
+        "date": "23-05-2027",
+        "matches": [
+          {
+            "home": "VILLAVERDE NORTE, S.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "JANDIA, U.D.",
+            "away": "HERBANIA, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-05-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE MORROJABLE",
+            "referee": ""
+          },
+          {
+            "home": "COTILLO, C.D. EL",
+            "away": "OLIVA, C.D. LA",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "11:00",
+            "venue": "MUNICIPAL COTILLO",
+            "referee": ""
+          },
+          {
+            "home": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "away": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "35600, C.D. \"C\"",
+            "away": "TARAJALEJO, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "22-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "18",
+        "date": "30-05-2027",
+        "matches": [
+          {
+            "home": "HERBANIA, C.D. \"B\"",
+            "away": "PEÑA DE LA AMISTAD, C.D. \"B\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "17:00",
+            "venue": "CENTRO DEPORTIVO INSULAR FRANCISCO MELIÁN 2",
+            "referee": ""
+          },
+          {
+            "home": "TARAJALEJO, U.D.",
+            "away": "COTILLO, C.D. EL",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "17:30",
+            "venue": "MUNICIPAL DE TUINEJE",
+            "referee": ""
+          },
+          {
+            "home": "OLIVA, C.D. LA",
+            "away": "JANDIA, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "18:00",
+            "venue": "MUNICIPAL LA OLIVA",
+            "referee": ""
+          },
+          {
+            "home": "COSTA CALMA PLAYAS PARAISO, U.D.",
+            "away": "VILLAVERDE NORTE, S.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-05-2027",
+            "time": "19:00",
+            "venue": "MUNICIPAL DE COSTA CALMA",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "35600, C.D. \"C\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      }
+    ]
   }
 ]
