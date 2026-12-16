@@ -1,0 +1,79 @@
+{
+ "formato": 2,
+ "season": "2021-2022",
+ "enumerated": 494,
+ "in_raw": 218,
+ "fetched": 218,
+ "pending": 286,
+ "actas_por_leer": 276,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 10,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "879": {
+   "grupos": [
+    [
+     "120349",
+     "GRUPO 1"
+    ],
+    [
+     "120375",
+     "GRUPO 2"
+    ],
+    [
+     "120451",
+     "GRUPO 3"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "880": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "881": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "882": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "883": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "965": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "966": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "967": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "801": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "884": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "961": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 306,
+  "servidas": 300
+ },
+ "parada": "freno"
+}
