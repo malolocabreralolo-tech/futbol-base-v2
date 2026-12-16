@@ -51,17 +51,17 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-16T19:33:19",
-  "2026-11-29": "2026-12-16T19:33:19",
+  "2026-11-28": "2026-12-16T20:52:49",
+  "2026-11-29": "2026-12-16T20:52:49",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-16T19:33:19",
+  "2026-12-05": "2026-12-16T20:52:49",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-16T19:33:19",
+  "2026-12-12": "2026-12-16T20:52:49",
   "2026-12-13": "2026-12-14T00:32:38",
-  "2026-12-16": "2026-12-16T19:33:19"
+  "2026-12-16": "2026-12-16T20:52:49"
  },
  "ligas": {
   "121": {
@@ -31042,15 +31042,15 @@
    "escudo_local": "100x100cardones.png",
    "escudo_visitante": "200x200udbarrial.png",
    "estadio": "Domingo Castro",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 19083,
    "id_local": 1341,
@@ -31074,11 +31074,11 @@
     "D"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "D",
     "E",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -55426,8 +55426,8 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56117,8 +56117,8 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56288,11 +56288,11 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56533,11 +56533,11 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56723,7 +56723,7 @@
    "escudo_local": "100x100balompedicafuev.png",
    "escudo_visitante": "200x200uniontetir.png",
    "estadio": "Valles Ortega",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 18:00:00",
    "goleadores_local": null,
@@ -56731,7 +56731,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 12,
    "hora_inicio": null,
    "id": 22220,
    "id_local": 1831,
@@ -56748,18 +56748,18 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -65575,7 +65575,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -65835,7 +65836,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -66107,15 +66109,15 @@
    "escudo_local": "200x200acodetti.png",
    "escudo_visitante": "galdarEscudoColor.png",
    "estadio": "Mayordomía 1",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 25884,
    "id_local": 2480,
@@ -66133,10 +66135,12 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "E",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -76055,6 +76059,7 @@
    ],
    "racha_visitante": [
     "E",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -76102,6 +76107,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -76118,7 +76124,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.13503910,-15.48249950",
+   "campo_gps": "https://goo.gl/maps/eMyWhiRXaQ52",
    "campo_latitud": "28.13503910",
    "campo_longitud": "-15.48249950",
    "club_padre_local": "Costa Ayala",
@@ -76126,14 +76132,14 @@
    "escudo_local": "100x100costayala.png",
    "escudo_visitante": "glaucusEscudo.png",
    "estadio": "Costa Ayala",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 18:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 14,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26409,
@@ -76152,9 +76158,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "E",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -87902,7 +87910,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -88009,6 +88018,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -88273,7 +88283,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99222390,-15.37989270",
+   "campo_gps": "https://goo.gl/maps/HnuQiSsKUwdPGrxA8",
    "campo_latitud": "27.99222390",
    "campo_longitud": "-15.37989270",
    "club_padre_local": "Playa del Hombre",
@@ -88281,7 +88291,7 @@
    "escudo_local": "100x100playahombre.png",
    "escudo_visitante": "jinamarEscudo.png",
    "estadio": "MN Naño",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 17:30:00",
    "goleadores_local": null,
@@ -88289,7 +88299,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 15,
    "hora_inicio": null,
    "id": 27177,
    "id_local": 2602,
@@ -88307,10 +88317,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -90428,6 +90440,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -90838,7 +90851,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11002080,-15.50542360",
+   "campo_gps": "https://maps.app.goo.gl/H7ZznwKDRmWNmhHz5",
    "campo_latitud": "28.11002080",
    "campo_longitud": "-15.50542360",
    "club_padre_local": "CD Santidad",
@@ -90846,15 +90859,15 @@
    "escudo_local": "100x100santidad.png",
    "escudo_visitante": "UDvecindario.png",
    "estadio": "Javier Armas",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 27310,
    "id_local": 2616,
@@ -90872,9 +90885,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
