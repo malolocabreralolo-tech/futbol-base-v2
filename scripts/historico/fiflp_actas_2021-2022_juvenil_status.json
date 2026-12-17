@@ -3,7 +3,7 @@
  "season": "2021-2022",
  "enumerated": 800,
  "in_raw": 738,
- "fetched": 275,
+ "fetched": 0,
  "pending": 68,
  "actas_por_leer": 62,
  "jornadas_por_leer": 0,
@@ -84,8 +84,8 @@
   }
  },
  "paginas": {
-  "pedidas": 306,
-  "servidas": 300
+  "pedidas": 1,
+  "servidas": 0
  },
- "parada": "freno"
+ "parada": "runner"
 }
