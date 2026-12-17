@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2021-2022",
- "enumerated": 1138,
- "in_raw": 982,
- "fetched": 244,
- "pending": 161,
- "actas_por_leer": 156,
+ "enumerated": 1793,
+ "in_raw": 1187,
+ "fetched": 205,
+ "pending": 610,
+ "actas_por_leer": 606,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
- "unenumerated_comps": 5,
+ "unenumerated_comps": 4,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -72,7 +72,20 @@
    "pendientes": {}
   },
   "871": {
-   "grupos": null,
+   "grupos": [
+    [
+     "117235",
+     "GRUPO 1"
+    ],
+    [
+     "117475",
+     "GRUPO 2"
+    ],
+    [
+     "118451",
+     "GRUPO 3"
+    ]
+   ],
    "pendientes": {}
   },
   "957": {
