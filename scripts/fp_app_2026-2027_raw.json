@@ -51,18 +51,18 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-17T20:26:58",
-  "2026-11-29": "2026-12-17T20:26:58",
+  "2026-11-28": "2026-12-17T21:04:08",
+  "2026-11-29": "2026-12-17T21:04:08",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-17T20:26:58",
+  "2026-12-05": "2026-12-17T21:04:08",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-17T20:26:58",
+  "2026-12-12": "2026-12-17T21:04:08",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
-  "2026-12-17": "2026-12-17T20:26:58"
+  "2026-12-17": "2026-12-17T21:04:08"
  },
  "ligas": {
   "121": {
@@ -43820,7 +43820,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.84033740,-15.44666240",
+   "campo_gps": "https://goo.gl/maps/VFAWSiAdnVp",
    "campo_latitud": "27.84033740",
    "campo_longitud": "-15.44666240",
    "club_padre_local": "San Pedro",
@@ -43828,7 +43828,7 @@
    "escudo_local": "100x100sanpedromartir.png",
    "escudo_visitante": "doramasEscudo.png",
    "estadio": "Doctoral",
-   "estado": "no_iniciado",
+   "estado": "suspendido",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 18:00:00",
    "goleadores_local": null,
@@ -52756,11 +52756,11 @@
     "V"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "V",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -53295,7 +53295,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.67946090,-13.93454290",
+   "campo_gps": "https://goo.gl/maps/ugR4h2PZgBEaV1SA9",
    "campo_latitud": "28.67946090",
    "campo_longitud": "-13.93454290",
    "club_padre_local": "Euro Lajares",
@@ -53303,7 +53303,7 @@
    "escudo_local": "200x200eurolajares.png",
    "escudo_visitante": "interFTVEscudo.png",
    "estadio": "Mun. Lajares",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 17:00:00",
    "goleadores_local": null,
@@ -53311,7 +53311,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 8,
    "hora_inicio": null,
    "id": 22148,
    "id_local": 1817,
@@ -53328,11 +53328,11 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "V",
     "D",
     "V",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -54744,8 +54744,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
     "D",
+    "V",
     "V",
     "V",
     "V"
@@ -54810,9 +54810,9 @@
    "racha_visitante": [
     "V",
     "V",
-    "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": "",
    "tecnico_visitante": "",
@@ -55074,11 +55074,11 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -55121,15 +55121,15 @@
    "escudo_local": "charcoEscudo.png",
    "escudo_visitante": "fuerteklubEscudo.png",
    "estadio": "El Matorral",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 22185,
    "id_local": 1828,
@@ -55147,17 +55147,17 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
     "D"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -55177,15 +55177,15 @@
    "escudo_local": "HerbaniaEscudo.png",
    "escudo_visitante": "100x100balompedicafuev.png",
    "estadio": "Fco. Melián 1",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22186,
    "id_local": 1826,
@@ -55202,8 +55202,8 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "V",
     "D",
+    "V",
     "V",
     "V",
     "V"
@@ -55211,9 +55211,9 @@
    "racha_visitante": [
     "V",
     "V",
-    "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -78455,6 +78455,7 @@
    ],
    "racha_visitante": [
     "V",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -78911,6 +78912,7 @@
    ],
    "racha_visitante": [
     "D",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -78931,15 +78933,15 @@
    "escudo_local": "100x100aguimes.png",
    "escudo_visitante": "100x100ojosdegarza.png",
    "estadio": "Las Crucitas",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26541,
    "id_local": 2536,
@@ -78957,9 +78959,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -83649,7 +83653,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -83701,7 +83706,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -83805,7 +83811,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84005,11 +84012,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84021,7 +84030,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.07415740,-15.42428150",
+   "campo_gps": "https://goo.gl/maps/WiYBSNb4YdD2QzVA9",
    "campo_latitud": "28.07415740",
    "campo_longitud": "-15.42428150",
    "club_padre_local": "Universitario",
@@ -84029,15 +84038,15 @@
    "escudo_local": "100x100universitario.png",
    "escudo_visitante": "100x100calero2018.png",
    "estadio": "Nicolás Sánchez",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 26937,
    "id_local": 2570,
@@ -84055,11 +84064,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84143,15 +84154,15 @@
    "escudo_local": "100x100cerruda.png",
    "escudo_visitante": "arguineguinEscudo.png",
    "estadio": "Axo. Vecindario",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-17 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26942,
    "id_local": 2578,
@@ -84169,11 +84180,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
