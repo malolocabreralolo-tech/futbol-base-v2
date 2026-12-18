@@ -3357,6 +3357,17 @@
     "actas:2021-2022:juvenil"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-18T03:49:45+00:00",
+   "mb_antes": 162.551,
+   "mb_despues": 163.238,
+   "motivo": "",
+   "segundos": 67.7,
+   "trabajos": [
+    "actas:2020-2021:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3372,12 +3383,12 @@
    "pendientes": 0
   },
   "actas:2020-2021:alevin": {
-   "actualizado": "2026-12-18T03:33:57+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-18T03:49:45+00:00",
+   "estado": "promovido",
    "huellas": {
-    "fiflp_actas_2020-2021_alevin_index.json": "af20221ab88b53ed2b84cdeb4d220ec3943160cd",
-    "fiflp_actas_2020-2021_alevin_raw.json": "645bb5888c758ac8c22738311d28c3f5d6558689",
-    "fiflp_actas_2020-2021_alevin_status.json": "43ab7827d1ec63c68e2a5efb775729d0ab280b78"
+    "fiflp_actas_2020-2021_alevin_index.json": "6658c7cd2bdf769302ee7fb268d65ccdbdc23245",
+    "fiflp_actas_2020-2021_alevin_raw.json": "3090ab2e14979b852d942a13d34b35a187add024",
+    "fiflp_actas_2020-2021_alevin_status.json": "d9d26a107923d8feeb557e8851a459914bc78dda"
    },
    "no_disponible": 0,
    "pendientes": 0
