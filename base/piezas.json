@@ -60,9 +60,9 @@
     "actas-2026-2027.db": {
       "bytes": 7110656,
       "filas": {
-        "appearances": 133096,
-        "match_events": 35872,
-        "match_staff_all": 28492
+        "appearances": 133126,
+        "match_events": 35875,
+        "match_staff_all": 28497
       }
     },
     "comun.db": {
@@ -90,7 +90,7 @@
         "players": 41419,
         "portal_groups": 102,
         "raw_imports": 79,
-        "scorers": 101909,
+        "scorers": 101910,
         "seasons": 15,
         "standings": 11483,
         "standings_detail": 4561,
