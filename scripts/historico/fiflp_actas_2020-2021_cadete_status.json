@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2020-2021",
- "enumerated": 327,
- "in_raw": 217,
- "fetched": 0,
- "pending": 114,
- "actas_por_leer": 110,
- "jornadas_por_leer": 0,
- "grupos_por_leer": 0,
- "unenumerated_comps": 4,
+ "enumerated": 590,
+ "in_raw": 435,
+ "fetched": 218,
+ "pending": 163,
+ "actas_por_leer": 155,
+ "jornadas_por_leer": 2,
+ "grupos_por_leer": 4,
+ "unenumerated_comps": 2,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -36,12 +36,51 @@
    "pendientes": {}
   },
   "754": {
-   "grupos": null,
+   "grupos": [
+    [
+     "94495",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "612": {
-   "grupos": null,
-   "pendientes": {}
+   "grupos": [
+    [
+     "96885",
+     "GRUPO 1"
+    ],
+    [
+     "97067",
+     "GRUPO 2"
+    ],
+    [
+     "97249",
+     "GRUPO 3"
+    ],
+    [
+     "97431",
+     "GRUPO 4"
+    ],
+    [
+     "97613",
+     "GRUPO 5"
+    ],
+    [
+     "97795",
+     "GRUPO 6"
+    ]
+   ],
+   "pendientes": {
+    "97067": [
+     "25",
+     "26"
+    ],
+    "97249": null,
+    "97431": null,
+    "97613": null,
+    "97795": null
+   }
   },
   "629": {
    "grupos": null,
@@ -53,8 +92,8 @@
   }
  },
  "paginas": {
-  "pedidas": 1,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
