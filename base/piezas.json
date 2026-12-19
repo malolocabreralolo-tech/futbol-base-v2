@@ -58,15 +58,15 @@
       }
     },
     "actas-2026-2027.db": {
-      "bytes": 7344128,
+      "bytes": 7356416,
       "filas": {
-        "appearances": 137440,
-        "match_events": 37265,
-        "match_staff_all": 29499
+        "appearances": 137598,
+        "match_events": 37340,
+        "match_staff_all": 29540
       }
     },
     "comun.db": {
-      "bytes": 32358400,
+      "bytes": 32374784,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -78,7 +78,7 @@
         "fp_matches": 2870,
         "fp_teams": 512,
         "goals": 10961,
-        "grafias_con_id": 1561,
+        "grafias_con_id": 1562,
         "groups": 1231,
         "matches": 100467,
         "mygol_enlaces": 1663,
@@ -90,7 +90,7 @@
         "players": 43532,
         "portal_groups": 102,
         "raw_imports": 82,
-        "scorers": 102159,
+        "scorers": 102186,
         "seasons": 15,
         "standings": 11483,
         "standings_detail": 4572,
