@@ -1,1 +1,1 @@
-const BUSCAR_IE = [["208666","IE DJU, ALDINY","Internacional PH","2026-2027",[2009]]];
+const BUSCAR_IE = [["174339","IE DJU, GUISEVI","O. Marítima B","2020-2021",[2002,2003,2004]],["208666","IE DJU, ALDINY","Internacional PH","2026-2027",[2009]]];
