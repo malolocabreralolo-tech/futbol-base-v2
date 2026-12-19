@@ -1,0 +1,83 @@
+{
+ "formato": 2,
+ "season": "2020-2021",
+ "enumerated": 250,
+ "in_raw": 206,
+ "fetched": 206,
+ "pending": 48,
+ "actas_por_leer": 44,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
+ "unenumerated_comps": 4,
+ "no_disponible": [],
+ "intentos": {},
+ "motivos": {},
+ "enumeracion": {
+  "604": {
+   "grupos": [
+    [
+     "91679",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "769": {
+   "grupos": [
+    [
+     "110326",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "770": {
+   "grupos": [
+    [
+     "110351",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "761": {
+   "grupos": [
+    [
+     "92561",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "608": {
+   "grupos": [
+    [
+     "92743",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "624": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "636": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "609": {
+   "grupos": null,
+   "pendientes": {}
+  },
+  "610": {
+   "grupos": null,
+   "pendientes": {}
+  }
+ },
+ "paginas": {
+  "pedidas": 306,
+  "servidas": 300
+ },
+ "parada": "freno"
+}
