@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-19T12:21:10",
-  "2026-11-29": "2026-12-19T12:21:10",
+  "2026-11-28": "2026-12-19T13:02:17",
+  "2026-11-29": "2026-12-19T13:02:17",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-19T12:21:10",
+  "2026-12-05": "2026-12-19T13:02:17",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-19T12:21:10",
+  "2026-12-12": "2026-12-19T13:02:17",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-19T12:21:10",
-  "2026-12-19": "2026-12-19T12:21:10"
+  "2026-12-18": "2026-12-19T13:02:17",
+  "2026-12-19": "2026-12-19T13:02:17"
  },
  "ligas": {
   "121": {
@@ -39352,7 +39352,7 @@
     "D",
     "D",
     "D",
-    "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -40121,7 +40121,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99372900,-15.49657990",
+   "campo_gps": "https://goo.gl/maps/HstbJBBoFZs",
    "campo_latitud": "27.99372900",
    "campo_longitud": "-15.49657990",
    "club_padre_local": "UD Valsequillo",
@@ -40129,15 +40129,15 @@
    "escudo_local": "100x100valsequillo.png",
    "escudo_visitante": "100x100lashuesas2017.png",
    "estadio": "Valsequillo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 11:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 19395,
    "id_local": 1358,
@@ -40164,7 +40164,7 @@
     "D",
     "D",
     "D",
-    "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -75063,6 +75063,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -75120,6 +75121,7 @@
     "V"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -75343,6 +75345,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V",
     "V"
    ],
@@ -75735,15 +75738,15 @@
    "escudo_local": "sanfernandoEscudo.png",
    "escudo_visitante": "UDvecindario.png",
    "estadio": "Maspalomas 3",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 26282,
    "id_local": 2518,
@@ -75761,9 +75764,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -85798,7 +85803,8 @@
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -85904,6 +85910,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -86109,6 +86116,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -86161,7 +86169,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -86389,7 +86398,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.84534680,-15.45476020",
+   "campo_gps": "https://maps.app.goo.gl/htbTiCzaTWHQHp4cA",
    "campo_latitud": "27.84534680",
    "campo_longitud": "-15.45476020",
    "club_padre_local": "Casa Pastores",
@@ -86397,15 +86406,15 @@
    "escudo_local": "200casaPastoresIregui.png",
    "escudo_visitante": "miguelLeonEscudo.png",
    "estadio": "La Madera",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 7,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26938,
    "id_local": 2577,
@@ -86423,11 +86432,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -86447,15 +86458,15 @@
    "escudo_local": "100x100lashuesas2017.png",
    "escudo_visitante": "escudoFutboltec.png",
    "estadio": "Las Huesas",
-   "estado": "provisional",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 2,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 1,
    "hora_inicio": "2026-12-18 17:08:55",
    "id": 26939,
    "id_local": 2572,
