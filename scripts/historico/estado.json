@@ -2816,17 +2816,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-26T22:46:21+00:00",
-   "mb_antes": 47.105,
-   "mb_despues": 51.426,
-   "motivo": "las pruebas fallaron",
-   "segundos": 75.1,
-   "trabajos": [
-    "actas:2025-2026:alevin"
-   ],
-   "verde": false
-  },
-  {
    "at": "2026-11-27T01:08:52+00:00",
    "mb_antes": 48.922,
    "mb_despues": 53.484,
@@ -3364,6 +3353,17 @@
     "actas:2020-2021:cadete"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-19T08:17:26+00:00",
+   "mb_antes": 167.547,
+   "mb_despues": 169.938,
+   "motivo": "",
+   "segundos": 65.1,
+   "trabajos": [
+    "actas:2020-2021:juvenil"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3412,8 +3412,13 @@
    "pendientes": 0
   },
   "actas:2020-2021:juvenil": {
-   "actualizado": "2026-12-19T08:02:32+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-19T08:17:26+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2020-2021_juvenil_index.json": "da3f81ea73b1dff3e55b6b0a2367b1613e884ba5",
+    "fiflp_actas_2020-2021_juvenil_raw.json": "8a2a3b3d793018498f0787bc5c27d926978b8ea4",
+    "fiflp_actas_2020-2021_juvenil_status.json": "46b024696250f5a2dc40d3b30670e443deac7aec"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
