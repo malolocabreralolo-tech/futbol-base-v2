@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-19T16:42:00",
-  "2026-11-29": "2026-12-19T16:42:00",
+  "2026-11-28": "2026-12-19T17:36:34",
+  "2026-11-29": "2026-12-19T17:36:34",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-19T16:42:00",
+  "2026-12-05": "2026-12-19T17:36:34",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-19T16:42:00",
+  "2026-12-12": "2026-12-19T17:36:34",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-19T16:42:00",
-  "2026-12-19": "2026-12-19T16:42:00"
+  "2026-12-18": "2026-12-19T17:36:34",
+  "2026-12-19": "2026-12-19T17:36:34"
  },
  "ligas": {
   "121": {
@@ -69580,6 +69580,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -69852,6 +69853,7 @@
    ],
    "racha_visitante": [
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -70049,6 +70051,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -70105,6 +70108,7 @@
     "D"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -70378,7 +70382,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11859140,-15.53533280",
+   "campo_gps": "https://maps.app.goo.gl/hkGXfkW2fXEWTfQk7",
    "campo_latitud": "28.11859140",
    "campo_longitud": "-15.53533280",
    "club_padre_local": "Arucas CF",
@@ -70386,15 +70390,15 @@
    "escudo_local": "100x100arucas.png",
    "escudo_visitante": "UDvecindario.png",
    "estadio": "Cirilo Lorenzo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 12:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 12,
    "hora_inicio": null,
    "id": 26017,
    "id_local": 2488,
@@ -70412,10 +70416,12 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
