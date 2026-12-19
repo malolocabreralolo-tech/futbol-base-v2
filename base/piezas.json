@@ -10,11 +10,11 @@
       }
     },
     "actas-2020-2021.db": {
-      "bytes": 3956736,
+      "bytes": 5214208,
       "filas": {
-        "appearances": 82001,
-        "match_events": 23061,
-        "match_staff_all": 10708
+        "appearances": 110983,
+        "match_events": 27327,
+        "match_staff_all": 13898
       }
     },
     "actas-2021-2022.db": {
@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 31891456,
+      "bytes": 32067584,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -80,16 +80,16 @@
         "goals": 10961,
         "grafias_con_id": 1555,
         "groups": 1231,
-        "matches": 98426,
+        "matches": 99409,
         "mygol_enlaces": 1660,
         "mygol_equipos": 329,
         "mygol_jugadores": 5229,
         "mygol_participaciones": 134324,
         "mygol_partidos": 4206,
         "mygol_torneos": 17,
-        "players": 41677,
+        "players": 42126,
         "portal_groups": 102,
-        "raw_imports": 80,
+        "raw_imports": 81,
         "scorers": 101991,
         "seasons": 15,
         "standings": 11483,
