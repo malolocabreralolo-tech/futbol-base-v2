@@ -60,9 +60,9 @@
     "actas-2026-2027.db": {
       "bytes": 7389184,
       "filas": {
-        "appearances": 137991,
-        "match_events": 37506,
-        "match_staff_all": 29639
+        "appearances": 138015,
+        "match_events": 37510,
+        "match_staff_all": 29645
       }
     },
     "comun.db": {
