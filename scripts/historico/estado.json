@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-19",
   "freno": "carril",
-  "paginas": 1524
+  "paginas": 1830
  },
  "dias_frenados": [
   "2026-11-26",
@@ -31,31 +31,6 @@
   "2026-12-19"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-14T08:04:52+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-14T08:04:47+00:00",
-   "lote": "infantil",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 3427,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 1,
@@ -2811,6 +2786,36 @@
     "16"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-19T09:00:10+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-19T08:19:52+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 3476,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "15"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3368,15 +3373,15 @@
  ],
  "trabajos": {
   "actas:2019-2020:alevin": {
-   "actualizado": "2026-12-02T07:12:48+00:00",
-   "estado": "promovido",
+   "actualizado": "2026-12-19T09:00:10+00:00",
+   "estado": "pendiente",
    "huellas": {
     "fiflp_actas_2019-2020_alevin_index.json": "0d660a6dbf54ea3933c7ac0eaa5fe2b996f0ac4d",
     "fiflp_actas_2019-2020_alevin_raw.json": "765d8f0f0d5af2cb751583e26d188ceae04aae9a",
     "fiflp_actas_2019-2020_alevin_status.json": "df2dca465b9fcdd2bf8867365c5c1add98eee99e"
    },
    "no_disponible": 0,
-   "pendientes": 0
+   "pendientes": 137
   },
   "actas:2020-2021:alevin": {
    "actualizado": "2026-12-18T03:49:45+00:00",

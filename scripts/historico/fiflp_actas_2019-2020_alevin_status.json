@@ -1,0 +1,131 @@
+{
+ "formato": 2,
+ "season": "2019-2020",
+ "enumerated": 1834,
+ "in_raw": 1708,
+ "fetched": 207,
+ "pending": 137,
+ "actas_por_leer": 126,
+ "jornadas_por_leer": 10,
+ "grupos_por_leer": 1,
+ "unenumerated_comps": 0,
+ "no_disponible": [],
+ "intentos": {
+  "acta:85022": 1
+ },
+ "motivos": {},
+ "enumeracion": {
+  "453": {
+   "grupos": [
+    [
+     "82226",
+     "GRUPO 1"
+    ],
+    [
+     "82466",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "454": {
+   "grupos": [
+    [
+     "82706",
+     "GRUPO 1"
+    ],
+    [
+     "82888",
+     "GRUPO 2"
+    ],
+    [
+     "83070",
+     "GRUPO 3"
+    ],
+    [
+     "83434",
+     "GRUPO 5"
+    ],
+    [
+     "83798",
+     "GRUPO 7"
+    ],
+    [
+     "84162",
+     "GRUPO 9"
+    ],
+    [
+     "84344",
+     "GRUPO 10"
+    ],
+    [
+     "84708",
+     "GRUPO 6"
+    ],
+    [
+     "84890",
+     "GRUPO 8"
+    ],
+    [
+     "90757",
+     "GRUPO 4"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "463": {
+   "grupos": [
+    [
+     "85586",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "464": {
+   "grupos": [
+    [
+     "85718",
+     "GRUPO 1"
+    ],
+    [
+     "85850",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "478": {
+   "grupos": [
+    [
+     "88606",
+     "GRUPO 1"
+    ],
+    [
+     "88846",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {
+    "88606": [
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30"
+    ],
+    "88846": null
+   }
+  }
+ },
+ "paginas": {
+  "pedidas": 306,
+  "servidas": 300
+ },
+ "parada": "freno"
+}
