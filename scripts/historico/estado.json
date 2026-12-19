@@ -2812,17 +2812,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-25T19:24:27+00:00",
-   "mb_antes": 45.379,
-   "mb_despues": 45.699,
-   "motivo": "",
-   "segundos": 27.8,
-   "trabajos": [
-    "goleadores:2025-2026"
-   ],
-   "verde": true
-  },
-  {
    "at": "2026-11-26T22:46:21+00:00",
    "mb_antes": 47.105,
    "mb_despues": 51.426,
@@ -3360,6 +3349,17 @@
     "actas:2020-2021:infantil"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-19T01:11:02+00:00",
+   "mb_antes": 165.965,
+   "mb_despues": 167.949,
+   "motivo": "",
+   "segundos": 47.4,
+   "trabajos": [
+    "actas:2020-2021:cadete"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3386,8 +3386,13 @@
    "pendientes": 0
   },
   "actas:2020-2021:cadete": {
-   "actualizado": "2026-12-19T00:58:16+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-19T01:11:02+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2020-2021_cadete_index.json": "337abb875fadcb4ada66fad659b08e9fd00b73e5",
+    "fiflp_actas_2020-2021_cadete_raw.json": "ded1d8fd79518f7e9afa9f5be1ba9a67c2f89345",
+    "fiflp_actas_2020-2021_cadete_status.json": "6d086d2ea65f21e2999d83f6b523aed2d3de2fdc"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
