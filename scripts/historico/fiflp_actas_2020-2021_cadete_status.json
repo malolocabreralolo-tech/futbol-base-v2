@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2020-2021",
- "enumerated": 928,
- "in_raw": 889,
- "fetched": 0,
- "pending": 41,
- "actas_por_leer": 39,
- "jornadas_por_leer": 1,
- "grupos_por_leer": 1,
+ "enumerated": 987,
+ "in_raw": 987,
+ "fetched": 98,
+ "pending": 0,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
@@ -93,17 +93,12 @@
      "GRUPO 2"
     ]
    ],
-   "pendientes": {
-    "100679": [
-     "14"
-    ],
-    "100735": null
-   }
+   "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 2,
-  "servidas": 0
+  "pedidas": 114,
+  "servidas": 114
  },
- "parada": "runner"
+ "parada": null
 }
