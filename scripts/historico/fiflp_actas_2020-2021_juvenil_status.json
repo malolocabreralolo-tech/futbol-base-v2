@@ -1,14 +1,14 @@
 {
  "formato": 2,
  "season": "2020-2021",
- "enumerated": 250,
- "in_raw": 206,
- "fetched": 206,
- "pending": 48,
- "actas_por_leer": 44,
- "jornadas_por_leer": 0,
+ "enumerated": 522,
+ "in_raw": 448,
+ "fetched": 241,
+ "pending": 83,
+ "actas_por_leer": 74,
+ "jornadas_por_leer": 7,
  "grupos_por_leer": 0,
- "unenumerated_comps": 4,
+ "unenumerated_comps": 2,
  "no_disponible": [],
  "intentos": {},
  "motivos": {},
@@ -59,12 +59,32 @@
    "pendientes": {}
   },
   "624": {
-   "grupos": null,
+   "grupos": [
+    [
+     "94189",
+     "GRUPO 1"
+    ]
+   ],
    "pendientes": {}
   },
   "636": {
-   "grupos": null,
-   "pendientes": {}
+   "grupos": [
+    [
+     "96703",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {
+    "96703": [
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26"
+    ]
+   }
   },
   "609": {
    "grupos": null,
