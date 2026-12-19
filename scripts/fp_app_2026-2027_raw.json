@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-19T11:27:06",
-  "2026-11-29": "2026-12-19T11:27:06",
+  "2026-11-28": "2026-12-19T12:07:30",
+  "2026-11-29": "2026-12-19T12:07:30",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-19T11:27:06",
+  "2026-12-05": "2026-12-19T12:07:30",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-19T11:27:06",
+  "2026-12-12": "2026-12-19T12:07:30",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-19T11:27:06",
-  "2026-12-19": "2026-12-19T11:27:06"
+  "2026-12-18": "2026-12-19T12:07:30",
+  "2026-12-19": "2026-12-19T12:07:30"
  },
  "ligas": {
   "121": {
@@ -30600,11 +30600,11 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "V",
     "D",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -30884,11 +30884,11 @@
     "D"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -31141,7 +31141,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.98793480,-15.78238390",
+   "campo_gps": "https://goo.gl/maps/duUPQJmNRCHX3WrKA",
    "campo_latitud": "27.98793480",
    "campo_longitud": "-15.78238390",
    "club_padre_local": "San Nicolás",
@@ -31149,15 +31149,15 @@
    "escudo_local": "100x100sannicolas.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "Los Cascajos",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 7,
    "hora_inicio": null,
    "id": 19082,
    "id_local": 1337,
@@ -31174,11 +31174,11 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 0,
    "racha_local": [
-    "V",
     "D",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -53413,11 +53413,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "E",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -53527,10 +53527,10 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -53641,16 +53641,16 @@
    "racha_local": [
     "V",
     "V",
-    "V",
     "D",
-    "D"
-   ],
-   "racha_visitante": [
-    "E",
-    "V",
-    "V",
     "D",
     "V"
+   ],
+   "racha_visitante": [
+    "V",
+    "V",
+    "D",
+    "V",
+    "D"
    ],
    "tecnico_local": "",
    "tecnico_visitante": "",
@@ -54015,7 +54015,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.60811120,-13.93320940",
+   "campo_gps": "https://goo.gl/maps/QGNYj328MrWKj1th7",
    "campo_latitud": "28.60811120",
    "campo_longitud": "-13.93320940",
    "club_padre_local": "La Oliva",
@@ -54023,14 +54023,14 @@
    "escudo_local": "f-laoliva2019.png",
    "escudo_visitante": "100x100cotillo2016.png",
    "estadio": "La Oliva",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 11,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 22149,
@@ -54050,15 +54050,15 @@
    "racha_local": [
     "V",
     "V",
-    "V",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
+    "V",
+    "V",
     "D",
-    "V",
-    "V",
     "D"
    ],
    "tecnico_local": null,
@@ -54071,7 +54071,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.62849560,-13.90781850",
+   "campo_gps": "https://maps.app.goo.gl/Tfe4eVsNthE6i49C9",
    "campo_latitud": "28.62849560",
    "campo_longitud": "-13.90781850",
    "club_padre_local": "SD Villaverde",
@@ -54079,15 +54079,15 @@
    "escudo_local": "150x150villaverdenorte.png",
    "escudo_visitante": "corralejoEscudo.png",
    "estadio": "Doña Julita",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 8,
    "hora_inicio": null,
    "id": 22150,
    "id_local": 1816,
@@ -54104,17 +54104,17 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "E",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -56049,7 +56049,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.51291420,-13.88293370",
+   "campo_gps": "https://maps.app.goo.gl/6K1u9KHkbdkfxXQH8",
    "campo_latitud": "28.51291420",
    "campo_longitud": "-13.88293370",
    "club_padre_local": "Atisachi CF",
@@ -56057,15 +56057,15 @@
    "escudo_local": "atisachiEscudo.png",
    "escudo_visitante": "penaAmistadEscudo.png",
    "estadio": "Fabelo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22187,
    "id_local": 1829,
@@ -56090,10 +56090,10 @@
    ],
    "racha_visitante": [
     "V",
-    "V",
     "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56481,9 +56481,9 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -57176,7 +57176,7 @@
     "D",
     "D",
     "D",
-    "D"
+    "E"
    ],
    "racha_visitante": [
     "V",
@@ -57230,10 +57230,10 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -57299,7 +57299,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -57458,9 +57458,9 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -57519,7 +57519,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "E"
    ],
    "racha_visitante": [
     "D",
@@ -57595,7 +57595,7 @@
     "D",
     "D",
     "D",
-    "D"
+    "E"
    ],
    "racha_visitante": [
     "V",
@@ -57647,10 +57647,10 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "V",
     "D",
     "D",
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -57658,7 +57658,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -57764,9 +57764,9 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -57836,7 +57836,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.50748080,-13.86211090",
+   "campo_gps": "https://maps.app.goo.gl/PigyYAsNJo5A3zLw6",
    "campo_latitud": "28.50748080",
    "campo_longitud": "-13.86211090",
    "club_padre_local": "CD Herbania",
@@ -57844,15 +57844,15 @@
    "escudo_local": "HerbaniaEscudo.png",
    "escudo_visitante": "penaAmistadEscudo.png",
    "estadio": "Fco. Melián 2",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 22221,
    "id_local": 1835,
@@ -57873,14 +57873,14 @@
     "V",
     "V",
     "V",
-    "V"
+    "E"
    ],
    "racha_visitante": [
     "D",
     "D",
     "D",
     "D",
-    "D"
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -57892,7 +57892,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.21137230,-14.01524690",
+   "campo_gps": "https://goo.gl/maps/GoQugZsDs75gKbGD6",
    "campo_latitud": "28.21137230",
    "campo_longitud": "-14.01524690",
    "club_padre_local": "CD Tamasite",
@@ -57900,15 +57900,15 @@
    "escudo_local": "TamasiteEscudo.png",
    "escudo_visitante": "f-brenamen.png",
    "estadio": "Gran Tarajal",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:45:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 6,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 22222,
    "id_local": 1833,
@@ -57925,17 +57925,17 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "D",
     "V",
     "D",
+    "V",
     "V",
     "V"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "D",
     "V",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -57948,7 +57948,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.50748080,-13.86211090",
+   "campo_gps": "https://maps.app.goo.gl/PigyYAsNJo5A3zLw6",
    "campo_latitud": "28.50748080",
    "campo_longitud": "-13.86211090",
    "club_padre_local": "CD Teguinte",
@@ -57956,7 +57956,7 @@
    "escudo_local": "100x100teguinte.png",
    "escudo_visitante": "atisachiEscudo.png",
    "estadio": "Fco. Melián 2",
-   "estado": "no_iniciado",
+   "estado": "retirado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:30:00",
    "goleadores_local": null,
@@ -59458,7 +59458,7 @@
     "V",
     "V",
     "V",
-    "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -59520,7 +59520,7 @@
     "V"
    ],
    "racha_visitante": [
-    "D",
+    "V",
     "V",
     "V",
     "V",
@@ -59676,7 +59676,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
+    "V",
     "V",
     "V",
     "V",
@@ -59800,7 +59800,7 @@
     "V",
     "V",
     "V",
-    "V",
+    "D",
     "D"
    ],
    "tecnico_local": "",
@@ -59953,7 +59953,7 @@
     "V",
     "V",
     "V",
-    "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -60245,7 +60245,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.16393360,-14.22495630",
+   "campo_gps": "https://goo.gl/maps/wqWLqXXFxkL5eHgF9",
    "campo_latitud": "28.16393360",
    "campo_longitud": "-14.22495630",
    "club_padre_local": "CD Hubara",
@@ -60253,15 +60253,15 @@
    "escudo_local": "hubaraEscudo.png",
    "escudo_visitante": "200x200jandia.png",
    "estadio": "Costa Calma",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 10,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 22267,
    "id_local": 1840,
@@ -60278,7 +60278,7 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "D",
+    "V",
     "V",
     "V",
     "V",
@@ -60288,7 +60288,7 @@
     "V",
     "V",
     "V",
-    "V",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -69675,7 +69675,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -69727,6 +69728,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -70308,7 +70310,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.00262330,-15.40539720",
+   "campo_gps": "https://goo.gl/maps/7PXP7UqEfg63sm9G8",
    "campo_latitud": "28.00262330",
    "campo_longitud": "-15.40539720",
    "club_padre_local": "UD Telde",
@@ -70316,16 +70318,16 @@
    "escudo_local": "udTeldeEscudo.png",
    "escudo_visitante": "doramasEscudo.png",
    "estadio": "Pablo Hdez.",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 11:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 3,
+   "goles_visitante": 5,
+   "hora_inicio": "2026-12-18 19:25:14",
    "id": 26016,
    "id_local": 2494,
    "id_visitante": 2492,
@@ -70342,11 +70344,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -85847,6 +85851,7 @@
    ],
    "racha_visitante": [
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -85894,6 +85899,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D",
     "D"
    ],
@@ -86159,6 +86165,7 @@
    ],
    "racha_visitante": [
     "D",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -86206,6 +86213,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -86535,7 +86543,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.03184180,-15.41379320",
+   "campo_gps": "https://maps.app.goo.gl/d9Ws2X3t7JV6H3Mn6",
    "campo_latitud": "28.03184180",
    "campo_longitud": "-15.41379320",
    "club_padre_local": "AT. Gran Canaria",
@@ -86543,15 +86551,15 @@
    "escudo_local": "200x200atleticograncanaria19-20.png",
    "escudo_visitante": "200x200claret.png",
    "estadio": "Mundial 82",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 26941,
    "id_local": 2576,
@@ -86569,10 +86577,12 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
