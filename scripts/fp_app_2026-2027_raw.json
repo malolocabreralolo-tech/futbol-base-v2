@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-19T08:34:14",
-  "2026-11-29": "2026-12-19T08:34:14",
+  "2026-11-28": "2026-12-19T10:07:59",
+  "2026-11-29": "2026-12-19T10:07:59",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-19T08:34:14",
+  "2026-12-05": "2026-12-19T10:07:59",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-19T08:34:14",
+  "2026-12-12": "2026-12-19T10:07:59",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-19T08:34:14",
-  "2026-12-19": "2026-12-19T08:34:14"
+  "2026-12-18": "2026-12-19T10:07:59",
+  "2026-12-19": "2026-12-19T10:07:59"
  },
  "ligas": {
   "121": {
@@ -34784,7 +34784,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -35340,7 +35340,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -35586,15 +35586,15 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "100x100unionviera.png",
    "estadio": "Juan Guedes",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 19:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 19237,
    "id_local": 1351,
@@ -35615,7 +35615,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -55420,7 +55420,7 @@
     "D",
     "D",
     "D",
-    "D"
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -55881,7 +55881,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.53238790,-13.94145670",
+   "campo_gps": "https://goo.gl/maps/MXv3CfcMG2q6tfVY8",
    "campo_latitud": "28.53238790",
    "campo_longitud": "-13.94145670",
    "club_padre_local": "Unión Tetir",
@@ -55889,15 +55889,15 @@
    "escudo_local": "200x200uniontetir.png",
    "escudo_visitante": "f-cd-35600.png",
    "estadio": "Tetir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 10,
    "hora_inicio": null,
    "id": 22184,
    "id_local": 1825,
@@ -55925,7 +55925,7 @@
     "D",
     "D",
     "D",
-    "D"
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -60083,7 +60083,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.05576360,-14.35530860",
+   "campo_gps": "https://goo.gl/maps/SqHsxMpvUtcx8prE7",
    "campo_latitud": "28.05576360",
    "campo_longitud": "-14.35530860",
    "club_padre_local": "UD Sotavento",
@@ -60091,7 +60091,7 @@
    "escudo_local": "100x100playasdesotavento.png",
    "escudo_visitante": "costaCalmaEscudo.png",
    "estadio": "Morro Jable",
-   "estado": "no_iniciado",
+   "estado": "retirado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:30:00",
    "goleadores_local": null,
@@ -67007,11 +67007,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67267,7 +67269,8 @@
    ],
    "racha_visitante": [
     "E",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67314,7 +67317,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -67368,6 +67372,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -67432,7 +67437,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.10390930,-15.56525020",
+   "campo_gps": "https://goo.gl/maps/dk1P853zEEF2",
    "campo_latitud": "28.10390930",
    "campo_longitud": "-15.56525020",
    "club_padre_local": "CD Firgas",
@@ -67440,16 +67445,16 @@
    "escudo_local": "100x100firgas.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "Domingo Ponce",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 7,
+   "goles_visitante": 4,
+   "hora_inicio": "2026-12-18 17:01:37",
    "id": 25881,
    "id_local": 2476,
    "id_visitante": 2483,
@@ -67466,11 +67471,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "E",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67490,16 +67497,16 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "200x200AtalayaSanPablo.png",
    "estadio": "Juan Guedes",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 5,
    "goles_visitante": 0,
-   "hora_inicio": null,
+   "hora_inicio": "2026-12-18 17:01:36",
    "id": 25882,
    "id_local": 2478,
    "id_visitante": 2482,
@@ -67516,11 +67523,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -74987,7 +74996,8 @@
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -75039,7 +75049,8 @@
    ],
    "racha_visitante": [
     "V",
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -75240,7 +75251,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -75483,7 +75495,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99282590,-15.40841020",
+   "campo_gps": "https://maps.app.goo.gl/7sQgRh3nYeDh5UMb6",
    "campo_latitud": "27.99282590",
    "campo_longitud": "-15.40841020",
    "club_padre_local": "CD Calero",
@@ -75491,16 +75503,16 @@
    "escudo_local": "100x100calero2018.png",
    "escudo_visitante": "100x100laslongueras.png",
    "estadio": "El Calero",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 1,
+   "goles_visitante": 6,
+   "hora_inicio": "2026-12-18 16:49:34",
    "id": 26278,
    "id_local": 2517,
    "id_visitante": 2519,
@@ -75517,11 +75529,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -77793,7 +77807,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -77945,6 +77960,7 @@
    ],
    "racha_visitante": [
     "V",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -77992,6 +78008,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "E",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -78046,6 +78063,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -78151,7 +78169,8 @@
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -78215,7 +78234,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.10785800,-15.44553950",
+   "campo_gps": "https://maps.app.goo.gl/4FKVo3JWtXwB9VyY8",
    "campo_latitud": "28.10785800",
    "campo_longitud": "-15.44553950",
    "club_padre_local": "CF Unión Viera",
@@ -78223,14 +78242,14 @@
    "escudo_local": "100x100unionviera.png",
    "escudo_visitante": "lasMesasEscudo.png",
    "estadio": "Alfonso Silva",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 4,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26410,
@@ -78249,11 +78268,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -78265,7 +78286,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11800260,-15.58384380",
+   "campo_gps": "https://goo.gl/maps/u6CZXDCsxB52",
    "campo_latitud": "28.11800260",
    "campo_longitud": "-15.58384380",
    "club_padre_local": "100x100moya.png",
@@ -78273,15 +78294,15 @@
    "escudo_local": "100x100moya.png",
    "escudo_visitante": "angosturaEscudo.png",
    "estadio": "Moya",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 9,
    "hora_inicio": null,
    "id": 26411,
    "id_local": 2526,
@@ -78299,10 +78320,12 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "E",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -85710,7 +85733,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -85870,6 +85894,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -86127,7 +86152,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -86173,6 +86199,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D",
     "D"
    ],
@@ -86345,7 +86372,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.98695130,-15.39814080",
+   "campo_gps": "https://goo.gl/maps/vJqqrw1kwP4tNWsB6",
    "campo_latitud": "27.98695130",
    "campo_longitud": "-15.39814080",
    "club_padre_local": "Las Huesas",
@@ -86353,16 +86380,16 @@
    "escudo_local": "100x100lashuesas2017.png",
    "escudo_visitante": "escudoFutboltec.png",
    "estadio": "Las Huesas",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 2,
    "goles_visitante": 0,
-   "hora_inicio": null,
+   "hora_inicio": "2026-12-18 17:08:55",
    "id": 26939,
    "id_local": 2572,
    "id_visitante": 2579,
@@ -86379,9 +86406,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -90700,7 +90729,8 @@
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -90908,6 +90938,7 @@
    ],
    "racha_visitante": [
     "V",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -91053,11 +91084,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -91206,7 +91239,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -91222,7 +91256,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.04275110,-15.42448480",
+   "campo_gps": "https://maps.app.goo.gl/VpRhN6CsSyaKqSSW7",
    "campo_latitud": "28.04275110",
    "campo_longitud": "-15.42448480",
    "club_padre_local": "Atl. Marzasport",
@@ -91230,15 +91264,15 @@
    "escudo_local": "100x100Marzasport2017.png",
    "escudo_visitante": "100x100lasrosas.png",
    "estadio": "Marzagán",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 18:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 27179,
    "id_local": 2593,
@@ -91256,11 +91290,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -91272,7 +91308,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.85370290,-15.47340550",
+   "campo_gps": "https://maps.app.goo.gl/jdnU1tpGVdasbN7b8",
    "campo_latitud": "27.85370290",
    "campo_longitud": "-15.47340550",
    "club_padre_local": "Estrella CF",
@@ -91280,15 +91316,15 @@
    "escudo_local": "estrellaEscudo.png",
    "escudo_visitante": "100x100lashuesas2017.png",
    "estadio": "Las Palmitas",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 18:15:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 27180,
    "id_local": 2594,
@@ -91306,9 +91342,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
