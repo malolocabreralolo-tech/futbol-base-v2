@@ -1,9 +1,9 @@
 {
  "formato": 2,
  "season": "2019-2020",
- "enumerated": 1501,
- "in_raw": 1501,
- "fetched": 1,
+ "enumerated": 1960,
+ "in_raw": 1960,
+ "fetched": 250,
  "pending": 0,
  "actas_por_leer": 0,
  "jornadas_por_leer": 0,
@@ -72,11 +72,46 @@
     ]
    ],
    "pendientes": {}
+  },
+  "463": {
+   "grupos": [
+    [
+     "85586",
+     "GRUPO 1"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "464": {
+   "grupos": [
+    [
+     "85718",
+     "GRUPO 1"
+    ],
+    [
+     "85850",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
+  },
+  "478": {
+   "grupos": [
+    [
+     "88606",
+     "GRUPO 1"
+    ],
+    [
+     "88846",
+     "GRUPO 2"
+    ]
+   ],
+   "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 2,
-  "servidas": 2
+  "pedidas": 297,
+  "servidas": 293
  },
  "parada": null
 }

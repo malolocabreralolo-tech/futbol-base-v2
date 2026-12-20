@@ -2821,17 +2821,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-27T01:08:52+00:00",
-   "mb_antes": 48.922,
-   "mb_despues": 53.484,
-   "motivo": "",
-   "segundos": 58.1,
-   "trabajos": [
-    "actas:2025-2026:alevin"
-   ],
-   "verde": true
-  },
-  {
    "at": "2026-11-27T08:07:47+00:00",
    "mb_antes": 53.598,
    "mb_despues": 54.844,
@@ -3369,16 +3358,27 @@
     "actas:2020-2021:juvenil"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-20T01:39:52+00:00",
+   "mb_antes": 170.266,
+   "mb_despues": 171.07,
+   "motivo": "",
+   "segundos": 63.8,
+   "trabajos": [
+    "actas:2019-2020:alevin"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
   "actas:2019-2020:alevin": {
-   "actualizado": "2026-12-20T01:24:11+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-20T01:39:52+00:00",
+   "estado": "promovido",
    "huellas": {
-    "fiflp_actas_2019-2020_alevin_index.json": "0d660a6dbf54ea3933c7ac0eaa5fe2b996f0ac4d",
-    "fiflp_actas_2019-2020_alevin_raw.json": "765d8f0f0d5af2cb751583e26d188ceae04aae9a",
-    "fiflp_actas_2019-2020_alevin_status.json": "df2dca465b9fcdd2bf8867365c5c1add98eee99e"
+    "fiflp_actas_2019-2020_alevin_index.json": "6128c1d50e5c0f8312a843340688722096dd3cdb",
+    "fiflp_actas_2019-2020_alevin_raw.json": "79373d624f67b749e1cbd4a01db9020277946c9f",
+    "fiflp_actas_2019-2020_alevin_status.json": "3f299d196181c76e7ff4d4e8004d461e6ddac0cc"
    },
    "no_disponible": 0,
    "pendientes": 0
