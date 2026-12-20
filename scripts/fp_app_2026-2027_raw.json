@@ -51,21 +51,21 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-20T10:56:48",
-  "2026-11-29": "2026-12-20T10:56:48",
+  "2026-11-28": "2026-12-20T11:37:39",
+  "2026-11-29": "2026-12-20T11:37:39",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-20T10:56:48",
+  "2026-12-05": "2026-12-20T11:37:39",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-20T10:56:48",
+  "2026-12-12": "2026-12-20T11:37:39",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-20T10:56:48",
+  "2026-12-18": "2026-12-20T11:37:39",
   "2026-12-19": "2026-12-20T00:23:46",
-  "2026-12-20": "2026-12-20T10:56:48"
+  "2026-12-20": "2026-12-20T11:37:39"
  },
  "ligas": {
   "121": {
@@ -34950,8 +34950,8 @@
    "racha_local": [
     "D",
     "D",
-    "D",
     "V",
+    "D",
     "D"
    ],
    "racha_visitante": [],
@@ -35000,11 +35000,11 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "V",
     "D",
     "D",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -35289,8 +35289,8 @@
    "racha_visitante": [
     "D",
     "D",
-    "D",
     "V",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -35344,11 +35344,11 @@
     "D"
    ],
    "racha_visitante": [
-    "V",
     "D",
     "D",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -35635,7 +35635,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.04624120,-15.49317390",
+   "campo_gps": "https://maps.app.goo.gl/ijbNHkoXCC91cZuq5",
    "campo_latitud": "28.04624120",
    "campo_longitud": "-15.49317390",
    "club_padre_local": "Atco. Angostura",
@@ -35643,15 +35643,15 @@
    "escudo_local": "angosturaEscudo.png",
    "escudo_visitante": "100x100sanmateo.png",
    "estadio": "La Angostura",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 19238,
    "id_local": 1346,
@@ -35668,17 +35668,17 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 0,
    "racha_local": [
-    "V",
     "D",
     "D",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
     "D",
-    "D",
     "V",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -61087,15 +61087,15 @@
    "escudo_local": "TamasiteEscudo.png",
    "escudo_visitante": "hubaraEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 23219,
    "id_local": 1909,
@@ -61114,11 +61114,13 @@
    "racha_local": [
     "D",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -64254,15 +64256,15 @@
    "escudo_local": "corralejoEscudo.png",
    "escudo_visitante": "interFTVEscudo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 10,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 23460,
    "id_local": 1931,
@@ -64280,11 +64282,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -83897,7 +83901,8 @@
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84259,6 +84264,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V",
     "V"
    ],
@@ -84650,15 +84656,15 @@
    "escudo_local": "angosturaEscudo.png",
    "escudo_visitante": "200x200interPilar.png",
    "estadio": "La Angostura",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 09:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 26809,
    "id_local": 2561,
@@ -84676,9 +84682,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
