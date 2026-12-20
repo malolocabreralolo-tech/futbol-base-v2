@@ -1,8 +1,8 @@
 {
  "dia": {
   "fecha": "2026-12-20",
-  "freno": null,
-  "paginas": 0
+  "freno": "carril",
+  "paginas": 297
  },
  "dias_frenados": [
   "2026-11-26",
@@ -28,34 +28,10 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-14T10:57:54+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-14T10:57:17+00:00",
-   "lote": "infantil",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 3121,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2811,6 +2787,35 @@
     "15"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-20T01:24:11+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    150
+   ],
+   "inicio": "2026-12-20T00:44:50+00:00",
+   "lote": "alevin",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 5000,
+   "parada": null,
+   "pedidas": 297,
+   "relanzada": true,
+   "runner_rechazado": false,
+   "servidas": 293,
+   "temporadas": [
+    "15"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3368,15 +3373,15 @@
  ],
  "trabajos": {
   "actas:2019-2020:alevin": {
-   "actualizado": "2026-12-19T09:00:10+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-20T01:24:11+00:00",
+   "estado": "completo",
    "huellas": {
     "fiflp_actas_2019-2020_alevin_index.json": "0d660a6dbf54ea3933c7ac0eaa5fe2b996f0ac4d",
     "fiflp_actas_2019-2020_alevin_raw.json": "765d8f0f0d5af2cb751583e26d188ceae04aae9a",
     "fiflp_actas_2019-2020_alevin_status.json": "df2dca465b9fcdd2bf8867365c5c1add98eee99e"
    },
    "no_disponible": 0,
-   "pendientes": 137
+   "pendientes": 0
   },
   "actas:2020-2021:alevin": {
    "actualizado": "2026-12-18T03:49:45+00:00",

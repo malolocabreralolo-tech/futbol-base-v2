@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2019-2020",
- "enumerated": 1834,
- "in_raw": 1708,
- "fetched": 0,
- "pending": 137,
- "actas_por_leer": 126,
- "jornadas_por_leer": 10,
- "grupos_por_leer": 1,
+ "enumerated": 1960,
+ "in_raw": 1960,
+ "fetched": 250,
+ "pending": 0,
+ "actas_por_leer": 0,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {
@@ -106,26 +106,12 @@
      "GRUPO 2"
     ]
    ],
-   "pendientes": {
-    "88606": [
-     "21",
-     "22",
-     "23",
-     "24",
-     "25",
-     "26",
-     "27",
-     "28",
-     "29",
-     "30"
-    ],
-    "88846": null
-   }
+   "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 2,
-  "servidas": 0
+  "pedidas": 297,
+  "servidas": 293
  },
- "parada": "runner"
+ "parada": null
 }
