@@ -51,21 +51,21 @@
   "2026-11-25": "2026-11-26T02:05:30",
   "2026-11-26": "2026-11-27T00:23:49",
   "2026-11-27": "2026-12-03T00:26:31",
-  "2026-11-28": "2026-12-20T12:05:15",
-  "2026-11-29": "2026-12-20T12:05:15",
+  "2026-11-28": "2026-12-20T12:56:16",
+  "2026-11-29": "2026-12-20T12:56:16",
   "2026-12-03": "2026-12-04T00:36:08",
   "2026-12-04": "2026-12-05T00:27:25",
-  "2026-12-05": "2026-12-20T12:05:15",
+  "2026-12-05": "2026-12-20T12:56:16",
   "2026-12-06": "2026-12-13T00:33:30",
   "2026-12-10": "2026-12-11T01:17:34",
   "2026-12-11": "2026-12-12T00:54:03",
-  "2026-12-12": "2026-12-20T12:05:15",
+  "2026-12-12": "2026-12-20T12:56:16",
   "2026-12-13": "2026-12-14T00:32:38",
   "2026-12-16": "2026-12-17T00:01:44",
   "2026-12-17": "2026-12-18T00:17:26",
-  "2026-12-18": "2026-12-20T12:05:15",
+  "2026-12-18": "2026-12-20T12:56:16",
   "2026-12-19": "2026-12-20T00:23:46",
-  "2026-12-20": "2026-12-20T12:05:15"
+  "2026-12-20": "2026-12-20T12:56:16"
  },
  "ligas": {
   "121": {
@@ -61194,7 +61194,7 @@
    "escudo_local": "costaCalmaEscudo.png",
    "escudo_visitante": "f-200x200tarajalejo.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
@@ -61202,7 +61202,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 23221,
    "id_local": 1912,
@@ -61220,10 +61220,12 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -61245,15 +61247,15 @@
    "escudo_local": "200x200jandia.png",
    "escudo_visitante": "100x100playasdesotavento.png",
    "estadio": "Por definir",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 7,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 23222,
    "id_local": 1914,
@@ -61271,12 +61273,14 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "V",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -70254,6 +70258,7 @@
    ],
    "racha_visitante": [
     "D",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -70410,7 +70415,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -70559,6 +70565,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D",
     "D"
    ],
@@ -70723,7 +70730,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -70995,7 +71003,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11751690,-15.43849350",
+   "campo_gps": "https://goo.gl/maps/b7kTZT2NbkbqBWTr9",
    "campo_latitud": "28.11751690",
    "campo_longitud": "-15.43849350",
    "club_padre_local": "AD Huracán",
@@ -71003,14 +71011,14 @@
    "escudo_local": "200x200huracan.png",
    "escudo_visitante": "100x100sanpedromartir.png",
    "estadio": "Pepe Gonçalvez",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 11,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26018,
@@ -71029,9 +71037,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -72959,6 +72969,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -73173,6 +73184,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V",
     "V"
    ],
@@ -73699,7 +73711,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.04123670,-15.49360500",
+   "campo_gps": "https://goo.gl/maps/TUaU1txQGphnk5uH6",
    "campo_latitud": "28.04123670",
    "campo_longitud": "-15.49360500",
    "club_padre_local": "UD Villa SB",
@@ -73707,15 +73719,15 @@
    "escudo_local": "100x100villa.png",
    "escudo_visitante": "escudoRoqueAmagro.png",
    "estadio": "Los Olivos",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 14,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26150,
    "id_local": 2510,
@@ -73733,9 +73745,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -78499,7 +78513,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -78803,7 +78818,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -79142,14 +79158,14 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "galdarEscudoColor.png",
    "estadio": "Juan Guedes",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 12,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26413,
@@ -79168,11 +79184,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84006,6 +84024,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -84113,7 +84132,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -84702,7 +84722,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.04123670,-15.49360500",
+   "campo_gps": "https://goo.gl/maps/TUaU1txQGphnk5uH6",
    "campo_latitud": "28.04123670",
    "campo_longitud": "-15.49360500",
    "club_padre_local": "UD Villa SB",
@@ -84710,14 +84730,14 @@
    "escudo_local": "100x100villa.png",
    "escudo_visitante": "isletaEscudo.png",
    "estadio": "Los Olivos",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-20 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 12,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26810,
@@ -84736,9 +84756,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
