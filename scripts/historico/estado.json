@@ -2833,17 +2833,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-27T13:49:18+00:00",
-   "mb_antes": 55.191,
-   "mb_despues": 56.484,
-   "motivo": "",
-   "segundos": 77.6,
-   "trabajos": [
-    "actas:2026-2027:cadete"
-   ],
-   "verde": true
-  },
-  {
    "at": "2026-11-28T00:58:40+00:00",
    "mb_antes": 56.836,
    "mb_despues": 58.207,
@@ -3381,6 +3370,17 @@
     "actas:2019-2020:infantil"
    ],
    "verde": false
+  },
+  {
+   "at": "2026-12-21T12:32:11+00:00",
+   "mb_antes": 171.285,
+   "mb_despues": 174.293,
+   "motivo": "",
+   "segundos": 52.2,
+   "trabajos": [
+    "actas:2019-2020:cadete"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3396,8 +3396,13 @@
    "pendientes": 0
   },
   "actas:2019-2020:cadete": {
-   "actualizado": "2026-12-21T12:19:25+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-21T12:32:11+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_actas_2019-2020_cadete_index.json": "f8c18dd3383fc9428edb12e2b12e17bd9bf70978",
+    "fiflp_actas_2019-2020_cadete_raw.json": "9a1985007febb6d78787d5ff90b10bc96c8e3507",
+    "fiflp_actas_2019-2020_cadete_status.json": "6bcfde880adad03489d036c15cce082e268dc2cf"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
