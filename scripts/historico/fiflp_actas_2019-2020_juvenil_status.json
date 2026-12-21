@@ -2,10 +2,10 @@
  "formato": 2,
  "season": "2019-2020",
  "enumerated": 1565,
- "in_raw": 1468,
- "fetched": 298,
- "pending": 97,
- "actas_por_leer": 97,
+ "in_raw": 1565,
+ "fetched": 97,
+ "pending": 0,
+ "actas_por_leer": 0,
  "jornadas_por_leer": 0,
  "grupos_por_leer": 0,
  "unenumerated_comps": 0,
@@ -85,8 +85,8 @@
   }
  },
  "paginas": {
-  "pedidas": 306,
-  "servidas": 300
+  "pedidas": 98,
+  "servidas": 98
  },
- "parada": "freno"
+ "parada": null
 }

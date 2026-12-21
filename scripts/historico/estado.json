@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-21",
   "freno": "carril",
-  "paginas": 4000
+  "paginas": 4098
  },
  "dias_frenados": [
   "2026-11-26",
@@ -33,31 +33,6 @@
   "2026-12-21"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-15T15:20:36+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-15T15:20:30+00:00",
-   "lote": "juvenil",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 2692,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 1,
@@ -2839,6 +2814,29 @@
     "15"
    ],
    "trabajo": "actas"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-21T23:48:46+00:00",
+   "frenos": 0,
+   "frenos_tras": [],
+   "inicio": "2026-12-21T23:37:18+00:00",
+   "lote": "juvenil",
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 1000,
+   "parada": null,
+   "pedidas": 98,
+   "relanzada": true,
+   "runner_rechazado": false,
+   "servidas": 98,
+   "temporadas": [
+    "15"
+   ],
+   "trabajo": "actas"
   }
  ],
  "formato": 1,
@@ -3429,10 +3427,10 @@
    "pendientes": 0
   },
   "actas:2019-2020:juvenil": {
-   "actualizado": "2026-12-21T21:52:40+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-21T23:48:46+00:00",
+   "estado": "completo",
    "no_disponible": 0,
-   "pendientes": 97
+   "pendientes": 0
   },
   "actas:2020-2021:alevin": {
    "actualizado": "2026-12-18T03:49:45+00:00",
