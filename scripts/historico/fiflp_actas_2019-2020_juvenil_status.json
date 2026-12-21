@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "season": "2019-2020",
- "enumerated": 1126,
- "in_raw": 961,
- "fetched": 0,
- "pending": 197,
- "actas_por_leer": 165,
- "jornadas_por_leer": 30,
- "grupos_por_leer": 2,
+ "enumerated": 1565,
+ "in_raw": 1169,
+ "fetched": 208,
+ "pending": 396,
+ "actas_por_leer": 396,
+ "jornadas_por_leer": 0,
+ "grupos_por_leer": 0,
  "unenumerated_comps": 0,
  "no_disponible": [],
  "intentos": {},
@@ -81,47 +81,12 @@
      "GRUPO 3"
     ]
    ],
-   "pendientes": {
-    "75827": [
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "10",
-     "11",
-     "12",
-     "13",
-     "14",
-     "15",
-     "16",
-     "17",
-     "18",
-     "19",
-     "20",
-     "21",
-     "22",
-     "23",
-     "24",
-     "25",
-     "26",
-     "27",
-     "28",
-     "29",
-     "30"
-    ],
-    "76067": null,
-    "76307": null
-   }
+   "pendientes": {}
   }
  },
  "paginas": {
-  "pedidas": 2,
-  "servidas": 0
+  "pedidas": 306,
+  "servidas": 300
  },
- "parada": "runner"
+ "parada": "freno"
 }
