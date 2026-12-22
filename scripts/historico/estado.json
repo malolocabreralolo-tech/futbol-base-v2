@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-22",
   "freno": "carril",
-  "paginas": 3221
+  "paginas": 3527
  },
  "dias_frenados": [
   "2026-11-26",
@@ -34,36 +34,6 @@
   "2026-12-22"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-16T18:11:03+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-16T17:30:44+00:00",
-   "lote": "infantil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 2268,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "17"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 1,
@@ -2917,6 +2887,38 @@
     "15"
    ],
    "trabajo": "escudos"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-22T18:59:43+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-22T18:19:27+00:00",
+   "lote": null,
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 1779,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "escudos"
   }
  ],
  "formato": 1,
@@ -3952,22 +3954,34 @@
    "pendientes": 0
   },
   "escudos:2019-2020": {
-   "actualizado": "2026-12-22T17:22:05+00:00",
+   "actualizado": "2026-12-22T18:59:43+00:00",
    "estado": "pendiente",
    "no_disponible": 2,
-   "pendientes": 55
+   "pendientes": 50
   },
   "escudos:2020-2021": {
-   "actualizado": "2026-12-22T17:22:05+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T18:59:43+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 3,
-   "pendientes": 54
+   "pendientes": 0
   },
   "escudos:2021-2022": {
-   "actualizado": "2026-12-22T17:22:05+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T18:59:43+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 2,
-   "pendientes": 41
+   "pendientes": 0
   },
   "escudos:2022-2023": {
    "actualizado": "2026-12-22T18:16:24+00:00",
