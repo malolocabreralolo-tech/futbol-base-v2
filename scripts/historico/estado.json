@@ -2879,17 +2879,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-28T02:32:18+00:00",
-   "mb_antes": 58.617,
-   "mb_despues": 59.016,
-   "motivo": "la importación falló (código 1)",
-   "segundos": 3.0,
-   "trabajos": [
-    "goleadores:2020-2021"
-   ],
-   "verde": false
-  },
-  {
    "at": "2026-11-28T02:40:55+00:00",
    "mb_antes": 58.617,
    "mb_despues": 59.051,
@@ -3427,6 +3416,17 @@
     "detalle:2022-2023"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-22T09:21:15+00:00",
+   "mb_antes": 177.684,
+   "mb_despues": 177.746,
+   "motivo": "",
+   "segundos": 73.2,
+   "trabajos": [
+    "detalle:2021-2022"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3812,14 +3812,17 @@
    "pendientes": 0
   },
   "detalle:2021-2022": {
-   "actualizado": "2026-12-22T08:26:21+00:00",
+   "actualizado": "2026-12-22T09:21:15+00:00",
    "categorias": [
     "alevin",
     "infantil",
     "cadete",
     "juvenil"
    ],
-   "estado": "completo",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_detalle_2021-2022_raw.json": "1e81b090094ed0c60917a303e4a932dab18a4758"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
