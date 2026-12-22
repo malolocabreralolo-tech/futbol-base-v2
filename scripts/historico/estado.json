@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-22",
   "freno": "carril",
-  "paginas": 612
+  "paginas": 1046
  },
  "dias_frenados": [
   "2026-11-26",
@@ -34,36 +34,6 @@
   "2026-12-22"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-15T22:02:39+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-15T21:22:19+00:00",
-   "lote": "juvenil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 1774,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2857,6 +2827,41 @@
     "15"
    ],
    "trabajo": "detalle"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-22T04:40:28+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    278,
+    150
+   ],
+   "inicio": "2026-12-22T03:45:10+00:00",
+   "lote": null,
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 4388,
+   "parada": "freno",
+   "pedidas": 434,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 428,
+   "temporadas": [
+    "20",
+    "19",
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "detalle"
   }
  ],
  "formato": 1,
@@ -3777,40 +3782,52 @@
    "pendientes": 0
   },
   "detalle:2019-2020": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
+   "actualizado": "2026-12-22T04:40:28+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
    "pendientes": 24
   },
   "detalle:2020-2021": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
+   "actualizado": "2026-12-22T04:40:28+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
    "pendientes": 25
   },
   "detalle:2021-2022": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
+   "actualizado": "2026-12-22T04:40:28+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
    "pendientes": 44
   },
   "detalle:2022-2023": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
+   "actualizado": "2026-12-22T04:40:28+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
-   "pendientes": 55
+   "pendientes": 30
   },
   "detalle:2023-2024": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T04:40:28+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 0,
-   "pendientes": 52
+   "pendientes": 0
   },
   "detalle:2024-2025": {
-   "actualizado": "2026-12-22T02:17:31+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T04:40:28+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 0,
-   "pendientes": 13
+   "pendientes": 0
   },
   "detalle:2025-2026": {
    "actualizado": "2026-12-22T03:42:27+00:00",
