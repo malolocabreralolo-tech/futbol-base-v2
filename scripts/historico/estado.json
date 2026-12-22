@@ -2,7 +2,7 @@
  "dia": {
   "fecha": "2026-12-22",
   "freno": "carril",
-  "paginas": 1352
+  "paginas": 1658
  },
  "dias_frenados": [
   "2026-11-26",
@@ -34,31 +34,6 @@
   "2026-12-22"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 0,
-   "esperas_s": [],
-   "esperas_sirvio": [],
-   "fin": "2026-12-16T01:27:15+00:00",
-   "frenos": 1,
-   "frenos_tras": [
-    0
-   ],
-   "inicio": "2026-12-16T01:27:10+00:00",
-   "lote": "juvenil",
-   "muertas": 0,
-   "nube": "aws",
-   "paginas": 4694,
-   "parada": "runner",
-   "pedidas": 1,
-   "relanzada": true,
-   "runner_rechazado": true,
-   "servidas": 0,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 0,
@@ -2867,6 +2842,38 @@
     "15"
    ],
    "trabajo": "detalle"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-22T08:26:21+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-22T07:46:05+00:00",
+   "lote": null,
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 3648,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "detalle"
   }
  ],
  "formato": 1,
@@ -3787,22 +3794,34 @@
    "pendientes": 0
   },
   "detalle:2019-2020": {
-   "actualizado": "2026-12-22T06:17:10+00:00",
+   "actualizado": "2026-12-22T08:26:21+00:00",
    "estado": "pendiente",
    "no_disponible": 0,
-   "pendientes": 24
+   "pendientes": 4
   },
   "detalle:2020-2021": {
-   "actualizado": "2026-12-22T06:17:10+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T08:26:21+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 0,
-   "pendientes": 25
+   "pendientes": 0
   },
   "detalle:2021-2022": {
-   "actualizado": "2026-12-22T06:17:10+00:00",
-   "estado": "pendiente",
+   "actualizado": "2026-12-22T08:26:21+00:00",
+   "categorias": [
+    "alevin",
+    "infantil",
+    "cadete",
+    "juvenil"
+   ],
+   "estado": "completo",
    "no_disponible": 0,
-   "pendientes": 12
+   "pendientes": 0
   },
   "detalle:2022-2023": {
    "actualizado": "2026-12-22T07:39:31+00:00",

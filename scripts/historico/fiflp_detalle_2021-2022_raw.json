@@ -963,6 +963,50 @@
   "grupo_name": "GRUPO 1",
   "ok": true
  },
+ "802:128966": {
+  "clasificacion": [],
+  "comp": "802",
+  "comp_name": "FINAL COPA ALEVIN FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60031,
+    "crest": null,
+    "shirt": "AZUL / BLANCA",
+    "shorts": "AZUL",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TARAJALEJO, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60104,
+    "crest": null,
+    "shirt": "BLANCA/AZUL RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "BALOMPEDICA ISLA TRANQUILA, C.D. ATLETICO",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60076,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+    "shirt": "BLANCA Y AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "EURO DE LAJARES, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128966",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
  "803:128985": {
   "clasificacion": [],
   "comp": "803",
@@ -1042,6 +1086,149 @@
     }
    ]
   },
+  "ok": true
+ },
+ "817:128909": {
+  "clasificacion": [],
+  "comp": "817",
+  "comp_name": "COPA FIFLP CADETE PRIMERA",
+  "directorio": [
+   {
+    "codequipo": 108,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "BLANCO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "ARSENAL, A.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52086,
+    "crest": null,
+    "shirt": "CELESTE",
+    "shorts": "CELESTE",
+    "socks": "AZUL MARINO",
+    "surface": null,
+    "team": "LOYOLA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 76,
+    "crest": "/pnfg/pimg/Clubes/00100_0000023491_galdarfs.png",
+    "shirt": "VERDE",
+    "shorts": "AMARILLO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "TECNASA F.S.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60496,
+    "crest": "/pnfg/pimg/Clubes/00100_0000150896_Logo_Teldeportivo_Vectorizado.png",
+    "shirt": "CELESTE",
+    "shorts": "AZUL MARINO",
+    "socks": "",
+    "surface": null,
+    "team": "TEL-DEPORTIVO, A.D. CLUB",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24599,
+    "crest": null,
+    "shirt": "AZUL MARINO",
+    "shorts": "AZUL MARINO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "SCANTRAVEL AGUIM., C.F.S.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 27859,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "OLIRON, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26195,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "AZUL MARINO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "DOCTORAL, C.F.S.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 22993,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "BLANCO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "AGUAS DE T-ROR, C.F.S.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 20,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "NEGRO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "FUTSAL CRUCE DE A., CD",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 58094,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "AZUL ROYAL",
+    "socks": "AZUL ROYAL",
+    "surface": null,
+    "team": "MASPASALA SOL DE EUROPA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 750,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NARANJA",
+    "socks": "CELESTES",
+    "surface": null,
+    "team": "INSULAR EXPRESS MALTA97",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 58981,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "BLANCO",
+    "socks": "NARANJA",
+    "surface": null,
+    "team": "BUGEDO F.S., C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128909",
+  "grupo_name": "GRUPO 1",
   "ok": true
  },
  "819:128998": {
@@ -19711,6 +19898,6535 @@
   "fetched": "2026-12-22",
   "grupo": "118087",
   "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "887:123821": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 12,
+     "j": 13,
+     "p": 1
+    },
+    "codequipo": 60284,
+    "e": 1,
+    "form": "GGGEG",
+    "g": 24,
+    "gc": 41,
+    "gf": 180,
+    "home": {
+     "e": 1,
+     "g": 12,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 1,
+    "pos": 1,
+    "pts": 73,
+    "sanction": 0,
+    "team": "SIMUSETTI C. F. B \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 11,
+     "j": 13,
+     "p": 2
+    },
+    "codequipo": 39170,
+    "e": 1,
+    "form": "GGGPG",
+    "g": 22,
+    "gc": 51,
+    "gf": 168,
+    "home": {
+     "e": 1,
+     "g": 11,
+     "j": 13,
+     "p": 1
+    },
+    "j": 26,
+    "p": 3,
+    "pos": 2,
+    "pts": 67,
+    "sanction": 0,
+    "team": "ATLETICO G.C.B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 11,
+     "j": 13,
+     "p": 1
+    },
+    "codequipo": 2757,
+    "e": 1,
+    "form": "GGGEG",
+    "g": 22,
+    "gc": 44,
+    "gf": 166,
+    "home": {
+     "e": 0,
+     "g": 11,
+     "j": 13,
+     "p": 2
+    },
+    "j": 26,
+    "p": 3,
+    "pos": 3,
+    "pts": 67,
+    "sanction": 0,
+    "team": "VETERANOS DEL PILA B, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 95,
+    "e": 2,
+    "form": "GGGGG",
+    "g": 20,
+    "gc": 40,
+    "gf": 157,
+    "home": {
+     "e": 1,
+     "g": 11,
+     "j": 13,
+     "p": 1
+    },
+    "j": 26,
+    "p": 4,
+    "pos": 4,
+    "pts": 62,
+    "sanction": 0,
+    "team": "HEIDELBERG B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 8,
+     "j": 13,
+     "p": 5
+    },
+    "codequipo": 42412,
+    "e": 1,
+    "form": "GPGGG",
+    "g": 16,
+    "gc": 65,
+    "gf": 156,
+    "home": {
+     "e": 1,
+     "g": 8,
+     "j": 13,
+     "p": 4
+    },
+    "j": 26,
+    "p": 9,
+    "pos": 5,
+    "pts": 49,
+    "sanction": 0,
+    "team": "VICTORIA B, REAL CLUB \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 6,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 58891,
+    "e": 1,
+    "form": "GGPPG",
+    "g": 13,
+    "gc": 79,
+    "gf": 79,
+    "home": {
+     "e": 0,
+     "g": 7,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 12,
+    "pos": 6,
+    "pts": 40,
+    "sanction": 0,
+    "team": "CORAZON DE MARIA D, C.D. \"DB\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 13,
+     "p": 5
+    },
+    "codequipo": 55383,
+    "e": 4,
+    "form": "PPPEG",
+    "g": 12,
+    "gc": 77,
+    "gf": 133,
+    "home": {
+     "e": 3,
+     "g": 5,
+     "j": 13,
+     "p": 5
+    },
+    "j": 26,
+    "p": 10,
+    "pos": 7,
+    "pts": 40,
+    "sanction": 0,
+    "team": "UNIVERSITARIO C.D. B \"B\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 47244,
+    "e": 3,
+    "form": "PPGEP",
+    "g": 11,
+    "gc": 97,
+    "gf": 127,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 12,
+    "pos": 8,
+    "pts": 36,
+    "sanction": 0,
+    "team": "VILLA DE SANTA BRIGIDA B, U.D \"B\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 2,
+     "j": 13,
+     "p": 8
+    },
+    "codequipo": 45547,
+    "e": 5,
+    "form": "PEPGP",
+    "g": 8,
+    "gc": 97,
+    "gf": 94,
+    "home": {
+     "e": 2,
+     "g": 6,
+     "j": 13,
+     "p": 5
+    },
+    "j": 26,
+    "p": 13,
+    "pos": 9,
+    "pts": 29,
+    "sanction": 0,
+    "team": "ARUCAS C.F. B \"B\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 2,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 42415,
+    "e": 3,
+    "form": "PPPGP",
+    "g": 7,
+    "gc": 100,
+    "gf": 68,
+    "home": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 10,
+    "pts": 24,
+    "sanction": 0,
+    "team": "LOMO BLANCO S.J.A. B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 4,
+     "g": 1,
+     "j": 13,
+     "p": 8
+    },
+    "codequipo": 24606,
+    "e": 4,
+    "form": "PEGGP",
+    "g": 5,
+    "gc": 120,
+    "gf": 55,
+    "home": {
+     "e": 0,
+     "g": 4,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 17,
+    "pos": 11,
+    "pts": 19,
+    "sanction": 0,
+    "team": "GUINIGUADA APOLINARIO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 152,
+    "e": 0,
+    "form": "PGPPP",
+    "g": 4,
+    "gc": 197,
+    "gf": 45,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 13,
+     "p": 10
+    },
+    "j": 26,
+    "p": 22,
+    "pos": 12,
+    "pts": 12,
+    "sanction": 0,
+    "team": "DANIEL CARNEVALI B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 318,
+    "e": 3,
+    "form": "GPPPP",
+    "g": 3,
+    "gc": 162,
+    "gf": 44,
+    "home": {
+     "e": 3,
+     "g": 2,
+     "j": 13,
+     "p": 8
+    },
+    "j": 26,
+    "p": 20,
+    "pos": 13,
+    "pts": 12,
+    "sanction": 0,
+    "team": "UNION VIERA C, C.F. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 13,
+     "p": 13
+    },
+    "codequipo": 24632,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 324,
+    "gf": 22,
+    "home": {
+     "e": 1,
+     "g": 0,
+     "j": 13,
+     "p": 12
+    },
+    "j": 26,
+    "p": 25,
+    "pos": 14,
+    "pts": 1,
+    "sanction": 0,
+    "team": "PILETAS B, A.D. U.D. \"B\""
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 45547,
+    "crest": "/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "ARUCAS C.F. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42412,
+    "crest": null,
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "VICTORIA B, REAL CLUB \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24632,
+    "crest": "/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg",
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "PILETAS B, A.D. U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 152,
+    "crest": "/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+    "shirt": "CELESTE",
+    "shorts": "AZUL",
+    "socks": "CELESTES",
+    "surface": null,
+    "team": "DANIEL CARNEVALI B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24606,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "GUINIGUADA APOLINARIO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 39170,
+    "crest": "/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+    "shirt": "ROJA / BLANCA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "ATLETICO G.C.B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 58891,
+    "crest": null,
+    "shirt": "AZUL ROYAL",
+    "shorts": "AZUL ROYAL",
+    "socks": "AZUL ROYAL",
+    "surface": null,
+    "team": "CORAZON DE MARIA D, C.D. \"DB\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 47244,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+    "shirt": "BLANCA",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "VILLA DE SANTA BRIGIDA B, U.D \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 318,
+    "crest": "/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+    "shirt": "ROJA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "UNION VIERA C, C.F. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42415,
+    "crest": "/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "LOMO BLANCO S.J.A. B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 95,
+    "crest": "/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "HEIDELBERG B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 2757,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "VETERANOS DEL PILA B, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 55383,
+    "crest": null,
+    "shirt": "AZUL MARINO",
+    "shorts": "AZUL MARINO",
+    "socks": "AZUL MARINO",
+    "surface": null,
+    "team": "UNIVERSITARIO C.D. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60284,
+    "crest": "/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+    "shirt": "NARANJA",
+    "shorts": "BLANCO",
+    "socks": "NARANJAS",
+    "surface": null,
+    "team": "SIMUSETTI C. F. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "123821",
+  "grupo_name": "GRUPO 6",
+  "ok": true
+ },
+ "887:124003": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 2,
+     "g": 11,
+     "j": 13,
+     "p": 0
+    },
+    "codequipo": 57120,
+    "e": 2,
+    "form": "GGGGE",
+    "g": 24,
+    "gc": 25,
+    "gf": 197,
+    "home": {
+     "e": 0,
+     "g": 13,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 0,
+    "pos": 1,
+    "pts": 74,
+    "sanction": 0,
+    "team": "HUESAS C, U.D. LAS \"C\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 8,
+     "j": 13,
+     "p": 2
+    },
+    "codequipo": 40829,
+    "e": 3,
+    "form": "GEPGG",
+    "g": 20,
+    "gc": 46,
+    "gf": 167,
+    "home": {
+     "e": 0,
+     "g": 12,
+     "j": 13,
+     "p": 1
+    },
+    "j": 26,
+    "p": 3,
+    "pos": 2,
+    "pts": 63,
+    "sanction": 0,
+    "team": "GARITA B, C.F.S. LA \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 10,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 526,
+    "e": 2,
+    "form": "PEGGE",
+    "g": 20,
+    "gc": 38,
+    "gf": 168,
+    "home": {
+     "e": 2,
+     "g": 10,
+     "j": 13,
+     "p": 1
+    },
+    "j": 26,
+    "p": 4,
+    "pos": 3,
+    "pts": 62,
+    "sanction": 0,
+    "team": "DORAMAS B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 9,
+     "j": 13,
+     "p": 4
+    },
+    "codequipo": 26291,
+    "e": 1,
+    "form": "GGGGG",
+    "g": 19,
+    "gc": 49,
+    "gf": 146,
+    "home": {
+     "e": 1,
+     "g": 10,
+     "j": 13,
+     "p": 2
+    },
+    "j": 26,
+    "p": 6,
+    "pos": 4,
+    "pts": 58,
+    "sanction": 0,
+    "team": "ESTRELLA C.F. B \"B\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 7,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 60274,
+    "e": 4,
+    "form": "PEGPG",
+    "g": 16,
+    "gc": 46,
+    "gf": 122,
+    "home": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "j": 26,
+    "p": 6,
+    "pos": 5,
+    "pts": 52,
+    "sanction": 0,
+    "team": "FOOTBALL PROJECT B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 13,
+     "p": 5
+    },
+    "codequipo": 24649,
+    "e": 3,
+    "form": "GEPPP",
+    "g": 15,
+    "gc": 72,
+    "gf": 146,
+    "home": {
+     "e": 2,
+     "g": 8,
+     "j": 13,
+     "p": 3
+    },
+    "j": 26,
+    "p": 8,
+    "pos": 6,
+    "pts": 48,
+    "sanction": 0,
+    "team": "MOGAN B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 8,
+     "j": 13,
+     "p": 5
+    },
+    "codequipo": 42418,
+    "e": 0,
+    "form": "GGPGG",
+    "g": 15,
+    "gc": 55,
+    "gf": 106,
+    "home": {
+     "e": 0,
+     "g": 7,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 11,
+    "pos": 7,
+    "pts": 45,
+    "sanction": 0,
+    "team": "PASEO COMERCIAL DE VECINDARIO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 26302,
+    "e": 1,
+    "form": "GGPGG",
+    "g": 9,
+    "gc": 129,
+    "gf": 69,
+    "home": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 8,
+    "pts": 28,
+    "sanction": 0,
+    "team": "AGUIMES C.F. B \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 24640,
+    "e": 2,
+    "form": "PGPPG",
+    "g": 8,
+    "gc": 84,
+    "gf": 48,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 9,
+    "pts": 26,
+    "sanction": 0,
+    "team": "BALOS B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 4,
+     "j": 13,
+     "p": 8
+    },
+    "codequipo": 24662,
+    "e": 2,
+    "form": "GPGGP",
+    "g": 8,
+    "gc": 103,
+    "gf": 54,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 13,
+     "p": 8
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 10,
+    "pts": 26,
+    "sanction": 0,
+    "team": "TELDE B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 29697,
+    "e": 2,
+    "form": "PPGPP",
+    "g": 5,
+    "gc": 174,
+    "gf": 74,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 19,
+    "pos": 11,
+    "pts": 17,
+    "sanction": 0,
+    "team": "TABLERO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 39156,
+    "e": 1,
+    "form": "PPGPP",
+    "g": 5,
+    "gc": 186,
+    "gf": 50,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 13,
+     "p": 10
+    },
+    "j": 26,
+    "p": 20,
+    "pos": 12,
+    "pts": 16,
+    "sanction": 0,
+    "team": "CERRUDA C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 24659,
+    "e": 2,
+    "form": "PPPPP",
+    "g": 3,
+    "gc": 208,
+    "gf": 51,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 21,
+    "pos": 13,
+    "pts": 11,
+    "sanction": 0,
+    "team": "INGENIO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 1,
+     "j": 13,
+     "p": 11
+    },
+    "codequipo": 24615,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 2,
+    "gc": 222,
+    "gf": 39,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "j": 26,
+    "p": 23,
+    "pos": 14,
+    "pts": 7,
+    "sanction": 0,
+    "team": "MAJORERAS-GUAYADEQUE B, C.F. LAS \"B\""
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 26302,
+    "crest": null,
+    "shirt": "AMARILLO",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "AGUIMES C.F. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24662,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "TELDE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24649,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "MOGAN B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 39156,
+    "crest": null,
+    "shirt": "BLANCA/NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "CERRUDA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24640,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "BALOS B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24615,
+    "crest": null,
+    "shirt": "VERDE/BLANCA FRANJAS",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "MAJORERAS-GUAYADEQUE B, C.F. LAS \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42418,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "PASEO COMERCIAL DE VECINDARIO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26291,
+    "crest": null,
+    "shirt": "VERDE CON RAYAS BLANCAS",
+    "shorts": "BLANCO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "ESTRELLA C.F. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24659,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+    "shirt": "NEGRA, ROJA Y AZUL",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "INGENIO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29697,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TABLERO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 526,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "DORAMAS B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 40829,
+    "crest": null,
+    "shirt": "FUCSIA/NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "GARITA B, C.F.S. LA \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 57120,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJAS",
+    "surface": null,
+    "team": "HUESAS C, U.D. LAS \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60274,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "FOOTBALL PROJECT B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "124003",
+  "grupo_name": "GRUPO 5",
+  "ok": true
+ },
+ "887:124185": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 13,
+     "j": 14,
+     "p": 0
+    },
+    "codequipo": 31389,
+    "e": 1,
+    "form": "GGGGG",
+    "g": 27,
+    "gc": 19,
+    "gf": 302,
+    "home": {
+     "e": 0,
+     "g": 14,
+     "j": 14,
+     "p": 0
+    },
+    "j": 28,
+    "p": 0,
+    "pos": 1,
+    "pts": 82,
+    "sanction": 0,
+    "team": "VELEZ, U.D. LOS"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 13,
+     "j": 14,
+     "p": 1
+    },
+    "codequipo": 60273,
+    "e": 1,
+    "form": "GGGGG",
+    "g": 26,
+    "gc": 29,
+    "gf": 252,
+    "home": {
+     "e": 1,
+     "g": 13,
+     "j": 14,
+     "p": 0
+    },
+    "j": 28,
+    "p": 1,
+    "pos": 2,
+    "pts": 79,
+    "sanction": 0,
+    "team": "FOOTBALL PROJECT A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 12,
+     "j": 14,
+     "p": 2
+    },
+    "codequipo": 25025,
+    "e": 1,
+    "form": "PGGGP",
+    "g": 23,
+    "gc": 54,
+    "gf": 217,
+    "home": {
+     "e": 1,
+     "g": 11,
+     "j": 14,
+     "p": 2
+    },
+    "j": 28,
+    "p": 4,
+    "pos": 3,
+    "pts": 70,
+    "sanction": 0,
+    "team": "MAJORERAS-GUAYADEQUE A, C.F. LAS \"A\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 8,
+     "j": 14,
+     "p": 3
+    },
+    "codequipo": 53654,
+    "e": 3,
+    "form": "GGPGG",
+    "g": 19,
+    "gc": 73,
+    "gf": 102,
+    "home": {
+     "e": 0,
+     "g": 11,
+     "j": 14,
+     "p": 3
+    },
+    "j": 28,
+    "p": 6,
+    "pos": 4,
+    "pts": 60,
+    "sanction": 0,
+    "team": "CARRIZAL B, C.F. UNION \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 8,
+     "j": 14,
+     "p": 6
+    },
+    "codequipo": 24658,
+    "e": 0,
+    "form": "GGPGP",
+    "g": 18,
+    "gc": 82,
+    "gf": 140,
+    "home": {
+     "e": 0,
+     "g": 10,
+     "j": 14,
+     "p": 4
+    },
+    "j": 28,
+    "p": 10,
+    "pos": 5,
+    "pts": 54,
+    "sanction": 0,
+    "team": "MASPALOMAS B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 14,
+     "p": 6
+    },
+    "codequipo": 52109,
+    "e": 3,
+    "form": "PGPPG",
+    "g": 15,
+    "gc": 92,
+    "gf": 96,
+    "home": {
+     "e": 2,
+     "g": 8,
+     "j": 14,
+     "p": 4
+    },
+    "j": 28,
+    "p": 10,
+    "pos": 6,
+    "pts": 48,
+    "sanction": 0,
+    "team": "GARITA C, C.F.S. LA \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 6,
+     "j": 14,
+     "p": 7
+    },
+    "codequipo": 23064,
+    "e": 1,
+    "form": "PGPPG",
+    "g": 15,
+    "gc": 116,
+    "gf": 111,
+    "home": {
+     "e": 0,
+     "g": 9,
+     "j": 14,
+     "p": 5
+    },
+    "j": 28,
+    "p": 12,
+    "pos": 7,
+    "pts": 46,
+    "sanction": 0,
+    "team": "ARINAGA, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 14,
+     "p": 10
+    },
+    "codequipo": 30249,
+    "e": 1,
+    "form": "PGPGP",
+    "g": 11,
+    "gc": 158,
+    "gf": 82,
+    "home": {
+     "e": 1,
+     "g": 7,
+     "j": 14,
+     "p": 6
+    },
+    "j": 28,
+    "p": 16,
+    "pos": 8,
+    "pts": 34,
+    "sanction": 0,
+    "team": "TABLERO A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 2,
+     "j": 14,
+     "p": 9
+    },
+    "codequipo": 24608,
+    "e": 4,
+    "form": "EPGPE",
+    "g": 8,
+    "gc": 117,
+    "gf": 75,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 14,
+     "p": 7
+    },
+    "j": 28,
+    "p": 16,
+    "pos": 9,
+    "pts": 28,
+    "sanction": 0,
+    "team": "HUESAS B, U.D. LAS \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 14,
+     "p": 11
+    },
+    "codequipo": 26299,
+    "e": 3,
+    "form": "PEPGE",
+    "g": 8,
+    "gc": 156,
+    "gf": 80,
+    "home": {
+     "e": 2,
+     "g": 6,
+     "j": 14,
+     "p": 6
+    },
+    "j": 28,
+    "p": 17,
+    "pos": 10,
+    "pts": 27,
+    "sanction": 0,
+    "team": "UNION MARINA, C.F."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 3,
+     "j": 14,
+     "p": 9
+    },
+    "codequipo": 29653,
+    "e": 3,
+    "form": "PPEGG",
+    "g": 7,
+    "gc": 171,
+    "gf": 63,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 14,
+     "p": 9
+    },
+    "j": 28,
+    "p": 18,
+    "pos": 11,
+    "pts": 24,
+    "sanction": 0,
+    "team": "CERRUDA B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 14,
+     "p": 11
+    },
+    "codequipo": 667,
+    "e": 2,
+    "form": "PPGPE",
+    "g": 6,
+    "gc": 141,
+    "gf": 53,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 14,
+     "p": 9
+    },
+    "j": 28,
+    "p": 20,
+    "pos": 12,
+    "pts": 20,
+    "sanction": 0,
+    "team": "VALSEQUILLO B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 14,
+     "p": 11
+    },
+    "codequipo": 36025,
+    "e": 4,
+    "form": "EPGPP",
+    "g": 5,
+    "gc": 164,
+    "gf": 52,
+    "home": {
+     "e": 3,
+     "g": 3,
+     "j": 14,
+     "p": 8
+    },
+    "j": 28,
+    "p": 19,
+    "pos": 13,
+    "pts": 19,
+    "sanction": 0,
+    "team": "POLIGONO DE ARINAGA, C.F."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 2,
+     "j": 14,
+     "p": 10
+    },
+    "codequipo": 24653,
+    "e": 3,
+    "form": "GPPPP",
+    "g": 4,
+    "gc": 174,
+    "gf": 65,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 14,
+     "p": 11
+    },
+    "j": 28,
+    "p": 21,
+    "pos": 14,
+    "pts": 15,
+    "sanction": 0,
+    "team": "ARGUINEGUIN B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 14,
+     "p": 12
+    },
+    "codequipo": 784,
+    "e": 2,
+    "form": "PPPPE",
+    "g": 2,
+    "gc": 181,
+    "gf": 37,
+    "home": {
+     "e": 2,
+     "g": 0,
+     "j": 14,
+     "p": 12
+    },
+    "j": 28,
+    "p": 24,
+    "pos": 15,
+    "pts": 8,
+    "sanction": 0,
+    "team": "CASTILLO C.F."
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 784,
+    "crest": null,
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "CASTILLO C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26299,
+    "crest": null,
+    "shirt": "ROJA/BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "UNION MARINA, C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24658,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "MASPALOMAS B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 30249,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TABLERO A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52109,
+    "crest": null,
+    "shirt": "FUCSIA/NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "GARITA C, C.F.S. LA \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24608,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJAS",
+    "surface": null,
+    "team": "HUESAS B, U.D. LAS \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 23064,
+    "crest": "/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "ARINAGA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60273,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "FOOTBALL PROJECT A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 53654,
+    "crest": "/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "CARRIZAL B, C.F. UNION \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 667,
+    "crest": null,
+    "shirt": "CELESTE",
+    "shorts": "AZUL MARINO",
+    "socks": "CELESTES",
+    "surface": null,
+    "team": "VALSEQUILLO B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24653,
+    "crest": "/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+    "shirt": "VERDE",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "ARGUINEGUIN B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29653,
+    "crest": null,
+    "shirt": "BLANCA/NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "CERRUDA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 25025,
+    "crest": null,
+    "shirt": "VERDE/BLANCA FRANJAS",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "MAJORERAS-GUAYADEQUE A, C.F. LAS \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 36025,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJAS",
+    "surface": null,
+    "team": "POLIGONO DE ARINAGA, C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 31389,
+    "crest": null,
+    "shirt": "AMARILLA/AZUL",
+    "shorts": "AZUL/AMARILLO",
+    "socks": "AZULES/AMARILLAS",
+    "surface": null,
+    "team": "VELEZ, U.D. LOS",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "124185",
+  "grupo_name": "GRUPO 4",
+  "ok": true
+ },
+ "887:124425": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 12,
+     "j": 13,
+     "p": 0
+    },
+    "codequipo": 25006,
+    "e": 2,
+    "form": "GGGGG",
+    "g": 24,
+    "gc": 25,
+    "gf": 119,
+    "home": {
+     "e": 1,
+     "g": 12,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 0,
+    "pos": 1,
+    "pts": 74,
+    "sanction": 0,
+    "team": "CARDONES A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 7,
+     "j": 13,
+     "p": 4
+    },
+    "codequipo": 711,
+    "e": 3,
+    "form": "PGGGE",
+    "g": 19,
+    "gc": 35,
+    "gf": 118,
+    "home": {
+     "e": 1,
+     "g": 12,
+     "j": 14,
+     "p": 1
+    },
+    "j": 27,
+    "p": 5,
+    "pos": 2,
+    "pts": 60,
+    "sanction": 0,
+    "team": "SAN NICOLAS, U.D."
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 9,
+     "j": 13,
+     "p": 1
+    },
+    "codequipo": 41007,
+    "e": 6,
+    "form": "GGGGE",
+    "g": 17,
+    "gc": 48,
+    "gf": 105,
+    "home": {
+     "e": 3,
+     "g": 8,
+     "j": 13,
+     "p": 2
+    },
+    "j": 26,
+    "p": 3,
+    "pos": 3,
+    "pts": 57,
+    "sanction": 0,
+    "team": "GOLETA A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 8,
+     "j": 13,
+     "p": 4
+    },
+    "codequipo": 26169,
+    "e": 2,
+    "form": "GPGGG",
+    "g": 16,
+    "gc": 75,
+    "gf": 119,
+    "home": {
+     "e": 1,
+     "g": 8,
+     "j": 14,
+     "p": 5
+    },
+    "j": 27,
+    "p": 9,
+    "pos": 4,
+    "pts": 50,
+    "sanction": 0,
+    "team": "BECERRIL, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 13,
+     "p": 5
+    },
+    "codequipo": 757,
+    "e": 1,
+    "form": "PGPGG",
+    "g": 15,
+    "gc": 60,
+    "gf": 77,
+    "home": {
+     "e": 0,
+     "g": 8,
+     "j": 13,
+     "p": 5
+    },
+    "j": 26,
+    "p": 10,
+    "pos": 5,
+    "pts": 46,
+    "sanction": 0,
+    "team": "TEROR BALOMPIE, U.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 7,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 42316,
+    "e": 2,
+    "form": "GGPPP",
+    "g": 13,
+    "gc": 66,
+    "gf": 99,
+    "home": {
+     "e": 2,
+     "g": 6,
+     "j": 13,
+     "p": 5
+    },
+    "j": 26,
+    "p": 11,
+    "pos": 6,
+    "pts": 41,
+    "sanction": 0,
+    "team": "UNION MORAL DE GALDAR, C.D."
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 4,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 605,
+    "e": 5,
+    "form": "PGEPG",
+    "g": 11,
+    "gc": 86,
+    "gf": 91,
+    "home": {
+     "e": 2,
+     "g": 7,
+     "j": 14,
+     "p": 5
+    },
+    "j": 27,
+    "p": 11,
+    "pos": 7,
+    "pts": 38,
+    "sanction": 0,
+    "team": "SARDINA C.F."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 14,
+     "p": 7
+    },
+    "codequipo": 822,
+    "e": 3,
+    "form": "PPEPP",
+    "g": 11,
+    "gc": 81,
+    "gf": 95,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 13,
+     "p": 6
+    },
+    "j": 27,
+    "p": 13,
+    "pos": 8,
+    "pts": 36,
+    "sanction": 0,
+    "team": "SAN ISIDRO ALUMINIOS DANIEL, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 699,
+    "e": 2,
+    "form": "GPGPG",
+    "g": 11,
+    "gc": 92,
+    "gf": 82,
+    "home": {
+     "e": 1,
+     "g": 8,
+     "j": 13,
+     "p": 4
+    },
+    "j": 26,
+    "p": 13,
+    "pos": 9,
+    "pts": 35,
+    "sanction": 0,
+    "team": "BARRIAL, U.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 718,
+    "e": 5,
+    "form": "PGPEP",
+    "g": 8,
+    "gc": 88,
+    "gf": 67,
+    "home": {
+     "e": 4,
+     "g": 5,
+     "j": 14,
+     "p": 5
+    },
+    "j": 27,
+    "p": 14,
+    "pos": 10,
+    "pts": 29,
+    "sanction": 0,
+    "team": "GUIA, U.D."
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 3,
+     "j": 13,
+     "p": 7
+    },
+    "codequipo": 341,
+    "e": 5,
+    "form": "EGEEP",
+    "g": 7,
+    "gc": 91,
+    "gf": 59,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 14,
+    "pos": 11,
+    "pts": 26,
+    "sanction": 0,
+    "team": "VALLESECO, U.D."
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 3,
+     "j": 14,
+     "p": 8
+    },
+    "codequipo": 741,
+    "e": 4,
+    "form": "PPPPP",
+    "g": 7,
+    "gc": 117,
+    "gf": 94,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 13,
+     "p": 8
+    },
+    "j": 27,
+    "p": 16,
+    "pos": 12,
+    "pts": 25,
+    "sanction": 0,
+    "team": "MOYA, U.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 14,
+     "p": 11
+    },
+    "codequipo": 811,
+    "e": 2,
+    "form": "PEPGP",
+    "g": 5,
+    "gc": 138,
+    "gf": 84,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 13,
+     "p": 9
+    },
+    "j": 27,
+    "p": 20,
+    "pos": 13,
+    "pts": 17,
+    "sanction": 0,
+    "team": "FIRGAS, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 15,
+    "e": 3,
+    "form": "PGEEG",
+    "g": 2,
+    "gc": 127,
+    "gf": 41,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 21,
+    "pos": 14,
+    "pts": 9,
+    "sanction": 0,
+    "team": "GUAYARMINA, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 4,
+     "p": 3
+    },
+    "codequipo": 58969,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 125,
+    "gf": 4,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 7,
+    "p": 6,
+    "pos": 15,
+    "pts": 1,
+    "sanction": 0,
+    "team": "SAN PEDRO ATALAYA, C.D."
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 822,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "SAN ISIDRO ALUMINIOS DANIEL, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 25006,
+    "crest": "/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+    "shirt": "BLANCA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "CARDONES A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 741,
+    "crest": null,
+    "shirt": "VERDE / BLANCA RAYAS",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "MOYA, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 718,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "GUIA, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 699,
+    "crest": null,
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "BARRIAL, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 341,
+    "crest": "/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "VALLESECO, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26169,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+    "shirt": "VERDE / BLANCA",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "BECERRIL, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42316,
+    "crest": null,
+    "shirt": "BLANCA / FRANJA ROJA",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "UNION MORAL DE GALDAR, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 811,
+    "crest": "/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+    "shirt": "ROJA",
+    "shorts": "BLANCO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "FIRGAS, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 757,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TEROR BALOMPIE, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 41007,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "GOLETA A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 711,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+    "shirt": "AMARILLA",
+    "shorts": "NEGRO",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "SAN NICOLAS, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 605,
+    "crest": "/pnfg/pimg/Clubes/00100_0000047873_ESCUDO_ACTUALIZADO.jpg",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "SARDINA C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 15,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "GUAYARMINA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 58969,
+    "crest": null,
+    "shirt": "AMARILLA Y AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "SAN PEDRO ATALAYA, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "124425",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "887:124665": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 11,
+     "j": 13,
+     "p": 1
+    },
+    "codequipo": 23,
+    "e": 1,
+    "form": "GGGGG",
+    "g": 24,
+    "gc": 44,
+    "gf": 184,
+    "home": {
+     "e": 0,
+     "g": 13,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 1,
+    "pos": 1,
+    "pts": 73,
+    "sanction": 0,
+    "team": "PANADERIA PULIDO SAN MATEO, C.F."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 37089,
+    "e": 1,
+    "form": "GGGPG",
+    "g": 22,
+    "gc": 35,
+    "gf": 204,
+    "home": {
+     "e": 0,
+     "g": 13,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 3,
+    "pos": 2,
+    "pts": 67,
+    "sanction": 0,
+    "team": "UNION VIERA B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 10,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 839,
+    "e": 0,
+    "form": "GPGGG",
+    "g": 21,
+    "gc": 62,
+    "gf": 161,
+    "home": {
+     "e": 0,
+     "g": 11,
+     "j": 13,
+     "p": 2
+    },
+    "j": 26,
+    "p": 5,
+    "pos": 3,
+    "pts": 63,
+    "sanction": 0,
+    "team": "SANTIDAD BANOT, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 10,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 25011,
+    "e": 2,
+    "form": "GGPGG",
+    "g": 20,
+    "gc": 60,
+    "gf": 186,
+    "home": {
+     "e": 2,
+     "g": 10,
+     "j": 13,
+     "p": 1
+    },
+    "j": 26,
+    "p": 4,
+    "pos": 4,
+    "pts": 62,
+    "sanction": 0,
+    "team": "SAN ANTONIO A, U.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 481,
+    "e": 3,
+    "form": "GGPPP",
+    "g": 13,
+    "gc": 97,
+    "gf": 97,
+    "home": {
+     "e": 1,
+     "g": 8,
+     "j": 13,
+     "p": 4
+    },
+    "j": 26,
+    "p": 10,
+    "pos": 5,
+    "pts": 42,
+    "sanction": 0,
+    "team": "SAN LAZARO, U.D."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 14,
+     "p": 7
+    },
+    "codequipo": 60384,
+    "e": 3,
+    "form": "PPPGG",
+    "g": 12,
+    "gc": 96,
+    "gf": 102,
+    "home": {
+     "e": 1,
+     "g": 7,
+     "j": 13,
+     "p": 5
+    },
+    "j": 27,
+    "p": 12,
+    "pos": 6,
+    "pts": 39,
+    "sanction": 0,
+    "team": "COSTA DEL ATLANTICO"
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 26198,
+    "e": 2,
+    "form": "PGPGP",
+    "g": 12,
+    "gc": 120,
+    "gf": 99,
+    "home": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "j": 26,
+    "p": 12,
+    "pos": 7,
+    "pts": 38,
+    "sanction": 0,
+    "team": "BARRIO DEL ATLANTICO, C.F."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "codequipo": 51972,
+    "e": 3,
+    "form": "PPPGG",
+    "g": 10,
+    "gc": 119,
+    "gf": 96,
+    "home": {
+     "e": 2,
+     "g": 5,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 13,
+    "pos": 8,
+    "pts": 33,
+    "sanction": 0,
+    "team": "MUELLE GRANDE, U.D."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 3,
+     "j": 13,
+     "p": 8
+    },
+    "codequipo": 153,
+    "e": 3,
+    "form": "GGGPP",
+    "g": 9,
+    "gc": 102,
+    "gf": 80,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 14,
+    "pos": 9,
+    "pts": 30,
+    "sanction": 0,
+    "team": "DANIEL CARNEVALI A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 23043,
+    "e": 1,
+    "form": "PPPGP",
+    "g": 8,
+    "gc": 108,
+    "gf": 67,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 17,
+    "pos": 10,
+    "pts": 25,
+    "sanction": 0,
+    "team": "SIETE PALMAS, A.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 53661,
+    "e": 4,
+    "form": "PGPPP",
+    "g": 5,
+    "gc": 171,
+    "gf": 79,
+    "home": {
+     "e": 3,
+     "g": 3,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 17,
+    "pos": 11,
+    "pts": 19,
+    "sanction": 0,
+    "team": "INTER DEL PILAR C.F."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 1,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 52375,
+    "e": 3,
+    "form": "PPGGP",
+    "g": 4,
+    "gc": 145,
+    "gf": 61,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 19,
+    "pos": 12,
+    "pts": 15,
+    "sanction": 0,
+    "team": "BAÑADEROS, C.D. UNION COSTA"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 13,
+     "p": 11
+    },
+    "codequipo": 24581,
+    "e": 2,
+    "form": "EPGPP",
+    "g": 4,
+    "gc": 196,
+    "gf": 66,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 13,
+     "p": 9
+    },
+    "j": 26,
+    "p": 20,
+    "pos": 13,
+    "pts": 14,
+    "sanction": 0,
+    "team": "ROQUE AMAGRO DE GALDAR, C.D."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 1,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 26326,
+    "e": 3,
+    "form": "PPGPG",
+    "g": 3,
+    "gc": 187,
+    "gf": 60,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "j": 26,
+    "p": 20,
+    "pos": 14,
+    "pts": 12,
+    "sanction": 0,
+    "team": "COLORADAS, U.D. LAS"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 0,
+     "p": 0
+    },
+    "codequipo": 55375,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 0,
+    "gf": 0,
+    "home": {
+     "e": 1,
+     "g": 0,
+     "j": 1,
+     "p": 0
+    },
+    "j": 1,
+    "p": 0,
+    "pos": 15,
+    "pts": 1,
+    "sanction": 0,
+    "team": "ISLECLUB, C.D."
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 25011,
+    "crest": "/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "SAN ANTONIO A, U.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 53661,
+    "crest": null,
+    "shirt": "ROJA Y NEGRA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "INTER DEL PILAR C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 37089,
+    "crest": "/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+    "shirt": "ROJA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "UNION VIERA B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26198,
+    "crest": "/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+    "shirt": "AMARILLA/VERDE",
+    "shorts": "VERDE",
+    "socks": "AMARILLAS/VERDES",
+    "surface": null,
+    "team": "BARRIO DEL ATLANTICO, C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 23,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "PANADERIA PULIDO SAN MATEO, C.F.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24581,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+    "shirt": "AMARILLA",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "ROQUE AMAGRO DE GALDAR, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 23043,
+    "crest": "/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+    "shirt": "NEGRA / AMARILLA",
+    "shorts": "AMARILLO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "SIETE PALMAS, A.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60384,
+    "crest": null,
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "COSTA DEL ATLANTICO",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52375,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "BAÑADEROS, C.D. UNION COSTA",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 481,
+    "crest": "/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+    "shirt": "VERDE / BLANCA",
+    "shorts": "BLANCO",
+    "socks": "VERDES / BLANCAS",
+    "surface": null,
+    "team": "SAN LAZARO, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 153,
+    "crest": "/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+    "shirt": "CELESTE",
+    "shorts": "AZUL",
+    "socks": "CELESTES",
+    "surface": null,
+    "team": "DANIEL CARNEVALI A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26326,
+    "crest": "/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+    "shirt": "ROJA Y BLANCA",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "COLORADAS, U.D. LAS",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 839,
+    "crest": null,
+    "shirt": "BLANCA Y NEGRA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "SANTIDAD BANOT, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 51972,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "MUELLE GRANDE, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 55375,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+    "shirt": "NEGRA / AMARILLA",
+    "shorts": "AMARILLO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "ISLECLUB, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "124665",
+  "grupo_name": "GRUPO 2",
+  "ok": true
+ },
+ "887:124905": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 12,
+     "j": 13,
+     "p": 0
+    },
+    "codequipo": 39151,
+    "e": 3,
+    "form": "GEGGG",
+    "g": 23,
+    "gc": 38,
+    "gf": 216,
+    "home": {
+     "e": 2,
+     "g": 11,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 0,
+    "pos": 1,
+    "pts": 72,
+    "sanction": 0,
+    "team": "ARUCAS C.F. C \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 11,
+     "j": 13,
+     "p": 1
+    },
+    "codequipo": 42420,
+    "e": 3,
+    "form": "GEGGG",
+    "g": 22,
+    "gc": 34,
+    "gf": 211,
+    "home": {
+     "e": 2,
+     "g": 11,
+     "j": 13,
+     "p": 0
+    },
+    "j": 26,
+    "p": 1,
+    "pos": 2,
+    "pts": 69,
+    "sanction": 0,
+    "team": "GUINIGUADA APOLINARIO C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 55402,
+    "e": 1,
+    "form": "GGPGG",
+    "g": 20,
+    "gc": 50,
+    "gf": 168,
+    "home": {
+     "e": 0,
+     "g": 11,
+     "j": 13,
+     "p": 2
+    },
+    "j": 26,
+    "p": 5,
+    "pos": 3,
+    "pts": 61,
+    "sanction": 0,
+    "team": "CORAZON DE MARIA B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 10,
+     "j": 13,
+     "p": 2
+    },
+    "codequipo": 42413,
+    "e": 2,
+    "form": "GGGPP",
+    "g": 18,
+    "gc": 51,
+    "gf": 129,
+    "home": {
+     "e": 1,
+     "g": 8,
+     "j": 13,
+     "p": 4
+    },
+    "j": 26,
+    "p": 6,
+    "pos": 4,
+    "pts": 56,
+    "sanction": 0,
+    "team": "VICTORIA C, REAL CLUB \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "codequipo": 60275,
+    "e": 2,
+    "form": "EGPPG",
+    "g": 18,
+    "gc": 67,
+    "gf": 160,
+    "home": {
+     "e": 1,
+     "g": 9,
+     "j": 13,
+     "p": 3
+    },
+    "j": 26,
+    "p": 6,
+    "pos": 5,
+    "pts": 56,
+    "sanction": 0,
+    "team": "GAREPA VIERA B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 7,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 60441,
+    "e": 0,
+    "form": "PPGGG",
+    "g": 17,
+    "gc": 76,
+    "gf": 145,
+    "home": {
+     "e": 0,
+     "g": 10,
+     "j": 13,
+     "p": 3
+    },
+    "j": 26,
+    "p": 9,
+    "pos": 6,
+    "pts": 51,
+    "sanction": 0,
+    "team": "SAGRADO CORAZON UNIVERSITARIO B \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 6,
+     "j": 13,
+     "p": 6
+    },
+    "codequipo": 142,
+    "e": 1,
+    "form": "PGGEG",
+    "g": 13,
+    "gc": 97,
+    "gf": 143,
+    "home": {
+     "e": 0,
+     "g": 7,
+     "j": 13,
+     "p": 6
+    },
+    "j": 26,
+    "p": 12,
+    "pos": 7,
+    "pts": 40,
+    "sanction": 0,
+    "team": "ACODETTI C.F. B \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "codequipo": 40783,
+    "e": 1,
+    "form": "PEGGP",
+    "g": 10,
+    "gc": 119,
+    "gf": 105,
+    "home": {
+     "e": 0,
+     "g": 5,
+     "j": 13,
+     "p": 8
+    },
+    "j": 26,
+    "p": 15,
+    "pos": 8,
+    "pts": 31,
+    "sanction": 0,
+    "team": "VETERANOS DEL PILA.D, C.D. \"DB\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 53650,
+    "e": 2,
+    "form": "GEPPP",
+    "g": 8,
+    "gc": 108,
+    "gf": 86,
+    "home": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 9,
+    "pts": 26,
+    "sanction": 0,
+    "team": "AREGRANCA B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 13,
+     "p": 9
+    },
+    "codequipo": 42411,
+    "e": 2,
+    "form": "EPGEG",
+    "g": 8,
+    "gc": 131,
+    "gf": 89,
+    "home": {
+     "e": 1,
+     "g": 5,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 16,
+    "pos": 10,
+    "pts": 26,
+    "sanction": 0,
+    "team": "GOLETA B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 55323,
+    "e": 2,
+    "form": "PPPGP",
+    "g": 7,
+    "gc": 134,
+    "gf": 73,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 13,
+     "p": 7
+    },
+    "j": 26,
+    "p": 17,
+    "pos": 11,
+    "pts": 23,
+    "sanction": 0,
+    "team": "VILLA DE SANTA BRIGIDA C, U.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 13,
+     "p": 10
+    },
+    "codequipo": 24675,
+    "e": 1,
+    "form": "PGPPP",
+    "g": 5,
+    "gc": 221,
+    "gf": 61,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 13,
+     "p": 10
+    },
+    "j": 26,
+    "p": 20,
+    "pos": 12,
+    "pts": 16,
+    "sanction": 0,
+    "team": "CARDONES B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 24673,
+    "e": 0,
+    "form": "GPPPP",
+    "g": 2,
+    "gc": 216,
+    "gf": 31,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "j": 26,
+    "p": 24,
+    "pos": 13,
+    "pts": 6,
+    "sanction": 0,
+    "team": "SAN ANTONIO B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 13,
+     "p": 12
+    },
+    "codequipo": 26207,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 1,
+    "gc": 305,
+    "gf": 30,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 13,
+     "p": 13
+    },
+    "j": 26,
+    "p": 25,
+    "pos": 14,
+    "pts": 3,
+    "sanction": 0,
+    "team": "UNION VIERA D, C.F. \"DB\""
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 39151,
+    "crest": "/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "ARUCAS C.F. C \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24673,
+    "crest": "/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "SAN ANTONIO B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 55323,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+    "shirt": "BLANCA",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "VILLA DE SANTA BRIGIDA C, U.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26207,
+    "crest": "/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+    "shirt": "ROJA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "UNION VIERA D, C.F. \"DB\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42420,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "GUINIGUADA APOLINARIO C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60441,
+    "crest": null,
+    "shirt": "AZUL MARINO",
+    "shorts": "AZUL MARINO",
+    "socks": "AZUL MARINO",
+    "surface": null,
+    "team": "SAGRADO CORAZON UNIVERSITARIO B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 55402,
+    "crest": null,
+    "shirt": "AZUL ROYAL",
+    "shorts": "AZUL ROYAL",
+    "socks": "AZUL ROYAL",
+    "surface": null,
+    "team": "CORAZON DE MARIA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 24675,
+    "crest": "/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+    "shirt": "BLANCA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "CARDONES B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42411,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "VERDE",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "GOLETA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42413,
+    "crest": null,
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "VICTORIA C, REAL CLUB \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 142,
+    "crest": "/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+    "shirt": "NARANJA",
+    "shorts": "BLANCO",
+    "socks": "NARANJAS",
+    "surface": null,
+    "team": "ACODETTI C.F. B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 40783,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "VETERANOS DEL PILA.D, C.D. \"DB\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 53650,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "AREGRANCA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60275,
+    "crest": null,
+    "shirt": "ROJA Y NEGRA A RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "GAREPA VIERA B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "124905",
+  "grupo_name": "GRUPO 7",
+  "ok": true
+ },
+ "887:125087": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 11,
+     "j": 12,
+     "p": 1
+    },
+    "codequipo": 57118,
+    "e": 1,
+    "form": "GGEG",
+    "g": 22,
+    "gc": 45,
+    "gf": 170,
+    "home": {
+     "e": 1,
+     "g": 11,
+     "j": 12,
+     "p": 0
+    },
+    "j": 24,
+    "p": 1,
+    "pos": 1,
+    "pts": 67,
+    "sanction": 0,
+    "team": "CORAZON DE MARIA C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 11,
+     "j": 12,
+     "p": 0
+    },
+    "codequipo": 39176,
+    "e": 1,
+    "form": "GGGEG",
+    "g": 21,
+    "gc": 42,
+    "gf": 192,
+    "home": {
+     "e": 0,
+     "g": 10,
+     "j": 11,
+     "p": 1
+    },
+    "j": 23,
+    "p": 1,
+    "pos": 2,
+    "pts": 64,
+    "sanction": 0,
+    "team": "VETERANOS DEL PILA C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 8,
+     "j": 12,
+     "p": 4
+    },
+    "codequipo": 307,
+    "e": 0,
+    "form": "GGPGG",
+    "g": 18,
+    "gc": 53,
+    "gf": 186,
+    "home": {
+     "e": 0,
+     "g": 10,
+     "j": 12,
+     "p": 2
+    },
+    "j": 24,
+    "p": 6,
+    "pos": 3,
+    "pts": 54,
+    "sanction": 0,
+    "team": "ATLETICO HURACAN B, A.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 12,
+     "p": 4
+    },
+    "codequipo": 41326,
+    "e": 2,
+    "form": "GGGP",
+    "g": 16,
+    "gc": 74,
+    "gf": 121,
+    "home": {
+     "e": 1,
+     "g": 9,
+     "j": 12,
+     "p": 2
+    },
+    "j": 24,
+    "p": 6,
+    "pos": 4,
+    "pts": 50,
+    "sanction": 0,
+    "team": "LOMO BLANCO S.J.A. A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 12,
+     "p": 5
+    },
+    "codequipo": 26179,
+    "e": 4,
+    "form": "GGGPP",
+    "g": 12,
+    "gc": 76,
+    "gf": 101,
+    "home": {
+     "e": 2,
+     "g": 7,
+     "j": 12,
+     "p": 3
+    },
+    "j": 24,
+    "p": 8,
+    "pos": 5,
+    "pts": 40,
+    "sanction": 0,
+    "team": "VALLINAMAR, C.D."
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 4,
+     "j": 12,
+     "p": 5
+    },
+    "codequipo": 58889,
+    "e": 7,
+    "form": "GEEPG",
+    "g": 10,
+    "gc": 62,
+    "gf": 86,
+    "home": {
+     "e": 4,
+     "g": 6,
+     "j": 12,
+     "p": 2
+    },
+    "j": 24,
+    "p": 7,
+    "pos": 6,
+    "pts": 37,
+    "sanction": 0,
+    "team": "ATLETICO FOMENTO, CLUB"
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 4,
+     "j": 11,
+     "p": 5
+    },
+    "codequipo": 707,
+    "e": 3,
+    "form": "GPGP",
+    "g": 11,
+    "gc": 90,
+    "gf": 87,
+    "home": {
+     "e": 1,
+     "g": 7,
+     "j": 12,
+     "p": 4
+    },
+    "j": 23,
+    "p": 9,
+    "pos": 7,
+    "pts": 36,
+    "sanction": 0,
+    "team": "PEDRO HIDALGO, C.F. UNION"
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 3,
+     "j": 12,
+     "p": 6
+    },
+    "codequipo": 53738,
+    "e": 5,
+    "form": "PPEEG",
+    "g": 7,
+    "gc": 111,
+    "gf": 60,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 12,
+     "p": 6
+    },
+    "j": 24,
+    "p": 12,
+    "pos": 8,
+    "pts": 26,
+    "sanction": 0,
+    "team": "TALLERES CANARY, C.D."
+   },
+   {
+    "away": {
+     "e": 4,
+     "g": 2,
+     "j": 12,
+     "p": 6
+    },
+    "codequipo": 4535,
+    "e": 5,
+    "form": "PEPG",
+    "g": 5,
+    "gc": 113,
+    "gf": 72,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 12,
+     "p": 8
+    },
+    "j": 24,
+    "p": 14,
+    "pos": 9,
+    "pts": 20,
+    "sanction": 0,
+    "team": "MARZASPORT, ATLETICO"
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 1,
+     "j": 12,
+     "p": 8
+    },
+    "codequipo": 597,
+    "e": 6,
+    "form": "PEGEE",
+    "g": 3,
+    "gc": 172,
+    "gf": 61,
+    "home": {
+     "e": 3,
+     "g": 2,
+     "j": 12,
+     "p": 7
+    },
+    "j": 24,
+    "p": 15,
+    "pos": 10,
+    "pts": 15,
+    "sanction": 0,
+    "team": "PLAYA DEL HOMBRE, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 12,
+     "p": 9
+    },
+    "codequipo": 60283,
+    "e": 2,
+    "form": "PEPP",
+    "g": 4,
+    "gc": 118,
+    "gf": 45,
+    "home": {
+     "e": 2,
+     "g": 1,
+     "j": 12,
+     "p": 9
+    },
+    "j": 24,
+    "p": 18,
+    "pos": 11,
+    "pts": 14,
+    "sanction": 0,
+    "team": "SAN JOSE, REAL SPORTING"
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 1,
+     "j": 12,
+     "p": 9
+    },
+    "codequipo": 26688,
+    "e": 4,
+    "form": "PPPGE",
+    "g": 3,
+    "gc": 141,
+    "gf": 39,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 12,
+     "p": 8
+    },
+    "j": 24,
+    "p": 17,
+    "pos": 12,
+    "pts": 13,
+    "sanction": 0,
+    "team": "LONGUERAS, C.D. LAS"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 12,
+     "p": 10
+    },
+    "codequipo": 366,
+    "e": 2,
+    "form": "PPPPP",
+    "g": 2,
+    "gc": 156,
+    "gf": 33,
+    "home": {
+     "e": 2,
+     "g": 0,
+     "j": 12,
+     "p": 10
+    },
+    "j": 24,
+    "p": 20,
+    "pos": 13,
+    "pts": 8,
+    "sanction": 0,
+    "team": "SAN JUAN TRES PALMAS, C.D."
+   }
+  ],
+  "comp": "887",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 GRAN CANARIA",
+  "directorio": [
+   {
+    "codequipo": 60283,
+    "crest": "/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+    "shirt": "AZUL / BLANCA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "SAN JOSE, REAL SPORTING",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26688,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LONGUERAS, C.D. LAS",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 307,
+    "crest": null,
+    "shirt": "BLANQUIRROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "ATLETICO HURACAN B, A.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 41894,
+    "crest": null,
+    "shirt": "AZUL / BLANCA",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "UNION PEÑA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26179,
+    "crest": "/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png",
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "VALLINAMAR, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 597,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "PLAYA DEL HOMBRE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 53738,
+    "crest": "/pnfg/pimg/Clubes/00100_0000046680_Escudo_TALLERES_CANARY.png",
+    "shirt": "AZUL/BLANCA",
+    "shorts": "BLANCO/VIVOS AZULES",
+    "socks": "AZULES/RAYAS BLANCAS",
+    "surface": null,
+    "team": "TALLERES CANARY, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 707,
+    "crest": null,
+    "shirt": "VERDE / BLANCA",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "PEDRO HIDALGO, C.F. UNION",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 366,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "SAN JUAN TRES PALMAS, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 41326,
+    "crest": "/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "LOMO BLANCO S.J.A. A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 4535,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "MARZASPORT, ATLETICO",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 39176,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "VETERANOS DEL PILA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 58889,
+    "crest": null,
+    "shirt": "BLANCA/ NEGRA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS / NEGRAS",
+    "surface": null,
+    "team": "ATLETICO FOMENTO, CLUB",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 57118,
+    "crest": null,
+    "shirt": "AZUL ROYAL",
+    "shorts": "AZUL ROYAL",
+    "socks": "AZUL ROYAL",
+    "surface": null,
+    "team": "CORAZON DE MARIA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "125087",
+  "grupo_name": "GRUPO 3",
+  "ok": true
+ },
+ "888:122865": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 8,
+     "j": 9,
+     "p": 0
+    },
+    "codequipo": 30318,
+    "e": 1,
+    "form": "GGGGG",
+    "g": 17,
+    "gc": 30,
+    "gf": 124,
+    "home": {
+     "e": 0,
+     "g": 9,
+     "j": 9,
+     "p": 0
+    },
+    "j": 18,
+    "p": 0,
+    "pos": 1,
+    "pts": 52,
+    "sanction": 0,
+    "team": "INTERNACIONAL PH A \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 9,
+     "p": 1
+    },
+    "codequipo": 26276,
+    "e": 1,
+    "form": "GGGGP",
+    "g": 15,
+    "gc": 23,
+    "gf": 137,
+    "home": {
+     "e": 0,
+     "g": 8,
+     "j": 9,
+     "p": 1
+    },
+    "j": 18,
+    "p": 2,
+    "pos": 2,
+    "pts": 46,
+    "sanction": 0,
+    "team": "ORIENTACION MARITIMA C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 6,
+     "j": 9,
+     "p": 3
+    },
+    "codequipo": 42490,
+    "e": 2,
+    "form": "GGGGG",
+    "g": 11,
+    "gc": 47,
+    "gf": 92,
+    "home": {
+     "e": 2,
+     "g": 5,
+     "j": 9,
+     "p": 2
+    },
+    "j": 18,
+    "p": 5,
+    "pos": 3,
+    "pts": 35,
+    "sanction": 0,
+    "team": "TAHICHE C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 9,
+     "p": 3
+    },
+    "codequipo": 37589,
+    "e": 1,
+    "form": "GPGPP",
+    "g": 11,
+    "gc": 58,
+    "gf": 70,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 9,
+     "p": 3
+    },
+    "j": 18,
+    "p": 6,
+    "pos": 4,
+    "pts": 34,
+    "sanction": 0,
+    "team": "TITE, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 9,
+     "p": 3
+    },
+    "codequipo": 26265,
+    "e": 1,
+    "form": "GGPPG",
+    "g": 11,
+    "gc": 62,
+    "gf": 106,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 9,
+     "p": 3
+    },
+    "j": 18,
+    "p": 6,
+    "pos": 5,
+    "pts": 34,
+    "sanction": 0,
+    "team": "TINAJOB, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 9,
+     "p": 5
+    },
+    "codequipo": 36023,
+    "e": 0,
+    "form": "PPPGP",
+    "g": 8,
+    "gc": 56,
+    "gf": 64,
+    "home": {
+     "e": 0,
+     "g": 4,
+     "j": 9,
+     "p": 5
+    },
+    "j": 18,
+    "p": 10,
+    "pos": 6,
+    "pts": 24,
+    "sanction": 0,
+    "team": "MACIOT SPORT B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 9,
+     "p": 6
+    },
+    "codequipo": 52071,
+    "e": 2,
+    "form": "PGGGG",
+    "g": 5,
+    "gc": 86,
+    "gf": 48,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 9,
+     "p": 5
+    },
+    "j": 18,
+    "p": 11,
+    "pos": 7,
+    "pts": 17,
+    "sanction": 0,
+    "team": "LOMO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 9,
+     "p": 6
+    },
+    "codequipo": 37634,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 4,
+    "gc": 104,
+    "gf": 51,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 9,
+     "p": 8
+    },
+    "j": 18,
+    "p": 14,
+    "pos": 8,
+    "pts": 12,
+    "sanction": 0,
+    "team": "UNION SUR YAIZA B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 9,
+     "p": 7
+    },
+    "codequipo": 26266,
+    "e": 0,
+    "form": "PPPPG",
+    "g": 4,
+    "gc": 113,
+    "gf": 42,
+    "home": {
+     "e": 0,
+     "g": 2,
+     "j": 9,
+     "p": 7
+    },
+    "j": 18,
+    "p": 14,
+    "pos": 9,
+    "pts": 12,
+    "sanction": 0,
+    "team": "SAN BARTOLOME B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 9,
+     "p": 9
+    },
+    "codequipo": 57144,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 189,
+    "gf": 34,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 9,
+     "p": 9
+    },
+    "j": 18,
+    "p": 18,
+    "pos": 10,
+    "pts": 0,
+    "sanction": 0,
+    "team": "FUTBOL P.D.C. 2016, C.D."
+   }
+  ],
+  "comp": "888",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 DE LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 26276,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "ORIENTACION MARITIMA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26266,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+    "shirt": "ROJA Y BLANCA",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "SAN BARTOLOME B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 37634,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "NEGRO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "UNION SUR YAIZA B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 36023,
+    "crest": null,
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "MACIOT SPORT B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52071,
+    "crest": "/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "LOMO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42490,
+    "crest": "/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+    "shirt": "AZUL/BLANCA RAYAS",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TAHICHE C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26265,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TINAJOB, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 30318,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+    "shirt": "AZUL / NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "INTERNACIONAL PH A \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 37589,
+    "crest": "/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png",
+    "shirt": "BLANCA /AZUL",
+    "shorts": "AZUL",
+    "socks": "BLANCAS / AZULES",
+    "surface": null,
+    "team": "TITE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 57144,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "FUTBOL P.D.C. 2016, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "122865",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "888:122955": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 10,
+     "j": 10,
+     "p": 0
+    },
+    "codequipo": 463,
+    "e": 0,
+    "form": "GGPGG",
+    "g": 19,
+    "gc": 31,
+    "gf": 148,
+    "home": {
+     "e": 0,
+     "g": 9,
+     "j": 10,
+     "p": 1
+    },
+    "j": 20,
+    "p": 1,
+    "pos": 1,
+    "pts": 57,
+    "sanction": 0,
+    "team": "LANZAROTE B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 6,
+     "j": 10,
+     "p": 1
+    },
+    "codequipo": 12572,
+    "e": 3,
+    "form": "GGEPG",
+    "g": 15,
+    "gc": 26,
+    "gf": 65,
+    "home": {
+     "e": 0,
+     "g": 9,
+     "j": 10,
+     "p": 1
+    },
+    "j": 20,
+    "p": 2,
+    "pos": 2,
+    "pts": 48,
+    "sanction": 0,
+    "team": "ARRECIFE, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 7,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 431,
+    "e": 2,
+    "form": "GPEGG",
+    "g": 14,
+    "gc": 53,
+    "gf": 99,
+    "home": {
+     "e": 2,
+     "g": 7,
+     "j": 10,
+     "p": 1
+    },
+    "j": 20,
+    "p": 4,
+    "pos": 3,
+    "pts": 44,
+    "sanction": 0,
+    "team": "SPORTING TIAS B, C.F. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 6,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 501,
+    "e": 1,
+    "form": "GGGGP",
+    "g": 14,
+    "gc": 33,
+    "gf": 95,
+    "home": {
+     "e": 0,
+     "g": 8,
+     "j": 10,
+     "p": 2
+    },
+    "j": 20,
+    "p": 5,
+    "pos": 4,
+    "pts": 43,
+    "sanction": 0,
+    "team": "ORIENTACION MARITIMA B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 3,
+     "g": 4,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 29596,
+    "e": 6,
+    "form": "PEGPP",
+    "g": 8,
+    "gc": 43,
+    "gf": 78,
+    "home": {
+     "e": 3,
+     "g": 4,
+     "j": 10,
+     "p": 3
+    },
+    "j": 20,
+    "p": 6,
+    "pos": 5,
+    "pts": 30,
+    "sanction": 0,
+    "team": "SAN BARTOLOME C, C.F. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 4,
+     "j": 10,
+     "p": 5
+    },
+    "codequipo": 52072,
+    "e": 3,
+    "form": "PPPGG",
+    "g": 8,
+    "gc": 75,
+    "gf": 80,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 10,
+     "p": 4
+    },
+    "j": 20,
+    "p": 9,
+    "pos": 6,
+    "pts": 27,
+    "sanction": 0,
+    "team": "LOMO C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 5,
+     "j": 10,
+     "p": 5
+    },
+    "codequipo": 60281,
+    "e": 0,
+    "form": "GPGGP",
+    "g": 8,
+    "gc": 90,
+    "gf": 67,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 10,
+     "p": 7
+    },
+    "j": 20,
+    "p": 12,
+    "pos": 7,
+    "pts": 24,
+    "sanction": 0,
+    "team": "PALMEIROS DE COSTA T. B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 10,
+     "p": 6
+    },
+    "codequipo": 29738,
+    "e": 1,
+    "form": "PPGGP",
+    "g": 7,
+    "gc": 89,
+    "gf": 57,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 10,
+     "p": 6
+    },
+    "j": 20,
+    "p": 12,
+    "pos": 8,
+    "pts": 22,
+    "sanction": 0,
+    "team": "INTERNACIONAL PH B \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 10,
+     "p": 7
+    },
+    "codequipo": 26275,
+    "e": 2,
+    "form": "GPEPG",
+    "g": 6,
+    "gc": 76,
+    "gf": 56,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 10,
+     "p": 5
+    },
+    "j": 20,
+    "p": 12,
+    "pos": 9,
+    "pts": 20,
+    "sanction": 0,
+    "team": "TEGUISE B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 10,
+     "p": 9
+    },
+    "codequipo": 23010,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 2,
+    "gc": 134,
+    "gf": 29,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 10,
+     "p": 9
+    },
+    "j": 20,
+    "p": 18,
+    "pos": 10,
+    "pts": 6,
+    "sanction": 0,
+    "team": "TAHICHE B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 10,
+     "p": 10
+    },
+    "codequipo": 35902,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 142,
+    "gf": 18,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 10,
+     "p": 10
+    },
+    "j": 20,
+    "p": 20,
+    "pos": 11,
+    "pts": 0,
+    "sanction": 0,
+    "team": "MACIOT SPORT A, C.D. \"A\""
+   }
+  ],
+  "comp": "888",
+  "comp_name": "LIGA PRIMERA ALEVIN F-8 DE LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 501,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "ORIENTACION MARITIMA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26275,
+    "crest": "/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+    "shirt": "VERDE / BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TEGUISE B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 23010,
+    "crest": "/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+    "shirt": "AZUL/BLANCA RAYAS",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TAHICHE B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29596,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+    "shirt": "ROJA Y BLANCA",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "SAN BARTOLOME C, C.F. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 35902,
+    "crest": null,
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "MACIOT SPORT A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52072,
+    "crest": "/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "LOMO C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 12572,
+    "crest": "/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES Y BLANCAS A RAYAS",
+    "surface": null,
+    "team": "ARRECIFE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 463,
+    "crest": "/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LANZAROTE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 431,
+    "crest": null,
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "SPORTING TIAS B, C.F. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29738,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+    "shirt": "AZUL / NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "INTERNACIONAL PH B \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60281,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+    "shirt": "AMARILLA Y NEGRA",
+    "shorts": "NEGRO Y AMARILLO",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "PALMEIROS DE COSTA T. B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "122955",
+  "grupo_name": "GRUPO 2",
+  "ok": true
+ },
+ "889:122421": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 6,
+     "j": 7,
+     "p": 0
+    },
+    "codequipo": 60034,
+    "e": 3,
+    "form": "GGEEG",
+    "g": 11,
+    "gc": 18,
+    "gf": 104,
+    "home": {
+     "e": 2,
+     "g": 5,
+     "j": 7,
+     "p": 0
+    },
+    "j": 14,
+    "p": 0,
+    "pos": 1,
+    "pts": 36,
+    "sanction": 0,
+    "team": "VILLAVERDE NORTE A, S.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 7,
+     "p": 1
+    },
+    "codequipo": 60067,
+    "e": 2,
+    "form": "GGGPE",
+    "g": 11,
+    "gc": 37,
+    "gf": 116,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 7,
+     "p": 0
+    },
+    "j": 14,
+    "p": 1,
+    "pos": 2,
+    "pts": 35,
+    "sanction": 0,
+    "team": "CORRALEJO A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 7,
+     "p": 1
+    },
+    "codequipo": 60076,
+    "e": 1,
+    "form": "GEGG",
+    "g": 11,
+    "gc": 28,
+    "gf": 110,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 7,
+     "p": 1
+    },
+    "j": 14,
+    "p": 2,
+    "pos": 3,
+    "pts": 34,
+    "sanction": 0,
+    "team": "EURO DE LAJARES, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 7,
+     "p": 3
+    },
+    "codequipo": 60415,
+    "e": 1,
+    "form": "PGGG",
+    "g": 6,
+    "gc": 58,
+    "gf": 67,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 7,
+     "p": 4
+    },
+    "j": 14,
+    "p": 7,
+    "pos": 4,
+    "pts": 19,
+    "sanction": 0,
+    "team": "VILLAVERDE NORTE B, S.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 7,
+     "p": 4
+    },
+    "codequipo": 60066,
+    "e": 2,
+    "form": "PGGP",
+    "g": 4,
+    "gc": 61,
+    "gf": 58,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 7,
+     "p": 4
+    },
+    "j": 14,
+    "p": 8,
+    "pos": 5,
+    "pts": 14,
+    "sanction": 0,
+    "team": "CORRALEJO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 7,
+     "p": 5
+    },
+    "codequipo": 60098,
+    "e": 2,
+    "form": "PPGG",
+    "g": 4,
+    "gc": 84,
+    "gf": 47,
+    "home": {
+     "e": 2,
+     "g": 2,
+     "j": 7,
+     "p": 3
+    },
+    "j": 14,
+    "p": 8,
+    "pos": 6,
+    "pts": 14,
+    "sanction": 0,
+    "team": "TAMARAGUA, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 1,
+     "j": 7,
+     "p": 5
+    },
+    "codequipo": 60027,
+    "e": 1,
+    "form": "GPPP",
+    "g": 3,
+    "gc": 99,
+    "gf": 47,
+    "home": {
+     "e": 0,
+     "g": 2,
+     "j": 7,
+     "p": 5
+    },
+    "j": 14,
+    "p": 10,
+    "pos": 7,
+    "pts": 10,
+    "sanction": 0,
+    "team": "OLIVA, C.D. LA"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 7,
+     "p": 7
+    },
+    "codequipo": 60068,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 176,
+    "gf": 12,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 7,
+     "p": 7
+    },
+    "j": 14,
+    "p": 14,
+    "pos": 8,
+    "pts": 0,
+    "sanction": 0,
+    "team": "CORRALEJO C, C.D. \"C\""
+   }
+  ],
+  "comp": "889",
+  "comp_name": "LIGA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60027,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015742_ESCUDO_CD_LA_OLIVA.png",
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "OLIVA, C.D. LA",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60415,
+    "crest": null,
+    "shirt": "BLANCA / VERDE RAYAS",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "VILLAVERDE NORTE B, S.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60066,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60068,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60098,
+    "crest": null,
+    "shirt": "ROJO Y BLANCO RAYADO",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "TAMARAGUA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60034,
+    "crest": null,
+    "shirt": "BLANCA / VERDE RAYAS",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "VILLAVERDE NORTE A, S.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60449,
+    "crest": "/pnfg/pimg/Clubes/00100_0000087575_ESCUDO_1.png",
+    "shirt": "CELESTE",
+    "shorts": "BLANCO",
+    "socks": "CELESTES",
+    "surface": null,
+    "team": "COTILLO, C.D. EL",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60067,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60076,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+    "shirt": "BLANCA Y AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "EURO DE LAJARES, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "122421",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "889:122511": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 8,
+     "j": 8,
+     "p": 0
+    },
+    "codequipo": 60023,
+    "e": 1,
+    "form": "GPGGG",
+    "g": 14,
+    "gc": 17,
+    "gf": 89,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 8,
+     "p": 1
+    },
+    "j": 16,
+    "p": 1,
+    "pos": 1,
+    "pts": 43,
+    "sanction": 0,
+    "team": "JANDIA, U.D."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 4,
+     "j": 8,
+     "p": 2
+    },
+    "codequipo": 60091,
+    "e": 2,
+    "form": "PGEGG",
+    "g": 11,
+    "gc": 41,
+    "gf": 79,
+    "home": {
+     "e": 0,
+     "g": 7,
+     "j": 8,
+     "p": 1
+    },
+    "j": 16,
+    "p": 3,
+    "pos": 2,
+    "pts": 35,
+    "sanction": 0,
+    "team": "EUROPEAN F.U., CD"
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 4,
+     "j": 8,
+     "p": 2
+    },
+    "codequipo": 60459,
+    "e": 3,
+    "form": "GGEGG",
+    "g": 10,
+    "gc": 40,
+    "gf": 71,
+    "home": {
+     "e": 1,
+     "g": 6,
+     "j": 8,
+     "p": 1
+    },
+    "j": 16,
+    "p": 3,
+    "pos": 3,
+    "pts": 33,
+    "sanction": 0,
+    "team": "PLAYAS DE SOTAVENTO B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 8,
+     "p": 4
+    },
+    "codequipo": 60509,
+    "e": 1,
+    "form": "PGGPP",
+    "g": 9,
+    "gc": 42,
+    "gf": 56,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 8,
+     "p": 2
+    },
+    "j": 16,
+    "p": 6,
+    "pos": 4,
+    "pts": 28,
+    "sanction": 0,
+    "team": "BREÑAMEN B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 8,
+     "p": 5
+    },
+    "codequipo": 60118,
+    "e": 1,
+    "form": "PGGPP",
+    "g": 6,
+    "gc": 54,
+    "gf": 65,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 8,
+     "p": 4
+    },
+    "j": 16,
+    "p": 9,
+    "pos": 5,
+    "pts": 19,
+    "sanction": 0,
+    "team": "BREÑAMEN A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 8,
+     "p": 5
+    },
+    "codequipo": 60016,
+    "e": 2,
+    "form": "EGPEP",
+    "g": 5,
+    "gc": 52,
+    "gf": 48,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 8,
+     "p": 4
+    },
+    "j": 16,
+    "p": 9,
+    "pos": 6,
+    "pts": 17,
+    "sanction": 0,
+    "team": "GRAN TARAJAL SOC. TAMAS., U.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 8,
+     "p": 6
+    },
+    "codequipo": 60084,
+    "e": 2,
+    "form": "GPPPE",
+    "g": 5,
+    "gc": 79,
+    "gf": 50,
+    "home": {
+     "e": 2,
+     "g": 3,
+     "j": 8,
+     "p": 3
+    },
+    "j": 16,
+    "p": 9,
+    "pos": 7,
+    "pts": 17,
+    "sanction": 0,
+    "team": "PLAYAS DE SOTAVENTO A, U.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 8,
+     "p": 5
+    },
+    "codequipo": 60031,
+    "e": 1,
+    "form": "PGPPG",
+    "g": 5,
+    "gc": 74,
+    "gf": 58,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 8,
+     "p": 5
+    },
+    "j": 16,
+    "p": 10,
+    "pos": 8,
+    "pts": 16,
+    "sanction": 0,
+    "team": "TARAJALEJO, U.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 8,
+     "p": 7
+    },
+    "codequipo": 60414,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 141,
+    "gf": 24,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 8,
+     "p": 8
+    },
+    "j": 16,
+    "p": 15,
+    "pos": 9,
+    "pts": 1,
+    "sanction": 0,
+    "team": "TAMASITE, C.D."
+   }
+  ],
+  "comp": "889",
+  "comp_name": "LIGA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60016,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "NEGRO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "GRAN TARAJAL SOC. TAMAS., U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60031,
+    "crest": null,
+    "shirt": "AZUL / BLANCA",
+    "shorts": "AZUL",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TARAJALEJO, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60459,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "",
+    "surface": null,
+    "team": "PLAYAS DE SOTAVENTO B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60091,
+    "crest": "/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "EUROPEAN F.U., CD",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60509,
+    "crest": "/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJA",
+    "surface": null,
+    "team": "BREÑAMEN B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60023,
+    "crest": "/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "JANDIA, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60084,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "",
+    "surface": null,
+    "team": "PLAYAS DE SOTAVENTO A, U.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60414,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "TAMASITE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60118,
+    "crest": "/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJA",
+    "surface": null,
+    "team": "BREÑAMEN A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "122511",
+  "grupo_name": "GRUPO 3",
+  "ok": true
+ },
+ "889:122601": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 10,
+     "j": 10,
+     "p": 0
+    },
+    "codequipo": 60110,
+    "e": 0,
+    "form": "GGGGG",
+    "g": 19,
+    "gc": 25,
+    "gf": 185,
+    "home": {
+     "e": 0,
+     "g": 9,
+     "j": 10,
+     "p": 1
+    },
+    "j": 20,
+    "p": 1,
+    "pos": 1,
+    "pts": 57,
+    "sanction": 0,
+    "team": "35600 A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 7,
+     "j": 10,
+     "p": 2
+    },
+    "codequipo": 60000,
+    "e": 1,
+    "form": "GGGPE",
+    "g": 15,
+    "gc": 48,
+    "gf": 137,
+    "home": {
+     "e": 0,
+     "g": 8,
+     "j": 10,
+     "p": 2
+    },
+    "j": 20,
+    "p": 4,
+    "pos": 2,
+    "pts": 46,
+    "sanction": 0,
+    "team": "HERBANIA, C.D."
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 5,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 60104,
+    "e": 2,
+    "form": "PGGGG",
+    "g": 13,
+    "gc": 67,
+    "gf": 80,
+    "home": {
+     "e": 0,
+     "g": 8,
+     "j": 10,
+     "p": 2
+    },
+    "j": 20,
+    "p": 5,
+    "pos": 3,
+    "pts": 41,
+    "sanction": 0,
+    "team": "BALOMPEDICA ISLA TRANQUILA, C.D. ATLETICO"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 7,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 60111,
+    "e": 2,
+    "form": "EPPGG",
+    "g": 13,
+    "gc": 54,
+    "gf": 85,
+    "home": {
+     "e": 2,
+     "g": 6,
+     "j": 10,
+     "p": 2
+    },
+    "j": 20,
+    "p": 5,
+    "pos": 4,
+    "pts": 41,
+    "sanction": 0,
+    "team": "35600 B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 7,
+     "j": 10,
+     "p": 3
+    },
+    "codequipo": 60057,
+    "e": 1,
+    "form": "PGPGG",
+    "g": 11,
+    "gc": 79,
+    "gf": 92,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 10,
+     "p": 5
+    },
+    "j": 20,
+    "p": 8,
+    "pos": 5,
+    "pts": 34,
+    "sanction": 0,
+    "team": "CHARCO ATLETICO, C.D. EL"
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 5,
+     "j": 10,
+     "p": 4
+    },
+    "codequipo": 60095,
+    "e": 3,
+    "form": "GPGPE",
+    "g": 9,
+    "gc": 82,
+    "gf": 105,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 10,
+     "p": 4
+    },
+    "j": 20,
+    "p": 8,
+    "pos": 6,
+    "pts": 30,
+    "sanction": 0,
+    "team": "HENEQUEN FUE. F.C., C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 3,
+     "j": 10,
+     "p": 6
+    },
+    "codequipo": 60048,
+    "e": 1,
+    "form": "PGPGP",
+    "g": 9,
+    "gc": 76,
+    "gf": 70,
+    "home": {
+     "e": 0,
+     "g": 6,
+     "j": 10,
+     "p": 4
+    },
+    "j": 20,
+    "p": 10,
+    "pos": 7,
+    "pts": 28,
+    "sanction": 0,
+    "team": "TETIR C.F., UNION"
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 2,
+     "j": 10,
+     "p": 6
+    },
+    "codequipo": 60112,
+    "e": 2,
+    "form": "EPPGP",
+    "g": 6,
+    "gc": 91,
+    "gf": 64,
+    "home": {
+     "e": 0,
+     "g": 4,
+     "j": 10,
+     "p": 6
+    },
+    "j": 20,
+    "p": 12,
+    "pos": 8,
+    "pts": 20,
+    "sanction": 0,
+    "team": "35600 C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 1,
+     "j": 10,
+     "p": 8
+    },
+    "codequipo": 60101,
+    "e": 3,
+    "form": "PPGPG",
+    "g": 5,
+    "gc": 117,
+    "gf": 64,
+    "home": {
+     "e": 2,
+     "g": 4,
+     "j": 10,
+     "p": 4
+    },
+    "j": 20,
+    "p": 12,
+    "pos": 9,
+    "pts": 18,
+    "sanction": 0,
+    "team": "TEGUINTE, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 10,
+     "p": 9
+    },
+    "codequipo": 60007,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 2,
+    "gc": 179,
+    "gf": 64,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 10,
+     "p": 9
+    },
+    "j": 20,
+    "p": 18,
+    "pos": 10,
+    "pts": 6,
+    "sanction": 0,
+    "team": "PEÑA DE LA AMISTAD, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 10,
+     "p": 10
+    },
+    "codequipo": 60045,
+    "e": 1,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 151,
+    "gf": 23,
+    "home": {
+     "e": 1,
+     "g": 0,
+     "j": 10,
+     "p": 9
+    },
+    "j": 20,
+    "p": 19,
+    "pos": 11,
+    "pts": 1,
+    "sanction": 0,
+    "team": "LA CUADRA-UNION PUERTO DEL ROSARIO, C.D."
+   }
+  ],
+  "comp": "889",
+  "comp_name": "LIGA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60000,
+    "crest": "/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "HERBANIA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60045,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "LA CUADRA-UNION PUERTO DEL ROSARIO, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60057,
+    "crest": "/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "CHARCO ATLETICO, C.D. EL",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60101,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "TEGUINTE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60110,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60112,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60007,
+    "crest": null,
+    "shirt": "NEGRA/BLANCA RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "PEÑA DE LA AMISTAD, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60048,
+    "crest": "/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg",
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "TETIR C.F., UNION",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60095,
+    "crest": null,
+    "shirt": "NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRA /AMARILLA RAYAS",
+    "surface": null,
+    "team": "HENEQUEN FUE. F.C., C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60104,
+    "crest": null,
+    "shirt": "BLANCA/AZUL RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "BALOMPEDICA ISLA TRANQUILA, C.D. ATLETICO",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60111,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "122601",
+  "grupo_name": "GRUPO 2",
+  "ok": true
+ },
+ "890:128300": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "codequipo": 60076,
+    "e": 0,
+    "form": "GGGGG",
+    "g": 6,
+    "gc": 8,
+    "gf": 50,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "j": 6,
+    "p": 0,
+    "pos": 1,
+    "pts": 18,
+    "sanction": 0,
+    "team": "EURO DE LAJARES, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 3,
+     "p": 1
+    },
+    "codequipo": 60066,
+    "e": 1,
+    "form": "GPGGE",
+    "g": 4,
+    "gc": 20,
+    "gf": 18,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 3,
+     "p": 0
+    },
+    "j": 6,
+    "p": 1,
+    "pos": 2,
+    "pts": 13,
+    "sanction": 0,
+    "team": "CORRALEJO B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 3,
+     "p": 1
+    },
+    "codequipo": 60048,
+    "e": 1,
+    "form": "GGPPE",
+    "g": 3,
+    "gc": 17,
+    "gf": 16,
+    "home": {
+     "e": 1,
+     "g": 1,
+     "j": 3,
+     "p": 1
+    },
+    "j": 6,
+    "p": 2,
+    "pos": 3,
+    "pts": 10,
+    "sanction": 0,
+    "team": "TETIR C.F., UNION"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60415,
+    "e": 0,
+    "form": "PGGGP",
+    "g": 3,
+    "gc": 13,
+    "gf": 35,
+    "home": {
+     "e": 0,
+     "g": 2,
+     "j": 3,
+     "p": 1
+    },
+    "j": 6,
+    "p": 3,
+    "pos": 4,
+    "pts": 9,
+    "sanction": 0,
+    "team": "VILLAVERDE NORTE B, S.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 1,
+     "j": 3,
+     "p": 0
+    },
+    "codequipo": 60027,
+    "e": 2,
+    "form": "EPGPE",
+    "g": 1,
+    "gc": 20,
+    "gf": 9,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 6,
+    "p": 3,
+    "pos": 5,
+    "pts": 5,
+    "sanction": 0,
+    "team": "OLIVA, C.D. LA"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60098,
+    "e": 0,
+    "form": "PPGPP",
+    "g": 1,
+    "gc": 31,
+    "gf": 14,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 6,
+    "p": 5,
+    "pos": 6,
+    "pts": 3,
+    "sanction": 0,
+    "team": "TAMARAGUA, C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60068,
+    "e": 2,
+    "form": "PPPPE",
+    "g": 0,
+    "gc": 43,
+    "gf": 10,
+    "home": {
+     "e": 1,
+     "g": 0,
+     "j": 3,
+     "p": 2
+    },
+    "j": 6,
+    "p": 4,
+    "pos": 7,
+    "pts": 2,
+    "sanction": 0,
+    "team": "CORRALEJO C, C.D. \"C\""
+   }
+  ],
+  "comp": "890",
+  "comp_name": "COPA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60027,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015742_ESCUDO_CD_LA_OLIVA.png",
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "OLIVA, C.D. LA",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60048,
+    "crest": "/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg",
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "TETIR C.F., UNION",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60068,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60098,
+    "crest": null,
+    "shirt": "ROJO Y BLANCO RAYADO",
+    "shorts": "NEGRO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "TAMARAGUA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60415,
+    "crest": null,
+    "shirt": "BLANCA / VERDE RAYAS",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "VILLAVERDE NORTE B, S.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60066,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60076,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+    "shirt": "BLANCA Y AZUL",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "EURO DE LAJARES, C.D.",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128300",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "890:128328": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 4,
+     "j": 4,
+     "p": 0
+    },
+    "codequipo": 60104,
+    "e": 0,
+    "form": "GGGGG",
+    "g": 7,
+    "gc": 11,
+    "gf": 32,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "j": 7,
+    "p": 0,
+    "pos": 1,
+    "pts": 21,
+    "sanction": 0,
+    "team": "BALOMPEDICA ISLA TRANQUILA, C.D. ATLETICO"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "codequipo": 60057,
+    "e": 0,
+    "form": "GGPGG",
+    "g": 6,
+    "gc": 21,
+    "gf": 32,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 4,
+     "p": 1
+    },
+    "j": 7,
+    "p": 1,
+    "pos": 2,
+    "pts": 18,
+    "sanction": 0,
+    "team": "CHARCO ATLETICO, C.D. EL"
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 4,
+     "p": 2
+    },
+    "codequipo": 60112,
+    "e": 0,
+    "form": "PGGGG",
+    "g": 5,
+    "gc": 15,
+    "gf": 26,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "j": 7,
+    "p": 2,
+    "pos": 3,
+    "pts": 15,
+    "sanction": 0,
+    "team": "35600 C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60095,
+    "e": 1,
+    "form": "GPGPG",
+    "g": 3,
+    "gc": 17,
+    "gf": 27,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 4,
+     "p": 1
+    },
+    "j": 7,
+    "p": 3,
+    "pos": 4,
+    "pts": 10,
+    "sanction": 0,
+    "team": "HENEQUEN FUE. F.C., C.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60111,
+    "e": 1,
+    "form": "GPGPP",
+    "g": 3,
+    "gc": 22,
+    "gf": 28,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 4,
+     "p": 1
+    },
+    "j": 7,
+    "p": 3,
+    "pos": 5,
+    "pts": 10,
+    "sanction": 0,
+    "team": "35600 B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 3,
+     "p": 1
+    },
+    "codequipo": 60007,
+    "e": 0,
+    "form": "PGPGP",
+    "g": 2,
+    "gc": 35,
+    "gf": 25,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 4,
+     "p": 4
+    },
+    "j": 7,
+    "p": 5,
+    "pos": 6,
+    "pts": 6,
+    "sanction": 0,
+    "team": "PEÑA DE LA AMISTAD, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 4,
+     "p": 3
+    },
+    "codequipo": 60101,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 1,
+    "gc": 29,
+    "gf": 26,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 7,
+    "p": 6,
+    "pos": 7,
+    "pts": 3,
+    "sanction": 0,
+    "team": "TEGUINTE, C.D."
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 4,
+     "p": 4
+    },
+    "codequipo": 60045,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 51,
+    "gf": 5,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 7,
+    "p": 7,
+    "pos": 8,
+    "pts": 0,
+    "sanction": 0,
+    "team": "LA CUADRA-UNION PUERTO DEL ROSARIO, C.D."
+   }
+  ],
+  "comp": "890",
+  "comp_name": "COPA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60007,
+    "crest": null,
+    "shirt": "NEGRA/BLANCA RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "PEÑA DE LA AMISTAD, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60057,
+    "crest": "/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "CHARCO ATLETICO, C.D. EL",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60101,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "TEGUINTE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60111,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60045,
+    "crest": null,
+    "shirt": "AZUL",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "LA CUADRA-UNION PUERTO DEL ROSARIO, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60095,
+    "crest": null,
+    "shirt": "NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRA /AMARILLA RAYAS",
+    "surface": null,
+    "team": "HENEQUEN FUE. F.C., C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60104,
+    "crest": null,
+    "shirt": "BLANCA/AZUL RAYAS",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "BALOMPEDICA ISLA TRANQUILA, C.D. ATLETICO",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60112,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128328",
+  "grupo_name": "GRUPO 2",
+  "ok": true
+ },
+ "890:128356": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "codequipo": 60031,
+    "e": 0,
+    "form": "GGGGG",
+    "g": 6,
+    "gc": 7,
+    "gf": 33,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "j": 6,
+    "p": 0,
+    "pos": 1,
+    "pts": 18,
+    "sanction": 0,
+    "team": "TARAJALEJO, U.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 1,
+     "j": 3,
+     "p": 1
+    },
+    "codequipo": 60459,
+    "e": 1,
+    "form": "PGGGE",
+    "g": 4,
+    "gc": 12,
+    "gf": 38,
+    "home": {
+     "e": 0,
+     "g": 3,
+     "j": 3,
+     "p": 0
+    },
+    "j": 6,
+    "p": 1,
+    "pos": 2,
+    "pts": 13,
+    "sanction": 0,
+    "team": "PLAYAS DE SOTAVENTO B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60118,
+    "e": 1,
+    "form": "EGGPG",
+    "g": 3,
+    "gc": 15,
+    "gf": 27,
+    "home": {
+     "e": 1,
+     "g": 2,
+     "j": 3,
+     "p": 0
+    },
+    "j": 6,
+    "p": 2,
+    "pos": 3,
+    "pts": 10,
+    "sanction": 0,
+    "team": "BREÑAMEN A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 3,
+     "p": 1
+    },
+    "codequipo": 60509,
+    "e": 2,
+    "form": "PGEPE",
+    "g": 2,
+    "gc": 24,
+    "gf": 25,
+    "home": {
+     "e": 2,
+     "g": 0,
+     "j": 3,
+     "p": 1
+    },
+    "j": 6,
+    "p": 2,
+    "pos": 4,
+    "pts": 8,
+    "sanction": 0,
+    "team": "BREÑAMEN B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 3,
+     "p": 0
+    },
+    "codequipo": 60016,
+    "e": 1,
+    "form": "PEPGP",
+    "g": 2,
+    "gc": 26,
+    "gf": 16,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 6,
+    "p": 3,
+    "pos": 5,
+    "pts": 7,
+    "sanction": 0,
+    "team": "GRAN TARAJAL SOC. TAMAS., U.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 3,
+     "p": 2
+    },
+    "codequipo": 60084,
+    "e": 1,
+    "form": "EPPGP",
+    "g": 1,
+    "gc": 31,
+    "gf": 21,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 3,
+     "p": 2
+    },
+    "j": 6,
+    "p": 4,
+    "pos": 6,
+    "pts": 4,
+    "sanction": 0,
+    "team": "PLAYAS DE SOTAVENTO A, U.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "codequipo": 60414,
+    "e": 0,
+    "form": "PPPPP",
+    "g": 0,
+    "gc": 49,
+    "gf": 4,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 3,
+     "p": 3
+    },
+    "j": 6,
+    "p": 6,
+    "pos": 7,
+    "pts": 0,
+    "sanction": 0,
+    "team": "TAMASITE, C.D."
+   }
+  ],
+  "comp": "890",
+  "comp_name": "COPA ALEVIN F-8 FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60016,
+    "crest": null,
+    "shirt": "VERDE",
+    "shorts": "NEGRO",
+    "socks": "VERDES",
+    "surface": null,
+    "team": "GRAN TARAJAL SOC. TAMAS., U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60084,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "",
+    "surface": null,
+    "team": "PLAYAS DE SOTAVENTO A, U.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60414,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "TAMASITE, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60509,
+    "crest": "/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJA",
+    "surface": null,
+    "team": "BREÑAMEN B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60031,
+    "crest": null,
+    "shirt": "AZUL / BLANCA",
+    "shorts": "AZUL",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TARAJALEJO, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60459,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "",
+    "surface": null,
+    "team": "PLAYAS DE SOTAVENTO B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60118,
+    "crest": "/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "NARANJA",
+    "surface": null,
+    "team": "BREÑAMEN A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128356",
+  "grupo_name": "GRUPO 3",
   "ok": true
  },
  "891:125780": {
@@ -54586,6 +61302,240 @@
   },
   "ok": true
  },
+ "926:128502": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 1,
+     "g": 4,
+     "j": 5,
+     "p": 0
+    },
+    "codequipo": 60110,
+    "e": 2,
+    "form": "GGGGG",
+    "g": 8,
+    "gc": 8,
+    "gf": 61,
+    "home": {
+     "e": 1,
+     "g": 4,
+     "j": 5,
+     "p": 0
+    },
+    "j": 10,
+    "p": 0,
+    "pos": 1,
+    "pts": 26,
+    "sanction": 0,
+    "team": "35600 A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 3,
+     "j": 5,
+     "p": 2
+    },
+    "codequipo": 60034,
+    "e": 0,
+    "form": "GPGGG",
+    "g": 7,
+    "gc": 18,
+    "gf": 28,
+    "home": {
+     "e": 0,
+     "g": 4,
+     "j": 5,
+     "p": 1
+    },
+    "j": 10,
+    "p": 3,
+    "pos": 2,
+    "pts": 21,
+    "sanction": 0,
+    "team": "VILLAVERDE NORTE A, S.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 5,
+     "p": 2
+    },
+    "codequipo": 60023,
+    "e": 2,
+    "form": "PGPGE",
+    "g": 5,
+    "gc": 23,
+    "gf": 15,
+    "home": {
+     "e": 1,
+     "g": 3,
+     "j": 5,
+     "p": 1
+    },
+    "j": 10,
+    "p": 3,
+    "pos": 3,
+    "pts": 17,
+    "sanction": 0,
+    "team": "JANDIA, U.D."
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 2,
+     "j": 5,
+     "p": 2
+    },
+    "codequipo": 60091,
+    "e": 4,
+    "form": "PEGPE",
+    "g": 3,
+    "gc": 24,
+    "gf": 18,
+    "home": {
+     "e": 3,
+     "g": 1,
+     "j": 5,
+     "p": 1
+    },
+    "j": 10,
+    "p": 3,
+    "pos": 4,
+    "pts": 13,
+    "sanction": 0,
+    "team": "EUROPEAN F.U., CD"
+   },
+   {
+    "away": {
+     "e": 2,
+     "g": 0,
+     "j": 5,
+     "p": 3
+    },
+    "codequipo": 60067,
+    "e": 2,
+    "form": "EPPPP",
+    "g": 1,
+    "gc": 35,
+    "gf": 13,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 5,
+     "p": 4
+    },
+    "j": 10,
+    "p": 7,
+    "pos": 5,
+    "pts": 5,
+    "sanction": 0,
+    "team": "CORRALEJO A, C.D. \"A\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 5,
+     "p": 4
+    },
+    "codequipo": 60000,
+    "e": 2,
+    "form": "EEPPP",
+    "g": 0,
+    "gc": 34,
+    "gf": 7,
+    "home": {
+     "e": 1,
+     "g": 0,
+     "j": 5,
+     "p": 4
+    },
+    "j": 10,
+    "p": 8,
+    "pos": 6,
+    "pts": 2,
+    "sanction": 0,
+    "team": "HERBANIA, C.D."
+   }
+  ],
+  "comp": "926",
+  "comp_name": "SUPERLIGA ALEVIN FUERTEVENTURA",
+  "directorio": [
+   {
+    "codequipo": 60000,
+    "crest": "/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+    "shirt": "BLANCA",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "HERBANIA, C.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60034,
+    "crest": null,
+    "shirt": "BLANCA / VERDE RAYAS",
+    "shorts": "BLANCO",
+    "socks": "",
+    "surface": null,
+    "team": "VILLAVERDE NORTE A, S.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60091,
+    "crest": "/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+    "shirt": "AZUL",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "EUROPEAN F.U., CD",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60023,
+    "crest": "/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "JANDIA, U.D.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60067,
+    "crest": null,
+    "shirt": "NARANJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "CORRALEJO A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60110,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+    "shirt": "VIOLETA",
+    "shorts": "VIOLETA",
+    "socks": "AMARILLO",
+    "surface": null,
+    "team": "35600 A, C.D. \"A\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128502",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
  "938:128783": {
   "clasificacion": [
    {
@@ -55232,6 +62182,39 @@
   ],
   "fetched": "2026-12-22",
   "grupo": "129006",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "954:128840": {
+  "clasificacion": [],
+  "comp": "954",
+  "comp_name": "FINAL LIGA PRIMERA ALEVIN LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 463,
+    "crest": "/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LANZAROTE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 30318,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+    "shirt": "AZUL / NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "INTERNACIONAL PH A \"A\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128840",
   "grupo_name": "GRUPO 1",
   "ok": true
  },
@@ -57845,6 +64828,488 @@
   "grupo_name": "GRUPO 2",
   "ok": true
  },
+ "968:128623": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 2,
+     "p": 0
+    },
+    "codequipo": 42490,
+    "e": 1,
+    "form": "GGGE",
+    "g": 3,
+    "gc": 10,
+    "gf": 17,
+    "home": {
+     "e": 1,
+     "g": 1,
+     "j": 2,
+     "p": 0
+    },
+    "j": 4,
+    "p": 0,
+    "pos": 1,
+    "pts": 10,
+    "sanction": 0,
+    "team": "TAHICHE C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 1,
+     "j": 2,
+     "p": 0
+    },
+    "codequipo": 36023,
+    "e": 1,
+    "form": "PGGE",
+    "g": 2,
+    "gc": 7,
+    "gf": 10,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "j": 4,
+    "p": 1,
+    "pos": 2,
+    "pts": 7,
+    "sanction": 0,
+    "team": "MACIOT SPORT B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "codequipo": 29596,
+    "e": 2,
+    "form": "GEPE",
+    "g": 1,
+    "gc": 16,
+    "gf": 13,
+    "home": {
+     "e": 2,
+     "g": 0,
+     "j": 2,
+     "p": 0
+    },
+    "j": 4,
+    "p": 1,
+    "pos": 3,
+    "pts": 5,
+    "sanction": 0,
+    "team": "SAN BARTOLOME C, C.F. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 2,
+     "p": 1
+    },
+    "codequipo": 52072,
+    "e": 1,
+    "form": "PEGP",
+    "g": 1,
+    "gc": 16,
+    "gf": 15,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "j": 4,
+    "p": 2,
+    "pos": 4,
+    "pts": 4,
+    "sanction": 0,
+    "team": "LOMO C, C.D. \"C\""
+   },
+   {
+    "away": {
+     "e": 1,
+     "g": 0,
+     "j": 2,
+     "p": 1
+    },
+    "codequipo": 59938,
+    "e": 1,
+    "form": "PPPE",
+    "g": 0,
+    "gc": 21,
+    "gf": 15,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 2,
+     "p": 2
+    },
+    "j": 4,
+    "p": 3,
+    "pos": 5,
+    "pts": 1,
+    "sanction": 0,
+    "team": "PUERTO DEL CARMEN, F.C."
+   }
+  ],
+  "comp": "968",
+  "comp_name": "COPA DELEGACION ALEVIN LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 42490,
+    "crest": "/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+    "shirt": "AZUL/BLANCA RAYAS",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TAHICHE C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 59938,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+    "shirt": "ROJA",
+    "shorts": "ROJO",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "PUERTO DEL CARMEN, F.C.",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 52072,
+    "crest": "/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+    "shirt": "AMARILLA",
+    "shorts": "AZUL",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "LOMO C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29596,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+    "shirt": "ROJA Y BLANCA",
+    "shorts": "AZUL",
+    "socks": "",
+    "surface": null,
+    "team": "SAN BARTOLOME C, C.F. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 36023,
+    "crest": null,
+    "shirt": "BLANCA / NEGRA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "MACIOT SPORT B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128623",
+  "grupo_name": "GRUPO 3",
+  "ok": true
+ },
+ "968:128638": {
+  "clasificacion": [
+   {
+    "away": {
+     "e": 0,
+     "g": 2,
+     "j": 2,
+     "p": 0
+    },
+    "codequipo": 463,
+    "e": 0,
+    "form": "GGGG",
+    "g": 4,
+    "gc": 5,
+    "gf": 34,
+    "home": {
+     "e": 0,
+     "g": 2,
+     "j": 2,
+     "p": 0
+    },
+    "j": 4,
+    "p": 0,
+    "pos": 1,
+    "pts": 12,
+    "sanction": 0,
+    "team": "LANZAROTE B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "codequipo": 26275,
+    "e": 0,
+    "form": "GGGP",
+    "g": 3,
+    "gc": 13,
+    "gf": 23,
+    "home": {
+     "e": 0,
+     "g": 2,
+     "j": 2,
+     "p": 0
+    },
+    "j": 4,
+    "p": 1,
+    "pos": 2,
+    "pts": 9,
+    "sanction": 0,
+    "team": "TEGUISE B, C.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "codequipo": 29738,
+    "e": 0,
+    "form": "PPGG",
+    "g": 2,
+    "gc": 11,
+    "gf": 9,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "j": 4,
+    "p": 2,
+    "pos": 3,
+    "pts": 6,
+    "sanction": 0,
+    "team": "INTERNACIONAL PH B \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 2,
+     "p": 2
+    },
+    "codequipo": 60281,
+    "e": 0,
+    "form": "PGPP",
+    "g": 1,
+    "gc": 20,
+    "gf": 7,
+    "home": {
+     "e": 0,
+     "g": 1,
+     "j": 2,
+     "p": 1
+    },
+    "j": 4,
+    "p": 3,
+    "pos": 4,
+    "pts": 3,
+    "sanction": 0,
+    "team": "PALMEIROS DE COSTA T. B, U.D. \"B\""
+   },
+   {
+    "away": {
+     "e": 0,
+     "g": 0,
+     "j": 2,
+     "p": 2
+    },
+    "codequipo": 23010,
+    "e": 0,
+    "form": "PPPP",
+    "g": 0,
+    "gc": 28,
+    "gf": 4,
+    "home": {
+     "e": 0,
+     "g": 0,
+     "j": 2,
+     "p": 2
+    },
+    "j": 4,
+    "p": 4,
+    "pos": 5,
+    "pts": 0,
+    "sanction": 0,
+    "team": "TAHICHE B, C.D. \"B\""
+   }
+  ],
+  "comp": "968",
+  "comp_name": "COPA DELEGACION ALEVIN LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 26275,
+    "crest": "/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+    "shirt": "VERDE / BLANCA",
+    "shorts": "BLANCO",
+    "socks": "BLANCAS",
+    "surface": null,
+    "team": "TEGUISE B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 23010,
+    "crest": "/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+    "shirt": "AZUL/BLANCA RAYAS",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TAHICHE B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 60281,
+    "crest": "/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+    "shirt": "AMARILLA Y NEGRA",
+    "shorts": "NEGRO Y AMARILLO",
+    "socks": "AMARILLAS",
+    "surface": null,
+    "team": "PALMEIROS DE COSTA T. B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 463,
+    "crest": "/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LANZAROTE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 29738,
+    "crest": "/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+    "shirt": "AZUL / NEGRO",
+    "shorts": "NEGRO",
+    "socks": "NEGRAS",
+    "surface": null,
+    "team": "INTERNACIONAL PH B \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "128638",
+  "grupo_name": "GRUPO 4",
+  "ok": true
+ },
+ "969:129001": {
+  "clasificacion": [],
+  "comp": "969",
+  "comp_name": "SEMIFINAL COPA DELEGACION ALEVIN LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 501,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "ORIENTACION MARITIMA B, C.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 463,
+    "crest": "/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LANZAROTE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 26276,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "ORIENTACION MARITIMA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 42490,
+    "crest": "/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+    "shirt": "AZUL/BLANCA RAYAS",
+    "shorts": "AZUL",
+    "socks": "AZULES",
+    "surface": null,
+    "team": "TAHICHE C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "129001",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
+ "970:129007": {
+  "clasificacion": [],
+  "comp": "970",
+  "comp_name": "FINAL COPA DELEGACION ALEVIN LANZAROTE",
+  "directorio": [
+   {
+    "codequipo": 26276,
+    "crest": null,
+    "shirt": "ROJA",
+    "shorts": "NEGRO",
+    "socks": "",
+    "surface": null,
+    "team": "ORIENTACION MARITIMA C, C.D. \"C\"",
+    "venue": null,
+    "venue_code": null
+   },
+   {
+    "codequipo": 463,
+    "crest": "/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+    "shirt": "ROJA",
+    "shorts": "AZUL",
+    "socks": "ROJAS",
+    "surface": null,
+    "team": "LANZAROTE B, U.D. \"B\"",
+    "venue": null,
+    "venue_code": null
+   }
+  ],
+  "fetched": "2026-12-22",
+  "grupo": "129007",
+  "grupo_name": "GRUPO 1",
+  "ok": true
+ },
  "971:128653": {
   "clasificacion": [
    {
@@ -59298,9 +66763,21 @@
     "GRUPO 1"
    ]
   ],
+  "802": [
+   [
+    "128966",
+    "GRUPO 1"
+   ]
+  ],
   "803": [
    [
     "128985",
+    "GRUPO 1"
+   ]
+  ],
+  "817": [
+   [
+    "128909",
     "GRUPO 1"
    ]
   ],
@@ -59498,6 +66975,74 @@
     "GRUPO 1"
    ]
   ],
+  "887": [
+   [
+    "123821",
+    "GRUPO 6"
+   ],
+   [
+    "124003",
+    "GRUPO 5"
+   ],
+   [
+    "124185",
+    "GRUPO 4"
+   ],
+   [
+    "124425",
+    "GRUPO 1"
+   ],
+   [
+    "124665",
+    "GRUPO 2"
+   ],
+   [
+    "124905",
+    "GRUPO 7"
+   ],
+   [
+    "125087",
+    "GRUPO 3"
+   ]
+  ],
+  "888": [
+   [
+    "122865",
+    "GRUPO 1"
+   ],
+   [
+    "122955",
+    "GRUPO 2"
+   ]
+  ],
+  "889": [
+   [
+    "122421",
+    "GRUPO 1"
+   ],
+   [
+    "122511",
+    "GRUPO 3"
+   ],
+   [
+    "122601",
+    "GRUPO 2"
+   ]
+  ],
+  "890": [
+   [
+    "128300",
+    "GRUPO 1"
+   ],
+   [
+    "128328",
+    "GRUPO 2"
+   ],
+   [
+    "128356",
+    "GRUPO 3"
+   ]
+  ],
   "891": [
    [
     "125780",
@@ -59584,6 +67129,12 @@
     "GRUPO 1"
    ]
   ],
+  "926": [
+   [
+    "128502",
+    "GRUPO 1"
+   ]
+  ],
   "938": [
    [
     "128783",
@@ -59597,6 +67148,12 @@
   "939": [
    [
     "129006",
+    "GRUPO 1"
+   ]
+  ],
+  "954": [
+   [
+    "128840",
     "GRUPO 1"
    ]
   ],
@@ -59682,6 +67239,18 @@
    [
     "128638",
     "GRUPO 4"
+   ]
+  ],
+  "969": [
+   [
+    "129001",
+    "GRUPO 1"
+   ]
+  ],
+  "970": [
+   [
+    "129007",
+    "GRUPO 1"
    ]
   ],
   "971": [
