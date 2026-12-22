@@ -43,36 +43,6 @@
    "esperas_sirvio": [
     true
    ],
-   "fin": "2026-12-16T09:29:55+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-16T08:49:37+00:00",
-   "lote": "infantil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 3492,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "17"
-   ],
-   "trabajo": "actas"
-  },
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
    "fin": "2026-12-16T12:17:17+00:00",
    "frenos": 2,
    "frenos_tras": [
@@ -2882,6 +2852,36 @@
     0
    ],
    "inicio": "2026-12-22T13:20:09+00:00",
+   "lote": null,
+   "muertas": 0,
+   "nube": "aws",
+   "paginas": 2697,
+   "parada": "runner",
+   "pedidas": 2,
+   "relanzada": true,
+   "runner_rechazado": true,
+   "servidas": 0,
+   "temporadas": [
+    "20",
+    "19",
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "escudos"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 0,
+   "esperas_s": [],
+   "esperas_sirvio": [],
+   "fin": "2026-12-22T13:23:56+00:00",
+   "frenos": 1,
+   "frenos_tras": [
+    0
+   ],
+   "inicio": "2026-12-22T13:23:45+00:00",
    "lote": null,
    "muertas": 0,
    "nube": "aws",
