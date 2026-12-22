@@ -66,7 +66,7 @@
       }
     },
     "comun.db": {
-      "bytes": 33157120,
+      "bytes": 33210368,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
@@ -93,8 +93,8 @@
         "scorers": 102551,
         "seasons": 15,
         "standings": 11483,
-        "standings_detail": 5743,
-        "team_seasons": 2378,
+        "standings_detail": 6796,
+        "team_seasons": 2467,
         "teams": 605,
         "tournament_matches": 464,
         "tournament_standings": 92,
