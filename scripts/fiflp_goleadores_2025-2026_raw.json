@@ -2,6 +2,7 @@
  "54422824:54557608": {
   "comp": "54422824",
   "comp_name": "FASE DE ASCENSO A PRIMERA JUVENIL GRAN CANARIA",
+  "crests": {},
   "fetched": "2026-12-02",
   "grupo": "54557608",
   "grupo_name": "PREVIA ELIMINATORIA ASCENSO",
@@ -34,6 +35,24 @@
  "54422824:54960182": {
   "comp": "54422824",
   "comp_name": "FASE DE ASCENSO A PRIMERA JUVENIL GRAN CANARIA",
+  "crests": {
+   "(Clasificado) ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "(Clasificado) CASA PASTORES, C.D. C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "(Clasificado) DORAMAS, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "(Clasificado) SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "CASA PASTORES, C.D. C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "DORAMAS, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "INGENIO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN ANTONIO, U.D. \"A\" (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "VALDECASAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128500_ESCUDO_VADECASAS_PNG.png",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54960182",
   "grupo_name": "ELIMINATORIAS",
@@ -493,6 +512,12 @@
  "54422838:54964958": {
   "comp": "54422838",
   "comp_name": "FASE DE ASCENSO A CADETE AUTONÓMICO",
+  "crests": {
+   "(Clasificado) CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CHARCO ATLETICO, C.D. EL \"A\" (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54964958",
   "grupo_name": "ELIMINATORIAS",
@@ -567,6 +592,18 @@
  "54422839:54959624": {
   "comp": "54422839",
   "comp_name": "FASE DE ASCENSO A JUVENIL PREFERENTE GRAN CANARIA",
+  "crests": {
+   "(Clasificado) BARRIO DEL ATLANTICO, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "(Clasificado) CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "(Clasificado) SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "BARRIO DEL ATLANTICO, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CASA PASTORES, C.F. (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "SANTOS, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124778_logo_santos.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54959624",
   "grupo_name": "ELIMINATORIAS",
@@ -746,6 +783,13 @@
  "54422844:54959640": {
   "comp": "54422844",
   "comp_name": "-   FASE DE ASCENSO A JUVENIL INTERINSULAR",
+  "crests": {
+   "(Clasificado) ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "(Clasificado) LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "TAMARACEITE, U.D. (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54959640",
   "grupo_name": "ELIMINATORIAS",
@@ -890,6 +934,18 @@
  "54422863:54482050": {
   "comp": "54422863",
   "comp_name": "LIGA JUVENIL INTERINSULAR",
+  "crests": {
+   "35600, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "ARUCAS C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "COSTA AYALA , UNION JUVENIL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "HERBANIA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "JUVENTUD MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMAS, U.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54482050",
   "grupo_name": "GRUPO 1",
@@ -2957,6 +3013,18 @@
  "54422864:54519036": {
   "comp": "54422864",
   "comp_name": "LIGA JUVENIL PREFERENTE DE GRAN CANARIA",
+  "crests": {
+   "ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "BARRIAL, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "DANIEL CARNEVALI , C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "DORAMAS, CD \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "LA UNION DE VECINDARIO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "PALMAS, U.D.LAS \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "TAMARACEITE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "UNION VIERA, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54519036",
   "grupo_name": "GRUPO 1",
@@ -4830,6 +4898,21 @@
  "54422865:54494107": {
   "comp": "54422865",
   "comp_name": "LIGA JUVENIL PREFERENTE DE LANZAROTE",
+  "crests": {
+   "ARRECIFE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "INTERNACIONAL PH": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA TEGUISE, C.D. U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "PUERTO DEL CARMEN, F.C": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "VALTERRA U.D., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000996_Screenshot_20250718_093344_Word.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54494107",
   "grupo_name": "GRUPO: 1",
@@ -6751,6 +6834,20 @@
  "54422866:54517912": {
   "comp": "54422866",
   "comp_name": "LIGA JUVENIL PREFERENTE DE FUERTEVENTURA",
+  "crests": {
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "CORRALEJO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "EURO DE LAJARES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "HERBANIA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "HUBARA,C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010533_Hubara_Logo_JPG.jpeg",
+   "JANDIA, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "OLIVA, C.D. LA \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015742_ESCUDO_CD_LA_OLIVA.png",
+   "PEÑA DE LA AMISTAD, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "PLAYAS DE SOTAVENTO,U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TEGUINTE, C.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54517912",
   "grupo_name": "Grupo 1",
@@ -8087,6 +8184,20 @@
  "54422867:54422868": {
   "comp": "54422867",
   "comp_name": "LIGA PRIMERA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "ACODETTI C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ATLETICO FOMENTO, CLUB": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "BARRIAL ATLETICO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BARRIO DEL ATLANTICO, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "GOLETA , C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN LAZARO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "SIETE PALMAS, A.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54422868",
   "grupo_name": "GRUPO 1",
@@ -10037,6 +10148,16 @@
  "54422867:54422869": {
   "comp": "54422867",
   "comp_name": "LIGA PRIMERA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "BALOS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL,C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "SANTOS, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124778_logo_santos.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54422869",
   "grupo_name": "GRUPO 2",
@@ -11889,6 +12010,19 @@
  "54422870:54574133": {
   "comp": "54422870",
   "comp_name": "LIGA SEGUNDA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATALAYA, U.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "ATLETICO G.C., C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "COSTA AYALA , UNION JUVENIL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "EL MADRUGON-ROQUE AMAGRO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "FIRGAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+   "GOLETA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "NATURALEZA VERDE-VALLESECO DE G.C., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg",
+   "SAN ISIDRO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000019452_Escudo_borja.jpg",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54574133",
   "grupo_name": "GRUPO 1",
@@ -13574,6 +13708,18 @@
  "54422870:54574152": {
   "comp": "54422870",
   "comp_name": "LIGA SEGUNDA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "ALMEGRANCA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047205_ESCUDO_ALMEGRANCA.jpeg",
+   "AREGRANCA REHOYAS,C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "BARRIO DEL ATLANTICO, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, REAL SPORTING \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "TALLERES CANARY, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000046680_Escudo_TALLERES_CANARY.png",
+   "UNION VIERA, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54574152",
   "grupo_name": "GRUPO 2",
@@ -15510,6 +15656,14 @@
  "54422870:54574153": {
   "comp": "54422870",
   "comp_name": "LIGA SEGUNDA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "CALERO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "SAN ANTONIO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN LAZARO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "VALDECASAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128500_ESCUDO_VADECASAS_PNG.png",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54574153",
   "grupo_name": "GRUPO 3",
@@ -17231,6 +17385,16 @@
  "54422870:54574154": {
   "comp": "54422870",
   "comp_name": "LIGA SEGUNDA JUVENIL DE GRAN CANARIA",
+  "crests": {
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "CASA PASTORES, C.D. C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "INGENIO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "JOVERO-LAS ROSAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128802_ESCUDO_DEL_CLUB.jpg",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "VALLINAMAR, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54574154",
   "grupo_name": "GRUPO 4",
@@ -18833,6 +18997,19 @@
  "54422871:54500018": {
   "comp": "54422871",
   "comp_name": "LIGA CADETE INTERINSULAR",
+  "crests": {
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ARUCAS C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "EURO DE LAJARES, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LONGUERAS, C.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "SANTOS, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124778_logo_santos.jpg",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54500018",
   "grupo_name": "GRUPO 1",
@@ -20447,6 +20624,22 @@
  "54422872:54564985": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATALAYA , U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "FIRGAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+   "GUAYARMINA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "NATURALEZA VERDE-VALLESECO DE G.C., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg",
+   "SAN ISIDRO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000019452_Escudo_borja.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "TEROR BALOMPIE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54564985",
   "grupo_name": "GRUPO 1",
@@ -21679,6 +21872,19 @@
  "54422872:54564991": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ARUCAS C.F.-98, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATALAYA, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL ATLETICO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "COSTA AYALA, UNION JUVENIL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "GOLETA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg",
+   "SAN NICOLAS ATLETICO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "SANTIDAD BANOT, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "TAMARACEITE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54564991",
   "grupo_name": "GRUPO 2",
@@ -22765,6 +22971,16 @@
  "54422872:54564999": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ALMEGRANCA U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047205_ESCUDO_ALMEGRANCA.jpeg",
+   "ATLÉTICO ISLETA \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN LAZARO, C.D. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIMUSETTI CLUB DE FUTBOL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54564999",
   "grupo_name": "GRUPO 3",
@@ -24103,6 +24319,16 @@
  "54422872:54565008": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "BARRIO DEL ATLANTICO, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "DANIEL CARNEVALI, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "SAN ANTONIO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN LAZARO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIETE PALMAS, C.D. A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54565008",
   "grupo_name": "GRUPO 4",
@@ -25586,6 +25812,16 @@
  "54422872:54565025": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "CALERO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "SAN ANTONIO, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, C.D. REAL SPORTING \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54565025",
   "grupo_name": "GRUPO 5",
@@ -26589,6 +26825,13 @@
  "54422872:54565026": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "BALOS, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL, C.D.F. UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "INGENIO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54565026",
   "grupo_name": "GRUPO 6",
@@ -27933,6 +28176,16 @@
  "54422872:54565046": {
   "comp": "54422872",
   "comp_name": "LIGA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ARGUINEGUIN, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "INGENIO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "JOVERO-LAS ROSAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128802_ESCUDO_DEL_CLUB.jpg",
+   "SANTOS, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124778_logo_santos.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54565046",
   "grupo_name": "GRUPO 7",
@@ -29535,6 +29788,16 @@
  "54422873:54545034": {
   "comp": "54422873",
   "comp_name": "LIGA CADETE PREFERENTE DE LANZAROTE",
+  "crests": {
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "INTERNACIONAL PH": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA T., U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54545034",
   "grupo_name": "GRUPO 1",
@@ -30510,6 +30773,19 @@
  "54422874:54517814": {
   "comp": "54422874",
   "comp_name": "LIGA CADETE INSULAR DE FUERTEVENTURA",
+  "crests": {
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "35600, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO, C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CORRALEJO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "EURO DE LAJARES, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "FUERTEKLUB, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "PEÑA DE LA AMISTAD, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54517814",
   "grupo_name": "GRUPO 1",
@@ -31902,6 +32178,17 @@
  "54422875:54605351": {
   "comp": "54422875",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA",
+  "crests": {
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ARUCAS C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "SANTIDAD BANOT, C.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "SIMUSETTI C. F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54605351",
   "grupo_name": "GRUPO 1",
@@ -33445,6 +33732,18 @@
  "54422875:54605353": {
   "comp": "54422875",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "CARRIZAL,C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "FUNDACION CANARIA U.D. LAS PALMAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015560_ESCUDO_UDLP.png",
+   "INGENIO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "LONGUERAS, C.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54605353",
   "grupo_name": "GRUPO 2",
@@ -34939,6 +35238,14 @@
  "54422876:54557748": {
   "comp": "54422876",
   "comp_name": "LIGA INFANTIL LANZAROTE FASE 1",
+  "crests": {
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PUERTO DEL CARMEN, F.C": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54557748",
   "grupo_name": "GRUPO 1",
@@ -35413,6 +35720,14 @@
  "54422876:54558311": {
   "comp": "54422876",
   "comp_name": "LIGA INFANTIL LANZAROTE FASE 1",
+  "crests": {
+   "ARRECIFE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "INTERNACIONAL PH \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TEGUISE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54558311",
   "grupo_name": "GRUPO 2",
@@ -35887,6 +36202,14 @@
  "54422876:54563621": {
   "comp": "54422876",
   "comp_name": "LIGA INFANTIL LANZAROTE FASE 1",
+  "crests": {
+   "INTERNACIONAL PH \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "PALMEIROS DE COSTA T., U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png",
+   "VALTERRA U.D., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000996_Screenshot_20250718_093344_Word.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54563621",
   "grupo_name": "GRUPO 3",
@@ -36430,6 +36753,14 @@
  "54422876:54563910": {
   "comp": "54422876",
   "comp_name": "LIGA INFANTIL LANZAROTE FASE 1",
+  "crests": {
+   "INTERNACIONAL PH \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA TEGUISE, C.D. U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54563910",
   "grupo_name": "GRUPO 4",
@@ -37078,6 +37409,20 @@
  "54422877:54620664": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ATALAYA, U.D \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "COSTA AYALA, UNION JUVENIL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "FIRGAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+   "GUAYARMINA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "HM-ROQUE AMAGRO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "TEROR BALOMPIE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54620664",
   "grupo_name": "GRUPO 1",
@@ -38553,6 +38898,18 @@
  "54422877:54651129": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "AREGRANCA REHOYAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "ATLETICO ISLETA \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "BARRIO DEL ATLANTICO, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN LAZARO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIETE PALMAS, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "TAMARACEITE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651129",
   "grupo_name": "GRUPO 2",
@@ -40245,6 +40602,14 @@
  "54422877:54651153": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "CALERO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "VALLINAMAR, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651153",
   "grupo_name": "GRUPO 3",
@@ -41839,6 +42204,13 @@
  "54422877:54651225": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ARENA FUTBOLTEC, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000191739_WhatsApp_Image_2026_10_02_at_16.04.46.jpeg",
+   "BALOS, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "JOVERO-LAS ROSAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128802_ESCUDO_DEL_CLUB.jpg",
+   "VALDECASAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128500_ESCUDO_VADECASAS_PNG.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651225",
   "grupo_name": "GRUPO 4",
@@ -43023,6 +43395,17 @@
  "54422877:54651237": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ARUCAS C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "DANIEL CARNEVALI, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "GOLETA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "GUAYARMINA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "SAN ANTONIO, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "TAMARACEITE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "TEROR BALOMPIE, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg",
+   "VILLA DE SANTA BRIGIDA ATLETICO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651237",
   "grupo_name": "GRUPO 5",
@@ -44764,6 +45147,18 @@
  "54422877:54651252": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "ATLETICO ISLETA \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "SAN ANTONIO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN LAZARO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "UNION VIERA, CF. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651252",
   "grupo_name": "GRUPO 6",
@@ -46394,6 +46789,16 @@
  "54422877:54651267": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "ATLETICO G.C, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "CALERO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "CARRIZAL, C.F. UNION \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027342_F1C1BE91_ADC5_4EB8_BE6B_7C1A42B7087A.jpeg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "LA UNION DE VECINDARIO \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "SAN JOSE, REAL SPORTING \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SIETE PALMAS, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651267",
   "grupo_name": "GRUPO 7",
@@ -47829,6 +48234,15 @@
  "54422877:54651277": {
   "comp": "54422877",
   "comp_name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA",
+  "crests": {
+   "BALOS, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL, C.F. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "INGENIO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54651277",
   "grupo_name": "GRUPO 8",
@@ -49339,6 +49753,15 @@
  "54422878:54871758": {
   "comp": "54422878",
   "comp_name": "LIGA INFANTIL DE LANZAROTE FASE 2",
+  "crests": {
+   "ARRECIFE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "INTERNACIONAL PH \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "VALTERRA U.D., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000996_Screenshot_20250718_093344_Word.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54871758",
   "grupo_name": "GRUPO 1",
@@ -50300,6 +50723,16 @@
  "54422878:54872644": {
   "comp": "54422878",
   "comp_name": "LIGA INFANTIL DE LANZAROTE FASE 2",
+  "crests": {
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "INTERNACIONAL PH \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA T., U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54872644",
   "grupo_name": "GRUPO 2",
@@ -51121,6 +51554,16 @@
  "54422878:54872916": {
   "comp": "54422878",
   "comp_name": "LIGA INFANTIL DE LANZAROTE FASE 2",
+  "crests": {
+   "INTERNACIONAL PH \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "PALMEIROS DE COSTA TEGUISE, C.D. U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "PUERTO DEL CARMEN, F.C": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "SAN BARTOLOME, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54872916",
   "grupo_name": "GRUPO 3",
@@ -52089,6 +52532,14 @@
  "54422879:54571107": {
   "comp": "54422879",
   "comp_name": "LIGA INFANTIL DE FUERTEVENTURA 1ª FASE",
+  "crests": {
+   "BREÑAMEN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "BREÑAMEN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "EUROPEAN F.U., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571107",
   "grupo_name": "GRUPO 1",
@@ -52660,6 +53111,15 @@
  "54422879:54571117": {
   "comp": "54422879",
   "comp_name": "LIGA INFANTIL DE FUERTEVENTURA 1ª FASE",
+  "crests": {
+   "35600, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "CORRALEJO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "CORRALEJO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "COTILLO, C.D. EL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000087575_ESCUDO_1.png",
+   "EURO DE LAJARES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "PEÑA DE LA AMISTAD, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571117",
   "grupo_name": "GRUPO 2",
@@ -53134,6 +53594,16 @@
  "54422879:54571247": {
   "comp": "54422879",
   "comp_name": "LIGA INFANTIL DE FUERTEVENTURA 1ª FASE",
+  "crests": {
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "35600, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "CHARCO ATLETICO , C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "FUERTEKLUB, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "HERBANIA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "PEÑA DE LA AMISTAD, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TEGUINTE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571247",
   "grupo_name": "GRUPO 3",
@@ -53628,6 +54098,15 @@
  "54422880:54587875": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "TITE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54587875",
   "grupo_name": "GRUPO 2",
@@ -54067,6 +54546,13 @@
  "54422880:54588346": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "INTERNACIONAL PH \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "SAN BARTOLOME, C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TEGUISE, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "TITE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54588346",
   "grupo_name": "GRUPO 3",
@@ -54402,6 +54888,14 @@
  "54422880:54593908": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "INTERNACIONAL PH \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA T., U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "PUERTO DEL CARMEN, F.C \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54593908",
   "grupo_name": "GRUPO 4",
@@ -54911,6 +55405,13 @@
  "54422880:54594060": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "ARRECIFE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "INTERNACIONAL PH \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "PUERTO DEL CARMEN, F.C \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TEGUISE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54594060",
   "grupo_name": "GRUPO 5",
@@ -55462,6 +55963,14 @@
  "54422880:54594779": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "ARRECIFE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "INTERNACIONAL PH \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "ORIENTACION MARITIMA, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA T., U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "SAN BARTOLOME C.F. \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54594779",
   "grupo_name": "GRUPO 6",
@@ -56075,6 +56584,14 @@
  "54422880:54641539": {
   "comp": "54422880",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 1",
+  "crests": {
+   "INTERNACIONAL PH \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PUERTO DEL CARMEN, F.C. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54641539",
   "grupo_name": "GRUPO 1",
@@ -56577,6 +57094,14 @@
  "54422881:54685899": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATALAYA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "GALDARCLUBS JACOBEO 21-22, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016027_Escudo_GaldarCF_Color_1.png",
+   "GUAYARMINA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685899",
   "grupo_name": "GRUPO 1",
@@ -56968,6 +57493,14 @@
  "54422881:54685901": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATALAYA, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "GUAYARMINA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "ROQUE AMAGRO DE GALDAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "SAN NICOLAS ATLETICO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685901",
   "grupo_name": "GRUPO 2",
@@ -57380,6 +57913,14 @@
  "54422881:54685913": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "BARRIAL ATLETICO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "FIRGAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "SANTIDAD BANOT, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "TEROR BALOMPIE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg",
+   "VALLESECO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685913",
   "grupo_name": "GRUPO 3",
@@ -57792,6 +58333,10 @@
  "54422881:54685916": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARUCAS C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "SANTIDAD BANOT, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685916",
   "grupo_name": "GRUPO 4",
@@ -58198,6 +58743,13 @@
  "54422881:54685931": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARUCAS C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "CARDONES, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "COSTA AYALA, UNION JUVENIL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "TAMARACEITE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685931",
   "grupo_name": "GRUPO 5",
@@ -58589,6 +59141,13 @@
  "54422881:54685973": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "BARRIAL, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BECERRIL VALKYRIAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "MOYA, C.D. U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "ROQUE AMAGRO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "SANTIDAD BANOT, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG"
+  },
   "fetched": "2026-11-25",
   "grupo": "54685973",
   "grupo_name": "GRUPO 6",
@@ -58918,6 +59477,14 @@
  "54422881:54686013": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO ISLETA \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "FUNDACION CANARIA U.D. LAS PALMAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015560_ESCUDO_UDLP.png",
+   "HEIDELBERG, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686013",
   "grupo_name": "GRUPO 7",
@@ -59337,6 +59904,11 @@
  "54422881:54686019": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "VILLA DE SANTA BRIGIDA, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686019",
   "grupo_name": "GRUPO 8",
@@ -59784,6 +60356,11 @@
  "54422881:54686051": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "HEIDELBERG, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686051",
   "grupo_name": "GRUPO 9",
@@ -60106,6 +60683,10 @@
  "54422881:54686054": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686054",
   "grupo_name": "GRUPO 10",
@@ -60567,6 +61148,12 @@
  "54422881:54686077": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARUCAS C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "SAN ANTONIO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "TAMARACEITE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "UNION VIERA, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686077",
   "grupo_name": "GRUPO 11",
@@ -61042,6 +61629,11 @@
  "54422881:54686090": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "AREGRANCA REHOYAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "HEIDELBERG, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686090",
   "grupo_name": "GRUPO 12",
@@ -61475,6 +62067,11 @@
  "54422881:54686099": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "COSTA AYALA, UNION JUVENIL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "SAN LAZARO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686099",
   "grupo_name": "GRUPO 13",
@@ -61929,6 +62526,12 @@
  "54422881:54686102": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO ISLETA \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "SAN JOSE, REAL SPORTING \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SIMUSETTI C. F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686102",
   "grupo_name": "GRUPO 14",
@@ -62383,6 +62986,12 @@
  "54422881:54686109": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "SIETE PALMAS, A.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "UNION VIERA, C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686109",
   "grupo_name": "GRUPO 15",
@@ -62830,6 +63439,12 @@
  "54422881:54686136": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "SAN LAZARO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIMUSETTI C. F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686136",
   "grupo_name": "GRUPO 16",
@@ -63270,6 +63885,12 @@
  "54422881:54686141": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "AREGRANCA REHOYAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "UNION VIERA, C.F. \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686141",
   "grupo_name": "GRUPO 17",
@@ -63599,6 +64220,10 @@
  "54422881:54686155": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686155",
   "grupo_name": "GRUPO 18",
@@ -64004,6 +64629,11 @@
  "54422881:54686163": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "UNION VIERA , C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686163",
   "grupo_name": "GRUPO 19",
@@ -64437,6 +65067,10 @@
  "54422881:54686169": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "SIETE PALMAS, C.D. A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686169",
   "grupo_name": "GRUPO 20",
@@ -64891,6 +65525,9 @@
  "54422881:54686197": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686197",
   "grupo_name": "GRUPO 22",
@@ -65164,6 +65801,10 @@
  "54422881:54686202": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "CALERO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686202",
   "grupo_name": "GRUPO 23",
@@ -65576,6 +66217,11 @@
  "54422881:54686208": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ATLETICO G.C., C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "VALDECASAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128500_ESCUDO_VADECASAS_PNG.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686208",
   "grupo_name": "GRUPO 24",
@@ -65905,6 +66551,9 @@
  "54422881:54686209": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARENA FUTBOLTEC, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000191739_WhatsApp_Image_2026_10_02_at_16.04.46.jpeg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686209",
   "grupo_name": "GRUPO 25",
@@ -66296,6 +66945,12 @@
  "54422881:54686217": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "CARRIZAL, C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "DORAMAS, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "INGENIO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "ZOCO NEGRO DE ARINAGA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686217",
   "grupo_name": "GRUPO 26",
@@ -66722,6 +67377,14 @@
  "54422881:54686269": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "BALOS, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL, C.F. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA , C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "INGENIO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "JOVERO-LAS ROSAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128802_ESCUDO_DEL_CLUB.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686269",
   "grupo_name": "GRUPO 27",
@@ -67120,6 +67783,11 @@
  "54422881:54686328": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "BALOS, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686328",
   "grupo_name": "GRUPO 28",
@@ -67504,6 +68172,12 @@
  "54422881:54686357": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "BALOS, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CASA PASTORES, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686357",
   "grupo_name": "GRUPO 29",
@@ -67909,6 +68583,10 @@
  "54422881:54686377": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "CASA PASTORES, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA , C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686377",
   "grupo_name": "GRUPO 30",
@@ -68384,6 +69062,10 @@
  "54422881:54686400": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "DORAMAS, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686400",
   "grupo_name": "GRUPO 31",
@@ -68803,6 +69485,10 @@
  "54422881:54686435": {
   "comp": "54422881",
   "comp_name": "LIGA ALEVIN GRAN CANARIA FASE PREVIA",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54686435",
   "grupo_name": "GRUPO 32",
@@ -69285,6 +69971,17 @@
  "54422882:54883373": {
   "comp": "54422882",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 2",
+  "crests": {
+   "INTERNACIONAL PH \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "ORIENTACION MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PALMEIROS DE COSTA T., U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "PUERTO DEL CARMEN, F.C. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "TITE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54883373",
   "grupo_name": "GRUPO 1",
@@ -70391,6 +71088,14 @@
  "54422882:54883377": {
   "comp": "54422882",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 2",
+  "crests": {
+   "INTERNACIONAL PH \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "PALMEIROS DE COSTA T., U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "PUERTO DEL CARMEN, F.C \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54883377",
   "grupo_name": "GRUPO 2",
@@ -71282,6 +71987,18 @@
  "54422882:54883390": {
   "comp": "54422882",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 2",
+  "crests": {
+   "ARRECIFE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "INTERNACIONAL PH \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME C.F. \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "SAN BARTOLOME, C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "TEGUISE, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54883390",
   "grupo_name": "GRUPO 3",
@@ -72222,6 +72939,17 @@
  "54422882:54883540": {
   "comp": "54422882",
   "comp_name": "LIGA ALEVIN LANZAROTE FASE 2",
+  "crests": {
+   "ARRECIFE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "INTERNACIONAL PH \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "INTERNACIONAL PH \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "ORIENTACION MARITIMA, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PUERTO DEL CARMEN, F.C \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TITE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54883540",
   "grupo_name": "GRUPO 4",
@@ -73141,6 +73869,16 @@
  "54422883:54571618": {
   "comp": "54422883",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+  "crests": {
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "CORRALEJO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "CORRALEJO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "COTILLO, C.D. EL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000087575_ESCUDO_1.png",
+   "EURO DE LAJARES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "INTER FUERTEVENTURA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000134026_Dise__o_sin_t__tulo__15_.png",
+   "OLIVA, C.D. LA": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015742_ESCUDO_CD_LA_OLIVA.png",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571618",
   "grupo_name": "GRUPO 1",
@@ -73865,6 +74603,15 @@
  "54422883:54571647": {
   "comp": "54422883",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+  "crests": {
+   "BREÑAMEN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "EUROPEAN F.U., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "PLAYAS DE SOTAVENTO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "PLAYAS DE SOTAVENTO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TARAJALEJO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000051447_IMG_20250905_WA0012.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571647",
   "grupo_name": "GRUPO 2",
@@ -74457,6 +75204,16 @@
  "54422883:54571667": {
   "comp": "54422883",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+  "crests": {
+   "35600, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "35600, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "FUERTEKLUB, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "HERBANIA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "HERBANIA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "PEÑA DE LA AMISTAD, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TEGUINTE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571667",
   "grupo_name": "GRUPO 3",
@@ -75147,6 +75904,14 @@
  "54422883:54571687": {
   "comp": "54422883",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA F7 1ª FASE",
+  "crests": {
+   "BREÑAMEN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO, C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "FUERTEKLUB, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "PEÑA DE LA AMISTAD, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TAMASITE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TEGUINTE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54571687",
   "grupo_name": "GRUPO 4",
@@ -100877,6 +101642,19 @@
  "54422909:54845297": {
   "comp": "54422909",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
+  "crests": {
+   "35600, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CORRALEJO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "EUROPEAN F.U., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+   "HERBANIA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "INTER FUERTEVENTURA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000134026_Dise__o_sin_t__tulo__15_.png",
+   "OLIVA, C.D. LA": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015742_ESCUDO_CD_LA_OLIVA.png",
+   "PEÑA DE LA AMISTAD, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "PLAYAS DE SOTAVENTO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54845297",
   "grupo_name": "GRUPO 1",
@@ -101907,6 +102685,16 @@
  "54422909:54845312": {
   "comp": "54422909",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
+  "crests": {
+   "CHARCO ATLETICO, C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "EURO DE LAJARES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "FUERTEKLUB, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "FUERTEKLUB, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "PLAYAS DE SOTAVENTO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TAMASITE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TARAJALEJO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000051447_IMG_20250905_WA0012.jpg",
+   "TEGUINTE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54845312",
   "grupo_name": "GRUPO 2",
@@ -102993,6 +103781,18 @@
  "54422909:54845313": {
   "comp": "54422909",
   "comp_name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
+  "crests": {
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "35600, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CORRALEJO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "COTILLO, C.D. EL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000087575_ESCUDO_1.png",
+   "HERBANIA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "PEÑA DE LA AMISTAD, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TEGUINTE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000058696_ESCUDO_C.D._TEGUINTE.jpg",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54845313",
   "grupo_name": "GRUPO 3",
@@ -104058,6 +104858,13 @@
  "54422919:54528114": {
   "comp": "54422919",
   "comp_name": "COPA CABILDO DE LANZAROTE CADETE INSULAR",
+  "crests": {
+   "ARRECIFE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002764_LOGO_C.D._ARRECIFE.jpg",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "VALTERRA U.D., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000996_Screenshot_20250718_093344_Word.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54528114",
   "grupo_name": "GRUPO 1",
@@ -104289,6 +105096,13 @@
  "54422919:54528860": {
   "comp": "54422919",
   "comp_name": "COPA CABILDO DE LANZAROTE CADETE INSULAR",
+  "crests": {
+   "LANZAROTE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "PUERTO DEL CARMEN, F.C.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54528860",
   "grupo_name": "GRUPO 2",
@@ -104576,6 +105390,12 @@
  "54422923:54967877": {
   "comp": "54422923",
   "comp_name": "FASE DE ASCENSO A DIVISION DE HONOR JUVENIL",
+  "crests": {
+   "(Clasificado) HERBANIA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "HERBANIA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "HERBANIA, C.D. \"A\" (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "JUVENTUD MARITIMA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54967877",
   "grupo_name": "ELIMINATORIAS",
@@ -104692,6 +105512,11 @@
  "54422924:54960076": {
   "comp": "54422924",
   "comp_name": "COPA JUVENIL PREFERENTE FUERTEVENTURA",
+  "crests": {
+   "PEÑA DE LA AMISTAD, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "PLAYAS DE SOTAVENTO,U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54960076",
   "grupo_name": "GRUPO 1",
@@ -104813,6 +105638,10 @@
  "54422925:54964965": {
   "comp": "54422925",
   "comp_name": "FASE DE ASCENSO A CADETE INTERINSULAR",
+  "crests": {
+   "ACODETTI C.F \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54964965",
   "grupo_name": "ELIMINATORIAS",
@@ -104929,6 +105758,12 @@
  "54422935:54958598": {
   "comp": "54422935",
   "comp_name": "FASE DE ASCENSO A CADETE INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "(Clasificado) ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54958598",
   "grupo_name": "ELIMINATORIAS LANZAROTE",
@@ -105024,6 +105859,14 @@
  "54422935:54958607": {
   "comp": "54422935",
   "comp_name": "FASE DE ASCENSO A CADETE INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "(Clasificado) PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG",
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO, C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CHARCO ATLETICO, C.D. EL \"B\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG"
+  },
   "fetched": "2026-12-02",
   "grupo": "54958607",
   "grupo_name": "ELIMINATORIAS FUERTEVENTURA",
@@ -105140,6 +105983,11 @@
  "54422935:54968749": {
   "comp": "54422935",
   "comp_name": "FASE DE ASCENSO A CADETE INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "(Clasificado) ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG"
+  },
   "fetched": "2026-12-02",
   "grupo": "54968749",
   "grupo_name": "ELIMINATORIA FINAL",
@@ -105179,6 +106027,18 @@
  "54422936:54569560": {
   "comp": "54422936",
   "comp_name": "LIGA CADETE INSULAR DE LANZAROTE",
+  "crests": {
+   "LANZAROTE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "LOMO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "LOMO, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "PUERTO DEL CARMEN, F.C.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000454_Logo__PDC.jpg",
+   "SAN BARTOLOME, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png",
+   "TEGUISE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017528_31c1899b7280c90b4ada30703d89cce4.jpg",
+   "TITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000009658_200x200Tite.png",
+   "VALTERRA U.D., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000996_Screenshot_20250718_093344_Word.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54569560",
   "grupo_name": "GRUPO 1",
@@ -106544,6 +107404,12 @@
  "54422937:54958358": {
   "comp": "54422937",
   "comp_name": "FASE DE ASCENSO A JUVENIL INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "(Clasificado) HUBARA,C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010533_Hubara_Logo_JPG.jpeg",
+   "CORRALEJO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "HUBARA,C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010533_Hubara_Logo_JPG.jpeg",
+   "HUBARA,C.D. (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010533_Hubara_Logo_JPG.jpeg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54958358",
   "grupo_name": "ELIMINATORIAS FUERTEVENTURA",
@@ -106653,6 +107519,12 @@
  "54422937:54961682": {
   "comp": "54422937",
   "comp_name": "FASE DE ASCENSO A JUVENIL INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "(Clasificado) SAN BARTOLOME, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg",
+   "INTERNACIONAL PH": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "SAN BARTOLOME, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54961682",
   "grupo_name": "ELIMINATORIAS LANZAROTE",
@@ -106776,6 +107648,9 @@
  "54422937:54968751": {
   "comp": "54422937",
   "comp_name": "FASE DE ASCENSO A JUVENIL INTERINSULAR (LANZAROTE-FUERTEVENTURA)",
+  "crests": {
+   "HUBARA,C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010533_Hubara_Logo_JPG.jpeg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54968751",
   "grupo_name": "ELIMINATORIA FINAL",
@@ -106864,6 +107739,16 @@
  "54422939:54823150": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "ARUCAS C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "BECERRIL VALKYRIAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "GALDARCLUBS JACOBEO 21-22, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016027_Escudo_GaldarCF_Color_1.png",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "ROQUE AMAGRO DE GALDAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "SANTIDAD BANOT, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "VALLESECO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823150",
   "grupo_name": "GRUPO 1",
@@ -107721,6 +108606,16 @@
  "54422939:54823151": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "FUNDACION CANARIA U.D. LAS PALMAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015560_ESCUDO_UDLP.png",
+   "HEIDELBERG, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "MOYA, C.D. U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SANTIDAD BANOT, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "TAMARACEITE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823151",
   "grupo_name": "GRUPO 2",
@@ -108765,6 +109660,14 @@
  "54422939:54823152": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "HEIDELBERG, C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "SIMUSETTI C. F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+   "TAMARACEITE, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "UNION VIERA, C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823152",
   "grupo_name": "GRUPO 3",
@@ -109823,6 +110726,11 @@
  "54422939:54823161": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "ATLETICO ISLETA \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "DORAMAS, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823161",
   "grupo_name": "GRUPO 4",
@@ -110833,6 +111741,11 @@
  "54422939:54823162": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "BALOS, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823162",
   "grupo_name": "GRUPO 5",
@@ -111738,6 +112651,14 @@
  "54422939:54823163": {
   "comp": "54422939",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA A",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "BALOS, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL, C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA , C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "INGENIO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823163",
   "grupo_name": "GRUPO 6",
@@ -112685,6 +113606,16 @@
  "54422940:54823254": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "ARUCAS C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATALAYA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BECERRIL VALKYRIAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000409_Escudo_original_C.D._Valkyrias.jpg",
+   "FIRGAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169900_ESCUDO_FIRGAS_100924.jpg",
+   "GUAYARMINA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "TEROR BALOMPIE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823254",
   "grupo_name": "GRUPO 1",
@@ -113555,6 +114486,15 @@
  "54422940:54823255": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "ACODETTI C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "BARRIAL, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "GUAYARMINA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "SAN LAZARO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIETE PALMAS, C.D. A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "UNION VIERA , C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823255",
   "grupo_name": "GRUPO 2",
@@ -114620,6 +115560,15 @@
  "54422940:54823258": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "ARUCAS C.F. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO FOMENTO, CLUB \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "COSTA AYALA, UNION JUVENIL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "SIETE PALMAS, A.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "SIMUSETTI C. F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+   "UNION VIERA, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823258",
   "grupo_name": "GRUPO 3",
@@ -115657,6 +116606,14 @@
  "54422940:54823259": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "AREGRANCA REHOYAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "HEIDELBERG, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823259",
   "grupo_name": "GRUPO 4",
@@ -116541,6 +117498,12 @@
  "54422940:54823263": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "CARRIZAL, C.F. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "INGENIO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823263",
   "grupo_name": "GRUPO 5",
@@ -117446,6 +118409,11 @@
  "54422940:54823294": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823294",
   "grupo_name": "GRUPO 6",
@@ -118421,6 +119389,7 @@
  "54422940:54965000": {
   "comp": "54422940",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA B",
+  "crests": {},
   "fetched": "2026-11-25",
   "grupo": "54965000",
   "grupo_name": "DESEMPATE CLASIFICACIÓN COPA CAMPEONES",
@@ -118487,6 +119456,18 @@
  "54422941:54823296": {
   "comp": "54422941",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA C",
+  "crests": {
+   "ATALAYA, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "BARRIAL ATLETICO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "CARDONES, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "ROQUE AMAGRO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png",
+   "SAN NICOLAS ATLETICO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "VILLA DE SANTA BRIGIDA, U.D \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823296",
   "grupo_name": "GRUPO 1",
@@ -119643,6 +120624,15 @@
  "54422941:54823327": {
   "comp": "54422941",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA C",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "ATLETICO ISLETA \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000488_COLOR.png",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "SAN JOSE, REAL SPORTING \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "UNION VIERA, C.F. \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823327",
   "grupo_name": "GRUPO 2",
@@ -120771,6 +121761,15 @@
  "54422941:54823331": {
   "comp": "54422941",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA C",
+  "crests": {
+   "ATLETICO FOMENTO, CLUB \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000429_abd58a34_fb18_4ad4_896b_7093c2c63bcf.JPG",
+   "ATLETICO G.C., C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg",
+   "SAN ANTONIO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN LAZARO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823331",
   "grupo_name": "GRUPO 3",
@@ -121926,6 +122925,12 @@
  "54422941:54823339": {
   "comp": "54422941",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA C",
+  "crests": {
+   "ARENA FUTBOLTEC, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000191739_WhatsApp_Image_2026_10_02_at_16.04.46.jpeg",
+   "CALERO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "COSTA AYALA, UNION JUVENIL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "JOVERO-LAS ROSAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128802_ESCUDO_DEL_CLUB.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823339",
   "grupo_name": "GRUPO 4",
@@ -123033,6 +124038,15 @@
  "54422941:54823341": {
   "comp": "54422941",
   "comp_name": "LIGA ALEVIN F7 GRAN CANARIA FASE LIGA C",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "BALOS, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CASA PASTORES, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CASA PASTORES, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA , C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "ZOCO NEGRO DE ARINAGA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54823341",
   "grupo_name": "GRUPO 5",
@@ -136141,6 +137155,18 @@
  "54422958:54845323": {
   "comp": "54422958",
   "comp_name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+  "crests": {
+   "35600, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "35600, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO, C.D. EL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CORRALEJO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "EURO DE LAJARES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000432_ESCUDO.jpg",
+   "EUROPEAN F.U., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000097954_foto_escudo_1.jpg",
+   "HERBANIA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010773_images__1_.jpeg",
+   "PEÑA DE LA AMISTAD, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "PLAYAS DE SOTAVENTO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015631_IMG_3760.JPG"
+  },
   "fetched": "2026-12-02",
   "grupo": "54845323",
   "grupo_name": "GRUPO 1",
@@ -137206,6 +138232,17 @@
  "54422958:54845325": {
   "comp": "54422958",
   "comp_name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+  "crests": {
+   "35600, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000915_35600.png",
+   "BREÑAMEN, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000128505_Las_Playitas.png",
+   "CHARCO ATLETICO , C.D. EL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000010776_charco.png",
+   "CORRALEJO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000083619_CD_Corralejo__2005_.png",
+   "FUERTEKLUB, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027183_IMG_0553.png",
+   "JANDIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000123767_U.D._JANDIA_ESCUDO_.jpg",
+   "PEÑA DE LA AMISTAD, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000086321_PE__A_DE_LA_AMISTAD.png",
+   "TAMASITE, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027913_escudo_en_color_del_Tamasite_page_0001.jpg",
+   "TETIR C.F., UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000077663_Escudo___copia.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54845325",
   "grupo_name": "GRUPO 2",
@@ -139013,6 +140050,12 @@
  "54523543:54524115": {
   "comp": "54523543",
   "comp_name": "COPA CABILDO DE LANZAROTE CADETE PREFERENTE",
+  "crests": {
+   "INTERNACIONAL PH": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000570_Escudo_Inter_Playa_Honda.jpg",
+   "LOMO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018275_escudo_lomo_VEC_01.jpg",
+   "PALMEIROS DE COSTA T., U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015562_logoUDP.png",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54524115",
   "grupo_name": "GRUPO 1",
@@ -139279,6 +140322,12 @@
  "54523543:54524403": {
   "comp": "54523543",
   "comp_name": "COPA CABILDO DE LANZAROTE CADETE PREFERENTE",
+  "crests": {
+   "HARIA C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000023689_ESCUDO_HARIA_C.F..jpg",
+   "LANZAROTE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000045245_5120_imgbank_1704726253.png",
+   "ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "TAHICHE, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54524403",
   "grupo_name": "GRUPO 2",
@@ -139566,6 +140615,15 @@
  "54545623:54545657": {
   "comp": "54545623",
   "comp_name": "CADETE PREFERENTE GRAN CANARIA",
+  "crests": {
+   "ACODETTI C.F \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ATLETICO G.C., C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "BALOS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "SIETE PALMAS, A.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "UNION VIERA, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54545657",
   "grupo_name": "GRUPO 1",
@@ -141264,6 +142322,10 @@
  "54774501:54778470": {
   "comp": "54774501",
   "comp_name": "FINAL COPA CABILDO DE LANZAROTE CADETE PREFERENTE",
+  "crests": {
+   "(Clasificado) ORIENTACIÓN MARITIMA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "SAN BARTOLOME, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015950_escudo.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54778470",
   "grupo_name": "Final",
@@ -141289,6 +142351,10 @@
  "54774523:54778481": {
   "comp": "54774523",
   "comp_name": "FINAL COPA CABILDO DE LANZAROTE CADETE INSULAR",
+  "crests": {
+   "(Clasificado) ORIENTACION MARITIMA, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015668_escudo_maritima.jpeg",
+   "TAHICHE, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000068077_ESCUDO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54778481",
   "grupo_name": "Final",
@@ -141307,6 +142373,13 @@
  "54887047:54887050": {
   "comp": "54887047",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+  "crests": {
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DORAMAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "SIMUSETTI C. F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54887050",
   "grupo_name": "GRUPO 1",
@@ -142025,6 +143098,13 @@
  "54887047:54887051": {
   "comp": "54887047",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+  "crests": {
+   "ARUCAS C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "FUNDACION CANARIA U.D. LAS PALMAS, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015560_ESCUDO_UDLP.png",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54887051",
   "grupo_name": "GRUPO 2",
@@ -142687,6 +143767,14 @@
  "54887052:54887053": {
   "comp": "54887052",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+  "crests": {
+   "CARRIZAL,C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "INGENIO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "LONGUERAS, C.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "SANTIDAD BANOT, C.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG"
+  },
   "fetched": "2026-12-02",
   "grupo": "54887053",
   "grupo_name": "GRUPO 1",
@@ -143245,6 +144333,11 @@
  "54887052:54887054": {
   "comp": "54887052",
   "comp_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+  "crests": {
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54887054",
   "grupo_name": "GRUPO 2",
@@ -143942,6 +145035,22 @@
  "54948182:54950509": {
   "comp": "54948182",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ATALAYA , U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "ATALAYA, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "CARRIZAL, C.D.F. UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "COSTA AYALA, UNION JUVENIL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "GOLETA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "INGENIO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "SIMUSETTI CLUB DE FUTBOL": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000048169_simusetti.jpg",
+   "VALLINAMAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000069441_100x100vallinamar__2_.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54950509",
   "grupo_name": "FASE ORO",
@@ -145267,6 +146376,21 @@
  "54948182:54950544": {
   "comp": "54948182",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ARUCAS C.F.-98, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "BARRIAL, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "DANIEL CARNEVALI, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "NATURALEZA VERDE-VALLESECO DE G.C., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg",
+   "PILETAS, A.D. U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000033206_ESCUDO_NUEVO_PILE.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54950544",
   "grupo_name": "FASE PLATA",
@@ -146407,6 +147531,26 @@
  "54948182:54950651": {
   "comp": "54948182",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA",
+  "crests": {
+   "BARRIAL ATLETICO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BARRIO DEL ATLANTICO, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "CALERO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000011338_escudo_calero_trazado.png",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "COLORADAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018807_ESCUDOS.png",
+   "DANIEL CARNEVALI, C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "INGENIO, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN LAZARO, C.D. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SAN LAZARO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SANTIDAD BANOT, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "SANTOS, C.F. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124778_logo_santos.jpg",
+   "SIETE PALMAS, C.D. A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "TEROR BALOMPIE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54950651",
   "grupo_name": "FASE BRONCE",
@@ -147689,6 +148833,17 @@
  "54957478:54957501": {
   "comp": "54957478",
   "comp_name": "FASE DE ASCENSO A CADETE PREFERENTE",
+  "crests": {
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "DORAMAS, C.D. \"B\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "DORAMAS, C.D. \"B\" (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "SAN NICOLAS, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000705_UD_SAN_NICOLAS__2_.jpg",
+   "TAMARACEITE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\" (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54957501",
   "grupo_name": "ELIMINATORIAS",
@@ -147861,6 +149016,18 @@
  "54965006:54965030": {
   "comp": "54965006",
   "comp_name": "INFANTIL PREFERENTE DE GRAN CANARIA FASE FINAL",
+  "crests": {
+   "(Clasificado) ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "(Clasificado) PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "HURACAN, A.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "LA UNION DE VECINDARIO \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "PALMAS, U.D. LAS (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "UNION VIERA, C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54965030",
   "grupo_name": "ELIMINATORIAS POR EL TÍTULO - FASE ORO",
@@ -148005,6 +149172,17 @@
  "54965006:54965046": {
   "comp": "54965006",
   "comp_name": "INFANTIL PREFERENTE DE GRAN CANARIA FASE FINAL",
+  "crests": {
+   "(Clasificado) LONGUERAS, C.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "(P) (Clasificado) CARRIZAL,C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "ARGUINEGUIN, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "ARGUINEGUIN, C.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000037533_ESCUDO_NUEVO__CD_ARGUINEGUIN_2.png",
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "CARRIZAL,C.F. UNION \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CARRIZAL,C.F. UNION \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "INGENIO, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "LOMO BLANCO S.J.A., C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54965046",
   "grupo_name": "ELIMINATORIA POR EL TÍTULO - FASE PLATA",
@@ -148149,6 +149327,12 @@
  "54965006:54965054": {
   "comp": "54965006",
   "comp_name": "INFANTIL PREFERENTE DE GRAN CANARIA FASE FINAL",
+  "crests": {
+   "(Clasificado) VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png",
+   "GOLETA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "SANTIDAD BANOT, C.D": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016414_04_Escudo_CD_Santidad.JPG",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54965054",
   "grupo_name": "PERMANENCIA - FASE PLATA",
@@ -148251,6 +149435,18 @@
  "54965212:54965213": {
   "comp": "54965212",
   "comp_name": "COPA CAMPEONES ALEVÍN",
+  "crests": {
+   "(Clasificado) ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "(Clasificado) HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "(Clasificado) PALMAS, U.D. LAS": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "ACODETTI C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000169100_ESCUDOS_ACF_Y_SCF_PX400.png",
+   "ARUCAS C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C., C.F. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "HURACAN, A.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "PALMAS, U.D. LAS (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "PALMAS, U.D. LAS (P) (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015561_ESCUDO_UDLP.png",
+   "ROQUE AMAGRO DE GALDAR, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000149_Logo_Arreglado.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54965213",
   "grupo_name": "FASE A",
@@ -148444,6 +149640,17 @@
  "54965212:54965228": {
   "comp": "54965212",
   "comp_name": "COPA CAMPEONES ALEVÍN",
+  "crests": {
+   "(Clasificado) BALOS, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "(Clasificado) CARDONES, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "(Clasificado) GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "BALOS, U.D. \"B\" (P) (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "COSTA AYALA, UNION JUVENIL \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "GUIA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013712_ESCUDO_UD_GUIA.jpg",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "UNION VIERA, C.F. \"E\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png",
+   "UNION VIERA, C.F. \"E\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001356_UNION_VIERA_1162_CalidadVectorial.png"
+  },
   "fetched": "2026-11-25",
   "grupo": "54965228",
   "grupo_name": "FASE C",
@@ -148672,6 +149879,17 @@
  "54965212:54965604": {
   "comp": "54965212",
   "comp_name": "COPA CAMPEONES ALEVÍN",
+  "crests": {
+   "(Clasificado) AREGRANCA REHOYAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "(Clasificado) SAN LAZARO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "AREGRANCA REHOYAS, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000047675_ESCUDO_AREGRANCA.jpeg",
+   "COSTA AYALA, UNION JUVENIL \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126937_logo_l__nea_1.jpg",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "DANIEL CARNEVALI, C.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "GUAYARMINA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000015601_ESCUDO_2024.png",
+   "LA UNION DE VECINDARIO \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LONGUERAS, C.D. LAS \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg"
+  },
   "fetched": "2026-11-25",
   "grupo": "54965604",
   "grupo_name": "FASE B",
@@ -148816,6 +150034,29 @@
  "54965253:54965254": {
   "comp": "54965253",
   "comp_name": "COPA CAMPEONES INFANTIL",
+  "crests": {
+   "(Clasificado) ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "(Clasificado) DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "(Clasificado) DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "(Clasificado) TAMARACEITE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "(Clasificado) TEROR BALOMPIE, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg",
+   "ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "BALOS, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000016119_Sin_t__tulo_1.jpg",
+   "CARRIZAL, C.F. UNION \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CASA PASTORES, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000125575_cf_casa_pastores.jpg",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "HURACAN, A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "HURACAN, A.D. \"B\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000124447_LOGO.png",
+   "LA UNION DE VECINDARIO \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN ANTONIO, U.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "TAMARACEITE, U.D. (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "TAMARACEITE, U.D. (Ganador)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000126308_Escudo_UD_Tamaraceite.png",
+   "TEROR BALOMPIE, U.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54965254",
   "grupo_name": "ELIMINATORIAS",
@@ -149072,6 +150313,22 @@
  "54967807:54967808": {
   "comp": "54967807",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA ELIMINATORIAS",
+  "crests": {
+   "(Clasificado) ARUCAS C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "(Clasificado) LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "(Clasificado) MARZASPORT, ATLETICO": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "ARINAGA, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "ARINAGA, C.D. (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018982_ESCUDO.jpg",
+   "ARUCAS C.F.-98, C.D. \"D\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000160419_nuevo_escudo.jpeg",
+   "ATLETICO G.C., C.F. \"C\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000063327_IMG_4418.png",
+   "HEIDELBERG, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "HEIDELBERG, C.F. (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002698_photo.jpg",
+   "LA UNION DE VECINDARIO \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000652_escudo.png",
+   "LOMO BLANCO S.J.A., C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000122389_145891.jpeg",
+   "LONGUERAS, C.D. LAS \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028524_c.d.longueras_escudo_color__4__page_0001.jpg",
+   "MARZASPORT, ATLETICO (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000056112_ESCUDO_MARZASPORT.jpg",
+   "NATURALEZA VERDE-VALLESECO DE G.C., C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000013868_IMG_20250804_WA0022.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54967808",
   "grupo_name": "FASE PLATA",
@@ -149384,6 +150641,20 @@
  "54967807:54967824": {
   "comp": "54967807",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA ELIMINATORIAS",
+  "crests": {
+   "(Clasificado) BARRIO DEL ATLANTICO, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "(Clasificado) CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "(Clasificado) SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "BARRIAL ATLETICO, U.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000101479_Escudo_U.D._Barrial_3.png",
+   "BARRIO DEL ATLANTICO, C.F.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001483_Escudo_Barrio.jpg",
+   "CARDONES, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000200759_D4FBEE41_015A_4EEA_A9DC_8EEE4F954A16.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "SAN ANTONIO, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000036304_FIFLP.png",
+   "SAN JOSE, REAL SPORTING \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005197_ESCUDO_ALBERO_1.jpg",
+   "SAN LAZARO, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000209576_WhatsApp_Image_2026_10_19_at_13.11.56.jpeg",
+   "SIETE PALMAS, C.D. A.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000194823_ESCUDO_7_PALMAS_VECTORIZADO_NUEVO_1.jpg",
+   "TEROR BALOMPIE, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000018663_escudo_teror_3.jpg"
+  },
   "fetched": "2026-12-02",
   "grupo": "54967824",
   "grupo_name": "FASE BRONCE",
@@ -149675,6 +150946,20 @@
  "54967807:54968428": {
   "comp": "54967807",
   "comp_name": "COPA CADETE INSULAR GRAN CANARIA ELIMINATORIAS",
+  "crests": {
+   "(Clasificado) ATALAYA , U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "(Clasificado) DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "(Clasificado) DORAMAS, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000523_ESCUDO_DORAMAS.jpg",
+   "ATALAYA , U.D. \"A\" (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028507_IMG_20230903_WA0149_5_.jpg",
+   "CARRIZAL, C.D.F. UNION": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CARRIZAL, C.D.F. UNION (Clasificado)": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000017927_InShot_20240702_201510201.png",
+   "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000035220_100x100cerruda.png",
+   "DANIEL CARNEVALI, C.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000175564_Screenshot_2026_09_22_12_51_54_33_3a637037d35f95c5dbcdcc75e697ce91.jpg",
+   "GOLETA, C.D. \"B\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000027117_Sello_Goleta_color.jpg",
+   "INGENIO, C.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000785_ESCUDO.png",
+   "MOYA, U.D.": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000002581_UD_MOYA.jpg",
+   "VILLA DE SANTA BRIGIDA, U.D. \"A\"": "https://laspalmas.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000352_Logo_TRANSPARENTE_y_TEXTO_EN_NEGRO.png"
+  },
   "fetched": "2026-12-02",
   "grupo": "54968428",
   "grupo_name": "FASE ORO",
