@@ -1,8 +1,8 @@
 {
  "dia": {
   "fecha": "2026-12-22",
-  "freno": null,
-  "paginas": 0
+  "freno": "carril",
+  "paginas": 306
  },
  "dias_frenados": [
   "2026-11-26",
@@ -30,39 +30,10 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "ejecuciones": [
-  {
-   "accion": "descargar",
-   "esperas": 1,
-   "esperas_s": [
-    300
-   ],
-   "esperas_sirvio": [
-    true
-   ],
-   "fin": "2026-12-15T17:51:27+00:00",
-   "frenos": 2,
-   "frenos_tras": [
-    150,
-    150
-   ],
-   "inicio": "2026-12-15T17:11:09+00:00",
-   "lote": "juvenil",
-   "muertas": 0,
-   "nube": "azure",
-   "paginas": 2386,
-   "parada": "freno",
-   "pedidas": 306,
-   "relanzada": false,
-   "runner_rechazado": false,
-   "servidas": 300,
-   "temporadas": [
-    "18"
-   ],
-   "trabajo": "actas"
-  },
   {
    "accion": "descargar",
    "esperas": 1,
@@ -2844,6 +2815,42 @@
     "15"
    ],
    "trabajo": "detalle"
+  },
+  {
+   "accion": "descargar",
+   "esperas": 1,
+   "esperas_s": [
+    300
+   ],
+   "esperas_sirvio": [
+    true
+   ],
+   "fin": "2026-12-22T00:55:03+00:00",
+   "frenos": 2,
+   "frenos_tras": [
+    150,
+    150
+   ],
+   "inicio": "2026-12-22T00:14:47+00:00",
+   "lote": null,
+   "muertas": 0,
+   "nube": "azure",
+   "paginas": 5000,
+   "parada": "freno",
+   "pedidas": 306,
+   "relanzada": false,
+   "runner_rechazado": false,
+   "servidas": 300,
+   "temporadas": [
+    "21",
+    "20",
+    "19",
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "trabajo": "detalle"
   }
  ],
  "formato": 1,
@@ -3762,6 +3769,48 @@
    },
    "no_disponible": 0,
    "pendientes": 0
+  },
+  "detalle:2019-2020": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 24
+  },
+  "detalle:2020-2021": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 25
+  },
+  "detalle:2021-2022": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 44
+  },
+  "detalle:2022-2023": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 55
+  },
+  "detalle:2023-2024": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 52
+  },
+  "detalle:2024-2025": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 64
+  },
+  "detalle:2025-2026": {
+   "actualizado": "2026-12-22T00:55:03+00:00",
+   "estado": "pendiente",
+   "no_disponible": 0,
+   "pendientes": 6
   },
   "goleadores:2019-2020": {
    "actualizado": "2026-12-02T17:16:19+00:00",
