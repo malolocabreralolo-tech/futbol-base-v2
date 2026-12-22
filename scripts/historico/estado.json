@@ -2877,17 +2877,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-28T03:47:06+00:00",
-   "mb_antes": 58.945,
-   "mb_despues": 59.066,
-   "motivo": "",
-   "segundos": 56.9,
-   "trabajos": [
-    "goleadores:2020-2021"
-   ],
-   "verde": true
-  },
-  {
    "at": "2026-11-29T06:40:10+00:00",
    "mb_antes": 59.742,
    "mb_despues": 63.781,
@@ -3425,6 +3414,18 @@
     "detalle:2020-2021"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-22T10:02:37+00:00",
+   "mb_antes": 177.684,
+   "mb_despues": 177.852,
+   "motivo": "",
+   "segundos": 58.5,
+   "trabajos": [
+    "detalle:2019-2020",
+    "campos"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3792,20 +3793,26 @@
    "pendientes": 0
   },
   "campos": {
-   "actualizado": "2026-12-22T09:48:01+00:00",
-   "estado": "completo",
+   "actualizado": "2026-12-22T10:02:37+00:00",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_campos_raw.json": "703b07617f8ad4907d7e3114e03b773ac56067b1"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
   "detalle:2019-2020": {
-   "actualizado": "2026-12-22T09:48:01+00:00",
+   "actualizado": "2026-12-22T10:02:37+00:00",
    "categorias": [
     "alevin",
     "infantil",
     "cadete",
     "juvenil"
    ],
-   "estado": "completo",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_detalle_2019-2020_raw.json": "f2961fcdf4bbe44fdc91cc9f0cbf2be61d0ad9f1"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
