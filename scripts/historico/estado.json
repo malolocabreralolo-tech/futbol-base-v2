@@ -2867,17 +2867,6 @@
  "formato": 1,
  "pruebas": [
   {
-   "at": "2026-11-28T02:14:06+00:00",
-   "mb_antes": 58.207,
-   "mb_despues": 58.676,
-   "motivo": "",
-   "segundos": 58.7,
-   "trabajos": [
-    "goleadores:2023-2024"
-   ],
-   "verde": true
-  },
-  {
    "at": "2026-11-28T02:22:44+00:00",
    "mb_antes": 58.207,
    "mb_despues": 58.82,
@@ -3415,6 +3404,17 @@
     "detalle:2025-2026"
    ],
    "verde": true
+  },
+  {
+   "at": "2026-12-22T05:18:06+00:00",
+   "mb_antes": 177.551,
+   "mb_despues": 177.617,
+   "motivo": "",
+   "segundos": 50.4,
+   "trabajos": [
+    "detalle:2024-2025"
+   ],
+   "verde": true
   }
  ],
  "trabajos": {
@@ -3818,14 +3818,17 @@
    "pendientes": 0
   },
   "detalle:2024-2025": {
-   "actualizado": "2026-12-22T04:40:28+00:00",
+   "actualizado": "2026-12-22T05:18:06+00:00",
    "categorias": [
     "alevin",
     "infantil",
     "cadete",
     "juvenil"
    ],
-   "estado": "completo",
+   "estado": "promovido",
+   "huellas": {
+    "fiflp_detalle_2024-2025_raw.json": "23af064d111b7fa0e57dd26c0e8615f7954375ad"
+   },
    "no_disponible": 0,
    "pendientes": 0
   },
