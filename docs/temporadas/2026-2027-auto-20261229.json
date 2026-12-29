@@ -1,0 +1,41 @@
+{
+  "season": "2026-2027",
+  "groups": [
+    {
+      "id": "INFPGFO1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Preferente GC Fase Oro",
+      "island": "grancanaria",
+      "fullName": "INFANTIL PREFERENTE GC FASE ORO - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977204&CodGrupo=55357293"
+    },
+    {
+      "id": "INFPGFO2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Preferente GC Fase Oro",
+      "island": "grancanaria",
+      "fullName": "INFANTIL PREFERENTE GC FASE ORO - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977204&CodGrupo=55357294"
+    },
+    {
+      "id": "INFPGFP1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Preferente GC Fase Plata",
+      "island": "grancanaria",
+      "fullName": "INFANTIL PREFERENTE GC FASE PLATA - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977207&CodGrupo=55357346"
+    },
+    {
+      "id": "INFPGFP2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Preferente GC Fase Plata",
+      "island": "grancanaria",
+      "fullName": "INFANTIL PREFERENTE GC FASE PLATA - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977207&CodGrupo=55357347"
+    }
+  ]
+}

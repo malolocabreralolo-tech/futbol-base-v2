@@ -1218,31 +1218,29 @@
     }
   },
   "activation": {
-    "at": "2026-12-15T16:48:37+00:00",
+    "at": "2026-12-29T16:39:02+00:00",
     "activated": [
       {
-        "competition": "54977058",
-        "name": "LIGA ALEVIN FUERTEVENTURA 2ª FASE",
+        "competition": "54977204",
+        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
         "codes": [
-          "ALUFSF1",
-          "ALUFSF2",
-          "ALUFSF3"
+          "INFPGFO1",
+          "INFPGFO2"
         ]
       },
       {
-        "competition": "54977158",
-        "name": "LIGA INFANTIL FUERTEVENTURA 2ª FASE",
+        "competition": "54977207",
+        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
         "codes": [
-          "INFUFSF1",
-          "INFUFSF2",
-          "INFUFSF3"
+          "INFPGFP1",
+          "INFPGFP2"
         ]
       }
     ],
     "failed": [],
     "tried": [
-      "54977058",
-      "54977158"
+      "54977204",
+      "54977207"
     ],
     "attempts": 1
   },
@@ -1251,18 +1249,6 @@
     "fecha": "2026-12-29",
     "bytes": 54462781
   },
-  "newCompetitions": [
-    {
-      "id": "54977204",
-      "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "54977207",
-      "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
-      "firstSeen": "2026-12-29"
-    }
-  ],
   "run": {
     "pass": 907,
     "groups": 128,
