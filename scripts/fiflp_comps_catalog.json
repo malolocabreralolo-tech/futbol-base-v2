@@ -4169,7 +4169,7 @@
   },
   "2026-2027": {
     "season_code": "22",
-    "total": 87,
+    "total": 91,
     "relevant": [
       {
         "id": "54977176",
@@ -4202,6 +4202,10 @@
       {
         "id": "54976815",
         "name": "COPA TOMÁS ALCANTARA PRIMERA FASE"
+      },
+      {
+        "id": "54977210",
+        "name": "COPA TOMÁS ALCANTARA"
       },
       {
         "id": "54977097",
@@ -4358,6 +4362,10 @@
         "name": "LIGA PRIMERA FEMENINA GRAN CANARIA"
       },
       {
+        "id": "55356257",
+        "name": "LIGA PRIMERA FEMENINA GRAN CANARIA SEGUNDA FASE"
+      },
+      {
         "id": "54976874",
         "name": "LIGA PRIMERA FEMENINA LANZAROTE-FUERTEVENTURA"
       },
@@ -4372,6 +4380,10 @@
       {
         "id": "54976815",
         "name": "COPA TOMÁS ALCANTARA PRIMERA FASE"
+      },
+      {
+        "id": "54977210",
+        "name": "COPA TOMÁS ALCANTARA"
       },
       {
         "id": "54977097",
@@ -4496,6 +4508,14 @@
       {
         "id": "54976908",
         "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA"
+      },
+      {
+        "id": "54977204",
+        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO"
+      },
+      {
+        "id": "54977207",
+        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA"
       },
       {
         "id": "54976916",

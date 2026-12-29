@@ -26809,5 +26809,2853 @@
         ]
       }
     ]
+  },
+  {
+    "competition_id": "54977204",
+    "competition_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+    "cat": "infantil",
+    "island": "grancanaria",
+    "phase": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+    "group_id": "55357293",
+    "group_name": "GRUPO 1",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "09:00",
+            "venue": "ANTONIO AFONSO \"TONONO\"",
+            "referee": ""
+          },
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "13:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-01-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "13:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "21:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "11:00",
+            "venue": "ANTONIO AFONSO \"TONONO\"",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-02-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "13:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "17:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "16:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-02-2027",
+            "time": "10:30",
+            "venue": "ANTONIO AFONSO \"TONONO\"",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "17:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "28-02-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "15:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "07-03-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "16:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "17:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "11:00",
+            "venue": "MANUEL PABLO",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "12:45",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "11:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "09:00",
+            "venue": "ANTONIO AFONSO \"TONONO\"",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-03-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "16:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "21:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "04-04-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "19:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "11:00",
+            "venue": "ANTONIO AFONSO \"TONONO\"",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "11-04-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "away": "DORAMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "HURACAN, A.D. \"A\"",
+            "away": "ARUCAS C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "LA UNION DE VECINDARIO \"A\"",
+            "away": "PALMAS, U.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "VETERANOS DEL PILA, C.D. \"A\"",
+            "away": "TELDE, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "DORAMAS, C.D. \"A\"",
+            "away": "VETERANOS DEL PILA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "CRUCE DE ARINAGA",
+            "referee": ""
+          },
+          {
+            "home": "ARUCAS C.F. \"A\"",
+            "away": "FUNDACION CANARIA U.D. LAS PALMAS, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "MANUEL PABLO",
+            "referee": ""
+          },
+          {
+            "home": "PALMAS, U.D. LAS",
+            "away": "HURACAN, A.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "ESTADIO ZEBENSUI RAMOS GONZÁLEZ",
+            "referee": ""
+          },
+          {
+            "home": "TELDE, U.D. \"A\"",
+            "away": "LA UNION DE VECINDARIO \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "25-04-2027",
+            "time": "09:00",
+            "venue": "PABLO HERNANDEZ",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977204",
+    "competition_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+    "cat": "infantil",
+    "island": "grancanaria",
+    "phase": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+    "group_id": "55357294",
+    "group_name": "GRUPO 2",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "15-01-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "16:30",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "10:30",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "12:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "13:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "29-01-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "12:00",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "15:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "12:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "10:30",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "09:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "09:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "19-02-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "20:30",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "10:30",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "12:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "12:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-03-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "17:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "12:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-04-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "12:00",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "18:30",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-04-2027",
+            "time": "19:00",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "16:00",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "17:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "MASPALOMAS, C.D. \"A\"",
+            "away": "UNION VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "MASPALOMAS 1",
+            "referee": ""
+          },
+          {
+            "home": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "away": "MESAS HURACAN, U.D. LAS \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "12:00",
+            "venue": "JOSE RUANO TEJERA",
+            "referee": ""
+          },
+          {
+            "home": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "away": "SIMUSETTI C. F.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "16:00",
+            "venue": "GONZALO MORENO SAAVEDRA",
+            "referee": ""
+          },
+          {
+            "home": "ACODETTI C.F. \"A\"",
+            "away": "CARRIZAL,C.F. UNION \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "18:00",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "SIMUSETTI C. F.",
+            "away": "MASPALOMAS, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "16:30",
+            "venue": "LA MAYORDOMIA 1",
+            "referee": ""
+          },
+          {
+            "home": "MESAS HURACAN, U.D. LAS \"A\"",
+            "away": "GUINIGUADA APOLINARIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "16:30",
+            "venue": "PEPE GONÇALVEZ",
+            "referee": ""
+          },
+          {
+            "home": "CARRIZAL,C.F. UNION \"A\"",
+            "away": "LOMO BLANCO S.J.A., C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "16:30",
+            "venue": "EL TORIL",
+            "referee": ""
+          },
+          {
+            "home": "UNION VIERA, C.F. \"A\"",
+            "away": "ACODETTI C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "16:30",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977207",
+    "competition_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+    "cat": "infantil",
+    "island": "grancanaria",
+    "phase": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+    "group_id": "55357346",
+    "group_name": "GRUPO 1",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "16:00",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-01-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "13:30",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "14:45",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:30",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "31-01-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "14:45",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "10:30",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "11:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-02-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "09:00",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "21-02-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "26-02-2027",
+            "time": "21:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "10:30",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "14:45",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "10:30",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "14-03-2027",
+            "time": "11:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "13:30",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "14:45",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:30",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "04-04-2027",
+            "time": "13:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "13:30",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "17:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "ARGUINEGUIN, C.D. \"A\"",
+            "away": "LONGUERAS, C.D. LAS",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "16:00",
+            "venue": "ARGUINEGUIN",
+            "referee": ""
+          },
+          {
+            "home": "CORAZON DE MARIA, C.D. \"A\"",
+            "away": "DANIEL CARNEVALI, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "17:00",
+            "venue": "COLEGIO CLARET",
+            "referee": ""
+          },
+          {
+            "home": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "away": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "19:00",
+            "venue": "LOS OLIVOS",
+            "referee": ""
+          },
+          {
+            "home": "GAREPA VIERA, C.F. \"A\"",
+            "away": "ATLETICO G.C., C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "18-04-2027",
+            "time": "09:00",
+            "venue": "ALFONSO SILVA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "ATLETICO G.C., C.F. \"A\"",
+            "away": "VILLA DE SANTA BRIGIDA, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "18:30",
+            "venue": "MUNDIAL 82",
+            "referee": ""
+          },
+          {
+            "home": "DANIEL CARNEVALI, C.D. \"A\"",
+            "away": "GAREPA VIERA, C.F. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "18:30",
+            "venue": "LA MAYORDOMIA 2",
+            "referee": ""
+          },
+          {
+            "home": "LONGUERAS, C.D. LAS",
+            "away": "CORAZON DE MARIA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "18:30",
+            "venue": "ANTONIO GUERRA \"GUERRITA\"",
+            "referee": ""
+          },
+          {
+            "home": "PUERTOS DE L.P., C.E.F. \"A\"",
+            "away": "ARGUINEGUIN, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "18:30",
+            "venue": "JUNTA DE OBRAS",
+            "referee": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "competition_id": "54977207",
+    "competition_name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+    "cat": "infantil",
+    "island": "grancanaria",
+    "phase": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+    "group_id": "55357347",
+    "group_name": "GRUPO 2",
+    "standings": [],
+    "jornadas": [
+      {
+        "num": "1",
+        "date": "17-01-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "12-01-2027",
+            "time": "17:30",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "12:30",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-01-2027",
+            "time": "17:00",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "2",
+        "date": "24-01-2027",
+        "matches": [
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "23-01-2027",
+            "time": "16:00",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-01-2027",
+            "time": "11:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "3",
+        "date": "31-01-2027",
+        "matches": [
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "10:30",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "12:30",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "30-01-2027",
+            "time": "16:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "4",
+        "date": "07-02-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "02-02-2027",
+            "time": "19:00",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-02-2027",
+            "time": "10:30",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "5",
+        "date": "14-02-2027",
+        "matches": [
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "10:30",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-02-2027",
+            "time": "10:30",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "6",
+        "date": "21-02-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-02-2027",
+            "time": "19:00",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "12:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-02-2027",
+            "time": "12:30",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "7",
+        "date": "28-02-2027",
+        "matches": [
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "10:30",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          },
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "27-02-2027",
+            "time": "11:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "8",
+        "date": "07-03-2027",
+        "matches": [
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-03-2027",
+            "time": "10:30",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "9",
+        "date": "14-03-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "09-03-2027",
+            "time": "19:00",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "12:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "13-03-2027",
+            "time": "12:30",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "10",
+        "date": "21-03-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "16-03-2027",
+            "time": "19:00",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "20-03-2027",
+            "time": "10:30",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "11",
+        "date": "04-04-2027",
+        "matches": [
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "10:30",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          },
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "11:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "03-04-2027",
+            "time": "16:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "12",
+        "date": "11-04-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "06-04-2027",
+            "time": "19:00",
+            "venue": "CRISTOBAL HERRERA",
+            "referee": ""
+          },
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "10:30",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "10-04-2027",
+            "time": "12:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "13",
+        "date": "18-04-2027",
+        "matches": [
+          {
+            "home": "VALSEQUILLO, U.D. \"A\"",
+            "away": "MASPA TRAINING, C.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "09:00",
+            "venue": "VALSEQUILLO",
+            "referee": ""
+          },
+          {
+            "home": "BALOS, U.D. \"A\"",
+            "away": "TAMARACEITE, U.D.",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "10:30",
+            "venue": "CAMPO MUNICIPAL DE BALOS - MOMO CABRERA",
+            "referee": ""
+          },
+          {
+            "home": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "away": "INGENIO, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "17-04-2027",
+            "time": "11:00",
+            "venue": "CAMPO MUNICIPAL DE VECINDARIO",
+            "referee": ""
+          },
+          {
+            "home": "Descansa",
+            "away": "GARITA, C.F.S. LA \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          }
+        ]
+      },
+      {
+        "num": "14",
+        "date": "25-04-2027",
+        "matches": [
+          {
+            "home": "INGENIO, C.D. \"A\"",
+            "away": "Descansa",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "",
+            "time": "",
+            "venue": "",
+            "referee": ""
+          },
+          {
+            "home": "GARITA, C.F.S. LA \"A\"",
+            "away": "VALSEQUILLO, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "14:00",
+            "venue": "REMUDAS",
+            "referee": ""
+          },
+          {
+            "home": "TAMARACEITE, U.D.",
+            "away": "CERRUDA SANTA LUCIA DE TIRAJANA, C.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "14:00",
+            "venue": "JUAN GUEDES",
+            "referee": ""
+          },
+          {
+            "home": "MASPA TRAINING, C.D.",
+            "away": "BALOS, U.D. \"A\"",
+            "hs": null,
+            "as": null,
+            "fiflp_acta": null,
+            "date": "24-04-2027",
+            "time": "14:00",
+            "venue": "MASPALOMAS 2",
+            "referee": ""
+          }
+        ]
+      }
+    ]
   }
 ]
