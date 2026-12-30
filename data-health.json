@@ -1218,29 +1218,64 @@
     }
   },
   "activation": {
-    "at": "2026-12-29T16:39:02+00:00",
+    "at": "2026-12-30T22:07:03+00:00",
     "activated": [
       {
-        "competition": "54977204",
-        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE ORO",
+        "competition": "54977030",
+        "name": "LIGA BENJAMIN F-7 FUERTEVENTURA 2ª FASE",
         "codes": [
-          "INFPGFO1",
-          "INFPGFO2"
+          "FV21",
+          "FV22",
+          "FV23"
         ]
       },
       {
-        "competition": "54977207",
-        "name": "LIGA INFANTIL PREFERENTE DE GRAN CANARIA FASE PLATA",
+        "competition": "55357356",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE ORO",
         "codes": [
-          "INFPGFP1",
-          "INFPGFP2"
+          "INFUGFO1",
+          "INFUGFO2"
+        ]
+      },
+      {
+        "competition": "55357359",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE PLATA",
+        "codes": [
+          "INFUGFP1",
+          "INFUGFP2"
+        ]
+      },
+      {
+        "competition": "55357360",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE BRONCE",
+        "codes": [
+          "INFUGFB1",
+          "INFUGFB2"
         ]
       }
     ],
-    "failed": [],
+    "failed": [
+      {
+        "competition": "55357360",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE BRONCE",
+        "reason": "fase que la web no reconoce: Gran Canaria Fase Bronce"
+      },
+      {
+        "competition": "55357356",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE ORO",
+        "reason": "fase que la web no reconoce: Gran Canaria Fase Oro"
+      },
+      {
+        "competition": "55357359",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE PLATA",
+        "reason": "fase que la web no reconoce: Gran Canaria Fase Plata"
+      }
+    ],
     "tried": [
-      "54977204",
-      "54977207"
+      "54977030",
+      "55357356",
+      "55357359",
+      "55357360"
     ],
     "attempts": 1
   },
@@ -1249,28 +1284,6 @@
     "fecha": "2026-12-30",
     "bytes": 54468209
   },
-  "newCompetitions": [
-    {
-      "id": "55357360",
-      "name": "LIGA INFANTIL GRAN CANARIA FASE BRONCE",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "55357356",
-      "name": "LIGA INFANTIL GRAN CANARIA FASE ORO",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "55357359",
-      "name": "LIGA INFANTIL GRAN CANARIA FASE PLATA",
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "54977030",
-      "name": "LIGA BENJAMIN F-7 FUERTEVENTURA 2ª FASE",
-      "firstSeen": "2026-12-30"
-    }
-  ],
   "run": {
     "pass": 912,
     "groups": 128,

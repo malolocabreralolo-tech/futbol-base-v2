@@ -66,11 +66,11 @@
       }
     },
     "comun.db": {
-      "bytes": 33464320,
+      "bytes": 33558528,
       "filas": {
         "categories": 6,
         "detalle_groups": 7,
-        "fiflp_full_pending": 4,
+        "fiflp_full_pending": 13,
         "fiflp_groups": 793,
         "fiflp_scorer_groups": 892,
         "fp_goals": 618,
@@ -79,8 +79,8 @@
         "fp_teams": 512,
         "goals": 10961,
         "grafias_con_id": 1574,
-        "groups": 1235,
-        "matches": 104093,
+        "groups": 1244,
+        "matches": 104903,
         "mygol_enlaces": 1663,
         "mygol_equipos": 329,
         "mygol_jugadores": 5231,
@@ -92,7 +92,7 @@
         "raw_imports": 84,
         "scorers": 102571,
         "seasons": 15,
-        "standings": 11514,
+        "standings": 11603,
         "standings_detail": 10380,
         "team_seasons": 2914,
         "teams": 605,

@@ -1,0 +1,86 @@
+{
+  "season": "2026-2027",
+  "groups": [
+    {
+      "id": "FV21",
+      "cat": "benjamin",
+      "name": "Grupo 1",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "BENJAMIN FUERTEVENTURA FASE 2 - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977030&CodGrupo=55357082"
+    },
+    {
+      "id": "FV22",
+      "cat": "benjamin",
+      "name": "Grupo 2",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "BENJAMIN FUERTEVENTURA FASE 2 - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977030&CodGrupo=55357101"
+    },
+    {
+      "id": "FV23",
+      "cat": "benjamin",
+      "name": "Grupo 3",
+      "phase": "Fuerteventura Fase 2",
+      "island": "fuerteventura",
+      "fullName": "BENJAMIN FUERTEVENTURA FASE 2 - GRUPO 3",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977030&CodGrupo=55357104"
+    },
+    {
+      "id": "INFUGFO1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Gran Canaria Fase Oro",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE ORO - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357356&CodGrupo=55357361"
+    },
+    {
+      "id": "INFUGFO2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Gran Canaria Fase Oro",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE ORO - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357356&CodGrupo=55357362"
+    },
+    {
+      "id": "INFUGFP1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Gran Canaria Fase Plata",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE PLATA - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357359&CodGrupo=55357473"
+    },
+    {
+      "id": "INFUGFP2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Gran Canaria Fase Plata",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE PLATA - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357359&CodGrupo=55357479"
+    },
+    {
+      "id": "INFUGFB1",
+      "cat": "infantil",
+      "name": "Grupo 1",
+      "phase": "Gran Canaria Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE BRONCE - GRUPO 1",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357360&CodGrupo=55357503"
+    },
+    {
+      "id": "INFUGFB2",
+      "cat": "infantil",
+      "name": "Grupo 2",
+      "phase": "Gran Canaria Fase Bronce",
+      "island": "grancanaria",
+      "fullName": "INFANTIL GRAN CANARIA FASE BRONCE - GRUPO 2",
+      "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55357360&CodGrupo=55357504"
+    }
+  ]
+}
