@@ -4169,7 +4169,7 @@
   },
   "2026-2027": {
     "season_code": "22",
-    "total": 91,
+    "total": 95,
     "relevant": [
       {
         "id": "54977176",
@@ -4274,6 +4274,10 @@
       {
         "id": "54977017",
         "name": "LIGA BENJAMIN F-7 DE FUERTEVENTURA 1ª FASE"
+      },
+      {
+        "id": "54977030",
+        "name": "LIGA BENJAMIN F-7 FUERTEVENTURA 2ª FASE"
       },
       {
         "id": "55331982",
@@ -4522,6 +4526,18 @@
         "name": "LIGA PRIMERA INFANTIL DE GRAN CANARIA"
       },
       {
+        "id": "55357360",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE BRONCE"
+      },
+      {
+        "id": "55357356",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE ORO"
+      },
+      {
+        "id": "55357359",
+        "name": "LIGA INFANTIL GRAN CANARIA FASE PLATA"
+      },
+      {
         "id": "55184138",
         "name": "LIGA INFANTIL GRAN CANARIA"
       },
@@ -4640,6 +4656,10 @@
       {
         "id": "54977017",
         "name": "LIGA BENJAMIN F-7 DE FUERTEVENTURA 1ª FASE"
+      },
+      {
+        "id": "54977030",
+        "name": "LIGA BENJAMIN F-7 FUERTEVENTURA 2ª FASE"
       },
       {
         "id": "55331982",
