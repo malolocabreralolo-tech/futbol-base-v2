@@ -383,8 +383,8 @@
     "C1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977153&CodGrupo=55337769",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:10:32+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 71 goleadores",
+      "checkedAt": "2027-01-02T02:43:59+00:00"
     },
     "C2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977153&CodGrupo=55337790",
@@ -407,20 +407,20 @@
     "D2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337393&CodGrupo=55337823",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:21:01+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 1 actualizados, 0 resultados",
+      "checkedAt": "2027-01-02T02:50:03+00:00"
     },
     "E1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337394&CodGrupo=55337824",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 72 goleadores",
-      "checkedAt": "2027-01-01T22:21:29+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 1 actualizados, 0 resultados; 72 goleadores",
+      "checkedAt": "2027-01-02T02:51:40+00:00"
     },
     "E2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337394&CodGrupo=55337832",
       "status": "ok",
-      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 65 goleadores",
-      "checkedAt": "2026-12-29T22:32:19+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 1 actualizados, 0 resultados; 65 goleadores",
+      "checkedAt": "2027-01-02T02:52:43+00:00"
     },
     "EL1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55331279",
@@ -437,8 +437,8 @@
     "F1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55337395&CodGrupo=55337845",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 60 goleadores",
-      "checkedAt": "2026-12-31T19:09:55+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 60 goleadores",
+      "checkedAt": "2027-01-02T02:55:18+00:00"
     },
     "FF1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55233602",
@@ -450,7 +450,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234236",
       "status": "ok",
       "message": "5 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 37 goleadores",
-      "checkedAt": "2027-01-01T22:19:38+00:00"
+      "checkedAt": "2027-01-02T02:48:17+00:00"
     },
     "FF11": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234238",
@@ -468,7 +468,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234324",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:58:48+00:00"
+      "checkedAt": "2027-01-02T02:44:56+00:00"
     },
     "FF14": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234329",
@@ -540,7 +540,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234556",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:59:02+00:00"
+      "checkedAt": "2027-01-02T02:45:08+00:00"
     },
     "FF3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55233955",
@@ -564,7 +564,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234221",
       "status": "ok",
       "message": "4 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 27 goleadores",
-      "checkedAt": "2027-01-01T22:17:59+00:00"
+      "checkedAt": "2027-01-02T02:47:00+00:00"
     },
     "FF7": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976988&CodGrupo=55234226",
@@ -654,7 +654,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976982&CodGrupo=55141783",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:59:16+00:00"
+      "checkedAt": "2027-01-02T02:45:22+00:00"
     },
     "LZS1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977012&CodGrupo=55346430",
@@ -695,20 +695,20 @@
     "PFV3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977026&CodGrupo=55200975",
       "status": "ok",
-      "message": "4 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 37 goleadores",
-      "checkedAt": "2027-01-01T22:21:51+00:00"
+      "message": "5 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 37 goleadores",
+      "checkedAt": "2027-01-02T02:54:23+00:00"
     },
     "PG1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977022&CodGrupo=55247183",
       "status": "ok",
       "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 98 goleadores",
-      "checkedAt": "2027-01-01T22:18:49+00:00"
+      "checkedAt": "2027-01-02T02:49:36+00:00"
     },
     "PG2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977022&CodGrupo=55247208",
       "status": "ok",
-      "message": "8 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:09:21+00:00"
+      "message": "8 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 85 goleadores",
+      "checkedAt": "2027-01-02T02:42:43+00:00"
     },
     "PG3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977022&CodGrupo=55247221",
@@ -780,7 +780,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203410",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:59:30+00:00"
+      "checkedAt": "2027-01-02T02:45:36+00:00"
     },
     "AL17": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203421",
@@ -816,7 +816,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203564",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:59:44+00:00"
+      "checkedAt": "2027-01-02T02:45:50+00:00"
     },
     "AL22": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976940&CodGrupo=55203569",
@@ -947,26 +947,26 @@
     "ALB1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977117&CodGrupo=55335278",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:08:53+00:00"
+      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 65 goleadores",
+      "checkedAt": "2027-01-02T02:41:54+00:00"
     },
     "ALB2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977117&CodGrupo=55335288",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:09:07+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 76 goleadores",
+      "checkedAt": "2027-01-02T02:42:15+00:00"
     },
     "ALB3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977117&CodGrupo=55335289",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:10:45+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 81 goleadores",
+      "checkedAt": "2027-01-02T02:44:28+00:00"
     },
     "ALC1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977125&CodGrupo=55335290",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:08:45+00:00"
+      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 75 goleadores",
+      "checkedAt": "2027-01-02T02:41:38+00:00"
     },
     "ALC2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977125&CodGrupo=55335291",
@@ -978,37 +978,37 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977125&CodGrupo=55335292",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 72 goleadores",
-      "checkedAt": "2027-01-01T22:19:17+00:00"
+      "checkedAt": "2027-01-02T02:49:14+00:00"
     },
     "ALD1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335268&CodGrupo=55335293",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:20:34+00:00"
+      "checkedAt": "2027-01-02T02:50:37+00:00"
     },
     "ALD2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335268&CodGrupo=55335302",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:22:40+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2027-01-02T02:51:05+00:00"
     },
     "ALD3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335268&CodGrupo=55335304",
       "status": "ok",
-      "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2026-12-31T19:08:10+00:00"
+      "message": "1 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
+      "checkedAt": "2027-01-02T02:52:09+00:00"
     },
     "ALE1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335306",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:16:49+00:00"
+      "checkedAt": "2027-01-02T02:46:32+00:00"
     },
     "ALE2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335307",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T22:17:31+00:00"
+      "checkedAt": "2027-01-02T02:47:50+00:00"
     },
     "ALE3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=55335271&CodGrupo=55335308",
@@ -1044,7 +1044,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180193",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T15:59:58+00:00"
+      "checkedAt": "2027-01-02T02:46:04+00:00"
     },
     "ALUF2": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180196",
@@ -1061,8 +1061,8 @@
     "ALUF4": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976977&CodGrupo=55180204",
       "status": "ok",
-      "message": "7 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T08:01:58+00:00"
+      "message": "7 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados; 55 goleadores",
+      "checkedAt": "2027-01-02T02:53:13+00:00"
     },
     "ALUFSF1": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54977058&CodGrupo=55352455",
@@ -1092,7 +1092,7 @@
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55142143",
       "status": "ok",
       "message": "0 jornadas leídas: 0 partidos nuevos, 0 actualizados, 0 resultados",
-      "checkedAt": "2027-01-01T16:00:12+00:00"
+      "checkedAt": "2027-01-02T02:46:18+00:00"
     },
     "ALUL3": {
       "url": "https://www.fiflp.com/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodCompeticion=54976933&CodGrupo=55142257",
@@ -1299,13 +1299,13 @@
   },
   "descarga": {
     "url": "https://github.com/malolocabreralolo-tech/futbol-base-v2/releases/download/base-completa/futbolbase.zip",
-    "fecha": "2027-01-01",
-    "bytes": 54495092
+    "fecha": "2027-01-02",
+    "bytes": 54494834
   },
   "run": {
-    "pass": 924,
+    "pass": 925,
     "groups": 131,
-    "refreshed": 38,
+    "refreshed": 28,
     "priority": [
       "ALC1",
       "ALB1",
@@ -1316,6 +1316,7 @@
     ],
     "fresh": [],
     "resting": [
+      "CGC1",
       "EL1",
       "EL2",
       "FF1",
@@ -1328,18 +1329,19 @@
       "FF9",
       "FF11",
       "FF12",
-      "FF13",
       "FF14",
+      "FF15",
       "FF16",
+      "FF17",
       "FF18",
       "FF19",
       "FF20",
       "FF21",
+      "FF22",
       "FF23",
-      "FF24",
       "LZ2",
+      "LZ3",
       "LZ4",
-      "LZ5",
       "AL1",
       "AL2",
       "AL3",
@@ -1347,17 +1349,17 @@
       "AL5",
       "AL6",
       "AL7",
+      "AL8",
       "AL9",
       "AL10",
       "AL12",
       "AL13",
       "AL14",
       "AL15",
-      "AL16",
       "AL17",
       "AL18",
+      "AL19",
       "AL20",
-      "AL21",
       "AL22",
       "AL23",
       "AL24",
@@ -1370,77 +1372,85 @@
       "AL32",
       "ALEL1",
       "ALEL2",
-      "ALUF1",
       "ALUF3",
       "ALUL1",
-      "ALUL2",
       "ALUL3",
       "ALUL4",
       "ALUL5",
       "ALUL6"
     ],
     "deferred": [
-      "E2",
-      "ALD3",
-      "F1",
-      "ALUF4",
-      "FV21",
-      "PG4",
       "ALUFSF1",
-      "FV22",
+      "FV21",
       "ALE3",
-      "FV11",
+      "FV22",
       "ALF1",
+      "PG4",
+      "FV11",
       "FV12",
-      "PG3",
       "ALF2",
       "FV13",
       "ALUF2",
+      "PG3",
       "FV14",
       "ALULSF3",
       "LZS3",
-      "PLZ2",
       "ALULSF4",
       "LZS4",
+      "PLZ2",
       "ALUFSF2",
       "FV23",
       "ALUFSF3",
       "LZ1",
-      "PLZ1",
       "ALULSF1",
       "LZS1",
+      "PLZ1",
       "ALULSF2",
-      "LZS2"
+      "LZS2",
+      "ALA1",
+      "B1",
+      "ALA2",
+      "B2",
+      "PFV1",
+      "ALA3",
+      "C2",
+      "ALC2",
+      "D1",
+      "AL11",
+      "A1",
+      "PFV2",
+      "AL31",
+      "A2"
     ],
     "unserved": [],
     "extrasDeferred": [
-      "D1",
       "ALE1",
       "ALE2",
-      "ALD1",
       "D2",
-      "ALD2"
+      "ALD1",
+      "ALD2",
+      "ALD3"
     ],
-    "seconds": 870,
-    "pages": 125,
+    "seconds": 856,
+    "pages": 123,
     "extras": [
       "competiciones",
       "directorio"
     ],
     "calendarShows": {
-      "other": 4,
-      "unselected": 3
+      "other": 11,
+      "unselected": 4
     },
     "groupSelects": {
-      "seen": 38,
-      "of": 38
+      "seen": 28,
+      "of": 28
     },
     "cloud": "azure",
     "deadPages": 6
   },
-  "checkedAt": "2027-01-01T22:24:23+00:00",
-  "lastDataChange": "2027-01-01",
-  "dataVersion": "20270101c",
+  "checkedAt": "2027-01-02T02:57:16+00:00",
+  "lastDataChange": "2027-01-02",
+  "dataVersion": "20270102",
   "summary": {
     "ok": 189,
     "rejected": 1,
